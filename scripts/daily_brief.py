@@ -371,119 +371,120 @@ def compose(data, today, result, report, site_url, generated_at=None):
     text = '\n'.join(t) + '\n'
 
     # ---------------- HTML ----------------
-    font = "font-family:'Segoe UI',Arial,sans-serif;"
-    h = [f'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-         f'<title>{esc(subject)}</title></head>'
-         f'<body style="margin:0;padding:0;background:#f3f5f8;{font}color:#1c2533;">'
-         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#f3f5f8"><tr><td align="center" style="padding:16px 8px;">'
-         '<table role="presentation" width="680" cellpadding="0" cellspacing="0" style="max-width:680px;width:100%;background:#ffffff;border:1px solid #dde3ea;">']
+    # Compact markup: shared rules live in one <style> block so the whole brief
+    # stays small enough to hand to an email connector in a single call.
+    # Coverage rows also carry bgcolor so the highlight survives clients that
+    # strip <style>.
     run_color = '#9e3939' if result in ('failed', 'blocked') else ('#925b10' if warnings or result == 'unpublished' else '#116b60')
-    h.append('<tr><td bgcolor="#1d2633" style="background:#1d2633;padding:18px 22px;color:#ffffff;">'
-             f'<div style="font-size:22px;font-weight:700;letter-spacing:-0.4px;{font}">Global Tech · daily brief</div>'
-             f'<div style="font-size:13px;color:#bfcfe3;margin-top:4px;{font}">{esc(long_day(today))} · Hong Kong time</div>'
-             '</td></tr>')
-    h.append(f'<tr><td style="padding:14px 22px 4px 22px;font-size:13px;{font}">'
-             f'<span style="color:{run_color};font-weight:700;">{esc(status_label)}</span>'
-             f' &nbsp;·&nbsp; <a href="{esc(site_url)}" style="color:#1e53b5;">Open the calendar ↗</a></td></tr>')
-    stats = []
+    h = ['<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+         f'<title>{esc(subject)}</title><style>{CSS}</style></head><body>'
+         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#f3f5f8"><tr><td align="center" class="o">'
+         '<table role="presentation" width="680" cellpadding="0" cellspacing="0" class="x">'
+         '<tr><td bgcolor="#1d2633" class="hd"><div class="t1">Global Tech · daily brief</div>'
+         f'<div class="t2">{esc(long_day(today))} · Hong Kong time</div></td></tr>'
+         f'<tr><td class="p"><b style="color:{run_color}">{esc(status_label)}</b> · '
+         f'<a href="{esc(site_url)}">Open the calendar ↗</a></td></tr><tr><td class="p">'
+         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>']
     for key, label, *_rest in sections:
         total, stars = counts[key]
-        stats.append(f'<td align="center" style="padding:8px 4px;border:1px solid #e3e8ee;{font}">'
-                     f'<div style="font-size:11px;color:#63748b;text-transform:uppercase;letter-spacing:0.8px;">{esc(label)}</div>'
-                     f'<div style="font-size:18px;font-weight:700;color:#1c2533;">{total}</div>'
-                     f'<div style="font-size:12px;color:{STAR_COLOR};font-weight:700;">★ {stars} coverage</div></td>')
-    h.append('<tr><td style="padding:8px 22px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
-             + ''.join(stats) + '</tr></table></td></tr>')
+        h.append(f'<td align="center" class="st"><div class="sl">{esc(label)}</div><div class="sn">{total}</div>'
+                 f'<div class="k">★ {stars} coverage</div></td>')
+    h.append('</tr></table></td></tr>')
     if summary:
-        h.append(f'<tr><td style="padding:6px 22px;font-size:14px;line-height:1.5;{font}">{esc(summary)}</td></tr>')
+        h.append(f'<tr><td class="p sm">{esc(summary)}</td></tr>')
     if developments:
-        h.append(section_heading("What's going on", 'Developments found in this morning’s research', font))
-        h.append('<tr><td style="padding:0 22px 6px 22px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">')
+        h.append(section_heading("What's going on", 'Developments found in this morning’s research'))
+        h.append('<tr><td class="p"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">')
         for d in developments:
             starred = bool(set(d['companies']) & coverage)
-            h.append(row_open(starred) + f'<td style="padding:8px 10px;font-size:13px;line-height:1.45;{font}">'
-                     + (f'<b style="color:{STAR_COLOR};">★</b> ' if starred else '')
-                     + f'<b>{esc(d["title"])}</b>' + (f' <span style="color:#63748b;">· {esc(d["date"])}</span>' if d['date'] else '')
-                     + (f'<div style="color:#3d4a5c;margin-top:2px;">{esc(d["detail"])}</div>' if d['detail'] else '')
-                     + (f'<div style="margin-top:2px;"><a href="{esc(d["source"])}" style="color:#1e53b5;font-size:12px;">Source ↗</a></div>' if d['source'] else '')
+            h.append(row_open(starred) + '<td class="e" colspan="2">'
+                     + ('<b class="k">★</b> ' if starred else '') + f'<b>{esc(d["title"])}</b>'
+                     + (f' <span class="m">· {esc(d["date"])}</span>' if d['date'] else '')
+                     + (f'<div>{esc(d["detail"])}</div>' if d['detail'] else '')
+                     + (f'<div class="m"><a href="{esc(d["source"])}">source ↗</a></div>' if d['source'] else '')
                      + '</td></tr>')
         h.append('</table></td></tr>')
     for key, label, first, last, rows in sections:
-        h.append(section_heading(label, range_label(first, last), font))
+        h.append(section_heading(label, range_label(first, last)))
         if key != 'today':
-            h.append(f'<tr><td style="padding:0 22px 6px 22px;font-size:12px;color:{STAR_COLOR};font-weight:600;{font}">'
-                     f'★ {esc(coverage_line(rows))}</td></tr>')
-        h.append('<tr><td style="padding:0 22px 8px 22px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">')
+            h.append(f'<tr><td class="c">★ {esc(coverage_line(rows))}</td></tr>')
+        h.append('<tr><td class="p"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">')
         if not rows:
-            h.append(f'<tr><td style="padding:10px;font-size:13px;color:#6f7e92;{font}">No tracked events.</td></tr>')
+            h.append('<tr><td class="e m">No tracked events.</td></tr>')
         for r in rows:
-            h.append(render_event(r, font))
+            h.append(render_event(r))
         h.append('</table></td></tr>')
     if added or updated:
-        h.append(section_heading('Calendar changes in this run', 'Reviewed additions and corrections', font))
-        h.append(f'<tr><td style="padding:0 22px 8px 22px;font-size:13px;line-height:1.5;{font}"><ul style="margin:0;padding-left:18px;">')
+        h.append(section_heading('Calendar changes in this run', 'Reviewed additions and corrections'))
+        h.append('<tr><td class="p"><ul>')
         for title, items in (('Added', added), ('Updated', updated)):
             for item in items:
                 h.append(f'<li><b>{title}:</b> {esc(item["title"])}'
-                         + (f' <span style="color:#63748b;">({esc(item["date"])})</span>' if item['date'] else '')
-                         + (f'<br><span style="color:#3d4a5c;">{esc(item["detail"])}</span>' if item['detail'] else '')
-                         + (f' <a href="{esc(item["source"])}" style="color:#1e53b5;">source ↗</a>' if item['source'] else '')
+                         + (f' <span class="m">({esc(item["date"])})</span>' if item['date'] else '')
+                         + (f'<br>{esc(item["detail"])}' if item['detail'] else '')
+                         + (f' <a href="{esc(item["source"])}">source ↗</a>' if item['source'] else '')
                          + '</li>')
         h.append('</ul></td></tr>')
     if warnings:
-        h.append(section_heading('Exceptions / open items', 'Not verified or not completed in this run', font))
-        h.append(f'<tr><td style="padding:0 22px 8px 22px;font-size:13px;line-height:1.5;color:#5b4a1d;{font}"><ul style="margin:0;padding-left:18px;">'
-                 + ''.join(f'<li>{esc(w)}</li>' for w in warnings[:30]) + '</ul></td></tr>')
-    h.append(f'<tr><td style="padding:14px 22px 18px 22px;border-top:1px solid #e3e8ee;font-size:11px;line-height:1.6;color:#63748b;{font}">'
-             f'<b style="color:{STAR_COLOR};">★</b> highlighted rows = coverage companies (TSM, NVDA, AMD, AVGO, MRVL, AAPL, MSFT, ORCL, CRM, NOW, ADBE, WDAY). '
-             'Solid border = officially confirmed; dotted border = estimate, media report or timing window. '
+        h.append(section_heading('Exceptions / open items', 'Not verified or not completed in this run'))
+        h.append('<tr><td class="p wn"><ul>' + ''.join(f'<li>{esc(w)}</li>' for w in warnings[:30]) + '</ul></td></tr>')
+    h.append('<tr><td class="ft"><b class="k">★</b> highlighted rows = coverage companies (TSM, NVDA, AMD, AVGO, MRVL, AAPL, MSFT, ORCL, CRM, NOW, ADBE, WDAY). '
+             'Solid tag = officially confirmed; dotted tag = estimate, media report or timing window. '
              'Times are Hong Kong time with the source-zone time alongside; date-only events keep their published source date and no clock time is invented. '
              'Estimates and media reports are not company confirmations; dates remain subject to change.<br>'
              f'Generated {generated_at.astimezone(HKT):%Y-%m-%d %H:%M} HKT from the reviewed calendar dataset · '
-             f'<a href="{esc(site_url)}" style="color:#1e53b5;">{esc(site_url)}</a></td></tr>')
+             f'<a href="{esc(site_url)}">{esc(site_url)}</a></td></tr>')
     h.append('</table></td></tr></table></body></html>')
     return subject, text, ''.join(h)
 
 
-def section_heading(label, sub, font):
-    return (f'<tr><td style="padding:16px 22px 6px 22px;{font}">'
-            f'<div style="font-size:16px;font-weight:700;color:#1c2533;border-bottom:2px solid #1d2633;padding-bottom:4px;">'
-            f'{esc(label)} <span style="font-size:12px;font-weight:400;color:#63748b;">· {esc(sub)}</span></div></td></tr>')
+CSS = ("body{margin:0;padding:0;background:#f3f5f8;color:#1c2533;font-family:'Segoe UI',Arial,sans-serif}"
+       "td,div,li{font-family:'Segoe UI',Arial,sans-serif;font-size:13px;line-height:1.45}"
+       "a{color:#1e53b5}ul{margin:0;padding-left:18px}.o{padding:16px 8px}"
+       ".x{max-width:680px;width:100%;background:#fff;border:1px solid #dde3ea}"
+       ".hd{padding:18px 22px;color:#fff}.t1{font-size:22px;font-weight:700;color:#fff}.t2{font-size:13px;color:#bfcfe3}"
+       ".p{padding:6px 22px}.sm{font-size:14px;line-height:1.5}"
+       ".st{padding:8px 4px;border:1px solid #e3e8ee}.sl{font-size:11px;color:#63748b;text-transform:uppercase}"
+       ".sn{font-size:18px;font-weight:700}.k{color:#967016;font-weight:700}"
+       ".h{padding:16px 22px 4px;font-size:16px;font-weight:700;border-bottom:2px solid #1d2633}"
+       ".h span{font-size:12px;font-weight:400;color:#63748b}.c{padding:4px 22px 2px;font-size:12px;color:#967016;font-weight:600}"
+       ".w{width:128px;padding:7px 8px 7px 8px;font-size:12px;color:#3d4a5c;vertical-align:top;border-top:1px solid #eef1f4}"
+       ".e{padding:7px 8px 7px 4px;vertical-align:top;border-top:1px solid #eef1f4}"
+       ".s .w{border-left:4px solid #d9a21b}.s td{background:#fff4d6}"
+       ".m{font-size:11px;color:#63748b}.g{border:1px solid;padding:0 4px;border-radius:3px;font-size:11px}"
+       ".dt{border-style:dotted}.i{font-style:italic}.wn{color:#5b4a1d}"
+       ".ft{padding:14px 22px 18px;border-top:1px solid #e3e8ee;font-size:11px;line-height:1.6;color:#63748b}")
+
+
+def section_heading(label, sub):
+    return f'<tr><td class="h">{esc(label)} <span>· {esc(sub)}</span></td></tr>'
 
 
 def row_open(starred):
-    if starred:
-        return f'<tr bgcolor="{HIGHLIGHT_BG}" style="background:{HIGHLIGHT_BG};border-left:4px solid {HIGHLIGHT_BORDER};">'
-    return '<tr>'
+    return f'<tr bgcolor="{HIGHLIGHT_BG}" class="s">' if starred else '<tr>'
 
 
-def render_event(r, font):
+def render_event(r):
     color = TYPE_COLORS.get(r['type'], DEFAULT_TYPE_COLOR)
-    border = 'solid' if r['status'] == 'confirmed' else 'dotted'
     when = r['window'] or range_label(r['start'], r['end'])
     if r['ongoing']:
         when = 'Ongoing · ' + when
-    star = f'<b style="color:{STAR_COLOR};font-size:15px;">★</b> ' if r['starred'] else ''
-    weight = '700' if r['starred'] else '600'
-    left_bar = HIGHLIGHT_BORDER if r['starred'] else '#ffffff'
-    bg = HIGHLIGHT_BG if r['starred'] else '#ffffff'
     who = ' · '.join(r['tickers']) if r['tickers'] else ' · '.join(r['names'])
-    source = (f'<a href="{esc(r["source"])}" style="color:#1e53b5;">{esc(r["sourceLabel"])} ↗</a>' if r['source'] else '')
-    return (f'<tr><td style="padding:3px 0;">'
-            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="{bg}" '
-            f'style="background:{bg};border-left:4px solid {left_bar};"><tr>'
-            f'<td width="128" valign="top" style="padding:8px 8px 8px 10px;font-size:12px;line-height:1.4;color:#3d4a5c;{font}">'
-            f'<b>{esc(when)}</b><br><span style="color:#63748b;">{esc(r["time"])}</span></td>'
-            f'<td valign="top" style="padding:8px 10px 8px 4px;font-size:13px;line-height:1.45;{font}">'
-            f'<div style="font-weight:{weight};color:#1c2533;">{star}{esc(r["title"])}</div>'
-            f'<div style="margin-top:3px;font-size:11px;">'
-            f'<span style="color:{color};border:1px {border} {color};padding:0 5px;border-radius:3px;">{esc(r["type"])}</span> '
-            f'<span style="color:#53657b;{"font-style:italic;" if r["status"] != "confirmed" else ""}">{esc(r["statusLabel"])}</span>'
-            + (' <span style="color:#9e3939;">· source discrepancy</span>' if r['conflict'] else '')
-            + (f' <span style="color:#63748b;">· {esc(who)}</span>' if who else '')
-            + (f' · {source}' if source else '')
-            + '</div></td></tr></table></td></tr>')
-
+    confirmed = r['status'] == 'confirmed'
+    tag_cls = 'g' if confirmed else 'g dt'
+    status_attr = '' if confirmed else ' class="i"'
+    meta = [f'<span class="{tag_cls}" style="color:{color}">{esc(r["type"])}</span> '
+            f'<span{status_attr}>{esc(r["statusLabel"])}</span>']
+    if r['conflict']:
+        meta.append('<span style="color:#9e3939">source discrepancy</span>')
+    if who:
+        meta.append(esc(who))
+    if r['source']:
+        meta.append(f'<a href="{esc(r["source"])}">source ↗</a>')
+    return (row_open(r['starred'])
+            + f'<td class="w"><b>{esc(when)}</b><br>{esc(r["time"])}</td><td class="e">'
+            + ('<b class="k">★</b> ' if r['starred'] else '') + f'<b>{esc(r["title"])}</b>'
+            + '<div class="m">' + ' · '.join(meta) + '</div></td></tr>')
 
 # --------------------------------------------------------------------------
 # Delivery
@@ -557,7 +558,9 @@ def main(argv=None, environ=None):
             args.html_out.write_text(body_html, encoding='utf-8')
         if args.payload_out:
             args.payload_out.parent.mkdir(parents=True, exist_ok=True)
-            args.payload_out.write_text(json.dumps({'to': [RECIPIENT], 'subject': subject, 'text': text, 'html': body_html},
+            fallback = f'Global Tech daily brief ({today.isoformat()}, Hong Kong). Open in an HTML-capable mail view or see {args.site_url}'
+            args.payload_out.write_text(json.dumps({'to': [RECIPIENT], 'subject': subject, 'fallback': fallback,
+                                                    'text': text, 'html': body_html},
                                                    ensure_ascii=False, indent=1), encoding='utf-8')
         if args.dry_run:
             print(f'To: {RECIPIENT}\nSubject: {subject}\n\n{text}', end='')

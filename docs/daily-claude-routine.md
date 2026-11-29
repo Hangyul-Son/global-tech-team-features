@@ -76,7 +76,7 @@ Fix data problems; never weaken tests to publish.
    "warnings": ["blocked sources, unverified items, gaps, deployment problems"]}
 - Render (reads the dataset as it now stands, so do this after the data edit):
   python3 scripts/daily_brief.py --result <result> --report .daily-brief/report.json --dry-run --payload-out .daily-brief/payload.json
-- Send with the Gmail connector (primary): call the Gmail send_message tool with to = ["hangyul.son@clsa.com"], subject = payload "subject", htmlBody = payload "html" exactly as rendered, body = payload "text". Success returns a Gmail message id.
+- Send with the Gmail connector (primary): call the Gmail send_message tool with to = ["hangyul.son@clsa.com"], subject = payload "subject", htmlBody = payload "html" exactly as rendered (compact, ~30 KB), body = payload "fallback". Success returns a Gmail message id.
 - Fallback only if Gmail is unavailable or fails: python3 scripts/daily_brief.py --result <result> --report .daily-brief/report.json (Resend; needs a key saved for api.resend.com).
 - If neither works, say "email not sent" and why in the final report. Never claim an email was sent without a Gmail message id or Resend id, and never send to any other address.
 - Do not commit .daily-brief/.
