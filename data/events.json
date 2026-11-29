@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-29",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-11-26T19:30:00Z",
+  "lastAttempt": "2026-11-29T06:41:33Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -6459,7 +6459,7 @@
           "checkedAt": "2026-11-24T18:01:27Z"
         }
       ],
-      "dateConflict": "Launch trackers list 04:39 UTC on Nov 29, which is 8:39 p.m. Pacific on Nov 28 at Vandenberg. The direct SpaceX mission page was not text-readable, so this remains an estimated target, not a confirmed launch date or completed flight.",
+      "dateConflict": "Launch trackers list 04:39 UTC on Nov 29, which is 8:39 p.m. Pacific on Nov 28 at Vandenberg. The direct SpaceX mission page was not text-readable, so this remains an estimated target, not a confirmed launch date or completed flight. Nov 29 check: a Spaceflight Now search snippet (page blocked, not read) says the Nov 28 attempt was scrubbed and SpaceX now targets Sunday Nov 29 with a window opening 6:26 p.m. PST (Nov 30 02:26 UTC). Unverified; the Nov 28 estimate is retained until a readable source confirms the new date.",
       "estimateKind": "reported-target",
       "sourceTimeZone": "America/Los_Angeles"
     },
@@ -6477,11 +6477,17 @@
       "time": "NET 10:47 a.m. EST; NASA launch coverage begins 10:25 a.m. EST",
       "sourceUrl": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
       "sourceLabel": "NASA Media Advisory M26-089, updated November 18, 2026; latest published NASA/SpaceX NET target",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-11-29T06:41:33Z",
       "verifiedAt": "2026-11-24T18:01:27Z",
-      "basis": "NASA's November 18, 2026 Media Advisory M26-089 says NASA, Northrop Grumman and SpaceX are targeting no earlier than 10:47 a.m. EST on Sunday, November 29 for Northrop Grumman CRS-25, a Cygnus XL cargo spacecraft launched on a SpaceX Falcon 9 from SLC-40, Cape Canaveral. NASA's launch coverage begins at 10:25 a.m. EST. An earlier NASA advisory dated November 2 listed 10:49 a.m. EST; the later November 18 advisory supersedes it with 10:47 a.m. The date/time is an official NET target, not a guarantee of liftoff or a completed launch; retain the NET qualifier and update after NASA's postflight report. The same NASA advisory (rechecked November 26) schedules Canadarm2 capture of Cygnus XL for Tuesday, December 1, at 2:35 a.m. EST (arrival coverage from 1:10 a.m. EST), contingent on the launch date; no scrub or change was published.",
+      "basis": "NASA's November 18, 2026 Media Advisory M26-089 says NASA, Northrop Grumman and SpaceX are targeting no earlier than 10:47 a.m. EST on Sunday, November 29 for Northrop Grumman CRS-25, a Cygnus XL cargo spacecraft launched on a SpaceX Falcon 9 from SLC-40, Cape Canaveral. NASA's launch coverage begins at 10:25 a.m. EST. An earlier NASA advisory dated November 2 listed 10:49 a.m. EST; the later November 18 advisory supersedes it with 10:47 a.m. The date/time is an official NET target, not a guarantee of liftoff or a completed launch; retain the NET qualifier and update after NASA's postflight report. The same NASA advisory (rechecked November 26) schedules Canadarm2 capture of Cygnus XL for Tuesday, December 1, at 2:35 a.m. EST (arrival coverage from 1:10 a.m. EST), contingent on the launch date; no scrub or change was published. NASA's November 28 Space Station blog confirms Falcon 9 and Cygnus XL are at the pad: \"Launch is targeted for 10:47 a.m. Sunday, Nov. 29\" with a 75% favorable-weather forecast and a next opportunity at 10:24 a.m. Monday, Nov. 30 (EST).",
       "importance": "NASA commercial-resupply launch service and SpaceX Falcon 9 customer cadence; scheduled mission, not completed launch or recognized revenue.",
       "sources": [
+        {
+          "label": "NASA Space Station blog · Nov 28 pad arrival; launch targeted 10:47 a.m. Sunday Nov 29",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:41:33Z"
+        },
         {
           "label": "NASA Media Advisory M26-089 · Nov 18 update, NET Nov 29 at 10:47 a.m. EST",
           "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
@@ -7301,8 +7307,159 @@
       "sourceTimeZone": "America/Boise",
       "timeCheckedAt": "2026-11-29T06:39:59Z",
       "timeCertainty": "verified"
+    },
+    {
+      "id": "crwd-ubs-global-tech-ai-2026-12-02",
+      "companies": [
+        "CRWD"
+      ],
+      "title": "CrowdStrike at UBS Global Technology and AI Conference",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-02",
+      "endDate": null,
+      "window": null,
+      "time": "7:35 a.m. MST (December 2, 22:35 Hong Kong)",
+      "sourceUrl": "https://www.nasdaq.com/press-release/crowdstrike-participate-upcoming-investor-conferences-2026-11-25",
+      "sourceLabel": "CrowdStrike official Nov 25 investor-conference release (Business Wire via Nasdaq)",
+      "sourceCheckedAt": "2026-11-29T06:41:33Z",
+      "verifiedAt": "2026-11-29T06:41:33Z",
+      "basis": "CrowdStrike's official November 25, 2026 release lists \"UBS Global Technology and AI Conference Location: Scottsdale, AZ Date: Wednesday, December 2, 2026 Presentation Time: 7:35 a.m. MST\", webcast live.",
+      "importance": "Falcon platform ARR momentum, Zscaler acquisition integration and margin outlook.",
+      "sources": [
+        {
+          "label": "CrowdStrike official Nov 25 investor-conference release (Business Wire via Nasdaq)",
+          "url": "https://www.nasdaq.com/press-release/crowdstrike-participate-upcoming-investor-conferences-2026-11-25",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:41:33Z"
+        }
+      ],
+      "startAt": "2026-12-02T14:35:00Z",
+      "sourceTimeZone": "America/Phoenix",
+      "timeCheckedAt": "2026-11-29T06:41:33Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "id": "crwd-wells-fargo-tmt-2026-12-08",
+      "companies": [
+        "CRWD"
+      ],
+      "title": "CrowdStrike at Wells Fargo TMT Summit",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-08",
+      "endDate": null,
+      "window": null,
+      "time": "12:00 p.m. PST (December 9, 04:00 Hong Kong)",
+      "sourceUrl": "https://www.nasdaq.com/press-release/crowdstrike-participate-upcoming-investor-conferences-2026-11-25",
+      "sourceLabel": "CrowdStrike official Nov 25 investor-conference release (Business Wire via Nasdaq)",
+      "sourceCheckedAt": "2026-11-29T06:41:33Z",
+      "verifiedAt": "2026-11-29T06:41:33Z",
+      "basis": "CrowdStrike's official November 25, 2026 release lists \"Wells Fargo TMT Summit Location: Rancho Palos Verdes, CA Date: Tuesday, December 8, 2026 Presentation Time: 12:00 p.m. PST\".",
+      "importance": "Falcon platform ARR momentum, Zscaler acquisition integration and margin outlook.",
+      "sources": [
+        {
+          "label": "CrowdStrike official Nov 25 investor-conference release (Business Wire via Nasdaq)",
+          "url": "https://www.nasdaq.com/press-release/crowdstrike-participate-upcoming-investor-conferences-2026-11-25",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:41:33Z"
+        }
+      ],
+      "startAt": "2026-12-08T20:00:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-11-29T06:41:33Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "id": "crwd-barclays-global-tech-2026-12-10",
+      "companies": [
+        "CRWD"
+      ],
+      "title": "CrowdStrike at Barclays Global Technology Conference",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-10",
+      "endDate": null,
+      "window": null,
+      "time": "9:20 a.m. PST (December 11, 01:20 Hong Kong)",
+      "sourceUrl": "https://www.nasdaq.com/press-release/crowdstrike-participate-upcoming-investor-conferences-2026-11-25",
+      "sourceLabel": "CrowdStrike official Nov 25 investor-conference release (Business Wire via Nasdaq)",
+      "sourceCheckedAt": "2026-11-29T06:41:33Z",
+      "verifiedAt": "2026-11-29T06:41:33Z",
+      "basis": "CrowdStrike's official November 25, 2026 release lists \"Barclays Global Technology Conference Location: San Francisco, CA Date: Thursday, December 10, 2026 Presentation Time: 9:20 a.m. PST\".",
+      "importance": "Falcon platform ARR momentum, Zscaler acquisition integration and margin outlook.",
+      "sources": [
+        {
+          "label": "CrowdStrike official Nov 25 investor-conference release (Business Wire via Nasdaq)",
+          "url": "https://www.nasdaq.com/press-release/crowdstrike-participate-upcoming-investor-conferences-2026-11-25",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:41:33Z"
+        }
+      ],
+      "startAt": "2026-12-10T17:20:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-11-29T06:41:33Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "id": "crwv-ubs-global-tech-ai-2026-12-01",
+      "companies": [
+        "CRWV"
+      ],
+      "title": "CoreWeave CFO Nitin Agrawal at UBS Global Technology and AI Conference",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-01",
+      "endDate": null,
+      "window": null,
+      "time": "11:35 a.m. ET (December 2, 00:35 Hong Kong)",
+      "sourceUrl": "https://www.nasdaq.com/press-release/coreweave-participate-2026-ubs-global-technology-and-ai-conference-2026-11-23",
+      "sourceLabel": "CoreWeave official Nov 23 investor-conference release (Business Wire via Nasdaq)",
+      "sourceCheckedAt": "2026-11-29T06:41:33Z",
+      "verifiedAt": "2026-11-29T06:41:33Z",
+      "basis": "CoreWeave's official November 23, 2026 release says CFO Nitin Agrawal will present at the 2026 UBS Global Technology and AI Conference in Scottsdale, AZ, and \"The discussion will begin at 11:35 a.m. Eastern Time on December 1st\", with a live webcast.",
+      "importance": "AI cloud backlog, capex funding and capacity delivery timing.",
+      "sources": [
+        {
+          "label": "CoreWeave official Nov 23 investor-conference release (Business Wire via Nasdaq)",
+          "url": "https://www.nasdaq.com/press-release/coreweave-participate-2026-ubs-global-technology-and-ai-conference-2026-11-23",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:41:33Z"
+        }
+      ],
+      "startAt": "2026-12-01T16:35:00Z",
+      "sourceTimeZone": "America/New_York",
+      "timeCheckedAt": "2026-11-29T06:41:33Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "id": "anthropic-nasdaq100-entry-2026-12-21",
+      "companies": [
+        "ANTHROPIC"
+      ],
+      "title": "Anthropic (ANT) expected to join the Nasdaq-100 at the open · media-reported",
+      "type": "Operating update",
+      "status": "reported",
+      "date": "2026-12-21",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/",
+      "sourceLabel": "Stock Analysis · Nov 17 report citing Bloomberg",
+      "sourceCheckedAt": "2026-11-29T06:41:33Z",
+      "verifiedAt": null,
+      "basis": "Stock Analysis (November 17, 2026), citing Bloomberg, reports Anthropic \"is on track to join the Nasdaq 100 at the open on Monday, December 21\" under Nasdaq's fast-entry rule for very large new listings, with Nasdaq expected to announce the change after the close on Friday, December 11. No Nasdaq or Anthropic notice was read; media-reported only. Index inclusion is not a company event and the date can change.",
+      "importance": "Index-fund demand for ANT shares and weight shifts across Nasdaq-100 constituents.",
+      "sources": [
+        {
+          "label": "Stock Analysis · Nov 17 report citing Bloomberg",
+          "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/",
+          "kind": "report",
+          "checkedAt": "2026-11-29T06:41:33Z"
+        }
+      ]
     }
   ],
-  "verificationNote": "Nov27 HKT daily routine (targeted, not a full universe review): 4 research groups covered all 33 companies, but many IR/provider hosts were unreachable or 403 (aws.amazon.com, investor.apple.com, asml.com, broadcom, arm, qualcomm, paloaltonetworks.com, servicenow, snowflake.com, samsung, MarketBeat, Zacks). Added company-confirmed Micron UBS (Dec1 08:15 MT), Intel UBS/Wells Fargo/Barclays fireside chats (Dec1, Dec8, Dec9), Palo Alto Networks annual meeting (Dec8 11:00 PT) and Barclays (Dec10 12:15 PT), MediaTek monthly-sales dates Jan8–Jun10 2027, and media-reported Huang House interview (Dec1) and Senate Banking hearing (Dec3). Updated: Snowflake call 2:00 p.m. PT Dec2; AMD UBS 10:55 MST and Barclays 9:55 PST; GTC D.C. Dec1 2:00 p.m. slot now an Ian Buck spotlight (Huang not listed); TSMC Q4 provider conflict (Jan14 vs Jan21); Oracle Dec14 confirmation could not be reproduced (FAQ no longer shows it; Stock Analysis Dec9) - flagged, not changed; NG CRS-25 capture Dec1 02:35 EST. lastSuccessfulRefresh not advanced; historical Oct15 79-source full audit NOT rerun.",
-  "lastPartialReview": "2026-11-26T19:30:00Z"
+  "verificationNote": "Nov29 HKT catch-up daily run (targeted, not a full universe review; Nov 28 and Nov 29 scheduled runs had failed to publish). Four research groups covered all 33 companies; US Thanksgiving week had no results releases or material first-party news after Nov 26. Added company-confirmed December investor-conference appearances: Microsoft (UBS Dec1, Barclays and Wells Fargo Dec9), ServiceNow (Wells Fargo Dec8, Barclays Dec9), Snowflake (UBS Dec3, Barclays Dec9), Cloudflare (Barclays Dec9), Qualcomm (UBS Dec1, date only), CrowdStrike (UBS Dec2, Wells Fargo Dec8, Barclays Dec10), CoreWeave (UBS Dec1), plus Micron's Jan14 2027 annual meeting and a media-reported Anthropic Nasdaq-100 entry (Dec21). Oracle Q2 FY2027 Dec14 downgraded from confirmed to provider estimate (Oracle's Oct29 FAQ wording no longer reproducible; no Oracle date release yet). CRS-25 reconfirmed by NASA for Nov29 10:47 EST; USSF-380 scrub reported only in an unreadable snippet, date unchanged and flagged. Many IR/news hosts were bot-blocked or proxy-refused (Adobe, ServiceNow IR, TSMC, Broadcom IR, ASML, AWS, Alphabet, Meta, SEC archives for some agents); Adobe Dec9 and TSMC Dec10 were not re-read. Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-11-29T06:41:33Z"
 }
