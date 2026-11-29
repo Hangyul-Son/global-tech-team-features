@@ -692,11 +692,17 @@
       "time": "17:00 EST · 06:00 HKT Dec 10",
       "sourceUrl": "https://investors.broadcom.com/company-information/events-presentations",
       "sourceLabel": "Broadcom official IR events calendar · Q4 2026 call Dec 9 at 5:00 p.m. EST",
-      "sourceCheckedAt": "2026-11-09T17:03:46.793Z",
+      "sourceCheckedAt": "2026-11-29T06:39:59Z",
       "verifiedAt": "2026-11-09T17:03:46.793Z",
       "basis": "Broadcom's official Events & Presentations calendar now explicitly lists its Q4 2026 earnings conference call on December 9, 2026 at 5:00 PM EST (December 10, 06:00 Hong Kong). This replaces the October 28 MarketBeat provider estimate that coincidentally matched the official date. Call/webcast date and time are company-confirmed; no actual results or guidance for the quarter are assumed ahead of release.",
       "importance": "Near-term custom AI accelerator, hyperscaler networking, VMware and AI semiconductor outlook; issuer-confirmed call timing supersedes third-party estimate.",
       "sources": [
+        {
+          "label": "Broadcom official results-date release (PR Newswire) · Dec 9 call 2:00 p.m. PT / 5:00 p.m. ET",
+          "url": "https://www.prnewswire.com/news-releases/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026-302932749.html",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:39:59Z"
+        },
         {
           "label": "Broadcom Q4 2026 earnings call · official December 9 5:00 PM EST",
           "url": "https://investors.broadcom.com/company-information/events-presentations",
@@ -769,22 +775,28 @@
       "companies": [
         "ORCL"
       ],
-      "title": "Oracle Q2 FY2027 earnings · release date confirmed",
+      "title": "Oracle Q2 FY2027 earnings · Dec 14 provider date (Oracle date release pending)",
       "type": "Earnings",
-      "status": "confirmed",
+      "status": "estimated",
       "date": "2026-12-14",
       "endDate": null,
       "window": null,
       "time": null,
-      "sourceUrl": "https://investor.oracle.com/faq/default.aspx",
-      "sourceLabel": "Oracle investor relations FAQ · next earnings release",
-      "sourceCheckedAt": "2026-10-29T17:06:45.349Z",
-      "verifiedAt": "2026-10-29T17:06:45.349Z",
-      "basis": "Oracle's official investor-relations FAQ explicitly states that second-quarter FY2027 results will be announced on December 14, 2026. The date is company-confirmed; no specific release or webcast clock time is published in the accessible announcement.",
+      "sourceUrl": "https://stockanalysis.com/stocks/orcl/statistics/",
+      "sourceLabel": "Stock Analysis · Oracle earnings date",
+      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "verifiedAt": null,
+      "basis": "Oracle's IR FAQ stated on October 29 that Q2 FY2027 results would be announced on December 14, 2026, but since November 26 the FAQ no longer shows a next-earnings date and Oracle has not issued its formal date announcement (its IR press and event feeds list none as of November 29). The only current support is provider data: Stock Analysis says \"The next confirmed earnings date is Monday, December 14, 2026, after market close.\" Treated as a provider estimate until Oracle announces the date; no release or call time is assumed.",
       "importance": "OCI growth, AI data-center capex, RPO conversion, margins and funding requirements.",
       "sources": [
         {
-          "label": "Oracle IR FAQ · December 14 next release",
+          "label": "Stock Analysis · next earnings date Dec 14, after market close",
+          "url": "https://stockanalysis.com/stocks/orcl/statistics/",
+          "kind": "estimate",
+          "checkedAt": "2026-11-29T06:39:59Z"
+        },
+        {
+          "label": "Oracle IR FAQ · stated Dec 14 on Oct 29 (no longer shown)",
           "url": "https://investor.oracle.com/faq/default.aspx",
           "kind": "official",
           "checkedAt": "2026-10-29T17:06:45.349Z"
@@ -798,7 +810,7 @@
       ],
       "timingWindow": null,
       "estimateKind": null,
-      "dateConflict": "Recheck: on November 26 the Oracle IR FAQ page no longer shows any next-earnings date (it now shows only e-mail alert/contact content), so the October 29 first-party confirmation of December 14 could not be reproduced. Stock Analysis shows \"Est. Earnings Dec 9, 2026\". No official Oracle date announcement or contrary notice was found; status is retained pending Oracle's formal date release (last year announced in early December)."
+      "dateConflict": "Providers disagree: Stock Analysis statistics page shows Monday December 14 after market close (checked Nov 29); its overview page showed \"Est. Earnings Dec 9, 2026\" on Nov 26; other calendars list Dec 9 or Dec 10. Oracle's own Oct 29 FAQ wording (Dec 14) could not be reproduced on Nov 26 or Nov 29."
     },
     {
       "id": "CRM-2026-12-earnings",
@@ -6982,6 +6994,313 @@
           "checkedAt": "2026-11-26T19:30:00Z"
         }
       ]
+    },
+    {
+      "id": "msft-ubs-global-tech-2026-12-01",
+      "companies": [
+        "MSFT"
+      ],
+      "title": "Microsoft at UBS Global Tech Conference · Judson Althoff (CEO, Microsoft Commercial)",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-01",
+      "endDate": null,
+      "window": null,
+      "time": "8:55 a.m. MT (December 1, 23:55 Hong Kong)",
+      "sourceUrl": "https://www.microsoft.com/en-us/investor/events/events-upcoming",
+      "sourceLabel": "Microsoft official investor events · upcoming",
+      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "verifiedAt": "2026-11-29T06:39:59Z",
+      "basis": "Microsoft's official upcoming investor events page lists the UBS Global Tech Conference on December 1, 2026 at 08:55 MT (15:55 UTC) with a webcast; the event image identifies Judson Althoff, CEO Microsoft Commercial. Conference appearance, not an earnings release.",
+      "importance": "Commercial cloud and Copilot demand, Azure capacity and AI monetization commentary.",
+      "sources": [
+        {
+          "label": "Microsoft official investor events · upcoming",
+          "url": "https://www.microsoft.com/en-us/investor/events/events-upcoming",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:39:59Z"
+        }
+      ],
+      "startAt": "2026-12-01T15:55:00Z",
+      "sourceTimeZone": "America/Phoenix",
+      "timeCheckedAt": "2026-11-29T06:39:59Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "id": "msft-barclays-global-tech-2026-12-09",
+      "companies": [
+        "MSFT"
+      ],
+      "title": "Microsoft at Barclays 24th Annual Global Technology Conference · Kirk Koenigsbauer (Microsoft 365)",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-09",
+      "endDate": null,
+      "window": null,
+      "time": "2:00 p.m. PT (December 10, 06:00 Hong Kong)",
+      "sourceUrl": "https://www.microsoft.com/en-us/investor/events/events-upcoming",
+      "sourceLabel": "Microsoft official investor events · upcoming",
+      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "verifiedAt": "2026-11-29T06:39:59Z",
+      "basis": "Microsoft's official upcoming investor events page lists the Barclays 24th Annual Global Technology Conference on December 9, 2026 at 14:00 PT (22:00 UTC) with a webcast; speaker shown as Kirk Koenigsbauer, President & COO, Microsoft 365. Conference appearance.",
+      "importance": "Microsoft 365 Copilot adoption, seat growth and pricing.",
+      "sources": [
+        {
+          "label": "Microsoft official investor events · upcoming",
+          "url": "https://www.microsoft.com/en-us/investor/events/events-upcoming",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:39:59Z"
+        }
+      ],
+      "startAt": "2026-12-09T22:00:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-11-29T06:39:59Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "id": "msft-wells-fargo-tmt-2026-12-09",
+      "companies": [
+        "MSFT"
+      ],
+      "title": "Microsoft at Wells Fargo TMT Summit · Hayete Gallot (EVP, Microsoft Security)",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-09",
+      "endDate": null,
+      "window": null,
+      "time": "3:45 p.m. PT (December 10, 07:45 Hong Kong)",
+      "sourceUrl": "https://www.microsoft.com/en-us/investor/events/events-upcoming",
+      "sourceLabel": "Microsoft official investor events · upcoming",
+      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "verifiedAt": "2026-11-29T06:39:59Z",
+      "basis": "Microsoft's official upcoming investor events page lists the Wells Fargo TMT Summit on December 9, 2026 at 15:45 PT (23:45 UTC) with a webcast; speaker shown as Hayete Gallot, EVP Microsoft Security. Conference appearance.",
+      "importance": "Security business growth and AI-security product attach.",
+      "sources": [
+        {
+          "label": "Microsoft official investor events · upcoming",
+          "url": "https://www.microsoft.com/en-us/investor/events/events-upcoming",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:39:59Z"
+        }
+      ],
+      "startAt": "2026-12-09T23:45:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-11-29T06:39:59Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "id": "now-wells-fargo-tmt-2026-12-08",
+      "companies": [
+        "NOW"
+      ],
+      "title": "ServiceNow CFO Gina Mastantuono fireside chat at Wells Fargo TMT Summit",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-08",
+      "endDate": null,
+      "window": null,
+      "time": "12:45 p.m. PT (December 9, 04:45 Hong Kong)",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000095/erq3fy262.htm",
+      "sourceLabel": "ServiceNow Q3 2026 results release (SEC 8-K Ex. 99.1) · upcoming investor events",
+      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "verifiedAt": "2026-11-29T06:39:59Z",
+      "basis": "ServiceNow's Q3 2026 results release (8-K Exhibit 99.1) states: \"ServiceNow President and Chief Financial Officer Gina Mastantuono will participate in a fireside chat at the Wells Fargo TMT Summit on Tuesday, December 8, 2026, at 12:45 p.m. PT.\" The ServiceNow IR site was not reachable this run to check for later changes.",
+      "importance": "Now Assist AI monetization, subscription growth and margin outlook.",
+      "sources": [
+        {
+          "label": "ServiceNow Q3 2026 results release (SEC 8-K Ex. 99.1) · upcoming investor events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000095/erq3fy262.htm",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:39:59Z"
+        }
+      ],
+      "startAt": "2026-12-08T20:45:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-11-29T06:39:59Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "id": "now-barclays-global-tech-2026-12-09",
+      "companies": [
+        "NOW"
+      ],
+      "title": "ServiceNow CFO Gina Mastantuono keynote at Barclays Global Technology Conference",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-09",
+      "endDate": null,
+      "window": null,
+      "time": "11:40 a.m. PT (December 10, 03:40 Hong Kong)",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000095/erq3fy262.htm",
+      "sourceLabel": "ServiceNow Q3 2026 results release (SEC 8-K Ex. 99.1) · upcoming investor events",
+      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "verifiedAt": "2026-11-29T06:39:59Z",
+      "basis": "ServiceNow's Q3 2026 results release (8-K Exhibit 99.1) states: \"ServiceNow President and Chief Financial Officer Gina Mastantuono will participate in a keynote at the Barclays Global Technology Conference on Wednesday, December 9, 2026, at 11:40 a.m. PT.\"",
+      "importance": "Now Assist AI monetization, subscription growth and margin outlook.",
+      "sources": [
+        {
+          "label": "ServiceNow Q3 2026 results release (SEC 8-K Ex. 99.1) · upcoming investor events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000095/erq3fy262.htm",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:39:59Z"
+        }
+      ],
+      "startAt": "2026-12-09T19:40:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-11-29T06:39:59Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "id": "snow-ubs-global-tech-ai-2026-12-03",
+      "companies": [
+        "SNOW"
+      ],
+      "title": "Snowflake CFO Brian Robins at UBS Technology and AI Conference",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-03",
+      "endDate": null,
+      "window": null,
+      "time": "7:35 a.m. MT (December 3, 22:35 Hong Kong)",
+      "sourceUrl": "https://investors.snowflake.com/news/news-details/2026/Snowflake-to-Present-at-Upcoming-Investor-Conferences-ea9e94b64/default.aspx",
+      "sourceLabel": "Snowflake official Nov 2 investor-conference release",
+      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "verifiedAt": "2026-11-29T06:39:59Z",
+      "basis": "Snowflake's official November 2, 2026 release says the company \"will present at the UBS Technology and AI Conference on Thursday, December 3rd at 7:35am MT\". Read via the company IR press-release feed (the HTML page is behind a bot check).",
+      "importance": "Consumption trends and AI workload demand the day after Q3 FY2027 results.",
+      "sources": [
+        {
+          "label": "Snowflake official Nov 2 investor-conference release",
+          "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-to-Present-at-Upcoming-Investor-Conferences-ea9e94b64/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:39:59Z"
+        }
+      ],
+      "startAt": "2026-12-03T14:35:00Z",
+      "sourceTimeZone": "America/Phoenix",
+      "timeCheckedAt": "2026-11-29T06:39:59Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "id": "snow-barclays-global-tech-2026-12-09",
+      "companies": [
+        "SNOW"
+      ],
+      "title": "Snowflake CEO Sridhar Ramaswamy at Barclays Global Technology Conference",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-09",
+      "endDate": null,
+      "window": null,
+      "time": "7:35 a.m. PT (December 9, 23:35 Hong Kong)",
+      "sourceUrl": "https://investors.snowflake.com/news/news-details/2026/Snowflake-to-Present-at-Upcoming-Investor-Conferences-ea9e94b64/default.aspx",
+      "sourceLabel": "Snowflake official Nov 2 investor-conference release",
+      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "verifiedAt": "2026-11-29T06:39:59Z",
+      "basis": "Snowflake's official November 2, 2026 release lists the \"Barclays Global Technology Conference on Wednesday, December 9th at 7:35am PT\". Read via the company IR press-release feed.",
+      "importance": "Product consumption, AI Data Cloud adoption and competitive positioning.",
+      "sources": [
+        {
+          "label": "Snowflake official Nov 2 investor-conference release",
+          "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-to-Present-at-Upcoming-Investor-Conferences-ea9e94b64/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:39:59Z"
+        }
+      ],
+      "startAt": "2026-12-09T15:35:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-11-29T06:39:59Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "id": "net-barclays-global-tech-2026-12-09",
+      "companies": [
+        "NET"
+      ],
+      "title": "Cloudflare at Barclays 24th Annual Global Technology Conference",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-09",
+      "endDate": null,
+      "window": null,
+      "time": "9:20–10:20 a.m. PT (December 10, 01:20 Hong Kong)",
+      "sourceUrl": "https://cloudflare.net/events-and-presentations/events-calendar/event-details/2026/Barclays-24th-Annual-Global-Technology-Conference/default.aspx",
+      "sourceLabel": "Cloudflare official IR events calendar",
+      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "verifiedAt": "2026-11-29T06:39:59Z",
+      "basis": "Cloudflare's official IR events calendar (read via its event feed) lists the Barclays 24th Annual Global Technology Conference, San Francisco, starting 12/09/2026 09:20 PT, ending 10:20 PT, with a webcast. No speaker is named.",
+      "importance": "Edge/AI inference demand, large-customer growth and pricing.",
+      "sources": [
+        {
+          "label": "Cloudflare official IR events calendar",
+          "url": "https://cloudflare.net/events-and-presentations/events-calendar/event-details/2026/Barclays-24th-Annual-Global-Technology-Conference/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:39:59Z"
+        }
+      ],
+      "startAt": "2026-12-09T17:20:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-11-29T06:39:59Z",
+      "timeCertainty": "verified",
+      "endAt": "2026-12-09T18:20:00Z"
+    },
+    {
+      "id": "qcom-ubs-global-tech-ai-2026-12-01",
+      "companies": [
+        "QCOM"
+      ],
+      "title": "Qualcomm at UBS Global Technology and AI Conference 2026",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-01",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://investor.qualcomm.com/rss/event.aspx",
+      "sourceLabel": "Qualcomm official IR events feed",
+      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "verifiedAt": "2026-11-29T06:39:59Z",
+      "basis": "Qualcomm's official IR events feed lists \"12/1/2026 : UBS Global Technology and AI Conference 2026\" with a webcast link. No presentation time or speaker could be read (the event detail page is behind a bot check), so the event is date-only.",
+      "importance": "Handset and auto/IoT diversification, data-center AI ambitions and Apple modem transition.",
+      "sources": [
+        {
+          "label": "Qualcomm official IR events feed",
+          "url": "https://investor.qualcomm.com/rss/event.aspx",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:39:59Z"
+        }
+      ]
+    },
+    {
+      "id": "mu-2027-annual-shareholders-meeting",
+      "companies": [
+        "MU"
+      ],
+      "title": "Micron fiscal 2026 Annual Meeting of Shareholders (virtual)",
+      "type": "Shareholder meeting",
+      "status": "confirmed",
+      "date": "2027-01-14",
+      "endDate": null,
+      "window": null,
+      "time": "10:00 a.m. MST (January 15, 01:00 Hong Kong)",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
+      "sourceLabel": "Micron definitive proxy statement (SEC DEF 14A, filed Nov 24)",
+      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "verifiedAt": "2026-11-29T06:39:59Z",
+      "basis": "Micron's definitive proxy statement filed November 24, 2026 says the annual meeting \"will be held virtually on January 14, 2027, at 10:00 a.m., Mountain Standard Time\". No end time is published.",
+      "importance": "Shareholder votes, board and compensation matters.",
+      "sources": [
+        {
+          "label": "Micron definitive proxy statement (SEC DEF 14A, filed Nov 24)",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
+          "kind": "official",
+          "checkedAt": "2026-11-29T06:39:59Z"
+        }
+      ],
+      "startAt": "2027-01-14T17:00:00Z",
+      "sourceTimeZone": "America/Boise",
+      "timeCheckedAt": "2026-11-29T06:39:59Z",
+      "timeCertainty": "verified"
     }
   ],
   "verificationNote": "Nov27 HKT daily routine (targeted, not a full universe review): 4 research groups covered all 33 companies, but many IR/provider hosts were unreachable or 403 (aws.amazon.com, investor.apple.com, asml.com, broadcom, arm, qualcomm, paloaltonetworks.com, servicenow, snowflake.com, samsung, MarketBeat, Zacks). Added company-confirmed Micron UBS (Dec1 08:15 MT), Intel UBS/Wells Fargo/Barclays fireside chats (Dec1, Dec8, Dec9), Palo Alto Networks annual meeting (Dec8 11:00 PT) and Barclays (Dec10 12:15 PT), MediaTek monthly-sales dates Jan8–Jun10 2027, and media-reported Huang House interview (Dec1) and Senate Banking hearing (Dec3). Updated: Snowflake call 2:00 p.m. PT Dec2; AMD UBS 10:55 MST and Barclays 9:55 PST; GTC D.C. Dec1 2:00 p.m. slot now an Ian Buck spotlight (Huang not listed); TSMC Q4 provider conflict (Jan14 vs Jan21); Oracle Dec14 confirmation could not be reproduced (FAQ no longer shows it; Stock Analysis Dec9) - flagged, not changed; NG CRS-25 capture Dec1 02:35 EST. lastSuccessfulRefresh not advanced; historical Oct15 79-source full audit NOT rerun.",
