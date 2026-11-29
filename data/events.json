@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-11-29T06:41:33Z",
+  "lastAttempt": "2026-11-29T18:45:09Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -6468,20 +6468,26 @@
       "companies": [
         "SPACEX"
       ],
-      "title": "NASA / SpaceX Northrop Grumman CRS-25 (Cygnus XL) · Nov 29 NET 10:47 a.m. EST",
+      "title": "NASA / SpaceX Northrop Grumman CRS-25 (Cygnus XL) · launched Nov 29, 10:47 a.m. EST",
       "type": "Launch",
       "status": "confirmed",
       "date": "2026-11-29",
       "endDate": null,
       "window": null,
-      "time": "NET 10:47 a.m. EST; NASA launch coverage begins 10:25 a.m. EST",
-      "sourceUrl": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
-      "sourceLabel": "NASA Media Advisory M26-089, updated November 18, 2026; latest published NASA/SpaceX NET target",
-      "sourceCheckedAt": "2026-11-29T06:41:33Z",
-      "verifiedAt": "2026-11-24T18:01:27Z",
-      "basis": "NASA's November 18, 2026 Media Advisory M26-089 says NASA, Northrop Grumman and SpaceX are targeting no earlier than 10:47 a.m. EST on Sunday, November 29 for Northrop Grumman CRS-25, a Cygnus XL cargo spacecraft launched on a SpaceX Falcon 9 from SLC-40, Cape Canaveral. NASA's launch coverage begins at 10:25 a.m. EST. An earlier NASA advisory dated November 2 listed 10:49 a.m. EST; the later November 18 advisory supersedes it with 10:47 a.m. The date/time is an official NET target, not a guarantee of liftoff or a completed launch; retain the NET qualifier and update after NASA's postflight report. The same NASA advisory (rechecked November 26) schedules Canadarm2 capture of Cygnus XL for Tuesday, December 1, at 2:35 a.m. EST (arrival coverage from 1:10 a.m. EST), contingent on the launch date; no scrub or change was published. NASA's November 28 Space Station blog confirms Falcon 9 and Cygnus XL are at the pad: \"Launch is targeted for 10:47 a.m. Sunday, Nov. 29\" with a 75% favorable-weather forecast and a next opportunity at 10:24 a.m. Monday, Nov. 30 (EST).",
+      "time": "10:47 a.m. EST (November 29, 23:47 Hong Kong)",
+      "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+      "sourceLabel": "NASA Space Station blog · Nov 29 launch confirmation",
+      "sourceCheckedAt": "2026-11-29T18:45:09Z",
+      "verifiedAt": "2026-11-29T18:45:09Z",
+      "basis": "NASA confirms the launch happened: \"At 10:47 a.m. EST, approximately 11,000 pounds of scientific investigations and cargo launched to the International Space Station aboard Northrop Grumman's Cygnus XL spacecraft for the company's Commercial Resupply Services-25 mission\", lifting off on a SpaceX Falcon 9 from Space Launch Complex 40 at Cape Canaveral on November 29, 2026. Earlier NASA advisories gave the no-earlier-than targets (10:49 a.m. on Nov 2, revised to 10:47 a.m. on Nov 18). ISS capture is tracked as a separate event.",
       "importance": "NASA commercial-resupply launch service and SpaceX Falcon 9 customer cadence; scheduled mission, not completed launch or recognized revenue.",
       "sources": [
+        {
+          "label": "NASA Space Station blog · Nov 29 \"Cygnus XL Cargo Craft Launches Atop Falcon 9\"",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+          "kind": "official",
+          "checkedAt": "2026-11-29T18:45:09Z"
+        },
         {
           "label": "NASA Space Station blog · Nov 28 pad arrival; launch targeted 10:47 a.m. Sunday Nov 29",
           "url": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
@@ -6501,10 +6507,11 @@
           "checkedAt": "2026-11-24T18:01:27Z"
         }
       ],
-      "dateConflict": "NASA's Nov 2 advisory listed 10:49 a.m. EST; the later Nov 18 advisory M26-089 lists 10:47 a.m. EST and is the current target. Both are no-earlier-than schedule statements, not actual launch confirmation.",
+      "dateConflict": "Resolved Nov 29: actual liftoff confirmed by NASA at 10:47 a.m. EST. Historical advisories: Nov 2 listed 10:49 a.m. EST; Nov 18 listed 10:47 a.m. EST.",
       "sourceTimeZone": "America/New_York",
-      "timeCertainty": "reported",
-      "timeCheckedAt": "2026-11-24T18:01:27Z"
+      "timeCertainty": "verified",
+      "timeCheckedAt": "2026-11-29T18:45:09Z",
+      "startAt": "2026-11-29T15:47:00Z"
     },
     {
       "id": "mrvl-ubs-global-tech-ai-2026-12-02",
@@ -7458,8 +7465,45 @@
           "checkedAt": "2026-11-29T06:41:33Z"
         }
       ]
+    },
+    {
+      "id": "spacex-nasa-crs25-cygnus-capture-2026-12-01",
+      "companies": [
+        "SPACEX"
+      ],
+      "title": "NASA / Northrop Grumman CRS-25 Cygnus XL capture at the ISS (approx. 2:35 a.m. EST)",
+      "type": "Launch",
+      "status": "confirmed",
+      "date": "2026-12-01",
+      "endDate": null,
+      "window": null,
+      "time": "approximately 2:35 a.m. EST (December 1, 15:35 Hong Kong); NASA arrival coverage from 1:10 a.m. EST",
+      "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+      "sourceLabel": "NASA Space Station blog · Nov 29 launch post with capture schedule",
+      "sourceCheckedAt": "2026-11-29T18:45:09Z",
+      "verifiedAt": "2026-11-29T18:45:09Z",
+      "basis": "NASA's November 29 launch post says live arrival coverage \"will begin at 1:10 a.m. Tuesday, Dec. 1\" and that astronauts Jessica Watkins and Luke Delaney \"will capture Cygnus using the station's Canadarm2 robotic arm at approximately 2:35 a.m.\" The post gives the launch time in EST and NASA's Nov 18 coverage advisory lists the same Dec 1 schedule; the capture time is approximate and depends on the spacecraft's rendezvous.",
+      "importance": "SpaceX Falcon 9 commercial cadence and NASA cargo-resupply execution; ISS logistics milestone.",
+      "sources": [
+        {
+          "label": "NASA Space Station blog · Nov 29 launch post (capture approx. 2:35 a.m.)",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+          "kind": "official",
+          "checkedAt": "2026-11-29T18:45:09Z"
+        },
+        {
+          "label": "NASA Media Advisory M26-089 · CRS-25 coverage schedule",
+          "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+          "kind": "official",
+          "checkedAt": "2026-11-29T18:45:09Z"
+        }
+      ],
+      "startAt": "2026-12-01T07:35:00Z",
+      "sourceTimeZone": "America/New_York",
+      "timeCheckedAt": "2026-11-29T18:45:09Z",
+      "timeCertainty": "verified"
     }
   ],
-  "verificationNote": "Nov29 HKT catch-up daily run (targeted, not a full universe review; Nov 28 and Nov 29 scheduled runs had failed to publish). Four research groups covered all 33 companies; US Thanksgiving week had no results releases or material first-party news after Nov 26. Added company-confirmed December investor-conference appearances: Microsoft (UBS Dec1, Barclays and Wells Fargo Dec9), ServiceNow (Wells Fargo Dec8, Barclays Dec9), Snowflake (UBS Dec3, Barclays Dec9), Cloudflare (Barclays Dec9), Qualcomm (UBS Dec1, date only), CrowdStrike (UBS Dec2, Wells Fargo Dec8, Barclays Dec10), CoreWeave (UBS Dec1), plus Micron's Jan14 2027 annual meeting and a media-reported Anthropic Nasdaq-100 entry (Dec21). Oracle Q2 FY2027 Dec14 downgraded from confirmed to provider estimate (Oracle's Oct29 FAQ wording no longer reproducible; no Oracle date release yet). CRS-25 reconfirmed by NASA for Nov29 10:47 EST; USSF-380 scrub reported only in an unreadable snippet, date unchanged and flagged. Many IR/news hosts were bot-blocked or proxy-refused (Adobe, ServiceNow IR, TSMC, Broadcom IR, ASML, AWS, Alphabet, Meta, SEC archives for some agents); Adobe Dec9 and TSMC Dec10 were not re-read. Historical Oct15 full audit NOT rerun.",
-  "lastPartialReview": "2026-11-29T06:41:33Z"
+  "verificationNote": "Nov30 HKT 02:37 scheduled daily run (targeted, not a full universe review). Four research groups rechecked all 33 companies since the Nov29 14:30 HKT update: no new first-party results, filings or newly dated events (US weekend; Korea/Taiwan Monday disclosures not yet due). NASA confirmed the NG CRS-25 launch at 10:47 a.m. EST Nov29 (event updated to actual) and the Cygnus capture at about 2:35 a.m. EST Dec1 (added). Oracle has still not announced its Q2 FY2027 date (Dec14 remains a provider estimate). Not added (snippet-only or blocked sources): AWS re:Invent keynote times, FTSE Russell fast-entry notices for Anthropic (Dec14/Dec21 effective), USSF-380 new Nov29 PT target. Qualcomm's Dec1 UBS time is not published (feed metadata only), so it stays date-only. Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-11-29T18:45:09Z"
 }
