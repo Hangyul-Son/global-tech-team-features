@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-11-29T18:45:09Z",
+  "lastAttempt": "2026-11-30T18:46:19Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -6426,20 +6426,26 @@
       "companies": [
         "SPACEX"
       ],
-      "title": "SpaceX Falcon 9 USSF-380 · Nov 28 Pacific target (UTC Nov 29); schedule provisional",
+      "title": "SpaceX Falcon 9 USSF-380 · launched Nov 29, 8:22 p.m. PST (reported; Nov 28 attempt scrubbed)",
       "type": "Launch",
-      "status": "estimated",
-      "date": "2026-11-28",
+      "status": "reported",
+      "date": "2026-11-29",
       "endDate": null,
       "window": null,
-      "time": null,
-      "sourceUrl": "https://www.spacex.com/launches/ussf380",
-      "sourceLabel": "SpaceX indexed mission target and Launch Library 2-based trackers; direct mission page dynamically rendered",
-      "sourceCheckedAt": "2026-11-24T18:01:27Z",
+      "time": "8:22 p.m. PST (November 30, 12:22 Hong Kong) · reported",
+      "sourceUrl": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+      "sourceLabel": "Spaceflight Now launch report",
+      "sourceCheckedAt": "2026-11-30T18:46:19Z",
       "verifiedAt": null,
-      "basis": "SpaceX's indexed USSF-380 mission/manifest target and multiple Launch Library 2-based trackers list November 29, 2026 at 04:39 UTC, equivalent to November 28 at 8:39 p.m. Pacific at Vandenberg SLC-4E; trackers show a four-hour window to 08:39 UTC (00:39 Pacific Nov 29). The trackers cite the SpaceX mission-page target, but the direct SpaceX page rendered no readable mission detail in this review and no current Vandenberg/Space Force launch alert or postflight report was located. Keep the source-local date ESTIMATED as November 28 Pacific; the UTC date rolls to November 29. Do not assert an exact launch time, completed flight or payload identity.",
+      "basis": "Spaceflight Now reports the USSF-380 mission \"took off from Space Launch Complex 4 East at Vandenberg Space Force Base at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30)\" after SpaceX scrubbed the Saturday Nov 28 attempt. No SpaceX or Space Force post-launch confirmation could be read (spacex.com is script-rendered; Space Force sites blocked), so the launch is media-reported.",
       "importance": "Near-term national-security launch cadence; a provisional target only, with classified payload details not inferred.",
       "sources": [
+        {
+          "label": "Spaceflight Now · USSF-380 launch report",
+          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+          "kind": "report",
+          "checkedAt": "2026-11-30T18:46:19Z"
+        },
         {
           "label": "SpaceX official USSF-380 mission page · linked primary mission page, dynamically rendered in this review",
           "url": "https://www.spacex.com/launches/ussf380",
@@ -6465,9 +6471,11 @@
           "checkedAt": "2026-11-24T18:01:27Z"
         }
       ],
-      "dateConflict": "Launch trackers list 04:39 UTC on Nov 29, which is 8:39 p.m. Pacific on Nov 28 at Vandenberg. The direct SpaceX mission page was not text-readable, so this remains an estimated target, not a confirmed launch date or completed flight. Nov 29 check: a Spaceflight Now search snippet (page blocked, not read) says the Nov 28 attempt was scrubbed and SpaceX now targets Sunday Nov 29 with a window opening 6:26 p.m. PST (Nov 30 02:26 UTC). Unverified; the Nov 28 estimate is retained until a readable source confirms the new date.",
-      "estimateKind": "reported-target",
-      "sourceTimeZone": "America/Los_Angeles"
+      "dateConflict": "The earlier estimate was Nov 28 Pacific (8:39 p.m. window); that attempt was scrubbed and the launch reportedly happened Nov 29 at 8:22 p.m. PST.",
+      "sourceTimeZone": "America/Los_Angeles",
+      "startAt": "2026-11-30T04:22:00Z",
+      "timeCheckedAt": "2026-11-30T18:46:19Z",
+      "timeCertainty": "reported"
     },
     {
       "id": "spacex-nasa-crs25-net-launch-2026-11-29",
@@ -7520,8 +7528,184 @@
       "sourceTimeZone": "America/New_York",
       "timeCheckedAt": "2026-11-29T18:45:09Z",
       "timeCertainty": "verified"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "sourceCheckedAt": "2026-11-30T18:46:19Z",
+      "id": "nvda-export-compliance-programs-2026-11-30",
+      "companies": [
+        "NVDA"
+      ],
+      "title": "NVIDIA expands national-security and export-control compliance programs (Fleet Intelligence required for non-US neoclouds)",
+      "type": "Governance",
+      "status": "confirmed",
+      "date": "2026-11-30",
+      "time": null,
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "sourceLabel": "NVIDIA official Nov 30 press release",
+      "basis": "NVIDIA's official November 30, 2026 release announces \"an expansion of its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed and accessed worldwide.\" NVIDIA \"will require Fleet Intelligence, a secure tool that enables customers to verify the identity and location of their products for BIS audits, for non-US Neocloud providers,\" and is creating a chief compliance officer role. Announcement date only; no implementation dates are assumed.",
+      "importance": "Export-control and diversion risk ahead of Jensen Huang's congressional appearances; possible friction for non-US neocloud demand.",
+      "sources": [
+        {
+          "label": "NVIDIA Nov 30 release · expanded national security and export controls compliance programs",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+          "kind": "official",
+          "checkedAt": "2026-11-30T18:46:19Z"
+        }
+      ],
+      "verifiedAt": "2026-11-30T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "sourceCheckedAt": "2026-11-30T18:46:19Z",
+      "id": "nvda-israel-ai-infrastructure-2026-11-30",
+      "companies": [
+        "NVDA",
+        "NBIS"
+      ],
+      "title": "NVIDIA and partners (incl. Nebius) announce Israel AI factories with 200,000+ Blackwell/Rubin GPUs through 2030",
+      "type": "AI infrastructure",
+      "status": "confirmed",
+      "date": "2026-11-30",
+      "time": null,
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "sourceLabel": "NVIDIA official Nov 30 press release",
+      "basis": "NVIDIA's official November 30, 2026 release says \"Crusoe, Highrise AI, Nebius and SDS AI are deploying AI factories in Israel with more than 200,000 NVIDIA GPUs, coming online in phases through 2030\", powered by Blackwell and Rubin GPUs. The phases are a multi-year window, not dated deliveries.",
+      "importance": "Sovereign AI demand for Blackwell/Rubin and Nebius capacity expansion outside the US.",
+      "sources": [
+        {
+          "label": "NVIDIA Nov 30 release · Israel AI infrastructure buildout",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+          "kind": "official",
+          "checkedAt": "2026-11-30T18:46:19Z"
+        }
+      ],
+      "verifiedAt": "2026-11-30T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "sourceCheckedAt": "2026-11-30T18:46:19Z",
+      "id": "amd-ces-2027-press-conference-2027-01-05",
+      "companies": [
+        "AMD"
+      ],
+      "title": "AMD press conference at CES 2027 Media Days (Mandalay Bay, Las Vegas)",
+      "type": "Product",
+      "status": "confirmed",
+      "date": "2027-01-05",
+      "time": "10:00–10:45 a.m. Las Vegas time (January 6, 02:00 Hong Kong)",
+      "sourceUrl": "https://www.ces.tech/media-guides/media-days/",
+      "sourceLabel": "CES (CTA) official Media Days schedule",
+      "basis": "The organizer's official CES 2027 Media Days schedule lists \"Tuesday, Jan. 5 … 10:00 - 10:45AM … AMD - South Seas FIJ\" at Mandalay Bay, Las Vegas; times on the schedule are local Las Vegas (Pacific) time. AMD's own site could not be reached to cross-check. This is a press conference, not a CES keynote.",
+      "importance": "Client CPU/GPU and AI PC roadmap announcements ahead of CES.",
+      "sources": [
+        {
+          "label": "CES 2027 Media Days schedule (CTA)",
+          "url": "https://www.ces.tech/media-guides/media-days/",
+          "kind": "official",
+          "checkedAt": "2026-11-30T18:46:19Z"
+        }
+      ],
+      "startAt": "2027-01-05T18:00:00Z",
+      "endAt": "2027-01-05T18:45:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "verifiedAt": "2026-11-30T18:46:19Z",
+      "timeCheckedAt": "2026-11-30T18:46:19Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "sourceCheckedAt": "2026-11-30T18:46:19Z",
+      "id": "nbis-bofa-credit-conference-2026-12-01",
+      "companies": [
+        "NBIS"
+      ],
+      "title": "Nebius fireside chat at BofA Securities 2026 Credit Conference",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-01",
+      "time": "8:50 a.m. ET (December 1, 21:50 Hong Kong)",
+      "sourceUrl": "https://nebius.com/newsroom/nebius-to-participate-in-upcoming-investor-conferences-2026",
+      "sourceLabel": "Nebius official Nov 30 investor-conference release",
+      "basis": "Nebius's official November 30, 2026 release lists: \"Fireside chat at the BofA Securities 2026 Credit Conference on December 1, 2026 at 8:50 AM (ET). Fireside chat at the UBS Global Technology and AI Conference on December 2, 2026 at 12:15 PM (ET).\" Webcasts on the Nebius investor hub.",
+      "importance": "AI cloud financing, capacity build-out and customer demand.",
+      "sources": [
+        {
+          "label": "Nebius Nov 30 release · upcoming investor conferences",
+          "url": "https://nebius.com/newsroom/nebius-to-participate-in-upcoming-investor-conferences-2026",
+          "kind": "official",
+          "checkedAt": "2026-11-30T18:46:19Z"
+        }
+      ],
+      "startAt": "2026-12-01T13:50:00Z",
+      "sourceTimeZone": "America/New_York",
+      "verifiedAt": "2026-11-30T18:46:19Z",
+      "timeCheckedAt": "2026-11-30T18:46:19Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "sourceCheckedAt": "2026-11-30T18:46:19Z",
+      "id": "nbis-ubs-global-tech-ai-2026-12-02",
+      "companies": [
+        "NBIS"
+      ],
+      "title": "Nebius fireside chat at UBS Global Technology and AI Conference",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-02",
+      "time": "12:15 p.m. ET (December 3, 01:15 Hong Kong)",
+      "sourceUrl": "https://nebius.com/newsroom/nebius-to-participate-in-upcoming-investor-conferences-2026",
+      "sourceLabel": "Nebius official Nov 30 investor-conference release",
+      "basis": "Nebius's official November 30, 2026 release lists: \"Fireside chat at the BofA Securities 2026 Credit Conference on December 1, 2026 at 8:50 AM (ET). Fireside chat at the UBS Global Technology and AI Conference on December 2, 2026 at 12:15 PM (ET).\" Webcasts on the Nebius investor hub.",
+      "importance": "AI cloud financing, capacity build-out and customer demand.",
+      "sources": [
+        {
+          "label": "Nebius Nov 30 release · upcoming investor conferences",
+          "url": "https://nebius.com/newsroom/nebius-to-participate-in-upcoming-investor-conferences-2026",
+          "kind": "official",
+          "checkedAt": "2026-11-30T18:46:19Z"
+        }
+      ],
+      "startAt": "2026-12-02T17:15:00Z",
+      "sourceTimeZone": "America/New_York",
+      "verifiedAt": "2026-11-30T18:46:19Z",
+      "timeCheckedAt": "2026-11-30T18:46:19Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "sourceCheckedAt": "2026-11-30T18:46:19Z",
+      "id": "anthropic-lockup-release-2026-12-15",
+      "companies": [
+        "ANTHROPIC"
+      ],
+      "title": "Anthropic (ANT) insider lock-up release · up to 303M more shares sellable · media-reported",
+      "type": "Financing",
+      "status": "reported",
+      "date": "2026-12-15",
+      "time": null,
+      "sourceUrl": "https://stockanalysis.com/news/anthropic-jumps-11-percent-back-above-ipo-price/",
+      "sourceLabel": "Stock Analysis · report citing the IPO prospectus",
+      "basis": "Stock Analysis reports, citing Anthropic's IPO prospectus, that \"Insiders can sell up to 303M more shares from December 15\", after up to 315M shares held by employees, officers and directors other than the founders were freed on the first day of trading. The SEC prospectus itself could not be read this run, so this stays media-reported.",
+      "importance": "Share-supply overhang for ANT around index-inclusion dates.",
+      "sources": [
+        {
+          "label": "Stock Analysis · Anthropic lock-up schedule (citing prospectus)",
+          "url": "https://stockanalysis.com/news/anthropic-jumps-11-percent-back-above-ipo-price/",
+          "kind": "report",
+          "checkedAt": "2026-11-30T18:46:19Z"
+        }
+      ],
+      "verifiedAt": null
     }
   ],
-  "verificationNote": "Nov30 HKT 02:37 scheduled daily run (targeted, not a full universe review). Four research groups rechecked all 33 companies since the Nov29 14:30 HKT update: no new first-party results, filings or newly dated events (US weekend; Korea/Taiwan Monday disclosures not yet due). NASA confirmed the NG CRS-25 launch at 10:47 a.m. EST Nov29 (event updated to actual) and the Cygnus capture at about 2:35 a.m. EST Dec1 (added). Oracle has still not announced its Q2 FY2027 date (Dec14 remains a provider estimate). Not added (snippet-only or blocked sources): AWS re:Invent keynote times, FTSE Russell fast-entry notices for Anthropic (Dec14/Dec21 effective), USSF-380 new Nov29 PT target. Qualcomm's Dec1 UBS time is not published (feed metadata only), so it stays date-only. Historical Oct15 full audit NOT rerun.",
-  "lastPartialReview": "2026-11-29T18:45:09Z"
+  "verificationNote": "Dec1 HKT 02:37 scheduled daily run (targeted, not a full universe review). Since the Nov30 update: NVIDIA issued Nov 30 releases on expanded export-control compliance and an Israel AI-factory buildout with Nebius and others (added); Nebius announced BofA Credit (Dec1 08:50 ET) and UBS (Dec2 12:15 ET) fireside chats (added); CES Media Days lists an AMD press conference Jan 5 2027 10:00-10:45 Las Vegas time (added); Qualcomm's IR event feed gives its Dec1 UBS slot 13:55-14:55 PT (time added); MediaTek's January 2027 monthly sales date corrected to Feb 12; Adobe's Dec 9 2:00 p.m. PT call re-verified on Adobe IR; USSF-380 reported launched Nov 29 8:22 p.m. PST (media-reported); Anthropic lock-up release Dec 15 (media-reported, citing prospectus). Oracle has still not announced its Q2 FY2027 date (Dec 14 remains an estimate). Not added: AWS re:Invent keynote times and FTSE Russell notices (blocked), Teter Dec 2 and Huang hearing times (media snippets). Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-11-30T18:46:19Z"
 }
