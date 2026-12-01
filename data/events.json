@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-11-30T18:46:19Z",
+  "lastAttempt": "2026-12-01T18:46:19Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -854,20 +854,26 @@
       "companies": [
         "ADBE"
       ],
-      "title": "Adobe earnings",
+      "title": "Adobe Q4 FY2026 results (after market close) & earnings call",
       "type": "Earnings",
       "status": "confirmed",
       "date": "2026-12-09",
       "endDate": null,
       "window": null,
-      "time": "Earnings call: 14:00 Pacific Time (PST)",
+      "time": "Results after U.S. market close; call 2:00–3:00 p.m. PT (December 10, 06:00 Hong Kong)",
       "sourceUrl": "https://www.adobe.com/investor-relations.html",
       "sourceLabel": "Adobe official investor-relations calendar",
-      "sourceCheckedAt": "2026-11-30T18:44:26Z",
-      "verifiedAt": "2026-10-28T03:04:31.746796+00:00",
-      "basis": "Adobe's official investor-relations page lists Wednesday, December 9, 2026: Q4 & FY2026 earnings call at 2:00 p.m. Pacific Time. This confirms the previously estimated date; December uses PST, so the call is 22:00 UTC, December 10 at 06:00 in Hong Kong. No release clock time or call duration is inferred.",
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "verifiedAt": "2026-12-01T18:46:19Z",
+      "basis": "Adobe's official November 30, 2026 release says it \"will release its fourth quarter and fiscal year 2026 results after the market closes on Wednesday, Dec. 9, 2026, followed by a conference call with investors from 2-3 p.m. Pacific Time.\" Adobe's investor-relations page also lists the Dec 9 2:00pm PT call. No release clock time is assumed.",
       "importance": "Creative AI monetization, subscriptions and competitive pressure.",
       "sources": [
+        {
+          "label": "Adobe official Nov 30 results-date release (Business Wire copy)",
+          "url": "https://stockanalysis.com/news/pr/173138-adobe-to-announce-q4-and-fy2026-earnings-results-on-dec-9-2026/",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        },
         {
           "label": "Adobe IR · Upcoming events: Dec 9, 2026 Q4 & FY2026 earnings call 2:00pm PT",
           "url": "https://www.adobe.com/investor-relations.html",
@@ -884,7 +890,8 @@
       "startAt": "2026-12-09T22:00:00Z",
       "sourceTimeZone": "America/Los_Angeles",
       "timeCertainty": "verified",
-      "timeCheckedAt": "2026-10-28T03:04:31.746796+00:00"
+      "timeCheckedAt": "2026-12-01T18:46:19Z",
+      "endAt": "2026-12-09T23:00:00Z"
     },
     {
       "id": "WDAY-2026-11-earnings",
@@ -3746,11 +3753,17 @@
       "time": null,
       "sourceUrl": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo",
       "sourceLabel": "Adobe official September 3 leadership announcement",
-      "sourceCheckedAt": "2026-10-28T17:07:05.387Z",
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
       "verifiedAt": "2026-10-28T17:07:05.387Z",
-      "basis": "Adobe's September 3, 2026 board announcement names December 1, 2026 as the effective date for Anil Chakravarthy to become president, CEO and director, while Shantanu Narayen becomes executive chair. This is the effective date, not the announcement date; no time of day has been published.",
+      "basis": "Adobe's September 3, 2026 board announcement names December 1, 2026 as the effective date for Anil Chakravarthy to become president, CEO and director, while Shantanu Narayen becomes executive chair. This is the effective date, not the announcement date; no time of day has been published. Adobe's leadership page, updated December 1, now lists the new President and Chief Executive Officer, consistent with the effective date.",
       "importance": "Leadership transition ahead of FY2026 results; creative and enterprise AI strategy, margins and go-to-market execution.",
       "sources": [
+        {
+          "label": "Adobe leadership page · President and CEO listed (updated Dec 1)",
+          "url": "https://www.adobe.com/about-adobe/leaders.html",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        },
         {
           "label": "Adobe corporate newsroom",
           "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo",
@@ -7007,12 +7020,12 @@
       "date": "2026-12-03",
       "endDate": null,
       "window": null,
-      "time": null,
+      "time": "10:00 a.m. ET, Dirksen 106 (committee listing seen only via search; page not reachable)",
       "sourceUrl": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
       "sourceLabel": "CNBC · Nov 24 report on Huang congressional appearances",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
       "verifiedAt": null,
-      "basis": "CNBC (November 24, 2026) reports the Senate Banking Committee \"will hold a hearing\" on December 3 and that Chair Sen. Tim Scott said Huang \"will publicly testify as the sole witness.\" The committee hearing notice (banking.senate.gov) could not be reached and no time is published; the article does not carry a separate confirmation from Huang or NVIDIA. Media-reported only.",
+      "basis": "CNBC (November 24, 2026) reports the Senate Banking Committee \"will hold a hearing\" on December 3 and that Chair Sen. Tim Scott said Huang \"will publicly testify as the sole witness.\" The committee hearing notice (banking.senate.gov) could not be reached and no time is published; the article does not carry a separate confirmation from Huang or NVIDIA. Media-reported only. Dec 2 check: search summaries of the Senate Banking Committee hearing page list \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" on December 3 at 10:00 a.m. ET in Dirksen 106 with Jensen Huang as witness; the page itself could not be read, so the event stays media-reported and no UTC time is normalized.",
       "importance": "Export-control and national-security scrutiny of NVIDIA following the CEO reinstatement; possible read-across to China sales and compliance.",
       "sources": [
         {
@@ -7020,6 +7033,12 @@
           "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
           "kind": "report",
           "checkedAt": "2026-11-26T19:30:00Z"
+        },
+        {
+          "label": "Senate Banking Committee hearing page (not reachable from this environment)",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+          "kind": "report",
+          "checkedAt": "2026-12-01T18:46:19Z"
         }
       ]
     },
@@ -7497,20 +7516,26 @@
       "companies": [
         "SPACEX"
       ],
-      "title": "NASA / Northrop Grumman CRS-25 Cygnus XL capture at the ISS (approx. 2:35 a.m. EST)",
+      "title": "NASA / Northrop Grumman CRS-25 Cygnus XL captured at the ISS · 2:54 a.m. EST",
       "type": "Launch",
       "status": "confirmed",
       "date": "2026-12-01",
       "endDate": null,
       "window": null,
-      "time": "approximately 2:35 a.m. EST (December 1, 15:35 Hong Kong); NASA arrival coverage from 1:10 a.m. EST",
-      "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
-      "sourceLabel": "NASA Space Station blog · Nov 29 launch post with capture schedule",
-      "sourceCheckedAt": "2026-11-29T18:45:09Z",
-      "verifiedAt": "2026-11-29T18:45:09Z",
-      "basis": "NASA's November 29 launch post says live arrival coverage \"will begin at 1:10 a.m. Tuesday, Dec. 1\" and that astronauts Jessica Watkins and Luke Delaney \"will capture Cygnus using the station's Canadarm2 robotic arm at approximately 2:35 a.m.\" The post gives the launch time in EST and NASA's Nov 18 coverage advisory lists the same Dec 1 schedule; the capture time is approximate and depends on the spacecraft's rendezvous.",
+      "time": "2:54 a.m. EST (December 1, 15:54 Hong Kong)",
+      "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
+      "sourceLabel": "NASA Space Station blog · Dec 1 capture confirmation",
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "verifiedAt": "2026-12-01T18:46:19Z",
+      "basis": "NASA confirms: \"At 2:54 a.m. EST, NASA astronaut Jessica Watkins, with assistance from NASA astronaut Luke Delaney, captured Northrop Grumman's Cygnus XL\" on December 1, 2026; the planned capture time had been approximately 2:35 a.m. EST. Cygnus is to remain at the station until May 2027 (month only, not dated).",
       "importance": "SpaceX Falcon 9 commercial cadence and NASA cargo-resupply execution; ISS logistics milestone.",
       "sources": [
+        {
+          "label": "NASA blog · Dec 1 \"Cygnus XL Cargo Craft Captured with Robotic Arm\"",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        },
         {
           "label": "NASA Space Station blog · Nov 29 launch post (capture approx. 2:35 a.m.)",
           "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
@@ -7524,10 +7549,11 @@
           "checkedAt": "2026-11-29T18:45:09Z"
         }
       ],
-      "startAt": "2026-12-01T07:35:00Z",
+      "startAt": "2026-12-01T07:54:00Z",
       "sourceTimeZone": "America/New_York",
-      "timeCheckedAt": "2026-11-29T18:45:09Z",
-      "timeCertainty": "verified"
+      "timeCheckedAt": "2026-12-01T18:46:19Z",
+      "timeCertainty": "verified",
+      "dateConflict": "Planned capture ~2:35 a.m. EST (NASA Nov 18/29); actual capture 2:54 a.m. EST (NASA Dec 1)."
     },
     {
       "endDate": null,
@@ -7681,21 +7707,27 @@
     {
       "endDate": null,
       "window": null,
-      "sourceCheckedAt": "2026-11-30T18:46:19Z",
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
       "id": "anthropic-lockup-release-2026-12-15",
       "companies": [
         "ANTHROPIC"
       ],
-      "title": "Anthropic (ANT) insider lock-up release · up to 303M more shares sellable · media-reported",
+      "title": "Anthropic (ANT) lock-up release · up to 303M Class A + Class N shares (27th day after IPO)",
       "type": "Financing",
-      "status": "reported",
+      "status": "confirmed",
       "date": "2026-12-15",
       "time": null,
-      "sourceUrl": "https://stockanalysis.com/news/anthropic-jumps-11-percent-back-above-ipo-price/",
-      "sourceLabel": "Stock Analysis · report citing the IPO prospectus",
-      "basis": "Stock Analysis reports, citing Anthropic's IPO prospectus, that \"Insiders can sell up to 303M more shares from December 15\", after up to 315M shares held by employees, officers and directors other than the founders were freed on the first day of trading. The SEC prospectus itself could not be read this run, so this stays media-reported.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "sourceLabel": "Anthropic final IPO prospectus (SEC 424B4) · shares eligible for future sale",
+      "basis": "Anthropic's final prospectus (424B4) lists: \"27th day after the date of this prospectus (December 15, 2026) Up to 174 million shares of Class A common stock. Up to 129 million shares of Class N common stock. Up to 303 million shares of Class A and Class N common stock.\" Earliest date available for sale; actual selling is not implied.",
       "importance": "Share-supply overhang for ANT around index-inclusion dates.",
       "sources": [
+        {
+          "label": "Anthropic 424B4 prospectus · lock-up release schedule",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        },
         {
           "label": "Stock Analysis · Anthropic lock-up schedule (citing prospectus)",
           "url": "https://stockanalysis.com/news/anthropic-jumps-11-percent-back-above-ipo-price/",
@@ -7703,9 +7735,299 @@
           "checkedAt": "2026-11-30T18:46:19Z"
         }
       ],
-      "verifiedAt": null
+      "verifiedAt": "2026-12-01T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "id": "nvda-spacex-space-computing-2026-12-01",
+      "companies": [
+        "NVDA",
+        "SPACEX"
+      ],
+      "title": "NVIDIA launches Vera Rubin NVL72 Space Computing platform in partnership with SpaceX (GTC D.C.)",
+      "type": "Product",
+      "status": "confirmed",
+      "date": "2026-12-01",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "sourceLabel": "NVIDIA official Dec 1 GTC D.C. press release",
+      "basis": "NVIDIA's official December 1, 2026 GTC Washington, D.C. release: \"NVIDIA today announced NVIDIA Space Computing, a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers,\" in partnership with SpaceX. The release gives no launch or deployment date; media timing reports are not used.",
+      "importance": "Orbital data-center thesis linking NVIDIA platforms with SpaceX Starlink/Starship capacity.",
+      "sources": [
+        {
+          "label": "NVIDIA Dec 1 release · Space Computing with SpaceX",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        }
+      ],
+      "verifiedAt": "2026-12-01T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "id": "nvda-gtc-dc-announcements-2026-12-01",
+      "companies": [
+        "NVDA",
+        "TSM"
+      ],
+      "title": "NVIDIA GTC D.C. Day 1 announcements · US manufacturing (incl. TSMC Arizona jobs), agents, open models, infrastructure",
+      "type": "Product",
+      "status": "confirmed",
+      "date": "2026-12-01",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+      "sourceLabel": "NVIDIA official Dec 1 GTC D.C. press releases",
+      "basis": "NVIDIA issued five official GTC Washington, D.C. releases on December 1, 2026, covering US manufacturing and jobs (the manufacturing release states \"In Arizona, TSMC plans to create 6,000 direct manufacturing jobs across its first three chip factories\"), agent infrastructure (Vera RTX PRO Server, OpenShell), open models (Nemotron 4 Super) and US infrastructure across energy, robotics, healthcare and quantum research. Announcement date only.",
+      "importance": "US manufacturing and sovereign-AI narrative during NVIDIA's Washington week; TSMC Arizona ramp read-through.",
+      "sources": [
+        {
+          "label": "NVIDIA Dec 1 release · US manufacturing and jobs",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        },
+        {
+          "label": "NVIDIA Dec 1 release · agents faster and safer",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        },
+        {
+          "label": "NVIDIA Dec 1 release · open models",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        },
+        {
+          "label": "NVIDIA Dec 1 release · US infrastructure",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        }
+      ],
+      "verifiedAt": "2026-12-01T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "id": "anthropic-lockup-release-2027-01-05",
+      "companies": [
+        "ANTHROPIC"
+      ],
+      "title": "Anthropic (ANT) lock-up release · up to 303 million Class A + Class N shares (48th day after IPO)",
+      "type": "Financing",
+      "status": "confirmed",
+      "date": "2027-01-05",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "sourceLabel": "Anthropic final IPO prospectus (SEC 424B4) · shares eligible for future sale",
+      "basis": "Anthropic's final prospectus (424B4) lists the 48th day after the date of the prospectus (2027-01-05) as the earliest date for up to 174 million Class A and up to 129 million Class N shares (up to 303 million in total) to be sold. Further releases are tied to the not-yet-announced FY2026 earnings release.",
+      "importance": "Share-supply overhang for ANT after the IPO and index inclusion.",
+      "sources": [
+        {
+          "label": "Anthropic 424B4 prospectus · lock-up release schedule",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        }
+      ],
+      "verifiedAt": "2026-12-01T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "id": "anthropic-lockup-release-2027-01-19",
+      "companies": [
+        "ANTHROPIC"
+      ],
+      "title": "Anthropic (ANT) lock-up release · up to 353 million Class A + Class N shares (62nd day after IPO)",
+      "type": "Financing",
+      "status": "confirmed",
+      "date": "2027-01-19",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "sourceLabel": "Anthropic final IPO prospectus (SEC 424B4) · shares eligible for future sale",
+      "basis": "Anthropic's final prospectus (424B4) lists the 62nd day after the date of the prospectus (2027-01-19) as the earliest date for up to 203 million Class A and up to 151 million Class N shares (up to 353 million in total) to be sold. Further releases are tied to the not-yet-announced FY2026 earnings release.",
+      "importance": "Share-supply overhang for ANT after the IPO and index inclusion.",
+      "sources": [
+        {
+          "label": "Anthropic 424B4 prospectus · lock-up release schedule",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        }
+      ],
+      "verifiedAt": "2026-12-01T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "id": "anthropic-lockup-release-2027-02-02",
+      "companies": [
+        "ANTHROPIC"
+      ],
+      "title": "Anthropic (ANT) lock-up release · up to 353 million Class A + Class N shares (76th day after IPO)",
+      "type": "Financing",
+      "status": "confirmed",
+      "date": "2027-02-02",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "sourceLabel": "Anthropic final IPO prospectus (SEC 424B4) · shares eligible for future sale",
+      "basis": "Anthropic's final prospectus (424B4) lists the 76th day after the date of the prospectus (2027-02-02) as the earliest date for up to 203 million Class A and up to 151 million Class N shares (up to 353 million in total) to be sold. Further releases are tied to the not-yet-announced FY2026 earnings release.",
+      "importance": "Share-supply overhang for ANT after the IPO and index inclusion.",
+      "sources": [
+        {
+          "label": "Anthropic 424B4 prospectus · lock-up release schedule",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        }
+      ],
+      "verifiedAt": "2026-12-01T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "id": "spacex-lockup-180day-2026-12-08",
+      "companies": [
+        "SPACEX"
+      ],
+      "title": "SpaceX (SPCX) 180-day lock-up ends · remaining 180-day locked shares released",
+      "type": "Financing",
+      "status": "confirmed",
+      "date": "2026-12-08",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+      "sourceLabel": "SpaceX IPO prospectus (SEC) · lock-up schedule",
+      "basis": "SpaceX's IPO prospectus says that for shares under the 180-day lock-up, \"on or after December 8, 2026 (the date that is 180 days after the date of this prospectus), all of the shares may be Transferred\"; its eligibility table lists December 8, 2026 for \"Up to (i) 328.4 million shares of Class A common stock … or (ii) up to 797.6 million shares\", depending on earlier early-release conditions. Earliest date available for sale; actual selling is not implied.",
+      "importance": "Share-supply overhang and float expansion for SPCX.",
+      "sources": [
+        {
+          "label": "SpaceX IPO prospectus · lock-up and shares-eligible schedule",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        }
+      ],
+      "verifiedAt": "2026-12-01T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "id": "spacex-lockup-extended-2027-03-18",
+      "companies": [
+        "SPACEX"
+      ],
+      "title": "SpaceX (SPCX) extended lock-up tranche · up to 176.0M shares (280th day)",
+      "type": "Financing",
+      "status": "confirmed",
+      "date": "2027-03-18",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+      "sourceLabel": "SpaceX IPO prospectus (SEC) · lock-up schedule",
+      "basis": "SpaceX's IPO prospectus lists \"March 18, 2027 (280th day after the date of this prospectus) Up to 176.0 million shares of Class A common stock, representing 10% of the shares subject to the extended lock-up period (other than Mr. Musk).\" Earliest date available for sale; actual selling is not implied.",
+      "importance": "Share-supply overhang and float expansion for SPCX.",
+      "sources": [
+        {
+          "label": "SpaceX IPO prospectus · lock-up and shares-eligible schedule",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        }
+      ],
+      "verifiedAt": "2026-12-01T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "id": "spacex-lockup-extended-2027-05-17",
+      "companies": [
+        "SPACEX"
+      ],
+      "title": "SpaceX (SPCX) extended lock-up tranche · up to 176.0M shares (340th day)",
+      "type": "Financing",
+      "status": "confirmed",
+      "date": "2027-05-17",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+      "sourceLabel": "SpaceX IPO prospectus (SEC) · lock-up schedule",
+      "basis": "SpaceX's IPO prospectus lists \"May 17, 2027 (340th day after the date of this prospectus) Up to 176.0 million shares of Class A common stock, representing 10% of the shares subject to the extended lock-up period (other than Mr. Musk).\" Earliest date available for sale; actual selling is not implied.",
+      "importance": "Share-supply overhang and float expansion for SPCX.",
+      "sources": [
+        {
+          "label": "SpaceX IPO prospectus · lock-up and shares-eligible schedule",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        }
+      ],
+      "verifiedAt": "2026-12-01T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "id": "spacex-lockup-2027-06-12",
+      "companies": [
+        "SPACEX"
+      ],
+      "title": "SpaceX (SPCX) lock-up · up to 351.9M shares plus all ~6.4B shares held by Elon Musk (366th day)",
+      "type": "Financing",
+      "status": "confirmed",
+      "date": "2027-06-12",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+      "sourceLabel": "SpaceX IPO prospectus (SEC) · lock-up schedule",
+      "basis": "SpaceX's IPO prospectus lists June 12, 2027 (366th day after the date of the prospectus) for \"Up to 351.9 million shares of Class A common stock, representing 20% of the shares subject to the extended lock-up period (other than Mr. Musk)\" and \"Up to 6.4 billion shares of Class A common stock, representing all shares held by Mr. Musk\". Earliest date available for sale; actual selling is not implied.",
+      "importance": "Share-supply overhang and float expansion for SPCX.",
+      "sources": [
+        {
+          "label": "SpaceX IPO prospectus · lock-up and shares-eligible schedule",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        }
+      ],
+      "verifiedAt": "2026-12-01T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "id": "amzn-convertible-notes-offering-2026-12-01",
+      "companies": [
+        "AMZN"
+      ],
+      "title": "Amazon proposes $13.0B convertible senior notes due 2030 (private offering)",
+      "type": "Financing",
+      "status": "confirmed",
+      "date": "2026-12-01",
+      "sourceUrl": "https://stockanalysis.com/news/pr/173774-amazon-com-inc-announces-proposed-offering-of-13-billion-convertible-senior-notes/",
+      "sourceLabel": "Amazon official Dec 1 release (Business Wire copy)",
+      "basis": "Amazon's official December 1, 2026 release (7:01 a.m. ET) says it \"intends to offer, subject to market and other conditions, $13.0 billion aggregate principal amount of Convertible Senior Notes due 2030\" in a Rule 144A private offering, with an option for up to $2.0 billion more. Pricing date and terms were not announced in the release.",
+      "importance": "AI/data-center capex funding and balance-sheet strategy.",
+      "sources": [
+        {
+          "label": "Amazon Dec 1 release · proposed $13B convertible notes",
+          "url": "https://stockanalysis.com/news/pr/173774-amazon-com-inc-announces-proposed-offering-of-13-billion-convertible-senior-notes/",
+          "kind": "official",
+          "checkedAt": "2026-12-01T18:46:19Z"
+        }
+      ],
+      "verifiedAt": "2026-12-01T18:46:19Z"
     }
   ],
-  "verificationNote": "Dec1 HKT 02:37 scheduled daily run (targeted, not a full universe review). Since the Nov30 update: NVIDIA issued Nov 30 releases on expanded export-control compliance and an Israel AI-factory buildout with Nebius and others (added); Nebius announced BofA Credit (Dec1 08:50 ET) and UBS (Dec2 12:15 ET) fireside chats (added); CES Media Days lists an AMD press conference Jan 5 2027 10:00-10:45 Las Vegas time (added); Qualcomm's IR event feed gives its Dec1 UBS slot 13:55-14:55 PT (time added); MediaTek's January 2027 monthly sales date corrected to Feb 12; Adobe's Dec 9 2:00 p.m. PT call re-verified on Adobe IR; USSF-380 reported launched Nov 29 8:22 p.m. PST (media-reported); Anthropic lock-up release Dec 15 (media-reported, citing prospectus). Oracle has still not announced its Q2 FY2027 date (Dec 14 remains an estimate). Not added: AWS re:Invent keynote times and FTSE Russell notices (blocked), Teter Dec 2 and Huang hearing times (media snippets). Historical Oct15 full audit NOT rerun.",
-  "lastPartialReview": "2026-11-30T18:46:19Z"
+  "verificationNote": "Dec2 HKT 02:37 scheduled daily run (targeted, not a full universe review). Added from first-party sources: NVIDIA's Dec 1 GTC D.C. releases (Space Computing with SpaceX; US manufacturing incl. TSMC Arizona jobs, agents, open models, infrastructure), Amazon's proposed $13B convertible notes (Dec 1), Anthropic lock-up tranches from its 424B4 (Dec 15 upgraded to confirmed; Jan 5, Jan 19, Feb 2 2027 added) and SpaceX lock-up dates from its IPO prospectus (Dec 8 2026; Mar 18, May 17, Jun 12 2027). Updated: Adobe Q4 release after close Dec 9 with call 2-3 p.m. PT (Adobe release); Adobe CEO change reflected on Adobe's leadership page; Cygnus XL captured 2:54 a.m. EST Dec 1 (NASA); Senate Banking hearing time noted from committee listing via search only (still media-reported). Marvell Q3 FY2027 results were not yet released at run time (call Dec 1 1:30 p.m. PT). Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-12-01T18:46:19Z"
 }
