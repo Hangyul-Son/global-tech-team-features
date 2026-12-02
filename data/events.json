@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-12-01T18:46:19Z",
+  "lastAttempt": "2026-12-02T18:43:40Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -726,7 +726,7 @@
       "companies": [
         "MRVL"
       ],
-      "title": "Marvell Q3 FY2027 results & earnings conference call",
+      "title": "Marvell Q3 FY2027 actual results — revenue $3.155bn (+52%), data center +75%; Q4 guide $3.9bn",
       "type": "Earnings",
       "status": "confirmed",
       "date": "2026-12-01",
@@ -735,11 +735,17 @@
       "time": "1:30 pm PST (Dec 2, 05:30 Hong Kong)",
       "sourceUrl": "https://investor.marvell.com/news-events/ir-calendar",
       "sourceLabel": "Marvell official IR calendar · Q3 FY2027 earnings call",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-02T18:43:31Z",
       "verifiedAt": "2026-11-16T17:13:58.041Z",
-      "basis": "Marvell's investor-relations calendar officially schedules the Q3 FY2027 earnings conference call on Tuesday December 1, 2026, at 1:30 pm Pacific Standard Time (21:30 UTC / December 2 05:30 Hong Kong). The calendar confirms the CALL start, not an independently stated results press-release time; the previously provider-estimated Dec 1 date is upgraded to company-confirmed.",
+      "basis": "Marvell's investor-relations calendar officially schedules the Q3 FY2027 earnings conference call on Tuesday December 1, 2026, at 1:30 pm Pacific Standard Time (21:30 UTC / December 2 05:30 Hong Kong). The calendar confirms the CALL start, not an independently stated results press-release time; the previously provider-estimated Dec 1 date is upgraded to company-confirmed. Actual results (official Dec 1 release): \"Net revenue for the third quarter of fiscal 2027 was $3.155 billion, $5.2 million above the mid-point of the Company's guidance\"; GAAP net income $693.1m ($0.75 per diluted share); non-GAAP net income $1.025bn ($1.11 per diluted share); operating cash flow $775.5m (record). Data center revenue $2,650.4m, up 75% year over year (84% of revenue). Q4 FY2027 outlook: net revenue $3.900bn +/- 5%, non-GAAP gross margin 59.0%-60.0%, GAAP EPS $0.89 +/- $0.09 and non-GAAP EPS $1.47 +/- $0.09. Management says it is \"again raising our revenue outlook for fiscal 2028\" and reiterates the goal to close the Lumentum combination \"by the end of calendar 2027\".",
       "importance": "Custom compute ramps, optical interconnects and cloud demand.",
       "sources": [
+        {
+          "label": "Marvell official Dec 1 Q3 FY2027 results release",
+          "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+          "kind": "official",
+          "checkedAt": "2026-12-02T18:43:31Z"
+        },
         {
           "label": "Marvell official earnings IR calendar (Dec 1, 1:30 pm PST)",
           "url": "https://investor.marvell.com/news-events/ir-calendar",
@@ -7056,11 +7062,17 @@
       "time": "8:55 a.m. MT (December 1, 23:55 Hong Kong)",
       "sourceUrl": "https://www.microsoft.com/en-us/investor/events/events-upcoming",
       "sourceLabel": "Microsoft official investor events · upcoming",
-      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "sourceCheckedAt": "2026-12-02T18:43:31Z",
       "verifiedAt": "2026-11-29T06:39:59Z",
-      "basis": "Microsoft's official upcoming investor events page lists the UBS Global Tech Conference on December 1, 2026 at 08:55 MT (15:55 UTC) with a webcast; the event image identifies Judson Althoff, CEO Microsoft Commercial. Conference appearance, not an earnings release.",
+      "basis": "Microsoft's official upcoming investor events page lists the UBS Global Tech Conference on December 1, 2026 at 08:55 MT (15:55 UTC) with a webcast; the event image identifies Judson Althoff, CEO Microsoft Commercial. Conference appearance, not an earnings release. Held Dec 1. Microsoft's posted transcript quotes Althoff on the November Microsoft 365 outage: \"I think you'll see a 1 to 2-point impact in our M365 commercial cloud KPI this quarter as a result of that because we stand behind our promises\", adding it \"was not a cyber incident or an AI driven incident.\"",
       "importance": "Commercial cloud and Copilot demand, Azure capacity and AI monetization commentary.",
       "sources": [
+        {
+          "label": "Microsoft IR · UBS Global Tech Conference transcript",
+          "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/ubs-global-tech-conference",
+          "kind": "official",
+          "checkedAt": "2026-12-02T18:43:31Z"
+        },
         {
           "label": "Microsoft official investor events · upcoming",
           "url": "https://www.microsoft.com/en-us/investor/events/events-upcoming",
@@ -8004,20 +8016,26 @@
       "endDate": null,
       "window": null,
       "time": null,
-      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "sourceCheckedAt": "2026-12-02T18:43:31Z",
       "id": "amzn-convertible-notes-offering-2026-12-01",
       "companies": [
         "AMZN"
       ],
-      "title": "Amazon proposes $13.0B convertible senior notes due 2030 (private offering)",
+      "title": "Amazon prices $13.0B 0.75% convertible senior notes due 2030 (~30% conversion premium; closing Dec 4)",
       "type": "Financing",
       "status": "confirmed",
       "date": "2026-12-01",
       "sourceUrl": "https://stockanalysis.com/news/pr/173774-amazon-com-inc-announces-proposed-offering-of-13-billion-convertible-senior-notes/",
       "sourceLabel": "Amazon official Dec 1 release (Business Wire copy)",
-      "basis": "Amazon's official December 1, 2026 release (7:01 a.m. ET) says it \"intends to offer, subject to market and other conditions, $13.0 billion aggregate principal amount of Convertible Senior Notes due 2030\" in a Rule 144A private offering, with an option for up to $2.0 billion more. Pricing date and terms were not announced in the release.",
+      "basis": "Amazon's official December 1, 2026 release (7:01 a.m. ET) says it \"intends to offer, subject to market and other conditions, $13.0 billion aggregate principal amount of Convertible Senior Notes due 2030\" in a Rule 144A private offering, with an option for up to $2.0 billion more. Pricing date and terms were not announced in the release. Amazon's official pricing release (Dec 1, 10:38 p.m. ET) announced \"the pricing of its private offering of $13.0 billion aggregate principal amount of 0.75% Convertible Senior Notes due 2030 … at a premium of approximately 30% over the last reported sale price of Amazon's common stock … of $262.48\"; initial conversion rate 2.9306 shares per $1,000 (about $341.23 per share); net proceeds about $12.96bn before any option exercise; the notes and capped calls \"are expected to close on December 4, 2026\".",
       "importance": "AI/data-center capex funding and balance-sheet strategy.",
       "sources": [
+        {
+          "label": "Amazon Dec 1 pricing release (Business Wire copy)",
+          "url": "https://stockanalysis.com/news/pr/221043-amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes/",
+          "kind": "official",
+          "checkedAt": "2026-12-02T18:43:31Z"
+        },
         {
           "label": "Amazon Dec 1 release · proposed $13B convertible notes",
           "url": "https://stockanalysis.com/news/pr/173774-amazon-com-inc-announces-proposed-offering-of-13-billion-convertible-senior-notes/",
@@ -8028,6 +8046,6 @@
       "verifiedAt": "2026-12-01T18:46:19Z"
     }
   ],
-  "verificationNote": "Dec2 HKT 02:37 scheduled daily run (targeted, not a full universe review). Added from first-party sources: NVIDIA's Dec 1 GTC D.C. releases (Space Computing with SpaceX; US manufacturing incl. TSMC Arizona jobs, agents, open models, infrastructure), Amazon's proposed $13B convertible notes (Dec 1), Anthropic lock-up tranches from its 424B4 (Dec 15 upgraded to confirmed; Jan 5, Jan 19, Feb 2 2027 added) and SpaceX lock-up dates from its IPO prospectus (Dec 8 2026; Mar 18, May 17, Jun 12 2027). Updated: Adobe Q4 release after close Dec 9 with call 2-3 p.m. PT (Adobe release); Adobe CEO change reflected on Adobe's leadership page; Cygnus XL captured 2:54 a.m. EST Dec 1 (NASA); Senate Banking hearing time noted from committee listing via search only (still media-reported). Marvell Q3 FY2027 results were not yet released at run time (call Dec 1 1:30 p.m. PT). Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). Historical Oct15 full audit NOT rerun.",
-  "lastPartialReview": "2026-12-01T18:46:19Z"
+  "verificationNote": "Dec3 HKT 02:37 scheduled daily run (targeted, not a full universe review). Recorded Marvell's Q3 FY2027 actual results and Q4 outlook from its Dec 1 release; added Microsoft's UBS transcript remark on a 1-2 point M365 commercial cloud impact from the November outage; updated Amazon's convertible notes with the Dec 1 pricing (0.75%, ~30% premium, closing Dec 4). No other first-party changes across the 33 companies; Salesforce and Snowflake report after the Dec 2 US close (not yet out at run time). Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). Huang's Dec 3 Senate Banking hearing remains media-reported (committee page blocked). Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-12-02T18:43:40Z"
 }
