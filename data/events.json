@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-12-02T18:43:40Z",
+  "lastAttempt": "2026-12-03T18:52:00Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -823,20 +823,32 @@
       "companies": [
         "CRM"
       ],
-      "title": "Salesforce Q3 FY2027 earnings release and webcast",
+      "title": "Salesforce Q3 FY2027 results · revenue $11.6B (+13%), cRPO $33.6B (+14%); FY27 revenue guide raised to $46.25–46.40B",
       "type": "Earnings",
       "status": "confirmed",
       "date": "2026-12-02",
       "endDate": null,
       "window": null,
       "time": "Results after U.S. market close Dec 2; earnings webcast 2:00 p.m. PST / 5:00 p.m. EST (Dec 3 06:00 HKT)",
-      "sourceUrl": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
-      "sourceLabel": "Salesforce official November 10 earnings-date announcement",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceUrl": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx",
+      "sourceLabel": "Salesforce official Dec 2 Q3 FY2027 results release",
+      "sourceCheckedAt": "2026-12-03T18:42:00Z",
       "verifiedAt": "2026-11-19T17:05:32.581Z",
-      "basis": "Salesforce's November 10, 2026 first-party investor release explicitly fixes Q3 FY2027 RESULTS for Wednesday December 2 after U.S. market close and its earnings WEBCAST at 2:00 PM Pacific (PST, 22:00 UTC; December 3 06:00 Hong Kong). This upgrades a prior MarketBeat estimate to issuer-confirmed. The precise financial press-release clock time was not disclosed; startAt is the webcast only.",
+      "basis": "Salesforce's November 10, 2026 first-party investor release explicitly fixes Q3 FY2027 RESULTS for Wednesday December 2 after U.S. market close and its earnings WEBCAST at 2:00 PM Pacific (PST, 22:00 UTC; December 3 06:00 Hong Kong). This upgrades a prior MarketBeat estimate to issuer-confirmed. The precise financial press-release clock time was not disclosed; startAt is the webcast only. Outcome (Dec 2 results release, 4:01 p.m. ET via the IR feed): \"Revenue of $11.6 billion, up 13% Y/Y and in CC, including $470 million Informatica contribution\"; \"Subscription and support revenue of $11.1 billion, up 14% Y/Y\"; cRPO of $33.6 billion, up 14% Y/Y (15% CC); \"Remaining performance obligation of $65.3 billion, up 10% Y/Y\"; GAAP diluted EPS $2.47 (+13%) and non-GAAP $4.14 (+27%); non-GAAP operating margin 36.4%. Guidance: \"Initiates fourth quarter FY27 revenue guidance of $12.14 billion to $12.29 billion, up 8% - 10% Y/Y\"; FY27 revenue raised to \"$46.25 billion to $46.40 billion, up 11% - 12% Y/Y\". AI metrics: \"15.2 billion Agentic Work Units (“AWUs”) delivered to date … with 7.2 billion in Q3\" (no Agentforce ARR figure in the release). The 10-Q filed the same day lists as subsequent events an agreement to acquire Cresta Intelligence for about $2.7 billion in cash (close expected in Q1 FY2028) and the completed Listen Labs acquisition (~$1.9 billion).",
       "importance": "Agentforce/data ARR and unit consumption, organic cloud growth, margin outlook and bookings; actual reporting date and call time independently confirmed.",
       "sources": [
+        {
+          "label": "Salesforce Dec 2 Q3 FY2027 results release",
+          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:42:00Z"
+        },
+        {
+          "label": "Salesforce Q3 FY2027 Form 10-Q · subsequent events (Cresta, Listen Labs)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:42:00Z"
+        },
         {
           "label": "Salesforce Nov 10 official Q3 FY27 earnings-date announcement",
           "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
@@ -2054,20 +2066,32 @@
       "companies": [
         "SNOW"
       ],
-      "title": "Snowflake Q3 FY2027 earnings and conference call",
+      "title": "Snowflake Q3 FY2027 results · product revenue $1.68B (+45%), RPO $9.57B (+21%); FY27 product guide raised to $6.232B",
       "type": "Earnings",
       "status": "confirmed",
       "date": "2026-12-02",
       "endDate": null,
       "window": null,
       "time": "Results after U.S. close; call 2:00 p.m. PT (December 3, 06:00 Hong Kong)",
-      "sourceUrl": "https://investors.snowflake.com/news/news-details/2026/Snowflake-to-Announce-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027-on-December-2-2026/default.aspx",
-      "sourceLabel": "Snowflake official Nov 2 results-date and conference-call release",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceUrl": "https://investors.snowflake.com/news/news-details/2026/Snowflake-Reports-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027/default.aspx",
+      "sourceLabel": "Snowflake official Dec 2 Q3 FY2027 results release",
+      "sourceCheckedAt": "2026-12-03T18:42:00Z",
       "verifiedAt": "2026-11-26T19:30:00Z",
-      "basis": "Snowflake's official November 2, 2026 release states it will release Q3 FY2027 results \"following the close of the U.S. markets on Wednesday, December 2, 2026\" and that \"The conference call will begin at 2 p.m. Pacific Time on December 2, 2026.\" The investor-events page also lists Snowflake Q3 FY27 Earnings on December 2. The call time is published; no separate release clock time or call duration is assumed.",
+      "basis": "Snowflake's official November 2, 2026 release states it will release Q3 FY2027 results \"following the close of the U.S. markets on Wednesday, December 2, 2026\" and that \"The conference call will begin at 2 p.m. Pacific Time on December 2, 2026.\" The investor-events page also lists Snowflake Q3 FY27 Earnings on December 2. The call time is published; no separate release clock time or call duration is assumed. Outcome (Dec 2 results release, 4:05 p.m. ET via the IR feed): \"Product revenue of $1.68 billion in the third quarter, representing 45% year-over-year growth\"; total revenue $1.74 billion (+43%); \"Net revenue retention rate of 129%\"; \"Remaining performance obligations of $9.57 billion, representing 21% year-over-year growth\". Q4 guidance: \"Product revenue of $1,719 million to $1,724 million, representing 40% to 41% year-over-year growth\", non-GAAP operating margin 15.5%. FY27 product revenue guidance raised to $6,232 million (+39%) from $6,070 million. Same evening Snowflake named Brad Floering CFO effective December 1, succeeding Brian Robins, and announced a multi-billion-dollar, roughly five-year Microsoft Azure commitment.",
       "importance": "Confirmed enterprise data-cloud/AI usage and consumption-based software revenue catalyst; official date replaces provider estimate.",
       "sources": [
+        {
+          "label": "Snowflake Dec 2 Q3 FY2027 results release",
+          "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-Reports-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:42:00Z"
+        },
+        {
+          "label": "Snowflake Dec 2 release · Brad Floering appointed CFO",
+          "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-Appoints-Brad-Floering-as-Chief-Financial-Officer/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:42:00Z"
+        },
         {
           "label": "Snowflake Nov 2 release · results after close Dec 2, call 2 p.m. PT",
           "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-to-Announce-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027-on-December-2-2026/default.aspx",
@@ -7029,9 +7053,9 @@
       "time": "10:00 a.m. ET, Dirksen 106 (committee listing seen only via search; page not reachable)",
       "sourceUrl": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
       "sourceLabel": "CNBC · Nov 24 report on Huang congressional appearances",
-      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "sourceCheckedAt": "2026-12-03T18:50:00Z",
       "verifiedAt": null,
-      "basis": "CNBC (November 24, 2026) reports the Senate Banking Committee \"will hold a hearing\" on December 3 and that Chair Sen. Tim Scott said Huang \"will publicly testify as the sole witness.\" The committee hearing notice (banking.senate.gov) could not be reached and no time is published; the article does not carry a separate confirmation from Huang or NVIDIA. Media-reported only. Dec 2 check: search summaries of the Senate Banking Committee hearing page list \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" on December 3 at 10:00 a.m. ET in Dirksen 106 with Jensen Huang as witness; the page itself could not be read, so the event stays media-reported and no UTC time is normalized.",
+      "basis": "CNBC (November 24, 2026) reports the Senate Banking Committee \"will hold a hearing\" on December 3 and that Chair Sen. Tim Scott said Huang \"will publicly testify as the sole witness.\" The committee hearing notice (banking.senate.gov) could not be reached and no time is published; the article does not carry a separate confirmation from Huang or NVIDIA. Media-reported only. Dec 2 check: search summaries of the Senate Banking Committee hearing page list \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" on December 3 at 10:00 a.m. ET in Dirksen 106 with Jensen Huang as witness; the page itself could not be read, so the event stays media-reported and no UTC time is normalized. Dec 3 evening check (HKT Dec 4 02:50): search snippets of live news coverage indicate the hearing went ahead on December 3, but no full article, transcript or committee page could be read from this environment, and NVIDIA's newsroom feed carries no statement or written testimony. Outcome therefore remains media-reported and unverified; separately, a media report (NY Post, Dec 3) says the Justice Department subpoenaed NVIDIA in a chip-smuggling probe — also unverified.",
       "importance": "Export-control and national-security scrutiny of NVIDIA following the CEO reinstatement; possible read-across to China sales and compliance.",
       "sources": [
         {
@@ -7214,7 +7238,7 @@
       "companies": [
         "SNOW"
       ],
-      "title": "Snowflake CFO Brian Robins at UBS Technology and AI Conference",
+      "title": "Snowflake at UBS Technology and AI Conference (CFO change effective Dec 1)",
       "type": "Conference",
       "status": "confirmed",
       "date": "2026-12-03",
@@ -7223,9 +7247,9 @@
       "time": "7:35 a.m. MT (December 3, 22:35 Hong Kong)",
       "sourceUrl": "https://investors.snowflake.com/news/news-details/2026/Snowflake-to-Present-at-Upcoming-Investor-Conferences-ea9e94b64/default.aspx",
       "sourceLabel": "Snowflake official Nov 2 investor-conference release",
-      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "sourceCheckedAt": "2026-12-03T18:42:00Z",
       "verifiedAt": "2026-11-29T06:39:59Z",
-      "basis": "Snowflake's official November 2, 2026 release says the company \"will present at the UBS Technology and AI Conference on Thursday, December 3rd at 7:35am MT\". Read via the company IR press-release feed (the HTML page is behind a bot check).",
+      "basis": "Snowflake's official November 2, 2026 release says the company \"will present at the UBS Technology and AI Conference on Thursday, December 3rd at 7:35am MT\". Read via the company IR press-release feed (the HTML page is behind a bot check). Dec 3 check: the IR event feed lists \"UBS Global Technology and AI Conference\" on December 3, 06:35–07:35 PT (the same instant as 7:35 a.m. MT). On December 2 Snowflake announced Brad Floering as CFO effective December 1, succeeding Brian Robins, so the presenter named in earlier calendar text is no longer asserted; the feed names no speaker.",
       "importance": "Consumption trends and AI workload demand the day after Q3 FY2027 results.",
       "sources": [
         {
@@ -7233,6 +7257,12 @@
           "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-to-Present-at-Upcoming-Investor-Conferences-ea9e94b64/default.aspx",
           "kind": "official",
           "checkedAt": "2026-11-29T06:39:59Z"
+        },
+        {
+          "label": "Snowflake Dec 2 release · Brad Floering appointed CFO",
+          "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-Appoints-Brad-Floering-as-Chief-Financial-Officer/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:42:00Z"
         }
       ],
       "startAt": "2026-12-03T14:35:00Z",
@@ -8044,8 +8074,306 @@
         }
       ],
       "verifiedAt": "2026-12-01T18:46:19Z"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": "11:30 a.m.–12:30 p.m. PT / 2:30 p.m. ET (December 8, 03:30 Hong Kong)",
+      "id": "crm-q3fy27-monetization-webinar-2026-12-07",
+      "companies": [
+        "CRM"
+      ],
+      "title": "Salesforce Q3 FY27 webinar · Customer Success & Monetization",
+      "type": "Investor event",
+      "status": "confirmed",
+      "date": "2026-12-07",
+      "sourceUrl": "https://investor.salesforce.com/events-and-presentations/events/event-details/2026/Q3-FY27-Webinar-Customer-Success--Monetization-2026-6Z_Wmr4hIO/default.aspx",
+      "sourceLabel": "Salesforce IR event · Q3 FY27 Customer Success & Monetization webinar",
+      "sourceCheckedAt": "2026-12-03T18:42:00Z",
+      "verifiedAt": "2026-12-03T18:42:00Z",
+      "basis": "Salesforce's December 2 Q3 FY2027 results release says \"Salesforce leaders will participate in a Q3 FY27 Monetization & Customer Success webinar on Monday, December 7, 2026, at 11:30 AM PT / 2:30 PM ET.\" The IR event feed lists the webinar 11:30–12:30 PT. Read via the company IR JSON feeds.",
+      "importance": "Follow-up on Agentforce/Data 360 monetization, pricing and customer-success metrics after Q3 results.",
+      "sources": [
+        {
+          "label": "Salesforce IR event · Dec 7 webinar",
+          "url": "https://investor.salesforce.com/events-and-presentations/events/event-details/2026/Q3-FY27-Webinar-Customer-Success--Monetization-2026-6Z_Wmr4hIO/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:42:00Z"
+        },
+        {
+          "label": "Salesforce Dec 2 Q3 FY2027 results release · webinar notice",
+          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:42:00Z"
+        }
+      ],
+      "startAt": "2026-12-07T19:30:00Z",
+      "endAt": "2026-12-07T20:30:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-12-03T18:42:00Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": "8:10–9:10 a.m. PT (December 11, 00:10 Hong Kong)",
+      "id": "crm-barclays-global-tech-2026-12-10",
+      "companies": [
+        "CRM"
+      ],
+      "title": "Salesforce COO/CFO Robin Washington at Barclays Global Technology Conference",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-10",
+      "sourceUrl": "https://investor.salesforce.com/events-and-presentations/events/event-details/2026/Barclays-Annual-Global-Technology-Conference-2026-YVer_r8dI0/default.aspx",
+      "sourceLabel": "Salesforce IR event · Barclays Annual Global Technology Conference",
+      "sourceCheckedAt": "2026-12-03T18:42:00Z",
+      "verifiedAt": "2026-12-03T18:42:00Z",
+      "basis": "Salesforce's IR event feed lists \"Barclays Annual Global Technology Conference\" on December 10, 2026, 08:10–09:10 PT, with \"Robin Washington, Chief Operating & Financial Officer\". Read via the company IR JSON feed (HTML page is bot-protected).",
+      "importance": "Post-earnings commentary on Q4 guidance, margins, Informatica integration and M&A.",
+      "sources": [
+        {
+          "label": "Salesforce IR event · Barclays, Dec 10 08:10 PT",
+          "url": "https://investor.salesforce.com/events-and-presentations/events/event-details/2026/Barclays-Annual-Global-Technology-Conference-2026-YVer_r8dI0/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:42:00Z"
+        }
+      ],
+      "startAt": "2026-12-10T16:10:00Z",
+      "endAt": "2026-12-10T17:10:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-12-03T18:42:00Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": "8:45 a.m. PT / 11:45 a.m. ET (December 11, 00:45 Hong Kong)",
+      "id": "wday-barclays-global-tech-2026-12-10",
+      "companies": [
+        "WDAY"
+      ],
+      "title": "Workday CEO Aneel Bhusri at Barclays 24th Annual Global Technology Conference",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-10",
+      "sourceUrl": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-CEO-to-Present-at-Barclays-24th-Annual-Global-Technology-Conference-on-December-10-2026/default.aspx",
+      "sourceLabel": "Workday official Dec 3 conference release",
+      "sourceCheckedAt": "2026-12-03T18:42:00Z",
+      "verifiedAt": "2026-12-03T18:42:00Z",
+      "basis": "Workday's December 3, 2026 release says \"Aneel Bhusri, co-founder, CEO, and chair, Workday, will present at the Barclays 24th Annual Global Technology Conference on Thursday, December 10, 2026 at 8:45 a.m. Pacific Time / 11:45 a.m. Eastern Time.\" The IR event feed lists 08:45–09:15 PT. Read via the company IR JSON feeds.",
+      "importance": "CEO view on AI agents, seat-based pricing pressure and FY28 framing after Q3 FY27 results.",
+      "sources": [
+        {
+          "label": "Workday Dec 3 release · CEO at Barclays Dec 10",
+          "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-CEO-to-Present-at-Barclays-24th-Annual-Global-Technology-Conference-on-December-10-2026/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:42:00Z"
+        },
+        {
+          "label": "Workday IR event · Barclays 24th Annual Global Technology",
+          "url": "https://investor.workday.com/news-and-events/investor-relations-events/event-details/2026/Barclays-24th-Annual-Global-Technology--2026-nSNgCUV6VX/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:42:00Z"
+        }
+      ],
+      "startAt": "2026-12-10T16:45:00Z",
+      "endAt": "2026-12-10T17:15:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-12-03T18:42:00Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": "9:55–10:55 a.m. PT (December 11, 01:55 Hong Kong)",
+      "id": "qcom-barclays-global-tech-2026-12-10",
+      "companies": [
+        "QCOM"
+      ],
+      "title": "Qualcomm at Barclays 24th Annual Global Technology Conference",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2026-12-10",
+      "sourceUrl": "https://investor.qualcomm.com/news-events/investor-events/events/event-details/2026/Barclays-24th-Annual-Global-Technology-Conference-2026-BRNFioq7Zn/default.aspx",
+      "sourceLabel": "Qualcomm IR event · Barclays 24th Annual Global Technology Conference",
+      "sourceCheckedAt": "2026-12-03T18:42:00Z",
+      "verifiedAt": "2026-12-03T18:42:00Z",
+      "basis": "Qualcomm's IR event feed lists \"Barclays 24th Annual Global Technology Conference\" with \"StartDate\":\"12/10/2026 09:55:00\" to 10:55, \"TimeZone\":\"PT\". No speaker or webcast link is listed yet. Read via the company IR JSON feed (detail page needs JavaScript).",
+      "importance": "Handset, AI PC, automotive and data-center CPU/AI commentary.",
+      "sources": [
+        {
+          "label": "Qualcomm IR event feed · Barclays, Dec 10 09:55 PT",
+          "url": "https://investor.qualcomm.com/news-events/investor-events/events/event-details/2026/Barclays-24th-Annual-Global-Technology-Conference-2026-BRNFioq7Zn/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:42:00Z"
+        }
+      ],
+      "startAt": "2026-12-10T17:55:00Z",
+      "endAt": "2026-12-10T18:55:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-12-03T18:42:00Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": "7:00 p.m. PST, Wynn and Encore Las Vegas (January 5, 11:00 Hong Kong / 12:00 KST)",
+      "id": "samsung-the-first-look-ces-2027-01-04",
+      "companies": [
+        "005930.KS"
+      ],
+      "title": "Samsung \"The First Look\" CES 2027 press conference · TM Roh keynote",
+      "type": "Product event",
+      "status": "confirmed",
+      "date": "2027-01-04",
+      "sourceUrl": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
+      "sourceLabel": "Samsung Newsroom Dec 3 invitation",
+      "sourceCheckedAt": "2026-12-03T18:42:00Z",
+      "verifiedAt": "2026-12-03T18:42:00Z",
+      "basis": "Samsung's December 3, 2026 newsroom invitation says \"The event will begin with a press conference at Wynn and Encore Las Vegas on Jan. 4, 2027, at 7 p.m. PST (Jan. 5 at noon KST), two days ahead of the official opening of CES 2027\", with exhibitions running through January 7. TM Roh, CEO and Head of the DX Division, gives the keynote; livestreamed.",
+      "importance": "Samsung device/TV/appliance AI roadmap for 2027 and on-device AI read-across for memory and mobile SoCs.",
+      "sources": [
+        {
+          "label": "Samsung Newsroom · Dec 3 The First Look 2027 invitation",
+          "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:42:00Z"
+        }
+      ],
+      "startAt": "2027-01-05T03:00:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-12-03T18:42:00Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "id": "INTC-2027-01-earnings",
+      "companies": [
+        "INTC"
+      ],
+      "title": "Intel Q4 2026 results · provider estimate",
+      "type": "Earnings",
+      "status": "estimated",
+      "date": "2027-01-21",
+      "sourceUrl": "https://stockanalysis.com/stocks/intc/",
+      "sourceLabel": "Stock Analysis · Est. Earnings Jan 21, 2027",
+      "sourceCheckedAt": "2026-12-03T18:42:00Z",
+      "verifiedAt": null,
+      "basis": "Stock Analysis shows \"Est. Earnings Jan 21, 2027\" for Intel. Intel has not announced its Q4 2026 results date (no release on intc.com as of December 3). Provider estimate only; no release or call time is inferred.",
+      "importance": "Foundry progress, 18A/14A ramp, data-center CPU share and 2027 outlook.",
+      "sources": [
+        {
+          "label": "Stock Analysis · Est. Earnings Jan 21, 2027",
+          "url": "https://stockanalysis.com/stocks/intc/",
+          "kind": "estimate",
+          "checkedAt": "2026-12-03T18:42:00Z"
+        }
+      ],
+      "timingWindow": null,
+      "estimateKind": null,
+      "dateConflict": "Provider estimate only; not company-confirmed."
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "id": "tsm-arizona-phase5-groundbreaking-2026-12-04",
+      "companies": [
+        "TSM"
+      ],
+      "title": "TSMC Arizona fifth-phase groundbreaking with President Trump · media-reported",
+      "type": "Investment",
+      "status": "reported",
+      "date": "2026-12-04",
+      "sourceUrl": "https://foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs",
+      "sourceLabel": "Fox Business · Trump to break ground on Arizona chip plant expansion",
+      "sourceCheckedAt": "2026-12-03T18:50:00Z",
+      "verifiedAt": null,
+      "basis": "Multiple media reports from November 25–28, 2026 (Fox Business, AZFamily/Gray TV stations, KJZZ, AP via CTV, NY Post), citing a White House official, say President Trump will travel to Phoenix on Friday, December 4 to speak at the groundbreaking for the fifth phase of TSMC's Arizona site, with CEO C.C. Wei expected to attend. No TSMC or White House page could be read from this environment and no start time has been published, so the event is media-reported and date-only (Arizona local date). Reports cite 10,000 direct and 11,000 indirect jobs; TSMC has not published node, capacity or timing for the phase.",
+      "importance": "U.S. fab expansion, tariff/Section 232 positioning and Arizona advanced-node capacity for NVIDIA, Apple, AMD and Broadcom.",
+      "sources": [
+        {
+          "label": "Fox Business · Trump to break ground on Arizona chip plant expansion",
+          "url": "https://foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs",
+          "kind": "report",
+          "checkedAt": "2026-12-03T18:50:00Z"
+        },
+        {
+          "label": "AZFamily · President Trump to attend latest TSMC groundbreaking in Phoenix next week (Nov 25)",
+          "url": "https://www.azfamily.com/2026/11/25/president-trump-attend-latest-tsmc-groundbreaking-phoenix-next-week/",
+          "kind": "report",
+          "checkedAt": "2026-12-03T18:50:00Z"
+        },
+        {
+          "label": "KJZZ · Trump is expected to visit TSMC's Phoenix campus (Nov 25)",
+          "url": "https://kjzz.org/politics/2026-11-25/trump-is-expected-to-visit-tsmcs-phoenix-campus-where-they-make-nvidia-chips",
+          "kind": "report",
+          "checkedAt": "2026-12-03T18:50:00Z"
+        }
+      ]
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": "6:30 p.m. PST, Palazzo Ballroom, Venetian (January 6, 10:30 Hong Kong)",
+      "id": "googl-waymo-ces-2027-keynote-2027-01-05",
+      "companies": [
+        "GOOGL"
+      ],
+      "title": "Waymo co-CEO Tekedra Mawakana CES 2027 keynote",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2027-01-05",
+      "sourceUrl": "https://www.ces.tech/press-releases/waymo-co-ceo-tekedra-mawakana-to-keynote-at-ces-2027",
+      "sourceLabel": "CES (CTA) official keynote announcement",
+      "sourceCheckedAt": "2026-12-03T18:50:00Z",
+      "verifiedAt": "2026-12-03T18:50:00Z",
+      "basis": "The CES organizer's press release says \"Mawakana speaks at 6:30 p.m. PST on Tuesday, Jan. 5, 2027, in the Palazzo Ballroom at the Venetian.\" Waymo is an Alphabet subsidiary; Waymo also exhibits at LVCC West Hall January 6–9.",
+      "importance": "Robotaxi scale-up, new-market timing and Alphabet Other Bets monetization.",
+      "sources": [
+        {
+          "label": "CES official · Waymo co-CEO keynote, Jan 5 6:30 p.m. PST",
+          "url": "https://www.ces.tech/press-releases/waymo-co-ceo-tekedra-mawakana-to-keynote-at-ces-2027",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:50:00Z"
+        }
+      ],
+      "startAt": "2027-01-06T02:30:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCheckedAt": "2026-12-03T18:50:00Z",
+      "timeCertainty": "verified"
+    },
+    {
+      "endDate": "2027-01-09",
+      "window": null,
+      "time": null,
+      "id": "nvda-ces-2027-showcase-2027-01-06",
+      "companies": [
+        "NVDA"
+      ],
+      "title": "NVIDIA at CES 2027 · Fontainebleau showcase and CES Foundry (no keynote time announced)",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2027-01-06",
+      "sourceUrl": "https://www.nvidia.com/en-us/events/ces/",
+      "sourceLabel": "NVIDIA official CES 2027 event page",
+      "sourceCheckedAt": "2026-12-03T18:50:00Z",
+      "verifiedAt": "2026-12-03T18:50:00Z",
+      "basis": "NVIDIA's CES event page reads \"NVIDIA at CES 2027 | January 6–9 | Las Vegas, NV\", with a showcase at the Fontainebleau Hotel and NVIDIA as a strategic partner of CES Foundry on January 6 (Fontainebleau, 4th Floor, Azure Ballroom). No NVIDIA keynote or press-conference time is listed, and NVIDIA is not on the CES 2027 keynote list as of December 3.",
+      "importance": "Possible RTX/AI PC, robotics, automotive and physical-AI announcements; watch for a keynote addition.",
+      "sources": [
+        {
+          "label": "NVIDIA official CES 2027 event page",
+          "url": "https://www.nvidia.com/en-us/events/ces/",
+          "kind": "official",
+          "checkedAt": "2026-12-03T18:50:00Z"
+        }
+      ]
     }
   ],
-  "verificationNote": "Dec3 HKT 02:37 scheduled daily run (targeted, not a full universe review). Recorded Marvell's Q3 FY2027 actual results and Q4 outlook from its Dec 1 release; added Microsoft's UBS transcript remark on a 1-2 point M365 commercial cloud impact from the November outage; updated Amazon's convertible notes with the Dec 1 pricing (0.75%, ~30% premium, closing Dec 4). No other first-party changes across the 33 companies; Salesforce and Snowflake report after the Dec 2 US close (not yet out at run time). Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). Huang's Dec 3 Senate Banking hearing remains media-reported (committee page blocked). Historical Oct15 full audit NOT rerun.",
-  "lastPartialReview": "2026-12-02T18:43:40Z"
+  "verificationNote": "Dec4 HKT 02:37 scheduled daily run (targeted, not a full universe review). Recorded Salesforce and Snowflake Q3 FY2027 actual results and guidance from their Dec 2 releases (plus Snowflake's Dec 1 CFO change); added confirmed Salesforce Dec 7 monetization webinar, Salesforce/Workday/Qualcomm Barclays slots (Dec 10), Samsung The First Look (Jan 4, 2027, 7 p.m. PST), Waymo CES keynote (Jan 5, 6:30 p.m. PST) and NVIDIA at CES (Jan 6-9); added Intel Q4 results as a provider estimate (Jan 21) and the TSMC Arizona fifth-phase groundbreaking (Dec 4) as media-reported. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). Huang's Dec 3 Senate Banking hearing outcome remains media-reported (committee page and full coverage unreachable). SK hynix/Kioxia Dec 4 closing and Amazon notes closing Dec 4 not yet confirmed by filings. Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-12-03T18:52:00Z"
 }
