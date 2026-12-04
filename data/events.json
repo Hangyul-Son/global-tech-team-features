@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-12-03T18:52:00Z",
+  "lastAttempt": "2026-12-04T18:50:00Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -7531,20 +7531,26 @@
       "companies": [
         "ANTHROPIC"
       ],
-      "title": "Anthropic (ANT) expected to join the Nasdaq-100 at the open · media-reported",
+      "title": "Anthropic (ANT) joins the Nasdaq-100 before the open · annual December reconstitution (Fast Entry)",
       "type": "Operating update",
-      "status": "reported",
+      "status": "confirmed",
       "date": "2026-12-21",
       "endDate": null,
       "window": null,
-      "time": null,
-      "sourceUrl": "https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/",
-      "sourceLabel": "Stock Analysis · Nov 17 report citing Bloomberg",
-      "sourceCheckedAt": "2026-11-29T06:41:33Z",
-      "verifiedAt": null,
-      "basis": "Stock Analysis (November 17, 2026), citing Bloomberg, reports Anthropic \"is on track to join the Nasdaq 100 at the open on Monday, December 21\" under Nasdaq's fast-entry rule for very large new listings, with Nasdaq expected to announce the change after the close on Friday, December 11. No Nasdaq or Anthropic notice was read; media-reported only. Index inclusion is not a company event and the date can change.",
+      "time": "Effective prior to U.S. market open (no exact time given)",
+      "sourceUrl": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+      "sourceLabel": "Nasdaq official Dec 3 index announcement",
+      "sourceCheckedAt": "2026-12-04T18:44:00Z",
+      "verifiedAt": "2026-12-04T18:44:00Z",
+      "basis": "Nasdaq's December 3, 2026 announcement (8:00 p.m. EST, GlobeNewswire) says \"Anthropic, PBC (Nasdaq: ANT) will become a component of the Nasdaq-100 Index® as part of the regularly scheduled annual December reconstitution, effective prior to market open on Monday, December 21, 2026,\" implemented \"pursuant to the Fast Entry provisions\" of the index methodology. This index-provider notice confirms the date previously carried as media-reported (Stock Analysis citing Bloomberg, Nov 17). No clock time is given beyond \"prior to market open\". Index inclusion is not a company event.",
       "importance": "Index-fund demand for ANT shares and weight shifts across Nasdaq-100 constituents.",
       "sources": [
+        {
+          "label": "Nasdaq Dec 3 announcement · Anthropic to join Nasdaq-100 effective Dec 21",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+          "kind": "official",
+          "checkedAt": "2026-12-04T18:44:00Z"
+        },
         {
           "label": "Stock Analysis · Nov 17 report citing Bloomberg",
           "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/",
@@ -8372,8 +8378,35 @@
           "checkedAt": "2026-12-03T18:50:00Z"
         }
       ]
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": "After the U.S. close (no exact time given; morning of December 12 in Hong Kong)",
+      "id": "nasdaq100-annual-reconstitution-results-2026-12-11",
+      "companies": [
+        "ANTHROPIC"
+      ],
+      "title": "Nasdaq-100 annual reconstitution results announced after the close (other additions and removals)",
+      "type": "Operating update",
+      "status": "confirmed",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+      "sourceLabel": "Nasdaq official Dec 3 index announcement",
+      "sourceCheckedAt": "2026-12-04T18:44:00Z",
+      "verifiedAt": "2026-12-04T18:44:00Z",
+      "basis": "Nasdaq's December 3, 2026 announcement says \"The full results of the annual reconstitution, including any other additions and removals, will be announced after the close on Friday, December 11, 2026.\" Anthropic's Fast Entry inclusion is already announced; media reports (not verified) have flagged other tracked names as possible removal candidates. No clock time is given.",
+      "importance": "Index-fund flows for additions/removals effective December 21; read-across for recently listed or smaller AI-infrastructure names.",
+      "sources": [
+        {
+          "label": "Nasdaq Dec 3 announcement · reconstitution results after the close Dec 11",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+          "kind": "official",
+          "checkedAt": "2026-12-04T18:44:00Z"
+        }
+      ]
     }
   ],
-  "verificationNote": "Dec4 HKT 02:37 scheduled daily run (targeted, not a full universe review). Recorded Salesforce and Snowflake Q3 FY2027 actual results and guidance from their Dec 2 releases (plus Snowflake's Dec 1 CFO change); added confirmed Salesforce Dec 7 monetization webinar, Salesforce/Workday/Qualcomm Barclays slots (Dec 10), Samsung The First Look (Jan 4, 2027, 7 p.m. PST), Waymo CES keynote (Jan 5, 6:30 p.m. PST) and NVIDIA at CES (Jan 6-9); added Intel Q4 results as a provider estimate (Jan 21) and the TSMC Arizona fifth-phase groundbreaking (Dec 4) as media-reported. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). Huang's Dec 3 Senate Banking hearing outcome remains media-reported (committee page and full coverage unreachable). SK hynix/Kioxia Dec 4 closing and Amazon notes closing Dec 4 not yet confirmed by filings. Historical Oct15 full audit NOT rerun.",
-  "lastPartialReview": "2026-12-03T18:52:00Z"
+  "verificationNote": "Dec5 HKT 02:37 scheduled daily run (targeted, not a full universe review). Nasdaq's Dec 3 announcement confirms Anthropic joins the Nasdaq-100 before the open on Dec 21 (Fast Entry) and that full annual reconstitution results come after the close on Dec 11; both recorded as confirmed. Re-checked Dec 5-31 items for the 33 companies against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No EDGAR filing yet confirms the SK hynix/Kioxia Dec 4 acquisition or the Dec 4 closing of Amazon's $13B notes. Huang Dec 3 hearing and TSMC Arizona Dec 4 groundbreaking remain media-reported. Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-12-04T18:50:00Z"
 }
