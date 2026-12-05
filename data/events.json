@@ -2,7 +2,7 @@
   "schemaVersion": 4,
   "asOf": "2026-12-06",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-12-05T18:50:00Z",
+  "lastAttempt": "2026-12-05T18:56:00Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -8321,17 +8321,29 @@
       "companies": [
         "TSM"
       ],
-      "title": "TSMC Arizona fifth-phase groundbreaking with President Trump · media-reported",
+      "title": "TSMC Arizona fifth-phase groundbreaking with President Trump · took place (media-reported)",
       "type": "Investment",
       "status": "reported",
       "date": "2026-12-04",
       "sourceUrl": "https://foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs",
       "sourceLabel": "Fox Business · Trump to break ground on Arizona chip plant expansion",
-      "sourceCheckedAt": "2026-12-04T18:55:00Z",
+      "sourceCheckedAt": "2026-12-05T18:55:00Z",
       "verifiedAt": null,
-      "basis": "Multiple media reports from November 25–28, 2026 (Fox Business, AZFamily/Gray TV stations, KJZZ, AP via CTV, NY Post), citing a White House official, say President Trump will travel to Phoenix on Friday, December 4 to speak at the groundbreaking for the fifth phase of TSMC's Arizona site, with CEO C.C. Wei expected to attend. No TSMC or White House page could be read from this environment and no start time has been published, so the event is media-reported and date-only (Arizona local date). Reports cite 10,000 direct and 11,000 indirect jobs; TSMC has not published node, capacity or timing for the phase. Dec 4 check (11:46 a.m. MST): a TheFly snippet quotes a Truth Social post by President Trump that he \"will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking\"; no start time is sourced and no TSMC or White House page could be read.",
+      "basis": "Multiple media reports from November 25–28, 2026 (Fox Business, AZFamily/Gray TV stations, KJZZ, AP via CTV, NY Post), citing a White House official, say President Trump will travel to Phoenix on Friday, December 4 to speak at the groundbreaking for the fifth phase of TSMC's Arizona site, with CEO C.C. Wei expected to attend. No TSMC or White House page could be read from this environment and no start time has been published, so the event is media-reported and date-only (Arizona local date). Reports cite 10,000 direct and 11,000 indirect jobs; TSMC has not published node, capacity or timing for the phase. Dec 4 check (11:46 a.m. MST): a TheFly snippet quotes a Truth Social post by President Trump that he \"will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking\"; no start time is sourced and no TSMC or White House page could be read. Dec 5 check: news snippets (CNBC, Dec 4 2:08 p.m. EST, via the Stock Analysis TSM news list) report that \"TSMC broke ground Friday on the fifth phase of its $265 billion series of chip factory plants in Phoenix,\" with Apple's Tim Cook, AMD's Lisa Su and Broadcom's Hock Tan attending. A Reuters snippet (Dec 4, 8:46 p.m. EST) says TSMC clarified it \"had not increased an investment\" in Arizona and that the $100 billion figure cited by C.C. Wei was part of a previously disclosed plan. No TSMC 6-K or newsroom page could be read; ceremony time unknown.",
       "importance": "U.S. fab expansion, tariff/Section 232 positioning and Arizona advanced-node capacity for NVIDIA, Apple, AMD and Broadcom.",
       "sources": [
+        {
+          "label": "CNBC · Dec 4 TSMC Arizona groundbreaking (snippet only)",
+          "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+          "kind": "report",
+          "checkedAt": "2026-12-05T18:55:00Z"
+        },
+        {
+          "label": "Reuters · TSMC says it has not increased Arizona investment (snippet only)",
+          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
+          "kind": "report",
+          "checkedAt": "2026-12-05T18:55:00Z"
+        },
         {
           "label": "Fox Business · Trump to break ground on Arizona chip plant expansion",
           "url": "https://foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs",
@@ -8494,8 +8506,101 @@
           "checkedAt": "2026-12-05T18:46:00Z"
         }
       ]
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": "Filed after the U.S. close (SEC acceptance 4:45 p.m. EST; December 5, 05:45 Hong Kong)",
+      "id": "nvda-nt-10q-material-weaknesses-2026-12-04",
+      "companies": [
+        "NVDA"
+      ],
+      "title": "NVIDIA files NT 10-Q (late Q3 FY2027 10-Q) and discloses material weaknesses in internal control",
+      "type": "Filing",
+      "status": "confirmed",
+      "date": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "sourceLabel": "NVIDIA Form 12b-25 (NT 10-Q) filed Dec 4",
+      "sourceCheckedAt": "2026-12-05T18:55:00Z",
+      "verifiedAt": "2026-12-05T18:55:00Z",
+      "basis": "NVIDIA's Form 12b-25 says it \"is unable to file its Quarterly Report on Form 10-Q for the quarterly period ended October 25, 2026, by the prescribed due date\" because of the board's independent investigation (begun November 8) of Jen-Hsun Huang and a former executive, and that it \"intends to file its Form 10-Q within the extension period.\" It discloses material weaknesses in internal control over financial reporting and states that NVIDIA \"determined on December 3, 2026\" that management's ICFR conclusion as of January 25, 2026 and PwC's related ICFR report \"should no longer be relied upon.\" NVIDIA is also \"re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations\" and its disclosures following recent congressional hearings. The filing gives no calendar date for the 10-Q.",
+      "importance": "Governance and controls risk, export-compliance exposure, auditor and disclosure implications; watch for the 10-Q within the extension period.",
+      "sources": [
+        {
+          "label": "NVIDIA Form 12b-25 (NT 10-Q) · Dec 4, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-05T18:55:00Z"
+        }
+      ]
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "id": "nvda-10q-extension-deadline-2026-12-09",
+      "companies": [
+        "NVDA"
+      ],
+      "title": "NVIDIA Q3 FY2027 10-Q extension period ends (media-calculated Dec 9)",
+      "type": "Filing",
+      "status": "reported",
+      "date": "2026-12-09",
+      "sourceUrl": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/",
+      "sourceLabel": "Stock Analysis · Dec 4 report on NVIDIA 10-Q delay",
+      "sourceCheckedAt": "2026-12-05T18:55:00Z",
+      "verifiedAt": null,
+      "basis": "NVIDIA's December 4 Form 12b-25 says it intends to file the 10-Q \"within the extension period\" but gives no date. Stock Analysis (December 4) reports the extension runs \"five calendar days past Friday's deadline, which puts it on Wednesday, December 9.\" The date is the report's calculation, not a company statement; media-reported only.",
+      "importance": "Whether NVIDIA files its Q3 10-Q on time and what it discloses on the investigation, export compliance and controls.",
+      "sources": [
+        {
+          "label": "Stock Analysis · NVIDIA delays 10-Q, cites material weaknesses",
+          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/",
+          "kind": "report",
+          "checkedAt": "2026-12-05T18:55:00Z"
+        },
+        {
+          "label": "NVIDIA Form 12b-25 · \"within the extension period\" (no date)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-05T18:55:00Z"
+        }
+      ]
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "id": "nvda-huang-house-intel-classified-hearing-2026-12-10",
+      "companies": [
+        "NVDA"
+      ],
+      "title": "Jensen Huang classified hearing before House Intelligence Committee · media-reported",
+      "type": "Governance",
+      "status": "reported",
+      "date": "2026-12-10",
+      "sourceUrl": "https://stockanalysis.com/news/huang-transcript-did-not-recall-200-times/",
+      "sourceLabel": "Stock Analysis · Dec 5 report on Huang transcript and upcoming hearing",
+      "sourceCheckedAt": "2026-12-05T18:55:00Z",
+      "verifiedAt": null,
+      "basis": "Stock Analysis (December 5) reports that \"Huang faces the House Intelligence Committee in a classified hearing on Thursday, December 10,\" citing a December 4 committee release (intelligence.house.gov), which could not be reached from this environment. No time is published and NVIDIA has not commented; media-reported only.",
+      "importance": "Further congressional scrutiny of NVIDIA export controls and the CEO investigation.",
+      "sources": [
+        {
+          "label": "Stock Analysis · Huang transcript; House Intelligence hearing Dec 10",
+          "url": "https://stockanalysis.com/news/huang-transcript-did-not-recall-200-times/",
+          "kind": "report",
+          "checkedAt": "2026-12-05T18:55:00Z"
+        },
+        {
+          "label": "House Intelligence Committee Dec 4 release (not reachable)",
+          "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+          "kind": "report",
+          "checkedAt": "2026-12-05T18:55:00Z"
+        }
+      ]
     }
   ],
-  "verificationNote": "Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
-  "lastPartialReview": "2026-12-05T18:50:00Z"
+  "verificationNote": "Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-12-05T18:56:00Z"
 }
