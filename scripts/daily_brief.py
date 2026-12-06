@@ -515,7 +515,7 @@ def compact_html(items, site_url, prefix=''):
     lines = []
     for r in items[:MAX_OTHERS]:
         tag = f' <span style="color:{WARN};font-style:italic">· {STATUS_TAGS[r["status"]]}</span>' if r['status'] in STATUS_TAGS else ''
-        lines.append(f'<div style="{st(15, 24, BODY)};padding:2px 0"><b style="color:{NAVY}">{esc(day_label(r["start"]))}</b>&nbsp; '
+        lines.append(f'<div style="{st(15, 24, BODY, 400, "padding:2px 0")}"><b style="color:{NAVY}">{esc(day_label(r["start"]))}</b>&nbsp; '
                      f'{esc(short_title(r["title"], 70))}{tag}</div>')
     if len(items) > MAX_OTHERS:
         lines.append(f'<div style="{st(14, 22, MUTED)}">+ {len(items) - MAX_OTHERS} more on the {link_html(site_url, "calendar")}</div>')
