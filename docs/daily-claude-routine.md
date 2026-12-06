@@ -17,15 +17,19 @@ The schedule lives in Claude (claude.ai → Code → scheduled tasks), not in Gi
 
 ## What the email contains
 
-`scripts/daily_brief.py` builds the brief from the reviewed `data/events.json`, in Hong Kong time, in the same conventions as the website:
+`scripts/daily_brief.py` builds the brief from the reviewed `data/events.json`, in Hong Kong time. It is deliberately short and easy to read on a phone or in Outlook: 16px text on 24–26px lines, one column, inline styles, and full detail left to the website (linked at the top and bottom).
 
-1. **What's going on**: developments found in this morning's research (results released, material news, schedule changes), with source links.
-2. **Today**: everything dated today in Hong Kong, including conferences in progress.
-3. **Next 7 days**: the following seven days.
-4. **Next 30 days (days 8–30)**: the rest of the month, without repeating the 7-day items.
-5. **Calendar changes in this run** and **Exceptions / open items**.
+1. **Header**: date, run result, event counts and a link to the calendar.
+2. **Top stories**: at most 4 overnight developments, each a headline plus one sentence and a source link.
+3. **Today**: everything dated today in Hong Kong, including conferences in progress.
+4. **Next 7 days** and **Next 30 days (days 8–30)**, each grouped into:
+   - **Earnings**: every earnings date (in the 30-day window, other companies' earnings are condensed into one line each);
+   - **Conferences & keynotes**: appearances at the same conference are folded into one row, with coverage companies' Hong Kong times by day and other attendees on an "Also" line;
+   - **Coverage company events**: everything else involving a coverage company;
+   - **Other companies**: other companies' items, one short line each (at most 8, then a link to the calendar).
+5. **Calendar notes**: added and updated items (at most 4 each, short labels) and at most 3 open items.
 
-Events involving the 12 coverage companies (TSM, NVDA, AMD, AVGO, MRVL, AAPL, MSFT, ORCL, CRM, NOW, ADBE, WDAY) are starred **★** and highlighted, and each window opens with a one-line coverage digest. Type colours, confirmed (solid) versus unconfirmed (dotted) styling, Hong Kong times with the source-zone time alongside, and "no invented clock times" follow the website.
+Events involving the 12 coverage companies (TSM, NVDA, AMD, AVGO, MRVL, AAPL, MSFT, ORCL, CRM, NOW, ADBE, WDAY) are starred **★** and highlighted. Titles are shortened to their headline; only non-confirmed items carry a tag (Estimate, Media report); clock times are shown only when verified (or as the published wording's first clause), never invented.
 
 Preview without sending:
 
@@ -70,13 +74,14 @@ Fix data problems; never weaken tests to publish.
 
 5. Email the brief (always, even after a failure)
 - Write a run report JSON to .daily-brief/report.json:
-  {"summary": "...2-4 sentences: what happened and what matters today...",
-   "developments": [{"title", "companies": [ids], "date", "detail", "sourceUrl"}],
+  {"summary": "...1-2 sentences (shown only when there are no developments)...",
+   "developments": [{"title", "companies": [ids], "date", "detail", "sourceUrl"}],  (at most 4, most important first; title under ~80 characters; detail one sentence)
    "added": [{"title", "date", "sourceUrl"}], "updated": [{"title", "date", "detail", "sourceUrl"}],
-   "warnings": ["blocked sources, unverified items, gaps, deployment problems"]}
+   "warnings": ["blocked sources, unverified items, gaps, deployment problems"]}  (most important first; one sentence each; the email shows the first 3)
+  Keep added/updated titles in the form "Short label · date · status" — the email shows only the part before the first " · " or " → ".
 - Render (reads the dataset as it now stands, so do this after the data edit):
   python3 scripts/daily_brief.py --result <result> --report .daily-brief/report.json --dry-run --payload-out .daily-brief/payload.json
-- Send with the Gmail connector (primary): call the Gmail send_message tool with to = ["hangyul.son@clsa.com"], subject = payload "subject", htmlBody = payload "html" exactly as rendered (compact, ~30 KB), body = payload "fallback". Success returns a Gmail message id.
+- Send with the Gmail connector (primary): call the Gmail send_message tool with to = ["hangyul.son@clsa.com"], subject = payload "subject", htmlBody = payload "html" exactly as rendered (~35 KB), body = payload "fallback". Success returns a Gmail message id.
 - Fallback only if Gmail is unavailable or fails: python3 scripts/daily_brief.py --result <result> --report .daily-brief/report.json (Resend; needs a key saved for api.resend.com).
 - If neither works, say "email not sent" and why in the final report. Never claim an email was sent without a Gmail message id or Resend id, and never send to any other address.
 - Do not commit .daily-brief/.

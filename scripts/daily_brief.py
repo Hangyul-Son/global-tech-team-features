@@ -9,7 +9,9 @@ optional run report written by the daily routine. It lists, in Hong Kong time:
 * Next 30 days (days 8-30, so nothing is repeated from the 7-day section)
 
 Events involving one of the 12 coverage companies carry a star and are
-highlighted, exactly as on the website. The daily routine delivers it through
+highlighted, exactly as on the website. The email is deliberately short:
+large type, grouped sections and condensed non-coverage items; the website
+keeps the full detail. The daily routine delivers it through
 the Gmail connector (render with --dry-run --payload-out); this script can also
 send directly through the Resend HTTPS API.
 RESEND_API_KEY may be absent inside a Claude cloud session: the session's
@@ -55,16 +57,6 @@ STATUS_LABELS = {
     'reported': 'Media-reported',
     'unannounced': 'Not announced',
 }
-# Event type owns colour on the website; the brief mirrors that palette.
-TYPE_COLORS = {
-    'Earnings': '#1e53b5',
-    'Conference': '#116b60',
-    'Keynote': '#7043ad',
-    'Investor day': '#925b10',
-    'Operating update': '#286679',
-    'IPO watch': '#4e6077',
-}
-DEFAULT_TYPE_COLOR = '#4e6077'
 HIGHLIGHT_BG = '#fff4d6'
 HIGHLIGHT_BORDER = '#d9a21b'
 STAR_COLOR = '#967016'
@@ -85,6 +77,29 @@ def clean_text(value, limit=1000):
         return ''
     text = ''.join(c if ord(c) >= 32 and ord(c) != 127 else ' ' for c in value)
     return re.sub(r'\s+', ' ', text).strip()[:limit]
+
+
+def clip(value, limit):
+    """Shorten at a word boundary with an ellipsis."""
+    text = clean_text(value, 3000)
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1].rsplit(' ', 1)[0].rstrip(' ,;:·—–-(')
+    return cut + '…'
+
+
+_ABBREVIATION = re.compile(r'(?:\b[A-Z]\.|\b(?:Inc|Corp|Co|Ltd|No|vs|approx|Mr|Ms|Dr|St|Jan|Feb|Mar|Apr|Jun|Jul|Aug|'
+                           r'Sep|Sept|Oct|Nov|Dec|e\.g|i\.e)\.)$')
+
+
+def first_sentence(value, limit=180):
+    """The first sentence (skipping abbreviations such as U.S. or Dec.), capped at limit."""
+    text = clean_text(value, 3000)
+    for match in re.finditer(r'[.!?]["”’)]*(?=\s+["“(]?[A-Z0-9$])', text):
+        if _ABBREVIATION.search(text[:match.start() + 1]):
+            continue
+        return clip(text[:match.end()], limit)
+    return clip(text, limit)
 
 
 def safe_url(value):
@@ -187,6 +202,27 @@ def time_label(event):
     return 'Time not announced'
 
 
+def short_time(event):
+    """Compact time for the email: HKT for verified instants, else the published wording's first clause."""
+    if event.get('startAt'):
+        text = f"{parse_instant(event['startAt']).astimezone(HKT):%H:%M} HKT"
+        return text + (' (reported)' if event.get('timeCertainty') == 'reported' else '')
+    if event.get('timingWindow'):
+        return 'Timing window'
+    if event.get('time'):
+        return clip(re.split(r'\s*[(;]', clean_text(event['time'], 200), maxsplit=1)[0], 44)
+    return ''
+
+
+def company_label(company_id, companies):
+    """Ticker when it is one (NVDA), otherwise the company name (SpaceX, Samsung Electronics)."""
+    if re.fullmatch(r'[A-Z]{1,5}', company_id) or company_id not in companies:
+        return company_id
+    name = clean_text(companies[company_id].get('name'), 60)
+    listed = re.search(r'\(([A-Z]{1,5})\)$', name)  # 'SpaceX (SPCX)' -> 'SPCX'
+    return listed.group(1) if listed else name or company_id
+
+
 def build_rows(data, today):
     companies = {c['id']: c for c in data.get('companies', [])}
     coverage = {cid for cid, c in companies.items() if c.get('coverage')}
@@ -217,11 +253,13 @@ def build_rows(data, today):
                     'ongoing': start < first,
                     'window': (event.get('timingWindow') or {}).get('label'),
                     'time': time_label(event),
+                    'timeShort': short_time(event),
                     'sortTime': event.get('startAt') or '',
                     'starred': starred,
                     'tickers': tickers,
                     'names': names or ([event['organizer']] if event.get('organizer') else []),
                     'coverageNames': [companies[t]['name'] for t in tickers if t in coverage],
+                    'labels': [company_label(t, companies) for t in tickers] or [clean_text(n, 60) for n in names[:1]],
                     'importance': clean_text(event.get('importance'), 300),
                     'source': safe_url(event.get('sourceUrl')),
                     'sourceLabel': clean_text(event.get('sourceLabel'), 120) or 'Source',
@@ -278,18 +316,252 @@ def report_items(report, field):
 # --------------------------------------------------------------------------
 # Rendering
 # --------------------------------------------------------------------------
+# Written to be read on a phone or in Outlook: one column, 16px body text on
+# 24-26px lines, inline styles only (Outlook and some Gmail views drop <style>
+# blocks) and far less detail than the website. Each window is grouped into
+# Earnings / Conferences & keynotes / Coverage company events / Other
+# companies. Coverage events are starred and highlighted; conference
+# appearances are folded into one row per conference; other companies'
+# non-earnings items are condensed to one line each. Full detail stays on the
+# website, which every brief links to.
 
-def coverage_line(rows):
-    """One-line digest of starred events, grouped by Hong Kong date."""
-    starred = [r for r in rows if r['starred']]
-    if not starred:
-        return 'No coverage-company events in this window.'
-    by_day = {}
-    for r in starred:
-        who = '/'.join(r['coverageNames']) or '/'.join(r['tickers'])
-        by_day.setdefault(r['start'], []).append(f"{who} {r['type'].lower()}")
-    parts = [f"{day_label(day)}: {', '.join(dict.fromkeys(items))}" for day, items in by_day.items()]
-    return 'Coverage: ' + ' · '.join(parts)
+FONT = 'Segoe UI,Helvetica,Arial,sans-serif'
+INK = '#1b2431'
+BODY = '#334155'
+MUTED = '#5a6676'
+NAVY = '#14213d'
+RULE = '#e3e8ef'
+LINK = '#1e53b5'
+WARN = '#925b10'
+MAX_STORIES = 4
+MAX_OPEN_ITEMS = 3
+MAX_CHANGES = 4
+MAX_OTHERS = 8
+CATEGORIES = (
+    ('earnings', 'Earnings'),
+    ('conferences', 'Conferences & keynotes'),
+    ('company', 'Coverage company events'),
+    ('others', 'Other companies'),
+)
+WINDOW_TITLES = {'today': 'Today', 'week': 'Next 7 days', 'month': 'Next 30 days'}
+STATUS_TAGS = {'estimated': 'Estimate', 'reported': 'Media report', 'unannounced': 'Not announced'}
+PHONE_CSS = ('@media (max-width:480px){.o{padding:0!important}.px{padding:0 14px 8px 14px!important}'
+             '.ph{padding-left:16px!important;padding-right:16px!important}'
+             '.dc{width:84px!important;padding-left:8px!important}}')
+
+
+def short_title(title, limit=80):
+    """Headline part of a dataset title: drop qualifiers the email shows elsewhere."""
+    parts = [p.strip() for p in clean_text(title, 400).split(' · ') if p.strip()]
+    parts = [p for p in parts if not re.search(r'(?i)media[- ]reported|estimate|provider date|not announced', p)]
+    if not parts:
+        return clip(title, limit)
+    text = parts[0]
+    if len(text) < 30 and len(parts) > 1:
+        text += ' · ' + parts[1]
+    text = re.sub(r'\s+[—–]\s+.*$', '', text)
+    if len(text) > 50:
+        text = re.sub(r'\s*\([^()]*\)$', '', text)
+    return clip(text, limit)
+
+
+def change_label(item):
+    return clip(re.split(r' · | → | \(', item['title'], maxsplit=1)[0], 70)
+
+
+def conference_name(row):
+    """'AMD at Barclays 24th Annual Global Technology Conference' -> 'Barclays Global Technology Conference'."""
+    if row['type'] not in ('Conference', 'Keynote'):
+        return None
+    match = re.search(r'\bat (?:the )?(.+)$', row['title'].split(' · ')[0])
+    if not match:
+        return None
+    name = re.sub(r'\([^)]*\)|\b\d+(?:st|nd|rd|th)\b|\bAnnual\b|\b20\d\d\b', ' ', match.group(1))
+    return re.sub(r'\s+', ' ', name).strip(' ,-') or None
+
+
+def group_rows(rows):
+    """Split one window into the email's categories (see module comment)."""
+    groups = {key: [] for key, _label in CATEGORIES}
+    conferences = {}
+    for r in rows:
+        name = conference_name(r)
+        if name:
+            conferences.setdefault(name, []).append(r)
+    for r in rows:
+        name = conference_name(r)
+        if r['type'] == 'Earnings':
+            groups['earnings'].append(('event', r))
+        elif name and len(conferences[name]) > 1:
+            if conferences[name][0] is r:
+                groups['conferences'].append(('conference', name, conferences[name]))
+        elif r['starred']:
+            groups['conferences' if r['type'] in ('Conference', 'Keynote') else 'company'].append(('event', r))
+        else:
+            groups['others'].append(('event', r))
+    return groups
+
+
+def short_day(day):
+    return f"{day.strftime('%a')} {day.day}"
+
+
+def short_range(start, end):
+    if start == end:
+        return day_label(start)
+    if (start.year, start.month) == (end.year, end.month):
+        return f"{short_day(start)} – {short_day(end)} {end.strftime('%b')}"
+    return f'{day_label(start)} – {day_label(end)}'
+
+
+def when_label(r, section_key):
+    if r['window']:
+        return clip(r['window'], 40)
+    if r['ongoing']:
+        return f"Ongoing to {day_label(r['end'])}"
+    if section_key == 'today':
+        return r['timeShort'] or 'Time TBA'
+    return short_range(r['start'], r['end'])
+
+
+def conference_lines(rows):
+    """[(day, 'HH:MM TICKER', ...)] for coverage appearances, plus 'also' labels."""
+    by_day, also = {}, []
+    for r in rows:
+        who = ' / '.join(r['labels'][:2]) or 'TBA'
+        if r['starred']:
+            clock = r['timeShort'].replace(' HKT', '') if r['timeShort'].endswith('HKT') else ''
+            by_day.setdefault(r['start'], []).append(f'{clock}\u00a0{who}' if clock else who)
+        else:
+            also.append(who)
+    return list(by_day.items()), list(dict.fromkeys(also))
+
+
+def st(size=16, line=26, color=INK, weight=400, extra=''):
+    bold = 'font-weight:700;' if weight == 700 else 'font-weight:600;' if weight == 600 else ''
+    return (f'font-family:{FONT};font-size:{size}px;line-height:{line}px;mso-line-height-rule:exactly;'
+            f'color:{color};{bold}{extra}')
+
+
+def star_html():
+    return f'<span style="color:{STAR_COLOR}">★</span>&nbsp;'
+
+
+def link_html(url, label='Source'):
+    return f'<a href="{esc(url)}" style="color:{LINK};text-decoration:underline">{esc(label)}</a>'
+
+
+def heading_html(title, sub=''):
+    return (f'<tr><td colspan="3" style="padding:30px 0 10px 0;border-bottom:2px solid {NAVY}">'
+            f'<div style="{st(21, 28, NAVY, 700)}">{esc(title)}</div>'
+            + (f'<div style="{st(15, 22, MUTED)}">{sub}</div>' if sub else '') + '</td></tr>')
+
+
+def subheading_html(title, count):
+    return (f'<tr><td colspan="3" style="padding:20px 0 6px 0;{st(17, 24, NAVY, 700)}">{esc(title)}'
+            f' <span style="{st(15, 24, MUTED)}">· {count}</span></td></tr>')
+
+
+def row_html(starred, left, right):
+    """Three cells: gold bar, date/time column, main text. Highlight survives without CSS."""
+    bg = HIGHLIGHT_BG if starred else '#ffffff'
+    bar = HIGHLIGHT_BORDER if starred else '#ffffff'
+    border = f'border-top:1px solid {RULE};'
+    return (f'<tr><td width="5" bgcolor="{bar}" style="background:{bar};{border}font-size:0;line-height:0">&nbsp;</td>'
+            f'<td width="104" class="dc" valign="top" bgcolor="{bg}" style="background:{bg};{border}padding:12px 8px 12px 12px">{left}</td>'
+            f'<td valign="top" bgcolor="{bg}" style="background:{bg};{border}padding:12px 12px 12px 6px">{right}</td></tr>')
+
+
+def event_html(r, section_key):
+    when = when_label(r, section_key)
+    left = f'<div style="{st(15, 22, NAVY, 700)}">{esc(when)}</div>'
+    if section_key != 'today' and r['timeShort'] and not r['ongoing']:
+        left += f'<div style="{st(14, 22, MUTED)}">{esc(r["timeShort"])}</div>'
+    meta = []
+    if r['labels']:
+        meta.append(esc(' · '.join(r['labels'][:3])))
+    if r['status'] in STATUS_TAGS:
+        meta.append(f'<span style="color:{WARN};font-style:italic">{STATUS_TAGS[r["status"]]}</span>')
+    if r['conflict']:
+        meta.append(f'<span style="color:{WARN}">dates differ by source</span>')
+    if section_key == 'today' and r['ongoing'] and r['timeShort']:
+        meta.append(esc(r['timeShort']))
+    if r['source']:
+        meta.append(link_html(r['source']))
+    right = (f'<div style="{st(16, 24, INK, 600)}">' + (star_html() if r['starred'] else '')
+             + f'{esc(short_title(r["title"]))}</div>'
+             + f'<div style="{st(14, 22, MUTED)}">' + ' &nbsp;·&nbsp; '.join(meta) + '</div>')
+    return row_html(r['starred'], left, right)
+
+
+def conference_html(name, rows):
+    starred = any(r['starred'] for r in rows)
+    days, also = conference_lines(rows)
+    start, end = min(r['start'] for r in rows), max(r['end'] for r in rows)
+    left = f'<div style="{st(15, 22, NAVY, 700)}">{esc(short_range(start, end))}</div>'
+    right = f'<div style="{st(16, 24, INK, 600)}">' + (star_html() if starred else '') + f'{esc(name)}</div>'
+    for day, items in days:
+        right += (f'<div style="{st(15, 24, BODY)}"><b>{esc(short_day(day))}</b>&nbsp; '
+                  + ' &nbsp;·&nbsp; '.join(esc(i) for i in items) + '</div>')
+    if also:
+        right += f'<div style="{st(14, 22, MUTED)}">Also: {esc(" · ".join(also))}</div>'
+    if starred:
+        right += f'<div style="{st(13, 20, MUTED)}">Times HKT</div>'
+    return row_html(starred, left, right)
+
+
+def compact_html(items, site_url, prefix=''):
+    """Non-coverage items, one short line each (capped)."""
+    lines = []
+    for r in items[:MAX_OTHERS]:
+        tag = f' <span style="color:{WARN};font-style:italic">· {STATUS_TAGS[r["status"]]}</span>' if r['status'] in STATUS_TAGS else ''
+        lines.append(f'<div style="{st(15, 24, BODY)};padding:2px 0"><b style="color:{NAVY}">{esc(day_label(r["start"]))}</b>&nbsp; '
+                     f'{esc(short_title(r["title"], 70))}{tag}</div>')
+    if len(items) > MAX_OTHERS:
+        lines.append(f'<div style="{st(14, 22, MUTED)}">+ {len(items) - MAX_OTHERS} more on the {link_html(site_url, "calendar")}</div>')
+    return (f'<tr><td colspan="3" style="padding:6px 0 4px 12px;border-top:1px solid {RULE}">'
+            + (f'<div style="{st(15, 24, MUTED)}">{esc(prefix)}</div>' if prefix else '') + ''.join(lines) + '</td></tr>')
+
+
+def window_html(key, label, first, last, rows, site_url):
+    stars = sum(r['starred'] for r in rows)
+    span = day_label(first) if key == 'today' else range_label(first, last)
+    if key == 'month':
+        span = 'Days 8–30 · ' + span
+    if stars:
+        count = f' &nbsp;·&nbsp; <span style="color:{STAR_COLOR}">★ {stars}</span> coverage of {len(rows)}'
+    else:
+        count = f' &nbsp;·&nbsp; {len(rows)} event' + ('s' if len(rows) != 1 else '') if rows else ''
+    sub = esc(span) + count
+    out = [heading_html(WINDOW_TITLES[key], sub)]
+    if not rows:
+        out.append(f'<tr><td colspan="3" style="padding:12px 0;{st(16, 24, MUTED)}">No tracked events.</td></tr>')
+        return out
+    if key == 'today':
+        out += [event_html(r, key) for r in rows]
+        return out
+    for cat, title in CATEGORIES:
+        entries = group_rows(rows)[cat]
+        if cat == 'earnings' and key == 'month':
+            others = [e[1] for e in entries if not e[1]['starred']]
+            entries = [e for e in entries if e[1]['starred']]
+            if not entries and others:
+                out.append(subheading_html(title, len(others)))
+                out.append(compact_html(others, site_url))
+                continue
+        else:
+            others = []
+        if not entries and not others:
+            continue
+        out.append(subheading_html(title, len(entries) + len(others)))
+        if cat == 'others':
+            out.append(compact_html([e[1] for e in entries], site_url))
+            continue
+        for entry in entries:
+            out.append(conference_html(entry[1], entry[2]) if entry[0] == 'conference' else event_html(entry[1], key))
+        if others:
+            out.append(compact_html(others, site_url, 'Also reporting:'))
+    return out
 
 
 def compose(data, today, result, report, site_url, generated_at=None):
@@ -300,7 +572,8 @@ def compose(data, today, result, report, site_url, generated_at=None):
     generated_at = generated_at or datetime.now(timezone.utc)
     sections = build_rows(data, today)
     coverage = {c['id'] for c in data.get('companies', []) if c.get('coverage')}
-    developments = report_items(report, 'developments')
+    coverage_ids = ', '.join(c['id'] for c in data.get('companies', []) if c.get('coverage'))
+    developments = report_items(report, 'developments')[:MAX_STORIES]
     added = report_items(report, 'added')
     updated = report_items(report, 'updated')
     warnings = [clean_text(w, 600) for w in report.get('warnings', []) if isinstance(w, str) and clean_text(w)] \
@@ -316,175 +589,141 @@ def compose(data, today, result, report, site_url, generated_at=None):
                f"30d ★{counts['month'][1]}/{counts['month'][0]}")
     if result in ('failed', 'blocked'):
         subject += f' · {result.upper()}'
+    glance = (f"Today {counts['today'][0]} · Next 7 days {counts['week'][0]} (★ {counts['week'][1]}) · "
+              f"Days 8–30 {counts['month'][0]} (★ {counts['month'][1]})")
+    open_items = [first_sentence(w, 170) for w in warnings[:MAX_OPEN_ITEMS]]
+    lead = '' if developments else first_sentence(summary, 300) if summary else ''
 
-    # ---------------- plain text ----------------
-    t = [f'GLOBAL TECH DAILY BRIEF — {long_day(today)} (Hong Kong time)',
-         f'Run: {status_label}', f'Calendar: {site_url}', '']
-    if summary:
-        t += [summary, '']
+    def changes_line(items):
+        labels = [change_label(i) for i in items[:MAX_CHANGES]]
+        more = f' (+{len(items) - MAX_CHANGES} more)' if len(items) > MAX_CHANGES else ''
+        return '; '.join(labels) + more
+
+    # ---------------- plain text (mirrors the HTML) ----------------
+    t = ['GLOBAL TECH DAILY BRIEF', f'{long_day(today)} (Hong Kong time)',
+         f'Run: {status_label}', glance, f'Calendar: {site_url}', '']
+    if lead:
+        t += [lead, '']
     if developments:
-        t.append("WHAT'S GOING ON")
+        t.append('TOP STORIES')
         for d in developments:
-            star = '★ ' if set(d['companies']) & coverage else '- '
-            t.append(f"{star}{d['title']}" + (f" ({d['date']})" if d['date'] else ''))
+            t.append(('★ ' if set(d['companies']) & coverage else '- ') + clip(d['title'], 120))
             if d['detail']:
-                t.append(f"    {d['detail']}")
+                t.append('  ' + first_sentence(d['detail'], 200))
             if d['source']:
-                t.append(f"    {d['source']}")
+                t.append('  ' + d['source'])
         t.append('')
     for key, label, first, last, rows in sections:
         heading = f'{label.upper()} — {range_label(first, last)}'
-        t += [heading, '=' * len(heading)]
-        if key != 'today':
-            t.append('★ ' + coverage_line(rows))
+        t += [heading, '-' * len(heading)]
         if not rows:
-            t.append('No tracked events.')
-        for r in rows:
-            mark = '★ ' if r['starred'] else '  '
-            when = r['window'] or range_label(r['start'], r['end'])
-            prefix = '(ongoing) ' if r['ongoing'] else ''
-            t.append(f"{mark}{prefix}{when} · {r['time']}")
-            t.append(f"    {r['title']} [{r['type']} · {r['statusLabel']}]" + (' · source discrepancy' if r['conflict'] else ''))
-            if r['tickers']:
-                t.append(f"    {' · '.join(r['tickers'])}")
-            if r['source']:
-                t.append(f"    {r['source']}")
+            t += ['No tracked events.', '']
+            continue
+        if key == 'today':
+            for r in rows:
+                t.append(('★ ' if r['starred'] else '- ') + f"{when_label(r, key)} · {short_title(r['title'])}"
+                         + (f" ({', '.join(r['labels'][:3])})" if r['labels'] else '')
+                         + (f" [{STATUS_TAGS[r['status']]}]" if r['status'] in STATUS_TAGS else ''))
+            t.append('')
+            continue
+        groups = group_rows(rows)
+        for cat, title in CATEGORIES:
+            if not groups[cat]:
+                continue
+            t.append(title)
+            for entry in groups[cat]:
+                if entry[0] == 'conference':
+                    name, conf_rows = entry[1], entry[2]
+                    days, also = conference_lines(conf_rows)
+                    start, end = min(r['start'] for r in conf_rows), max(r['end'] for r in conf_rows)
+                    t.append(('  ★ ' if days else '  - ') + f'{name} · {short_range(start, end)}')
+                    t += [f"      {short_day(day)}: {', '.join(items).replace(chr(160), ' ')} (HKT)" for day, items in days]
+                    if also:
+                        t.append(f"      Also: {', '.join(also)}")
+                    continue
+                r = entry[1]
+                when = short_range(r['start'], r['end']) + (f", {r['timeShort']}" if r['timeShort'] else '')
+                t.append(('  ★ ' if r['starred'] else '  - ') + f"{when} · {short_title(r['title'])}"
+                         + (f" ({', '.join(r['labels'][:3])})" if r['labels'] and cat != 'others' else '')
+                         + (f" [{STATUS_TAGS[r['status']]}]" if r['status'] in STATUS_TAGS else ''))
         t.append('')
-    if added or updated:
-        t.append('CALENDAR CHANGES IN THIS RUN')
-        for title, items in (('Added', added), ('Updated', updated)):
-            for item in items:
-                t.append(f"- {title}: {item['title']}" + (f" ({item['date']})" if item['date'] else ''))
-                if item['detail']:
-                    t.append(f"    {item['detail']}")
-                if item['source']:
-                    t.append(f"    {item['source']}")
+    if added or updated or open_items:
+        t.append('CALENDAR NOTES')
+        if added:
+            t.append('Added: ' + changes_line(added))
+        if updated:
+            t.append('Updated: ' + changes_line(updated))
+        if open_items:
+            t.append('Open items:')
+            t += [f'- {w}' for w in open_items]
+            if len(warnings) > MAX_OPEN_ITEMS:
+                t.append(f'  (+{len(warnings) - MAX_OPEN_ITEMS} more)')
         t.append('')
-    if warnings:
-        t.append('EXCEPTIONS / OPEN ITEMS')
-        t += [f'- {w}' for w in warnings[:30]]
-        t.append('')
-    t += ['★ = coverage company (TSM, NVDA, AMD, AVGO, MRVL, AAPL, MSFT, ORCL, CRM, NOW, ADBE, WDAY).',
-          'Times are Hong Kong time; date-only events keep their published source date. '
-          'Estimates and media reports are not company confirmations; dates remain subject to change.',
+    t += [f'★ = coverage company ({coverage_ids}). Times are Hong Kong time.',
+          'Estimates and media reports are not company confirmations.',
           f"Generated {generated_at.astimezone(HKT):%Y-%m-%d %H:%M} HKT from the reviewed calendar dataset."]
     text = '\n'.join(t) + '\n'
 
     # ---------------- HTML ----------------
-    # Compact markup: shared rules live in one <style> block so the whole brief
-    # stays small enough to hand to an email connector in a single call.
-    # Coverage rows also carry bgcolor so the highlight survives clients that
-    # strip <style>.
-    run_color = '#9e3939' if result in ('failed', 'blocked') else ('#925b10' if warnings or result == 'unpublished' else '#116b60')
-    h = ['<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-         f'<title>{esc(subject)}</title><style>{CSS}</style></head><body>'
-         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#f3f5f8"><tr><td align="center" class="o">'
-         '<table role="presentation" width="680" cellpadding="0" cellspacing="0" class="x">'
-         '<tr><td bgcolor="#1d2633" class="hd"><div class="t1">Global Tech · daily brief</div>'
-         f'<div class="t2">{esc(long_day(today))} · Hong Kong time</div></td></tr>'
-         f'<tr><td class="p"><b style="color:{run_color}">{esc(status_label)}</b> · '
-         f'<a href="{esc(site_url)}">Open the calendar ↗</a></td></tr><tr><td class="p">'
-         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>']
-    for key, label, *_rest in sections:
-        total, stars = counts[key]
-        h.append(f'<td align="center" class="st"><div class="sl">{esc(label)}</div><div class="sn">{total}</div>'
-                 f'<div class="k">★ {stars} coverage</div></td>')
-    h.append('</tr></table></td></tr>')
-    if summary:
-        h.append(f'<tr><td class="p sm">{esc(summary)}</td></tr>')
+    run_color = '#9e3939' if result in ('failed', 'blocked') else (WARN if warnings or result == 'unpublished' else '#116b60')
+    h = ['<!doctype html><html><head><meta charset="utf-8">'
+         '<meta name="viewport" content="width=device-width,initial-scale=1">'
+         '<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light">'
+         f'<title>{esc(subject)}</title><style>{PHONE_CSS}</style></head>'
+         '<body style="margin:0;padding:0;background:#eef1f5">'
+         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#eef1f5">'
+         '<tr><td align="center" class="o" style="padding:16px 8px">'
+         '<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->'
+         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" '
+         f'style="max-width:640px;width:100%;background:#ffffff;border:1px solid {RULE}">'
+         f'<tr><td bgcolor="{NAVY}" class="ph" style="background:{NAVY};padding:26px 24px 22px 24px">'
+         f'<div style="{st(13, 20, "#aebfd6", 700, "letter-spacing:1px;text-transform:uppercase;")}">Global Tech</div>'
+         f'<div style="{st(26, 34, "#ffffff", 700)}">Daily brief</div>'
+         f'<div style="{st(16, 24, "#d7e1ee")}">{esc(long_day(today))} · Hong Kong time</div></td></tr>'
+         f'<tr><td class="ph" style="padding:16px 24px;border-bottom:1px solid {RULE}">'
+         f'<div style="{st(15, 24, run_color, 700)}">{esc(status_label)}</div>'
+         f'<div style="{st(15, 24, BODY)}">{esc(glance)}</div>'
+         f'<div style="{st(15, 24, BODY)}">{link_html(site_url, "Open the full calendar →")}</div></td></tr>'
+         '<tr><td class="px" style="padding:0 24px 8px 24px">'
+         '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">']
+    if lead:
+        h.append(f'<tr><td colspan="3" style="padding:22px 0 0 0;{st(17, 27, INK)}">{esc(lead)}</td></tr>')
     if developments:
-        h.append(section_heading("What's going on", 'Developments found in this morning’s research'))
-        h.append('<tr><td class="p"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">')
+        h.append(heading_html('Top stories', 'Overnight developments'))
         for d in developments:
             starred = bool(set(d['companies']) & coverage)
-            h.append(row_open(starred) + '<td class="e" colspan="2">'
-                     + ('<b class="k">★</b> ' if starred else '') + f'<b>{esc(d["title"])}</b>'
-                     + (f' <span class="m">· {esc(d["date"])}</span>' if d['date'] else '')
-                     + (f'<div>{esc(d["detail"])}</div>' if d['detail'] else '')
-                     + (f'<div class="m"><a href="{esc(d["source"])}">source ↗</a></div>' if d['source'] else '')
-                     + '</td></tr>')
-        h.append('</table></td></tr>')
+            body = (f'<div style="{st(17, 25, INK, 700)}">' + (star_html() if starred else '') + f'{esc(clip(d["title"], 120))}</div>'
+                    + (f'<div style="{st(15, 24, BODY, 400, "padding-top:4px;")}">{esc(first_sentence(d["detail"], 200))}'
+                       + (f' &nbsp;{link_html(d["source"])}' if d['source'] else '') + '</div>'
+                       if d['detail'] else (f'<div style="{st(15, 24)}">{link_html(d["source"])}</div>' if d['source'] else '')))
+            bg = HIGHLIGHT_BG if starred else '#ffffff'
+            bar = HIGHLIGHT_BORDER if starred else '#ffffff'
+            h.append(f'<tr><td width="5" bgcolor="{bar}" style="background:{bar};border-top:1px solid {RULE};font-size:0;line-height:0">&nbsp;</td>'
+                     f'<td colspan="2" bgcolor="{bg}" style="background:{bg};border-top:1px solid {RULE};padding:14px 14px 14px 12px">{body}</td></tr>')
     for key, label, first, last, rows in sections:
-        h.append(section_heading(label, range_label(first, last)))
-        if key != 'today':
-            h.append(f'<tr><td class="c">★ {esc(coverage_line(rows))}</td></tr>')
-        h.append('<tr><td class="p"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">')
-        if not rows:
-            h.append('<tr><td class="e m">No tracked events.</td></tr>')
-        for r in rows:
-            h.append(render_event(r))
-        h.append('</table></td></tr>')
-    if added or updated:
-        h.append(section_heading('Calendar changes in this run', 'Reviewed additions and corrections'))
-        h.append('<tr><td class="p"><ul>')
-        for title, items in (('Added', added), ('Updated', updated)):
-            for item in items:
-                h.append(f'<li><b>{title}:</b> {esc(item["title"])}'
-                         + (f' <span class="m">({esc(item["date"])})</span>' if item['date'] else '')
-                         + (f'<br>{esc(item["detail"])}' if item['detail'] else '')
-                         + (f' <a href="{esc(item["source"])}">source ↗</a>' if item['source'] else '')
-                         + '</li>')
-        h.append('</ul></td></tr>')
-    if warnings:
-        h.append(section_heading('Exceptions / open items', 'Not verified or not completed in this run'))
-        h.append('<tr><td class="p wn"><ul>' + ''.join(f'<li>{esc(w)}</li>' for w in warnings[:30]) + '</ul></td></tr>')
-    h.append('<tr><td class="ft"><b class="k">★</b> highlighted rows = coverage companies (TSM, NVDA, AMD, AVGO, MRVL, AAPL, MSFT, ORCL, CRM, NOW, ADBE, WDAY). '
-             'Solid tag = officially confirmed; dotted tag = estimate, media report or timing window. '
-             'Times are Hong Kong time with the source-zone time alongside; date-only events keep their published source date and no clock time is invented. '
-             'Estimates and media reports are not company confirmations; dates remain subject to change.<br>'
-             f'Generated {generated_at.astimezone(HKT):%Y-%m-%d %H:%M} HKT from the reviewed calendar dataset · '
-             f'<a href="{esc(site_url)}">{esc(site_url)}</a></td></tr>')
-    h.append('</table></td></tr></table></body></html>')
+        h += window_html(key, label, first, last, rows, site_url)
+    if added or updated or open_items:
+        h.append(heading_html('Calendar notes'))
+        notes = []
+        if added:
+            notes.append(f'<div style="{st(15, 24, BODY, 400, "padding-top:10px;")}"><b style="color:{NAVY}">Added:</b> {esc(changes_line(added))}</div>')
+        if updated:
+            notes.append(f'<div style="{st(15, 24, BODY, 400, "padding-top:10px;")}"><b style="color:{NAVY}">Updated:</b> {esc(changes_line(updated))}</div>')
+        if open_items:
+            notes.append(f'<div style="{st(15, 24, NAVY, 700, "padding-top:10px;")}">Open items</div>')
+            notes += [f'<div style="{st(15, 24, BODY, 400, "padding:2px 0 2px 14px;")}">• {esc(w)}</div>' for w in open_items]
+            if len(warnings) > MAX_OPEN_ITEMS:
+                notes.append(f'<div style="{st(14, 22, MUTED, 400, "padding-left:14px;")}">+ {len(warnings) - MAX_OPEN_ITEMS} more</div>')
+        h.append('<tr><td colspan="3">' + ''.join(notes) + '</td></tr>')
+    h.append('</table></td></tr>'
+             f'<tr><td class="ph" style="padding:22px 24px 24px 24px;border-top:1px solid {RULE};{st(14, 22, MUTED)}">'
+             f'<span style="color:{STAR_COLOR}">★</span> Coverage companies: {esc(coverage_ids)}. '
+             'Times are Hong Kong time; no clock time is invented for date-only events. '
+             'Estimates and media reports are not company confirmations.<br>'
+             f'Generated {generated_at.astimezone(HKT):%Y-%m-%d %H:%M} HKT · {link_html(site_url, "Open the full calendar")}</td></tr>'
+             '</table><!--[if mso]></td></tr></table><![endif]--></td></tr></table></body></html>')
     return subject, text, ''.join(h)
 
-
-CSS = ("body{margin:0;padding:0;background:#f3f5f8;color:#1c2533;font-family:'Segoe UI',Arial,sans-serif}"
-       "td,div,li{font-family:'Segoe UI',Arial,sans-serif;font-size:13px;line-height:1.45}"
-       "a{color:#1e53b5}ul{margin:0;padding-left:18px}.o{padding:16px 8px}"
-       ".x{max-width:680px;width:100%;background:#fff;border:1px solid #dde3ea}"
-       ".hd{padding:18px 22px;color:#fff}.t1{font-size:22px;font-weight:700;color:#fff}.t2{font-size:13px;color:#bfcfe3}"
-       ".p{padding:6px 22px}.sm{font-size:14px;line-height:1.5}"
-       ".st{padding:8px 4px;border:1px solid #e3e8ee}.sl{font-size:11px;color:#63748b;text-transform:uppercase}"
-       ".sn{font-size:18px;font-weight:700}.k{color:#967016;font-weight:700}"
-       ".h{padding:16px 22px 4px;font-size:16px;font-weight:700;border-bottom:2px solid #1d2633}"
-       ".h span{font-size:12px;font-weight:400;color:#63748b}.c{padding:4px 22px 2px;font-size:12px;color:#967016;font-weight:600}"
-       ".w{width:128px;padding:7px 8px 7px 8px;font-size:12px;color:#3d4a5c;vertical-align:top;border-top:1px solid #eef1f4}"
-       ".e{padding:7px 8px 7px 4px;vertical-align:top;border-top:1px solid #eef1f4}"
-       ".s .w{border-left:4px solid #d9a21b}.s td{background:#fff4d6}"
-       ".m{font-size:11px;color:#63748b}.g{border:1px solid;padding:0 4px;border-radius:3px;font-size:11px}"
-       ".dt{border-style:dotted}.i{font-style:italic}.wn{color:#5b4a1d}"
-       ".ft{padding:14px 22px 18px;border-top:1px solid #e3e8ee;font-size:11px;line-height:1.6;color:#63748b}")
-
-
-def section_heading(label, sub):
-    return f'<tr><td class="h">{esc(label)} <span>· {esc(sub)}</span></td></tr>'
-
-
-def row_open(starred):
-    return f'<tr bgcolor="{HIGHLIGHT_BG}" class="s">' if starred else '<tr>'
-
-
-def render_event(r):
-    color = TYPE_COLORS.get(r['type'], DEFAULT_TYPE_COLOR)
-    when = r['window'] or range_label(r['start'], r['end'])
-    if r['ongoing']:
-        when = 'Ongoing · ' + when
-    who = ' · '.join(r['tickers']) if r['tickers'] else ' · '.join(r['names'])
-    confirmed = r['status'] == 'confirmed'
-    tag_cls = 'g' if confirmed else 'g dt'
-    status_attr = '' if confirmed else ' class="i"'
-    meta = [f'<span class="{tag_cls}" style="color:{color}">{esc(r["type"])}</span> '
-            f'<span{status_attr}>{esc(r["statusLabel"])}</span>']
-    if r['conflict']:
-        meta.append('<span style="color:#9e3939">source discrepancy</span>')
-    if who:
-        meta.append(esc(who))
-    if r['source']:
-        meta.append(f'<a href="{esc(r["source"])}">source ↗</a>')
-    return (row_open(r['starred'])
-            + f'<td class="w"><b>{esc(when)}</b><br>{esc(r["time"])}</td><td class="e">'
-            + ('<b class="k">★</b> ' if r['starred'] else '') + f'<b>{esc(r["title"])}</b>'
-            + '<div class="m">' + ' · '.join(meta) + '</div></td></tr>')
 
 # --------------------------------------------------------------------------
 # Delivery

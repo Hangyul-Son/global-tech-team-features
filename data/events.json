@@ -7955,7 +7955,7 @@
     {
       "endDate": null,
       "window": null,
-      "time": "After the U.S. close on Dec 8 (lock-up runs \"until immediately after the close of the trading day on the 180th day\"; Dec 9 morning HKT)",
+      "time": "After the U.S. close (Dec 9 morning in Hong Kong)",
       "sourceCheckedAt": "2026-12-05T18:46:00Z",
       "id": "spacex-lockup-180day-2026-12-08",
       "companies": [

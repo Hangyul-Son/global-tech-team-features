@@ -3,6 +3,7 @@ from datetime import date
 import importlib.util
 import io
 import json
+import re
 from pathlib import Path
 import tempfile
 import unittest
@@ -44,6 +45,13 @@ DATA = {
         event('mu-time-unverified', ['MU'], '2026-12-17', time='14:30 MST'),
         event('watch', ['MU'], None, status='unannounced'),
         event('<script>alert(1)</script>', ['NVDA'], '2026-12-05', sourceUrl='javascript:alert(1)'),
+        event('nvda-barclays', ['NVDA'], '2026-11-28', type='Conference',
+              title='NVIDIA CFO at Barclays 24th Annual Global Technology Conference · fireside chat',
+              startAt='2026-11-28T16:00:00Z', sourceTimeZone='America/Los_Angeles', timeCertainty='verified'),
+        event('mu-barclays', ['MU'], '2026-11-28', type='Conference',
+              title='Micron at Barclays 2026 Global Technology Conference'),
+        event('mu-sales', ['MU'], '2026-12-08', type='Operating update',
+              title='Micron monthly sales · provider date (company release pending)'),
     ],
 }
 TODAY = date(2026, 11, 25)
@@ -95,7 +103,9 @@ class ComposeTests(unittest.TestCase):
         self.assertIn('NEXT 7 DAYS — Thu 26 Nov – Wed 2 Dec', text)
         self.assertIn('Thu 3 Dec – Fri 25 Dec', text)
         self.assertIn(brief.HIGHLIGHT_BG, html)
-        self.assertIn('Coverage: ', text)
+        for group in ['Earnings', 'Conferences & keynotes', 'Other companies']:
+            self.assertIn(group, text)
+            self.assertIn(group.replace('&', '&amp;'), html)
 
     def test_html_is_escaped_and_unsafe_links_dropped(self):
         _subject, text, html = brief.compose(DATA, TODAY, 'unchanged', {}, brief.DEFAULT_SITE)
@@ -124,6 +134,60 @@ class ComposeTests(unittest.TestCase):
             brief.compose(DATA, TODAY, 'great', {}, brief.DEFAULT_SITE)
         with self.assertRaises(brief.BriefError):
             brief.compose(DATA, TODAY, 'unchanged', {}, 'http://example.com')
+
+    def test_readable_type_sizes(self):
+        _subject, _text, html = brief.compose(DATA, TODAY, 'unchanged', {}, brief.DEFAULT_SITE)
+        sizes = [int(x) for x in re.findall(r'font-size:(\d+)px', html) if x != '0']
+        lines = [int(x) for x in re.findall(r'line-height:(\d+)px', html) if x != '0']
+        self.assertIn(16, sizes, 'event titles use 16px text')
+        self.assertGreaterEqual(min(sizes), 13)
+        self.assertGreaterEqual(min(lines), 20)
+        self.assertNotIn('font-size:11px', html)
+        self.assertNotIn('font-size:12px', html)
+
+    def test_conference_appearances_are_grouped(self):
+        _subject, text, html = brief.compose(DATA, TODAY, 'unchanged', {}, brief.DEFAULT_SITE)
+        self.assertEqual(text.count('Barclays Global Technology Conference'), 1)
+        self.assertEqual(html.count('Barclays Global Technology Conference'), 1)
+        self.assertIn('00:00 NVDA', text)  # 16:00 UTC Nov 28 = 00:00 HKT Nov 29
+        self.assertIn('Also: MU', text)
+
+    def test_other_companies_are_condensed(self):
+        _subject, text, html = brief.compose(DATA, TODAY, 'unchanged', {}, brief.DEFAULT_SITE)
+        self.assertIn('Micron monthly sales', text)
+        self.assertNotIn('provider date', text + html)
+
+    def test_long_report_is_trimmed(self):
+        report = {'summary': 'Summary.',
+                  'developments': [{'title': f'Story {i}', 'companies': ['MU'],
+                                    'detail': f'First sentence about the U.S. market {i}. Second sentence that is cut.'}
+                                   for i in range(10)],
+                  'added': [f'Added item {i} · extra detail' for i in range(9)],
+                  'warnings': [f'Warning {i}. With more detail.' for i in range(6)]}
+        _subject, text, html = brief.compose(DATA, TODAY, 'published', report, brief.DEFAULT_SITE)
+        self.assertIn('Story 3', html)
+        self.assertNotIn('Story 4', html + text)
+        self.assertIn('First sentence about the U.S. market 0.', html)
+        self.assertNotIn('Second sentence', html + text)
+        self.assertNotIn('extra detail', html + text)
+        self.assertIn('(+5 more)', text)
+        self.assertIn('Warning 2.', html)
+        self.assertNotIn('Warning 3', html + text)
+        self.assertIn('+ 3 more', html)
+
+    def test_short_labels(self):
+        self.assertEqual(brief.short_title('Oracle Q2 FY2027 earnings · Dec 14 provider date (Oracle date release pending)'),
+                         'Oracle Q2 FY2027 earnings')
+        self.assertEqual(brief.short_title('NVIDIA Q3 FY2027 10-Q extension period ends (media-calculated Dec 9)'),
+                         'NVIDIA Q3 FY2027 10-Q extension period ends')
+        self.assertEqual(brief.short_title('FAA Starship PEIS · revised public-comment deadline'),
+                         'FAA Starship PEIS · revised public-comment deadline')
+        self.assertEqual(brief.short_time({'time': 'After the U.S. close on Dec 8 (lock-up runs until the close)'}),
+                         'After the U.S. close on Dec 8')
+        self.assertEqual(brief.short_time({'startAt': '2026-11-24T21:30:00Z'}), '05:30 HKT')
+        self.assertEqual(brief.short_time({}), '')
+        self.assertEqual(brief.first_sentence('Shares fell in U.S. trading. More text.'), 'Shares fell in U.S. trading.')
+        self.assertTrue(brief.clip('word ' * 50, 40).endswith('…'))
 
     def test_real_dataset_composes(self):
         data = json.loads((ROOT / 'data/events.json').read_text())
