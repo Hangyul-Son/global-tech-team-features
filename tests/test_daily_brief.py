@@ -195,6 +195,7 @@ class ComposeTests(unittest.TestCase):
         self.assertEqual(brief.short_time({'startAt': '2026-11-24T21:30:00Z'}), '05:30 HKT')
         self.assertEqual(brief.short_time({}), '')
         self.assertEqual(brief.first_sentence('Shares fell in U.S. trading. More text.'), 'Shares fell in U.S. trading.')
+        self.assertEqual(brief.first_sentence('The call is at 4:00 p.m. CT on Monday. More.'), 'The call is at 4:00 p.m. CT on Monday.')
         self.assertTrue(brief.clip('word ' * 50, 40).endswith('…'))
 
     def test_real_dataset_composes(self):

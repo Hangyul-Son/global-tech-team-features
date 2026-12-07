@@ -8669,7 +8669,7 @@
     {
       "endDate": null,
       "window": null,
-      "time": "No time given (T+2 settlement)",
+      "time": null,
       "id": "crwv-3b-equity-offering-close-2026-12-09",
       "companies": [
         "CRWV"

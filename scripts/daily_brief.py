@@ -88,7 +88,7 @@ def clip(value, limit):
     return cut + '…'
 
 
-_ABBREVIATION = re.compile(r'(?:\b[A-Z]\.|\b(?:Inc|Corp|Co|Ltd|No|vs|approx|Mr|Ms|Dr|St|Jan|Feb|Mar|Apr|Jun|Jul|Aug|'
+_ABBREVIATION = re.compile(r'(?:\b[A-Za-z]\.|\b(?:Inc|Corp|Co|Ltd|No|vs|approx|Mr|Ms|Dr|St|Jan|Feb|Mar|Apr|Jun|Jul|Aug|'
                            r'Sep|Sept|Oct|Nov|Dec|e\.g|i\.e)\.)$')
 
 
