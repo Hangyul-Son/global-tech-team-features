@@ -2,7 +2,7 @@
   "schemaVersion": 4,
   "asOf": "2026-12-08",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-12-07T18:50:00Z",
+  "lastAttempt": "2026-12-07T19:10:00Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -3693,7 +3693,7 @@
       "time": null,
       "sourceUrl": "https://www.zacks.com/stock/research/TSM/earnings-calendar",
       "sourceLabel": "Zacks explicitly published next-earnings estimate",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-07T19:05:00Z",
       "verifiedAt": null,
       "basis": "Zacks' current earnings calendar explicitly says the next TSM earnings release is expected on 2027-01-21. Its estimate disclaimer applies; this is not first-party confirmation. Other reviewed public calendars still show the completed October quarter. No release or call time is inferred.",
       "importance": "Next-quarter results, guidance, capital spending and technology demand.",
@@ -3708,7 +3708,7 @@
           "label": "Stock Analysis statistics · next estimated earnings Jan 14, 2027",
           "url": "https://stockanalysis.com/stocks/tsm/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-11-26T19:30:00Z"
+          "checkedAt": "2026-12-07T19:05:00Z"
         }
       ],
       "dateConflict": "Provider estimates disagree: Zacks (checked Oct 28; not reachable Nov 26) gave January 21, 2027; Stock Analysis (checked Nov 26) says \"The next estimated earnings date is Thursday, January 14, 2027.\" TSMC's official financial calendar has no Q4 results date yet. Generic FAQ wording about an announced date is not treated as company confirmation."
@@ -8638,6 +8638,126 @@
           "checkedAt": "2026-12-05T18:55:00Z"
         }
       ]
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "id": "spacex-ends-tesla-combination-evaluation-2026-12-07",
+      "companies": [
+        "SPACEX"
+      ],
+      "title": "SpaceX ends evaluation of a potential combination with Tesla (8-K)",
+      "type": "M&A",
+      "status": "confirmed",
+      "date": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+      "sourceLabel": "SpaceX Form 8-K (Item 8.01) filed Dec 7",
+      "sourceCheckedAt": "2026-12-07T19:05:00Z",
+      "verifiedAt": "2026-12-07T19:05:00Z",
+      "basis": "SpaceX's Form 8-K dated December 7, 2026 (accepted 07:28 EST) states: \"We previously disclosed that a special committee of our board of directors was evaluating a potential combination between SpaceX and Tesla. Following discussions, the parties were unable to reach agreement on price and other terms. Accordingly, the special committee has determined to discontinue its evaluation of a potential combination with Tesla, and the board of directors has dissolved the special committee. SpaceX will continue to focus on executing its stand-alone strategy and mission.\" The filing does not mention the December 8 lock-up expiry.",
+      "importance": "Removes a SpaceX–Tesla merger overhang ahead of the 180-day lock-up expiry; stand-alone AI-compute and Starlink strategy.",
+      "sources": [
+        {
+          "label": "SpaceX Form 8-K · special committee ends Tesla combination evaluation (Dec 7)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-07T19:05:00Z"
+        }
+      ]
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": "No time given (T+2 settlement)",
+      "id": "crwv-3b-equity-offering-close-2026-12-09",
+      "companies": [
+        "CRWV"
+      ],
+      "title": "CoreWeave $3.0B equity offering expected to close (priced Dec 7 at $60; 60-day lock-up)",
+      "type": "Financing",
+      "status": "confirmed",
+      "date": "2026-12-09",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
+      "sourceLabel": "CoreWeave final prospectus supplement (424B2) filed Dec 7",
+      "sourceCheckedAt": "2026-12-07T19:05:00Z",
+      "verifiedAt": "2026-12-07T19:05:00Z",
+      "basis": "CoreWeave's December 7, 2026 release (8:37 a.m. ET) announces \"the pricing of a $3.0 billion equity offering\": 7,000,000 Class A shares and pre-funded warrants for 43,000,000 shares at $60.00 (about a 25% premium to the December 4 close), plus detachable five-year warrants for 50,000,000 shares exercisable at $95.00. \"CoreWeave and its directors and executive officers agreed to a lock-up period of 60 days\" and \"The Offering is expected to close on December 9, 2026, subject to customary closing conditions.\" J.P. Morgan is lead book-running manager. The final prospectus supplement (424B2, accepted 08:33 EST) says delivery is expected \"on or about December 9, 2026\". A separate same-day release priced a $4.3 billion delayed-draw term loan. No closing time is given.",
+      "importance": "Dilution and funding of CoreWeave's 2027 backlog build-out; AI-infrastructure capital-markets read-across for NVIDIA and peers.",
+      "sources": [
+        {
+          "label": "CoreWeave 424B2 final prospectus supplement · delivery on or about Dec 9",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-07T19:05:00Z"
+        },
+        {
+          "label": "CoreWeave release (Business Wire copy) · pricing of $3.0B equity offering, Dec 7",
+          "url": "https://stockanalysis.com/news/pr/353846-coreweave-announces-the-pricing-of-a-3-0-billion-equity-offering/",
+          "kind": "official",
+          "checkedAt": "2026-12-07T19:05:00Z"
+        }
+      ]
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "id": "005930.KS-2027-01-earnings",
+      "companies": [
+        "005930.KS"
+      ],
+      "title": "Samsung Electronics Q4 2026 results · provider estimate",
+      "type": "Earnings",
+      "status": "estimated",
+      "date": "2027-01-28",
+      "sourceUrl": "https://stockanalysis.com/quote/krx/005930/statistics/",
+      "sourceLabel": "Stock Analysis · next estimated earnings Jan 28, 2027",
+      "sourceCheckedAt": "2026-12-07T19:10:00Z",
+      "verifiedAt": null,
+      "basis": "Stock Analysis says \"The next estimated earnings date is Thursday, January 28, 2027.\" Samsung has not announced its Q4 2026 results date or its preliminary earnings-guidance date (no item on Samsung Newsroom as of December 7; Samsung IR could not be reached). Provider estimate only; no release or call time is inferred.",
+      "importance": "Memory pricing (HBM, DRAM, NAND), foundry losses and 2027 capex; read-across for SK hynix and Micron.",
+      "sources": [
+        {
+          "label": "Stock Analysis · next estimated earnings Jan 28, 2027",
+          "url": "https://stockanalysis.com/quote/krx/005930/statistics/",
+          "kind": "estimate",
+          "checkedAt": "2026-12-07T19:10:00Z"
+        }
+      ],
+      "timingWindow": null,
+      "estimateKind": null,
+      "dateConflict": "Provider estimate only; not company-confirmed."
+    },
+    {
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "id": "2454.TW-2027-01-earnings",
+      "companies": [
+        "2454.TW"
+      ],
+      "title": "MediaTek Q4 2026 results · provider estimate",
+      "type": "Earnings",
+      "status": "estimated",
+      "date": "2027-01-29",
+      "sourceUrl": "https://stockanalysis.com/quote/tpe/2454/statistics/",
+      "sourceLabel": "Stock Analysis · next estimated earnings Jan 29, 2027",
+      "sourceCheckedAt": "2026-12-07T19:10:00Z",
+      "verifiedAt": null,
+      "basis": "Stock Analysis says \"The next estimated earnings date is Friday, January 29, 2027.\" MediaTek's IR events calendar lists monthly-sales and dividend dates but no Q4 2026 results or investor conference as of December 7. Provider estimate only; no release or call time is inferred.",
+      "importance": "Smartphone SoC demand, AI ASIC/data-center progress and 2027 margin outlook.",
+      "sources": [
+        {
+          "label": "Stock Analysis · next estimated earnings Jan 29, 2027",
+          "url": "https://stockanalysis.com/quote/tpe/2454/statistics/",
+          "kind": "estimate",
+          "checkedAt": "2026-12-07T19:10:00Z"
+        }
+      ],
+      "timingWindow": null,
+      "estimateKind": null,
+      "dateConflict": "Provider estimate only; not company-confirmed."
     }
   ],
   "verificationNote": "Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
