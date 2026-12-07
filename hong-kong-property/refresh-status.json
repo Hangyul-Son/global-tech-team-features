@@ -1,10 +1,10 @@
 {
-  "attemptedAt": "2026-11-30T08:25:07+00:00",
+  "attemptedAt": "2026-12-07T02:13:51+00:00",
   "timezone": "Asia/Hong_Kong",
   "successes": [
     {
       "component": "fx",
-      "referenceDate": "2026-11-27",
+      "referenceDate": "2026-12-04",
       "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
     },
     {
@@ -24,10 +24,10 @@
     {
       "component": "trends",
       "error": {
-        "id": "tseung-kwan-o",
-        "source": "https://www.28hse.com/en/estate/detail/park-central-4007",
+        "id": "olympic",
+        "source": "https://www.28hse.com/en/estate/detail/park-avenue-2560",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
@@ -36,16 +36,7 @@
         "id": "north-point",
         "source": "https://www.28hse.com/en/estate/detail/city-garden-1070",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
-      }
-    },
-    {
-      "component": "trends",
-      "error": {
-        "id": "olympic",
-        "source": "https://www.28hse.com/en/estate/detail/park-avenue-2560",
-        "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
@@ -54,61 +45,16 @@
         "id": "wong-chuk-hang",
         "source": "https://www.28hse.com/en/estate/detail/the-southside-27919/south-land-23648",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
       "component": "trends",
       "error": {
-        "id": "nam-cheong",
-        "source": "https://www.28hse.com/en/estate/detail/cullinan-west-27511",
+        "id": "tseung-kwan-o",
+        "source": "https://www.28hse.com/en/estate/detail/park-central-4007",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
-      }
-    },
-    {
-      "component": "trends",
-      "error": {
-        "id": "taikoo-quarry-bay",
-        "source": "https://www.28hse.com/en/estate/detail/taikoo-shing-1140",
-        "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
-      }
-    },
-    {
-      "component": "trends",
-      "error": {
-        "id": "tung-chung",
-        "source": "https://www.28hse.com/en/estate/detail/caribbean-coast-4710",
-        "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
-      }
-    },
-    {
-      "component": "trends",
-      "error": {
-        "id": "tsuen-wan",
-        "source": "https://www.28hse.com/en/estate/detail/tsuen-wan-centre-4571",
-        "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
-      }
-    },
-    {
-      "component": "trends",
-      "error": {
-        "id": "tai-po",
-        "source": "https://www.28hse.com/en/estate/detail/tai-po-centre-4131",
-        "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
-      }
-    },
-    {
-      "component": "trends",
-      "error": {
-        "id": "tuen-mun",
-        "source": "https://www.28hse.com/en/estate/detail/tuen-mun-town-plaza-4433",
-        "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
@@ -117,25 +63,52 @@
         "id": "tin-shui-wai",
         "source": "https://www.28hse.com/en/estate/detail/kingswood-villas-4390",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
       "component": "trends",
       "error": {
-        "id": "whampoa-hung-hom",
-        "source": "https://www.28hse.com/en/estate/detail/whampoa-garden-3060",
+        "id": "nam-cheong",
+        "source": "https://www.28hse.com/en/estate/detail/cullinan-west-27511",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
       "component": "trends",
       "error": {
-        "id": "mei-foo",
-        "source": "https://www.28hse.com/en/estate/detail/mei-foo-sun-chuen-2520",
+        "id": "tung-chung",
+        "source": "https://www.28hse.com/en/estate/detail/caribbean-coast-4710",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
+      }
+    },
+    {
+      "component": "trends",
+      "error": {
+        "id": "taikoo-quarry-bay",
+        "source": "https://www.28hse.com/en/estate/detail/taikoo-shing-1140",
+        "error": "HTTP Error 403: Forbidden",
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
+      }
+    },
+    {
+      "component": "trends",
+      "error": {
+        "id": "tsuen-wan",
+        "source": "https://www.28hse.com/en/estate/detail/tsuen-wan-centre-4571",
+        "error": "HTTP Error 403: Forbidden",
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
+      }
+    },
+    {
+      "component": "trends",
+      "error": {
+        "id": "tai-po",
+        "source": "https://www.28hse.com/en/estate/detail/tai-po-centre-4131",
+        "error": "HTTP Error 403: Forbidden",
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
@@ -144,7 +117,34 @@
         "id": "yuen-long",
         "source": "https://www.28hse.com/en/estate/detail/yoho-town-4250",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
+      }
+    },
+    {
+      "component": "trends",
+      "error": {
+        "id": "tuen-mun",
+        "source": "https://www.28hse.com/en/estate/detail/tuen-mun-town-plaza-4433",
+        "error": "HTTP Error 403: Forbidden",
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
+      }
+    },
+    {
+      "component": "trends",
+      "error": {
+        "id": "whampoa-hung-hom",
+        "source": "https://www.28hse.com/en/estate/detail/whampoa-garden-3060",
+        "error": "HTTP Error 403: Forbidden",
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
+      }
+    },
+    {
+      "component": "trends",
+      "error": {
+        "id": "mei-foo",
+        "source": "https://www.28hse.com/en/estate/detail/mei-foo-sun-chuen-2520",
+        "error": "HTTP Error 403: Forbidden",
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
@@ -153,7 +153,7 @@
         "id": "lam-tin",
         "source": "https://www.28hse.com/en/estate/detail/laguna-city-2000",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
@@ -162,25 +162,7 @@
         "id": "sai-ying-pun",
         "source": "https://www.28hse.com/en/estate/detail/island-crest-5444",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
-      }
-    },
-    {
-      "component": "trends",
-      "error": {
-        "id": "wan-chai",
-        "source": "https://www.28hse.com/en/estate/detail/the-avenue-7958",
-        "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
-      }
-    },
-    {
-      "component": "trends",
-      "error": {
-        "id": "kennedy-town",
-        "source": "https://www.28hse.com/en/estate/detail/the-merton-550",
-        "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
@@ -189,25 +171,25 @@
         "id": "kai-tak",
         "source": "https://www.28hse.com/en/estate/detail/oasis-kai-tak-22370",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
       "component": "trends",
       "error": {
-        "id": "kowloon-bay",
-        "source": "https://www.28hse.com/en/estate/detail/telford-gardens-2080",
+        "id": "kennedy-town",
+        "source": "https://www.28hse.com/en/estate/detail/the-merton-550",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
       "component": "trends",
       "error": {
-        "id": "wong-tai-sin",
-        "source": "https://www.28hse.com/en/estate/detail/lionsrise-6255",
+        "id": "wan-chai",
+        "source": "https://www.28hse.com/en/estate/detail/the-avenue-7958",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
@@ -216,7 +198,16 @@
         "id": "tsing-yi",
         "source": "https://www.28hse.com/en/estate/detail/tierra-verde-4650",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
+      }
+    },
+    {
+      "component": "trends",
+      "error": {
+        "id": "kowloon-bay",
+        "source": "https://www.28hse.com/en/estate/detail/telford-gardens-2080",
+        "error": "HTTP Error 403: Forbidden",
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
@@ -225,7 +216,16 @@
         "id": "wu-kai-sha-ma-on-shan",
         "source": "https://www.28hse.com/en/estate/detail/double-cove-7508",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
+      }
+    },
+    {
+      "component": "trends",
+      "error": {
+        "id": "wong-tai-sin",
+        "source": "https://www.28hse.com/en/estate/detail/lionsrise-6255",
+        "error": "HTTP Error 403: Forbidden",
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
@@ -234,7 +234,7 @@
         "id": "fanling-belair",
         "source": "https://www.28hse.com/en/estate/detail/belair-monte-4175",
         "error": "HTTP Error 403: Forbidden",
-        "attemptedAt": "2026-11-30T16:25:10+08:00"
+        "attemptedAt": "2026-12-07T10:13:55+08:00"
       }
     },
     {
@@ -269,20 +269,20 @@
   "components": {
     "fx": {
       "status": "updated",
-      "lastSuccessfulAt": "2026-11-30T08:25:07+00:00",
-      "referenceDate": "2026-11-27",
+      "lastSuccessfulAt": "2026-12-07T02:13:51+00:00",
+      "referenceDate": "2026-12-04",
       "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
     },
     "rvd_price": {
       "status": "updated",
-      "lastSuccessfulAt": "2026-11-30T08:25:07+00:00",
+      "lastSuccessfulAt": "2026-12-07T02:13:51+00:00",
       "latestPeriod": "2026-10",
       "observations": 82,
       "source": "https://www.rvd.gov.hk/datagovhk/1.4M.csv"
     },
     "rvd_rent": {
       "status": "updated",
-      "lastSuccessfulAt": "2026-11-30T08:25:07+00:00",
+      "lastSuccessfulAt": "2026-12-07T02:13:51+00:00",
       "latestPeriod": "2026-10",
       "observations": 82,
       "source": "https://www.rvd.gov.hk/datagovhk/1.3M.csv"
@@ -293,148 +293,148 @@
       "estates": 24,
       "perEstateErrors": [
         {
-          "id": "tseung-kwan-o",
-          "source": "https://www.28hse.com/en/estate/detail/park-central-4007",
+          "id": "olympic",
+          "source": "https://www.28hse.com/en/estate/detail/park-avenue-2560",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
           "id": "north-point",
           "source": "https://www.28hse.com/en/estate/detail/city-garden-1070",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
-        },
-        {
-          "id": "olympic",
-          "source": "https://www.28hse.com/en/estate/detail/park-avenue-2560",
-          "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
           "id": "wong-chuk-hang",
           "source": "https://www.28hse.com/en/estate/detail/the-southside-27919/south-land-23648",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
-          "id": "nam-cheong",
-          "source": "https://www.28hse.com/en/estate/detail/cullinan-west-27511",
+          "id": "tseung-kwan-o",
+          "source": "https://www.28hse.com/en/estate/detail/park-central-4007",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
-        },
-        {
-          "id": "taikoo-quarry-bay",
-          "source": "https://www.28hse.com/en/estate/detail/taikoo-shing-1140",
-          "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
-        },
-        {
-          "id": "tung-chung",
-          "source": "https://www.28hse.com/en/estate/detail/caribbean-coast-4710",
-          "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
-        },
-        {
-          "id": "tsuen-wan",
-          "source": "https://www.28hse.com/en/estate/detail/tsuen-wan-centre-4571",
-          "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
-        },
-        {
-          "id": "tai-po",
-          "source": "https://www.28hse.com/en/estate/detail/tai-po-centre-4131",
-          "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
-        },
-        {
-          "id": "tuen-mun",
-          "source": "https://www.28hse.com/en/estate/detail/tuen-mun-town-plaza-4433",
-          "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
           "id": "tin-shui-wai",
           "source": "https://www.28hse.com/en/estate/detail/kingswood-villas-4390",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
-          "id": "whampoa-hung-hom",
-          "source": "https://www.28hse.com/en/estate/detail/whampoa-garden-3060",
+          "id": "nam-cheong",
+          "source": "https://www.28hse.com/en/estate/detail/cullinan-west-27511",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
-          "id": "mei-foo",
-          "source": "https://www.28hse.com/en/estate/detail/mei-foo-sun-chuen-2520",
+          "id": "tung-chung",
+          "source": "https://www.28hse.com/en/estate/detail/caribbean-coast-4710",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
+        },
+        {
+          "id": "taikoo-quarry-bay",
+          "source": "https://www.28hse.com/en/estate/detail/taikoo-shing-1140",
+          "error": "HTTP Error 403: Forbidden",
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
+        },
+        {
+          "id": "tsuen-wan",
+          "source": "https://www.28hse.com/en/estate/detail/tsuen-wan-centre-4571",
+          "error": "HTTP Error 403: Forbidden",
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
+        },
+        {
+          "id": "tai-po",
+          "source": "https://www.28hse.com/en/estate/detail/tai-po-centre-4131",
+          "error": "HTTP Error 403: Forbidden",
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
           "id": "yuen-long",
           "source": "https://www.28hse.com/en/estate/detail/yoho-town-4250",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
+        },
+        {
+          "id": "tuen-mun",
+          "source": "https://www.28hse.com/en/estate/detail/tuen-mun-town-plaza-4433",
+          "error": "HTTP Error 403: Forbidden",
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
+        },
+        {
+          "id": "whampoa-hung-hom",
+          "source": "https://www.28hse.com/en/estate/detail/whampoa-garden-3060",
+          "error": "HTTP Error 403: Forbidden",
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
+        },
+        {
+          "id": "mei-foo",
+          "source": "https://www.28hse.com/en/estate/detail/mei-foo-sun-chuen-2520",
+          "error": "HTTP Error 403: Forbidden",
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
           "id": "lam-tin",
           "source": "https://www.28hse.com/en/estate/detail/laguna-city-2000",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
           "id": "sai-ying-pun",
           "source": "https://www.28hse.com/en/estate/detail/island-crest-5444",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
-        },
-        {
-          "id": "wan-chai",
-          "source": "https://www.28hse.com/en/estate/detail/the-avenue-7958",
-          "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
-        },
-        {
-          "id": "kennedy-town",
-          "source": "https://www.28hse.com/en/estate/detail/the-merton-550",
-          "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
           "id": "kai-tak",
           "source": "https://www.28hse.com/en/estate/detail/oasis-kai-tak-22370",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
-          "id": "kowloon-bay",
-          "source": "https://www.28hse.com/en/estate/detail/telford-gardens-2080",
+          "id": "kennedy-town",
+          "source": "https://www.28hse.com/en/estate/detail/the-merton-550",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
-          "id": "wong-tai-sin",
-          "source": "https://www.28hse.com/en/estate/detail/lionsrise-6255",
+          "id": "wan-chai",
+          "source": "https://www.28hse.com/en/estate/detail/the-avenue-7958",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
           "id": "tsing-yi",
           "source": "https://www.28hse.com/en/estate/detail/tierra-verde-4650",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
+        },
+        {
+          "id": "kowloon-bay",
+          "source": "https://www.28hse.com/en/estate/detail/telford-gardens-2080",
+          "error": "HTTP Error 403: Forbidden",
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
           "id": "wu-kai-sha-ma-on-shan",
           "source": "https://www.28hse.com/en/estate/detail/double-cove-7508",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
+        },
+        {
+          "id": "wong-tai-sin",
+          "source": "https://www.28hse.com/en/estate/detail/lionsrise-6255",
+          "error": "HTTP Error 403: Forbidden",
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         },
         {
           "id": "fanling-belair",
           "source": "https://www.28hse.com/en/estate/detail/belair-monte-4175",
           "error": "HTTP Error 403: Forbidden",
-          "attemptedAt": "2026-11-30T16:25:10+08:00"
+          "attemptedAt": "2026-12-07T10:13:55+08:00"
         }
       ]
     },
@@ -468,7 +468,7 @@
     "estateSnapshots": {
       "status": "retained_original_observations",
       "oldestObservationDate": "2026-11-02",
-      "latestObservationDate": "2026-11-16",
+      "latestObservationDate": "2026-12-07",
       "estates": 24,
       "note": "Estate-wide 90-day sale/rent snapshots and illustrative unit examples are not silently refreshed. Their original observation/source dates remain authoritative. Quarterly history, advertised sale inventory, FX and official monthly indices have separate refresh status."
     }
@@ -528,6 +528,6 @@
     "priceChanges": [],
     "interpretation": "Changes compare provider advertisement ids only after complete source pagination. Removed means no longer observed on this provider, not proof sold, withdrawn, or unavailable. Duplicate agent ads may represent the same physical flat."
   },
-  "finishedAt": "2026-11-30T08:25:12+00:00",
+  "finishedAt": "2026-12-07T02:13:57+00:00",
   "lastFullSuccessfulAt": null
 }
