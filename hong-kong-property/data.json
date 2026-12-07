@@ -99,13 +99,13 @@
       "salePsf": 22237,
       "rentPsf": 55,
       "saleYearAgoPsf": 18863,
-      "saleCount": 18,
+      "saleCount": 17,
       "rentCount": 14,
       "source": "https://www.28hse.com/en/estate/detail/park-avenue-2560",
-      "sourceCrawl": "Page crawl reported 6 days ago when rechecked 16 Nov 2026; exact metric as-of unknown",
-      "date": "2026-11-16",
+      "sourceCrawl": "Page crawl reported 3 weeks ago when rechecked 7 Dec 2026; exact metric as-of unknown",
+      "date": "2026-12-07",
       "targetNote": "466 sq ft 2-bedroom examples fit.",
-      "notes": "Source aggregate includes both phases and all sizes. Sale/rent examples are different towers. Summary re-observed 9 Nov 2026 from a cached page (6 days ago); exact metric as-of not supplied. Changes versus the earlier overlapping 90-day window are not week-on-week price or rent movements. Summary re-observed 16 Nov 2026; reported page crawl 6 days ago, exact metric as-of not supplied. Differences from earlier overlapping 90-day windows are not verified weekly market movements.",
+      "notes": "Source aggregate includes both phases and all sizes. Sale/rent examples are different towers. Summary re-observed 9 Nov 2026 from a cached page (6 days ago); exact metric as-of not supplied. Changes versus the earlier overlapping 90-day window are not week-on-week price or rent movements. Summary re-observed 16 Nov 2026; reported page crawl 6 days ago, exact metric as-of not supplied. Differences from earlier overlapping 90-day windows are not verified weekly market movements. Source summary rechecked 7 Dec 2026; reported crawl age 3 weeks ago, exact metric as-of unknown. Changes between overlapping 90-day observations are not verified weekly price or rental movements.",
       "rentAskingRange": null,
       "saleExample": {
         "kind": "asking listing",
@@ -154,12 +154,25 @@
           "saleYearAgoPsf": 18866,
           "summaryCheckedAt": "2026-11-09T02:10:01Z",
           "summaryFreshness": "cached source observation; not certified current on review date"
+        },
+        {
+          "date": "2026-11-16",
+          "source": "https://www.28hse.com/en/estate/detail/park-avenue-2560",
+          "sourceCrawl": "Page crawl reported 6 days ago when rechecked 16 Nov 2026; exact metric as-of unknown",
+          "salePsf": 22237,
+          "rentPsf": 55,
+          "saleCount": 18,
+          "rentCount": 14,
+          "saleYearAgoPsf": 18863,
+          "summaryCheckedAt": "2026-11-16T01:58:44Z",
+          "summaryFreshness": "Slightly different body summary, but page remains cached and cannot certify latest Saturday/Nov16 metrics. Relative crawl age alone does not establish a new metric observation date."
         }
       ],
-      "summaryCheckedAt": "2026-11-16T01:58:44Z",
+      "summaryCheckedAt": "2026-12-07T02:13:37Z",
       "metricAsOf": null,
-      "summaryFreshness": "Slightly different body summary, but page remains cached and cannot certify latest Saturday/Nov16 metrics. Relative crawl age alone does not establish a new metric observation date.",
-      "summaryWindowDays": 90
+      "summaryFreshness": "stale cached source; not verified current as of Dec7; metric as-of unknown; page cache reported 3 weeks ago",
+      "summaryWindowDays": 90,
+      "lastSummaryRecheckedAt": "2026-12-07T02:13:37Z"
     },
     {
       "id": "tseung-kwan-o",
@@ -169,15 +182,15 @@
       "estate": "Park Central",
       "street": "9 Tong Tak Street",
       "salePsf": 16283,
-      "rentPsf": 44,
+      "rentPsf": 45,
       "saleYearAgoPsf": 14222,
-      "saleCount": 24,
-      "rentCount": 88,
+      "saleCount": 15,
+      "rentCount": 100,
       "source": "https://www.28hse.com/en/estate/detail/park-central-4007",
-      "sourceCrawl": "Page crawl reported 6 days ago when rechecked 16 Nov 2026; exact metric as-of unknown",
-      "date": "2026-11-16",
+      "sourceCrawl": "Page crawl reported yesterday when rechecked 7 Dec 2026; exact metric as-of unknown",
+      "date": "2026-12-07",
       "targetNote": "406–465 sq ft 2-bedroom examples fit.",
-      "notes": "Sale/rent examples have different sizes. Some portal listings at HK$4,000 likely room/sublet rather than whole unit; exclude from target comps. Summary re-observed 9 Nov 2026 from a cached page (4 days ago); exact metric as-of not supplied. Changes versus the earlier overlapping 90-day window are not week-on-week price or rent movements. Summary re-observed 16 Nov 2026; reported page crawl 6 days ago, exact metric as-of not supplied. Differences from earlier overlapping 90-day windows are not verified weekly market movements.",
+      "notes": "Sale/rent examples have different sizes. Some portal listings at HK$4,000 likely room/sublet rather than whole unit; exclude from target comps. Summary re-observed 9 Nov 2026 from a cached page (4 days ago); exact metric as-of not supplied. Changes versus the earlier overlapping 90-day window are not week-on-week price or rent movements. Summary re-observed 16 Nov 2026; reported page crawl 6 days ago, exact metric as-of not supplied. Differences from earlier overlapping 90-day windows are not verified weekly market movements. Source summary rechecked 7 Dec 2026; reported crawl age yesterday, exact metric as-of unknown. Changes between overlapping 90-day observations are not verified weekly price or rental movements.",
       "rentAskingRange": null,
       "saleExample": {
         "kind": "Land Registry transaction via 28Hse",
@@ -226,12 +239,25 @@
           "saleYearAgoPsf": 14321,
           "summaryCheckedAt": "2026-11-09T02:10:01Z",
           "summaryFreshness": "cached source observation; not certified current on review date"
+        },
+        {
+          "date": "2026-11-16",
+          "source": "https://www.28hse.com/en/estate/detail/park-central-4007",
+          "sourceCrawl": "Page crawl reported 6 days ago when rechecked 16 Nov 2026; exact metric as-of unknown",
+          "salePsf": 16283,
+          "rentPsf": 44,
+          "saleCount": 24,
+          "rentCount": 88,
+          "saleYearAgoPsf": 14222,
+          "summaryCheckedAt": "2026-11-16T01:58:44Z",
+          "summaryFreshness": "Changed summary observed in cached page; no explicit metric as-of, so latest Saturday/Nov16 freshness unverified."
         }
       ],
-      "summaryCheckedAt": "2026-11-16T01:58:44Z",
+      "summaryCheckedAt": "2026-12-07T02:13:37Z",
       "metricAsOf": null,
-      "summaryFreshness": "Changed summary observed in cached page; no explicit metric as-of, so latest Saturday/Nov16 freshness unverified.",
-      "summaryWindowDays": 90
+      "summaryFreshness": "recently crawled source; exact metric as-of unverified; metric as-of unknown; page cache reported yesterday",
+      "summaryWindowDays": 90,
+      "lastSummaryRecheckedAt": "2026-12-07T02:13:37Z"
     },
     {
       "id": "taikoo-quarry-bay",
@@ -243,13 +269,13 @@
       "salePsf": 17321,
       "rentPsf": 47,
       "saleYearAgoPsf": 14390,
-      "saleCount": 48,
-      "rentCount": 179,
+      "saleCount": 49,
+      "rentCount": 191,
       "source": "https://www.28hse.com/en/estate/detail/taikoo-shing-1140",
-      "sourceCrawl": "Page crawl reported today when rechecked 16 Nov 2026; exact metric as-of unknown",
-      "date": "2026-11-16",
+      "sourceCrawl": "Page crawl reported 2 weeks ago when rechecked 7 Dec 2026; exact metric as-of unknown",
+      "date": "2026-12-07",
       "targetNote": "530 sqft two-bed transaction fits target.",
-      "notes": " Summary re-observed 9 Nov 2026 from a cached page (4 days ago); exact metric as-of not supplied. Changes versus the earlier overlapping 90-day window are not week-on-week price or rent movements. Summary re-observed 16 Nov 2026; reported page crawl today, exact metric as-of not supplied. Differences from earlier overlapping 90-day windows are not verified weekly market movements.",
+      "notes": " Summary re-observed 9 Nov 2026 from a cached page (4 days ago); exact metric as-of not supplied. Changes versus the earlier overlapping 90-day window are not week-on-week price or rent movements. Summary re-observed 16 Nov 2026; reported page crawl today, exact metric as-of not supplied. Differences from earlier overlapping 90-day windows are not verified weekly market movements. Source summary rechecked 7 Dec 2026; reported crawl age 2 weeks ago, exact metric as-of unknown. Changes between overlapping 90-day observations are not verified weekly price or rental movements.",
       "rentAskingRange": [
         25800,
         36500
@@ -297,12 +323,25 @@
           "saleYearAgoPsf": 14325,
           "summaryCheckedAt": "2026-11-09T02:10:01Z",
           "summaryFreshness": "cached source observation; not certified current on review date"
+        },
+        {
+          "date": "2026-11-16",
+          "source": "https://www.28hse.com/en/estate/detail/taikoo-shing-1140",
+          "sourceCrawl": "Page crawl reported today when rechecked 16 Nov 2026; exact metric as-of unknown",
+          "salePsf": 17321,
+          "rentPsf": 47,
+          "saleCount": 48,
+          "rentCount": 179,
+          "saleYearAgoPsf": 14390,
+          "summaryCheckedAt": "2026-11-16T01:58:44Z",
+          "summaryFreshness": "Changed headline summary observed on a page reported crawled today; explicit metric as-of remains unavailable."
         }
       ],
-      "summaryCheckedAt": "2026-11-16T01:58:44Z",
+      "summaryCheckedAt": "2026-12-07T02:13:37Z",
       "metricAsOf": null,
-      "summaryFreshness": "Changed headline summary observed on a page reported crawled today; explicit metric as-of remains unavailable.",
-      "summaryWindowDays": 90
+      "summaryFreshness": "stale cached source; not verified current as of Dec7; metric as-of unknown; page cache reported 2 weeks ago",
+      "summaryWindowDays": 90,
+      "lastSummaryRecheckedAt": "2026-12-07T02:13:37Z"
     },
     {
       "id": "nam-cheong",
@@ -1053,7 +1092,7 @@
         "price": 373.4,
         "priceA": 413.7,
         "priceB": 357.2,
-        "rent": 185.0,
+        "rent": 185,
         "rentA": 203.3,
         "rentB": 185.3,
         "provisional": false,
@@ -1066,7 +1105,7 @@
         "priceA": 420.4,
         "priceB": 360.4,
         "rent": 181.7,
-        "rentA": 200.0,
+        "rentA": 200,
         "rentB": 181.3,
         "provisional": false,
         "priceProvisional": false,
@@ -1122,7 +1161,7 @@
       },
       {
         "date": "2020-08",
-        "price": 382.0,
+        "price": 382,
         "priceA": 423.9,
         "priceB": 365.6,
         "rent": 181.2,
@@ -1159,7 +1198,7 @@
       {
         "date": "2020-11",
         "price": 380.6,
-        "priceA": 423.0,
+        "priceA": 423,
         "priceB": 365.4,
         "rent": 178.5,
         "rentA": 194.9,
@@ -1218,9 +1257,9 @@
       },
       {
         "date": "2021-04",
-        "price": 391.0,
+        "price": 391,
         "priceA": 434.6,
-        "priceB": 376.0,
+        "priceB": 376,
         "rent": 177.5,
         "rentA": 194.2,
         "rentB": 178.9,
@@ -1242,8 +1281,8 @@
       },
       {
         "date": "2021-06",
-        "price": 394.0,
-        "priceA": 435.0,
+        "price": 394,
+        "priceA": 435,
         "priceB": 381.2,
         "rent": 179.3,
         "rentA": 196.2,
@@ -1254,7 +1293,7 @@
       },
       {
         "date": "2021-07",
-        "price": 398.0,
+        "price": 398,
         "priceA": 439.2,
         "priceB": 385.6,
         "rent": 180.3,
@@ -1290,7 +1329,7 @@
       },
       {
         "date": "2021-10",
-        "price": 396.0,
+        "price": 396,
         "priceA": 440.9,
         "priceB": 381.2,
         "rent": 184.3,
@@ -1306,7 +1345,7 @@
         "priceA": 437.1,
         "priceB": 379.7,
         "rent": 182.9,
-        "rentA": 200.0,
+        "rentA": 200,
         "rentB": 183.4,
         "provisional": false,
         "priceProvisional": false,
@@ -1319,7 +1358,7 @@
         "priceB": 381.3,
         "rent": 182.7,
         "rentA": 200.1,
-        "rentB": 182.0,
+        "rentB": 182,
         "provisional": false,
         "priceProvisional": false,
         "rentProvisional": false
@@ -1355,14 +1394,14 @@
         "priceB": 370.6,
         "rent": 178.5,
         "rentA": 195.6,
-        "rentB": 177.0,
+        "rentB": 177,
         "provisional": false,
         "priceProvisional": false,
         "rentProvisional": false
       },
       {
         "date": "2022-04",
-        "price": 385.0,
+        "price": 385,
         "priceA": 425.5,
         "priceB": 372.7,
         "rent": 177.3,
@@ -1387,9 +1426,9 @@
       {
         "date": "2022-06",
         "price": 381.8,
-        "priceA": 419.0,
+        "priceA": 419,
         "priceB": 371.1,
-        "rent": 178.0,
+        "rent": 178,
         "rentA": 193.9,
         "rentB": 177.4,
         "provisional": false,
@@ -1425,7 +1464,7 @@
         "price": 360.3,
         "priceA": 396.3,
         "priceB": 347.9,
-        "rent": 179.0,
+        "rent": 179,
         "rentA": 197.9,
         "rentB": 177.4,
         "provisional": false,
@@ -1437,7 +1476,7 @@
         "price": 350.2,
         "priceA": 385.2,
         "priceB": 337.3,
-        "rent": 178.0,
+        "rent": 178,
         "rentA": 197.4,
         "rentB": 175.5,
         "provisional": false,
@@ -1451,7 +1490,7 @@
         "priceB": 325.4,
         "rent": 176.4,
         "rentA": 195.3,
-        "rentB": 174.0,
+        "rentB": 174,
         "provisional": false,
         "priceProvisional": false,
         "rentProvisional": false
@@ -1460,7 +1499,7 @@
         "date": "2022-12",
         "price": 334.7,
         "priceA": 368.9,
-        "priceB": 322.0,
+        "priceB": 322,
         "rent": 175.5,
         "rentA": 194.6,
         "rentB": 173.1,
@@ -1487,7 +1526,7 @@
         "priceB": 335.4,
         "rent": 175.1,
         "rentA": 194.1,
-        "rentB": 173.0,
+        "rentB": 173,
         "provisional": false,
         "priceProvisional": false,
         "rentProvisional": false
@@ -1522,7 +1561,7 @@
         "priceA": 382.2,
         "priceB": 340.4,
         "rent": 179.9,
-        "rentA": 199.0,
+        "rentA": 199,
         "rentB": 177.7,
         "provisional": false,
         "priceProvisional": false,
@@ -1542,10 +1581,10 @@
       },
       {
         "date": "2023-07",
-        "price": 344.0,
+        "price": 344,
         "priceA": 372.1,
         "priceB": 335.4,
-        "rent": 182.0,
+        "rent": 182,
         "rentA": 201.4,
         "rentB": 180.4,
         "provisional": false,
@@ -1554,7 +1593,7 @@
       },
       {
         "date": "2023-08",
-        "price": 337.0,
+        "price": 337,
         "priceA": 364.1,
         "priceB": 328.2,
         "rent": 184.9,
@@ -1578,7 +1617,7 @@
       },
       {
         "date": "2023-10",
-        "price": 322.0,
+        "price": 322,
         "priceA": 346.9,
         "priceB": 314.2,
         "rent": 185.4,
@@ -1591,7 +1630,7 @@
       {
         "date": "2023-11",
         "price": 315.6,
-        "priceA": 340.0,
+        "priceA": 340,
         "priceB": 307.7,
         "rent": 185.5,
         "rentA": 206.4,
@@ -1605,7 +1644,7 @@
         "price": 311.3,
         "priceA": 336.8,
         "priceB": 302.5,
-        "rent": 186.0,
+        "rent": 186,
         "rentA": 206.9,
         "rentB": 184.1,
         "provisional": false,
@@ -1618,7 +1657,7 @@
         "priceA": 330.7,
         "priceB": 299.6,
         "rent": 185.5,
-        "rentA": 206.0,
+        "rentA": 206,
         "rentB": 183.9,
         "provisional": false,
         "priceProvisional": false,
@@ -1631,7 +1670,7 @@
         "priceB": 294.4,
         "rent": 184.4,
         "rentA": 204.7,
-        "rentB": 183.0,
+        "rentB": 183,
         "provisional": false,
         "priceProvisional": false,
         "rentProvisional": false
@@ -1643,7 +1682,7 @@
         "priceB": 300.1,
         "rent": 184.9,
         "rentA": 205.7,
-        "rentB": 183.0,
+        "rentB": 183,
         "provisional": false,
         "priceProvisional": false,
         "rentProvisional": false
@@ -1654,7 +1693,7 @@
         "priceA": 331.5,
         "priceB": 301.6,
         "rent": 186.9,
-        "rentA": 207.0,
+        "rentA": 207,
         "rentB": 185.9,
         "provisional": false,
         "priceProvisional": false,
@@ -1663,9 +1702,9 @@
       {
         "date": "2024-05",
         "price": 305.5,
-        "priceA": 326.0,
+        "priceA": 326,
         "priceB": 297.8,
-        "rent": 190.0,
+        "rent": 190,
         "rentA": 209.8,
         "rentB": 189.7,
         "provisional": false,
@@ -1698,7 +1737,7 @@
       },
       {
         "date": "2024-08",
-        "price": 292.0,
+        "price": 292,
         "priceA": 310.5,
         "priceB": 285.2,
         "rent": 195.1,
@@ -1714,7 +1753,7 @@
         "priceA": 307.9,
         "priceB": 280.3,
         "rent": 195.3,
-        "rentA": 216.0,
+        "rentA": 216,
         "rentB": 193.7,
         "provisional": false,
         "priceProvisional": false,
@@ -1722,7 +1761,7 @@
       },
       {
         "date": "2024-10",
-        "price": 291.0,
+        "price": 291,
         "priceA": 309.2,
         "priceB": 284.9,
         "rent": 192.7,
@@ -1738,7 +1777,7 @@
         "priceA": 309.3,
         "priceB": 285.3,
         "rent": 191.9,
-        "rentA": 212.0,
+        "rentA": 212,
         "rentB": 190.6,
         "provisional": false,
         "priceProvisional": false,
@@ -1773,7 +1812,7 @@
         "price": 285.6,
         "priceA": 304.8,
         "priceB": 278.7,
-        "rent": 193.0,
+        "rent": 193,
         "rentA": 212.5,
         "rentB": 191.9,
         "provisional": false,
@@ -1799,7 +1838,7 @@
         "priceB": 279.4,
         "rent": 193.9,
         "rentA": 212.7,
-        "rentB": 193.0,
+        "rentB": 193,
         "provisional": false,
         "priceProvisional": false,
         "rentProvisional": false
@@ -1835,7 +1874,7 @@
         "priceB": 280.9,
         "rent": 197.4,
         "rentA": 215.5,
-        "rentB": 197.0,
+        "rentB": 197,
         "provisional": false,
         "priceProvisional": false,
         "rentProvisional": false
@@ -1843,7 +1882,7 @@
       {
         "date": "2025-08",
         "price": 288.8,
-        "priceA": 309.0,
+        "priceA": 309,
         "priceB": 281.1,
         "rent": 199.8,
         "rentA": 219.8,
@@ -1855,7 +1894,7 @@
       {
         "date": "2025-09",
         "price": 293.4,
-        "priceA": 314.0,
+        "priceA": 314,
         "priceB": 286.4,
         "rent": 199.9,
         "rentA": 219.8,
@@ -1892,7 +1931,7 @@
         "date": "2025-12",
         "price": 299.6,
         "priceA": 317.9,
-        "priceB": 293.0,
+        "priceB": 293,
         "rent": 200.5,
         "rentA": 219.8,
         "rentB": 199.1,
@@ -1926,7 +1965,7 @@
       },
       {
         "date": "2026-03",
-        "price": 314.0,
+        "price": 314,
         "priceA": 332.4,
         "priceB": 308.1,
         "rent": 201.9,
@@ -1964,7 +2003,7 @@
         "date": "2026-06",
         "price": 323.4,
         "priceA": 343.3,
-        "priceB": 316.0,
+        "priceB": 316,
         "rent": 205.8,
         "rentA": 221.8,
         "rentB": 205.5,
@@ -1978,7 +2017,7 @@
         "priceA": 340.8,
         "priceB": 311.3,
         "rent": 207.6,
-        "rentA": 224.0,
+        "rentA": 224,
         "rentB": 207.3,
         "provisional": false,
         "priceProvisional": false,
@@ -1987,7 +2026,7 @@
       {
         "date": "2026-08",
         "price": 320.2,
-        "priceA": 341.0,
+        "priceA": 341,
         "priceB": 311.4,
         "rent": 211.4,
         "rentA": 228.3,
@@ -1999,7 +2038,7 @@
       {
         "date": "2026-09",
         "price": 320.9,
-        "priceA": 341.0,
+        "priceA": 341,
         "priceB": 312.1,
         "rent": 212.2,
         "rentA": 229.1,
@@ -2010,7 +2049,7 @@
       },
       {
         "date": "2026-10",
-        "price": 319.0,
+        "price": 319,
         "priceA": 339.2,
         "priceB": 309.9,
         "rent": 213.2,
@@ -2159,7 +2198,7 @@
     ],
     "metrics": {
       "price": {
-        "latest": 319.0,
+        "latest": 319,
         "mom": -0.592,
         "yoy": 8.172,
         "ytd": 6.475
@@ -2983,7 +3022,7 @@
         },
         {
           "date": "2020-08",
-          "price": 382.0,
+          "price": 382,
           "priceA": 423.9,
           "priceB": 365.6,
           "provisional": false
@@ -3005,7 +3044,7 @@
         {
           "date": "2020-11",
           "price": 380.6,
-          "priceA": 423.0,
+          "priceA": 423,
           "priceB": 365.4,
           "provisional": false
         },
@@ -3039,9 +3078,9 @@
         },
         {
           "date": "2021-04",
-          "price": 391.0,
+          "price": 391,
           "priceA": 434.6,
-          "priceB": 376.0,
+          "priceB": 376,
           "provisional": false
         },
         {
@@ -3053,14 +3092,14 @@
         },
         {
           "date": "2021-06",
-          "price": 394.0,
-          "priceA": 435.0,
+          "price": 394,
+          "priceA": 435,
           "priceB": 381.2,
           "provisional": false
         },
         {
           "date": "2021-07",
-          "price": 398.0,
+          "price": 398,
           "priceA": 439.2,
           "priceB": 385.6,
           "provisional": false
@@ -3081,7 +3120,7 @@
         },
         {
           "date": "2021-10",
-          "price": 396.0,
+          "price": 396,
           "priceA": 440.9,
           "priceB": 381.2,
           "provisional": false
@@ -3123,7 +3162,7 @@
         },
         {
           "date": "2022-04",
-          "price": 385.0,
+          "price": 385,
           "priceA": 425.5,
           "priceB": 372.7,
           "provisional": false
@@ -3138,7 +3177,7 @@
         {
           "date": "2022-06",
           "price": 381.8,
-          "priceA": 419.0,
+          "priceA": 419,
           "priceB": 371.1,
           "provisional": false
         },
@@ -3181,7 +3220,7 @@
           "date": "2022-12",
           "price": 334.7,
           "priceA": 368.9,
-          "priceB": 322.0,
+          "priceB": 322,
           "provisional": false
         },
         {
@@ -3228,14 +3267,14 @@
         },
         {
           "date": "2023-07",
-          "price": 344.0,
+          "price": 344,
           "priceA": 372.1,
           "priceB": 335.4,
           "provisional": false
         },
         {
           "date": "2023-08",
-          "price": 337.0,
+          "price": 337,
           "priceA": 364.1,
           "priceB": 328.2,
           "provisional": false
@@ -3249,7 +3288,7 @@
         },
         {
           "date": "2023-10",
-          "price": 322.0,
+          "price": 322,
           "priceA": 346.9,
           "priceB": 314.2,
           "provisional": false
@@ -3257,7 +3296,7 @@
         {
           "date": "2023-11",
           "price": 315.6,
-          "priceA": 340.0,
+          "priceA": 340,
           "priceB": 307.7,
           "provisional": false
         },
@@ -3299,7 +3338,7 @@
         {
           "date": "2024-05",
           "price": 305.5,
-          "priceA": 326.0,
+          "priceA": 326,
           "priceB": 297.8,
           "provisional": false
         },
@@ -3319,7 +3358,7 @@
         },
         {
           "date": "2024-08",
-          "price": 292.0,
+          "price": 292,
           "priceA": 310.5,
           "priceB": 285.2,
           "provisional": false
@@ -3333,7 +3372,7 @@
         },
         {
           "date": "2024-10",
-          "price": 291.0,
+          "price": 291,
           "priceA": 309.2,
           "priceB": 284.9,
           "provisional": false
@@ -3404,14 +3443,14 @@
         {
           "date": "2025-08",
           "price": 288.8,
-          "priceA": 309.0,
+          "priceA": 309,
           "priceB": 281.1,
           "provisional": false
         },
         {
           "date": "2025-09",
           "price": 293.4,
-          "priceA": 314.0,
+          "priceA": 314,
           "priceB": 286.4,
           "provisional": false
         },
@@ -3433,7 +3472,7 @@
           "date": "2025-12",
           "price": 299.6,
           "priceA": 317.9,
-          "priceB": 293.0,
+          "priceB": 293,
           "provisional": false
         },
         {
@@ -3452,7 +3491,7 @@
         },
         {
           "date": "2026-03",
-          "price": 314.0,
+          "price": 314,
           "priceA": 332.4,
           "priceB": 308.1,
           "provisional": false
@@ -3475,7 +3514,7 @@
           "date": "2026-06",
           "price": 323.4,
           "priceA": 343.3,
-          "priceB": 316.0,
+          "priceB": 316,
           "provisional": false
         },
         {
@@ -3488,20 +3527,20 @@
         {
           "date": "2026-08",
           "price": 320.2,
-          "priceA": 341.0,
+          "priceA": 341,
           "priceB": 311.4,
           "provisional": true
         },
         {
           "date": "2026-09",
           "price": 320.9,
-          "priceA": 341.0,
+          "priceA": 341,
           "priceB": 312.1,
           "provisional": true
         },
         {
           "date": "2026-10",
-          "price": 319.0,
+          "price": 319,
           "priceA": 339.2,
           "priceB": 309.9,
           "provisional": true
@@ -3517,7 +3556,7 @@
         },
         {
           "date": "2020-02",
-          "rent": 185.0,
+          "rent": 185,
           "rentA": 203.3,
           "rentB": 185.3,
           "provisional": false
@@ -3525,7 +3564,7 @@
         {
           "date": "2020-03",
           "rent": 181.7,
-          "rentA": 200.0,
+          "rentA": 200,
           "rentB": 181.3,
           "provisional": false
         },
@@ -3665,7 +3704,7 @@
         {
           "date": "2021-11",
           "rent": 182.9,
-          "rentA": 200.0,
+          "rentA": 200,
           "rentB": 183.4,
           "provisional": false
         },
@@ -3673,7 +3712,7 @@
           "date": "2021-12",
           "rent": 182.7,
           "rentA": 200.1,
-          "rentB": 182.0,
+          "rentB": 182,
           "provisional": false
         },
         {
@@ -3694,7 +3733,7 @@
           "date": "2022-03",
           "rent": 178.5,
           "rentA": 195.6,
-          "rentB": 177.0,
+          "rentB": 177,
           "provisional": false
         },
         {
@@ -3713,7 +3752,7 @@
         },
         {
           "date": "2022-06",
-          "rent": 178.0,
+          "rent": 178,
           "rentA": 193.9,
           "rentB": 177.4,
           "provisional": false
@@ -3734,14 +3773,14 @@
         },
         {
           "date": "2022-09",
-          "rent": 179.0,
+          "rent": 179,
           "rentA": 197.9,
           "rentB": 177.4,
           "provisional": false
         },
         {
           "date": "2022-10",
-          "rent": 178.0,
+          "rent": 178,
           "rentA": 197.4,
           "rentB": 175.5,
           "provisional": false
@@ -3750,7 +3789,7 @@
           "date": "2022-11",
           "rent": 176.4,
           "rentA": 195.3,
-          "rentB": 174.0,
+          "rentB": 174,
           "provisional": false
         },
         {
@@ -3771,7 +3810,7 @@
           "date": "2023-02",
           "rent": 175.1,
           "rentA": 194.1,
-          "rentB": 173.0,
+          "rentB": 173,
           "provisional": false
         },
         {
@@ -3791,7 +3830,7 @@
         {
           "date": "2023-05",
           "rent": 179.9,
-          "rentA": 199.0,
+          "rentA": 199,
           "rentB": 177.7,
           "provisional": false
         },
@@ -3804,7 +3843,7 @@
         },
         {
           "date": "2023-07",
-          "rent": 182.0,
+          "rent": 182,
           "rentA": 201.4,
           "rentB": 180.4,
           "provisional": false
@@ -3839,7 +3878,7 @@
         },
         {
           "date": "2023-12",
-          "rent": 186.0,
+          "rent": 186,
           "rentA": 206.9,
           "rentB": 184.1,
           "provisional": false
@@ -3847,7 +3886,7 @@
         {
           "date": "2024-01",
           "rent": 185.5,
-          "rentA": 206.0,
+          "rentA": 206,
           "rentB": 183.9,
           "provisional": false
         },
@@ -3855,26 +3894,26 @@
           "date": "2024-02",
           "rent": 184.4,
           "rentA": 204.7,
-          "rentB": 183.0,
+          "rentB": 183,
           "provisional": false
         },
         {
           "date": "2024-03",
           "rent": 184.9,
           "rentA": 205.7,
-          "rentB": 183.0,
+          "rentB": 183,
           "provisional": false
         },
         {
           "date": "2024-04",
           "rent": 186.9,
-          "rentA": 207.0,
+          "rentA": 207,
           "rentB": 185.9,
           "provisional": false
         },
         {
           "date": "2024-05",
-          "rent": 190.0,
+          "rent": 190,
           "rentA": 209.8,
           "rentB": 189.7,
           "provisional": false
@@ -3903,7 +3942,7 @@
         {
           "date": "2024-09",
           "rent": 195.3,
-          "rentA": 216.0,
+          "rentA": 216,
           "rentB": 193.7,
           "provisional": false
         },
@@ -3917,7 +3956,7 @@
         {
           "date": "2024-11",
           "rent": 191.9,
-          "rentA": 212.0,
+          "rentA": 212,
           "rentB": 190.6,
           "provisional": false
         },
@@ -3937,7 +3976,7 @@
         },
         {
           "date": "2025-02",
-          "rent": 193.0,
+          "rent": 193,
           "rentA": 212.5,
           "rentB": 191.9,
           "provisional": false
@@ -3953,7 +3992,7 @@
           "date": "2025-04",
           "rent": 193.9,
           "rentA": 212.7,
-          "rentB": 193.0,
+          "rentB": 193,
           "provisional": false
         },
         {
@@ -3974,7 +4013,7 @@
           "date": "2025-07",
           "rent": 197.4,
           "rentA": 215.5,
-          "rentB": 197.0,
+          "rentB": 197,
           "provisional": false
         },
         {
@@ -4057,7 +4096,7 @@
         {
           "date": "2026-07",
           "rent": 207.6,
-          "rentA": 224.0,
+          "rentA": 224,
           "rentB": 207.3,
           "provisional": false
         },

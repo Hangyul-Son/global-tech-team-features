@@ -1,0 +1,153 @@
+{
+  "reviewDate": "2026-12-07",
+  "scope": "Current Dec7 review only; no backfilled Nov23 or Nov30 observations",
+  "access": {
+    "method": "Authorised public 28Hse web-tool opens of original URLs",
+    "result": "All three pages readable",
+    "blocked": false,
+    "bypassUsed": false,
+    "environmentReady": true,
+    "localRepositoryInspection": "Previously known /workspace/sites/hong-kong-home-lens/dist/data.json absent; rg found no data.json under /workspace. No later local source dataset was available to inspect."
+  },
+  "definitions": {
+    "sale": "Estate-wide past-90-day transacted price average per sqft, adjusted by provider for different unit characteristics.",
+    "rent": "Estate-wide past-90-day average monthly rent per sqft.",
+    "updateCadence": "Provider labels both summaries as updated every Saturday.",
+    "targetCohort": "All estate unit sizes; not restricted to two-bedroom units or 400–600 saleable sqft.",
+    "matchesNov16Definitions": true,
+    "metricAsOfDate": null,
+    "datingCaution": "Page crawl age and latest displayed transaction date are not the explicit data-as-of date of the summary. No source provides that metric timestamp. Read date must not replace metric as-of date."
+  },
+  "estates": [
+    {
+      "id": "taikoo-quarry-bay",
+      "estate": "Taikoo Shing",
+      "url": "https://www.28hse.com/en/estate/detail/taikoo-shing-1140",
+      "readDate": "2026-12-07",
+      "sourceCacheAge": "2 weeks ago",
+      "explicitMetricAsOfDate": null,
+      "status": "stale cached source; not verified current as of Dec7",
+      "body": {
+        "salePsf": 17321,
+        "rentPsf": 47,
+        "saleYearAgoPsf": 14390,
+        "saleCount": 49,
+        "rentCount": 191,
+        "reportedGrossYieldPct": 3.2,
+        "reportedTwoBedYieldPct": 3.3
+      },
+      "nov16Observation": {
+        "salePsf": 17321,
+        "rentPsf": 47,
+        "saleYearAgoPsf": 14390,
+        "saleCount": 48,
+        "rentCount": 179
+      },
+      "snapshotDifferenceFromNov16": {
+        "salePsf": 0,
+        "rentPsf": 0,
+        "saleYearAgoPsf": 0,
+        "saleCount": 1,
+        "rentCount": 12
+      },
+      "latestDisplayedTransactionDate": "2026-11-16",
+      "definitionMatchesNov16": true,
+      "titlePricePsf": 16437,
+      "bodyPricePsf": 17321,
+      "notes": [
+        "Same sale/rent/yearago values as Nov16, while sample counts differ. Do not present unchanged values as a new price observation without date caveat.",
+        "Latest transaction rows include anomalously low transfers (583sf HK$3.4M and 582sf HK$4.3M); verify full interest and arm-length status before using as comparables."
+      ]
+    },
+    {
+      "id": "olympic",
+      "estate": "Park Avenue",
+      "url": "https://www.28hse.com/en/estate/detail/park-avenue-2560",
+      "readDate": "2026-12-07",
+      "sourceCacheAge": "3 weeks ago",
+      "explicitMetricAsOfDate": null,
+      "status": "stale cached source; not verified current as of Dec7",
+      "body": {
+        "salePsf": 22237,
+        "rentPsf": 55,
+        "saleYearAgoPsf": 18863,
+        "saleCount": 17,
+        "rentCount": 14,
+        "reportedGrossYieldPct": 3,
+        "reportedTwoBedYieldPct": 3
+      },
+      "nov16Observation": {
+        "salePsf": 22237,
+        "rentPsf": 55,
+        "saleYearAgoPsf": 18863,
+        "saleCount": 18,
+        "rentCount": 14
+      },
+      "snapshotDifferenceFromNov16": {
+        "salePsf": 0,
+        "rentPsf": 0,
+        "saleYearAgoPsf": 0,
+        "saleCount": -1,
+        "rentCount": 0
+      },
+      "latestDisplayedTransactionDate": "2026-11-13",
+      "definitionMatchesNov16": true,
+      "titlePricePsf": 20446,
+      "bodyPricePsf": 22237,
+      "notes": [
+        "Same sale/rent/yearago values as Nov16; fewer sale observations in returned snapshot. Do not fabricate fresh weekly price data.",
+        "Both phases included. Page includes 848sf HK$4M transfer; do not use as representative comp without checking full interest and transaction terms."
+      ]
+    },
+    {
+      "id": "tseung-kwan-o",
+      "estate": "Park Central",
+      "url": "https://www.28hse.com/en/estate/detail/park-central-4007",
+      "readDate": "2026-12-07",
+      "sourceCacheAge": "yesterday",
+      "explicitMetricAsOfDate": null,
+      "status": "recently crawled source; exact metric as-of unverified",
+      "body": {
+        "salePsf": 16283,
+        "rentPsf": 45,
+        "saleYearAgoPsf": 14222,
+        "saleCount": 15,
+        "rentCount": 100,
+        "reportedGrossYieldPct": 3.3,
+        "reportedTwoBedYieldPct": 3.3
+      },
+      "nov16Observation": {
+        "salePsf": 16283,
+        "rentPsf": 44,
+        "saleYearAgoPsf": 14222,
+        "saleCount": 24,
+        "rentCount": 88
+      },
+      "snapshotDifferenceFromNov16": {
+        "salePsf": 0,
+        "rentPsf": 1,
+        "saleYearAgoPsf": 0,
+        "saleCount": -9,
+        "rentCount": 12
+      },
+      "latestDisplayedTransactionDate": "2026-12-04",
+      "definitionMatchesNov16": true,
+      "titlePricePsf": 16051,
+      "bodyPricePsf": 16283,
+      "notes": [
+        "Rent body snapshot is HK$45/sqft/month vs HK$44 observedNov16. This is a difference between overlapping90-day summaries with unknown as-of dates, not a verified weekly increase.",
+        "Latest displayed Dec4 market transaction is384sf2bed, below400sf target; do not silently treat it as target-fit.",
+        "Two-bedroom asking-rent source range HK$17,000–23,000/month is whole estate2bed listings, not an independently verified target-only median."
+      ]
+    }
+  ],
+  "conclusion": "All three public pages remain readable with unchanged metric definitions. Headline sale prices and yearago values repeat Nov16 observations. Only Park Central rent psf differs (+HK$1); dates do not support a precise weekly rental-trend claim. Taikoo and ParkAvenue source pages are stale2/3weeks; ParkCentral recently crawled but metric as-of remains unknown. No remote mutations, source file edits, proxy changes or client-identity changes.",
+  "reviewedAt": "2026-12-07T02:13:37Z",
+  "triggerReason": "Public refresh report remained dated 30 November; no 7 December scheduled run recorded at review. Recent scheduled runs appeared hours late. Trigger catch-up using existing [refresh-property] mechanism without calendar or schedule changes.",
+  "priorDeployment": {
+    "runId": 47687045236,
+    "conclusion": "success",
+    "propertyRefresh": "skipped",
+    "lastPropertyAttempt": "2026-11-30T08:25:07+00:00"
+  }
+}
