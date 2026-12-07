@@ -149,5 +149,13 @@
     "conclusion": "success",
     "propertyRefresh": "skipped",
     "lastPropertyAttempt": "2026-11-30T08:25:07+00:00"
+  },
+  "publicationRetry": {
+    "failedRunId": 47734156709,
+    "failedStage": "Deploy to GitHub Pages",
+    "error": "Deployment failed, try again later.",
+    "dataRefresh": "completed; source report remains partial because provider requests were blocked",
+    "action": "Retry publication only from current branch HEAD; do not rerun source collection or change schedules",
+    "requestedAt": "2026-12-07 02:14:59 UTC"
   }
 }
