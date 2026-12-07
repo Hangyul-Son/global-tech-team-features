@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-12-06T18:55:00Z",
+  "lastAttempt": "2026-12-07T18:50:00Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -781,20 +781,38 @@
       "companies": [
         "ORCL"
       ],
-      "title": "Oracle Q2 FY2027 earnings · Dec 14 provider date (Oracle date release pending)",
+      "title": "Oracle Q2 FY2027 results (after market close) & earnings call",
       "type": "Earnings",
-      "status": "estimated",
+      "status": "confirmed",
       "date": "2026-12-14",
       "endDate": null,
       "window": null,
-      "time": null,
-      "sourceUrl": "https://stockanalysis.com/stocks/orcl/statistics/",
-      "sourceLabel": "Stock Analysis · Oracle earnings date",
-      "sourceCheckedAt": "2026-11-29T06:39:59Z",
-      "verifiedAt": null,
-      "basis": "Oracle's IR FAQ stated on October 29 that Q2 FY2027 results would be announced on December 14, 2026, but since November 26 the FAQ no longer shows a next-earnings date and Oracle has not issued its formal date announcement (its IR press and event feeds list none as of November 29). The only current support is provider data: Stock Analysis says \"The next confirmed earnings date is Monday, December 14, 2026, after market close.\" Treated as a provider estimate until Oracle announces the date; no release or call time is assumed.",
+      "time": "Results after U.S. market close; call 4:00 p.m. CT (December 15, 06:00 Hong Kong)",
+      "sourceUrl": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+      "sourceLabel": "Oracle IR · Dec 7 earnings date announcement",
+      "sourceCheckedAt": "2026-12-07T18:50:00Z",
+      "verifiedAt": "2026-12-07T18:50:00Z",
+      "basis": "Oracle's December 7, 2026 release (08:00 ET, PR Newswire; also on its IR site) says \"Oracle Corporation today announced that its second quarter fiscal year 2027 results will be released on Monday, December 14th, after the close of the market. Oracle will host a conference call and live webcast at 4:00 p.m. Central Time to discuss the financial results.\" Oracle's IR event feed lists \"Q2 FY27 Earnings\" on December 14, 2026, 16:00–17:00 CT. This company confirmation replaces the provider estimate carried since November 26. No clock time is given for the results release itself beyond \"after the close of the market\".",
       "importance": "OCI growth, AI data-center capex, RPO conversion, margins and funding requirements.",
       "sources": [
+        {
+          "label": "Oracle IR · Sets the Date for Q2 FY2027 earnings (Dec 7)",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-07T18:50:00Z"
+        },
+        {
+          "label": "Oracle IR event · Q2 FY27 Earnings, Dec 14 4:00 p.m. CT",
+          "url": "https://investor.oracle.com/events-and-presentations/event-details/2026/Q2-FY27-Earnings/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-07T18:50:00Z"
+        },
+        {
+          "label": "PR Newswire · Oracle Sets the Date for Q2 FY2027 earnings (Dec 7, 08:00 ET)",
+          "url": "https://www.prnewswire.com/news-releases/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-302958203.html",
+          "kind": "official",
+          "checkedAt": "2026-12-07T18:50:00Z"
+        },
         {
           "label": "Stock Analysis · next earnings date Dec 14, after market close",
           "url": "https://stockanalysis.com/stocks/orcl/statistics/",
@@ -816,7 +834,12 @@
       ],
       "timingWindow": null,
       "estimateKind": null,
-      "dateConflict": "Providers disagree: Stock Analysis statistics page shows Monday December 14 after market close (checked Nov 29); its overview page showed \"Est. Earnings Dec 9, 2026\" on Nov 26; other calendars list Dec 9 or Dec 10. Oracle's own Oct 29 FAQ wording (Dec 14) could not be reproduced on Nov 26 or Nov 29."
+      "dateConflict": "Oracle's December 7 announcement confirms December 14, matching its October 29 FAQ wording and Stock Analysis; it supersedes provider calendars that had listed December 9 or 10.",
+      "startAt": "2026-12-14T22:00:00Z",
+      "endAt": "2026-12-14T23:00:00Z",
+      "sourceTimeZone": "America/Chicago",
+      "timeCertainty": "verified",
+      "timeCheckedAt": "2026-12-07T18:50:00Z"
     },
     {
       "id": "CRM-2026-12-earnings",
@@ -989,22 +1012,26 @@
       "date": "2026-12-17",
       "endDate": null,
       "window": null,
-      "time": "14:30 MST (16:30 EST / Dec 18, 05:30 HKT)",
+      "time": "2:30 p.m. MT call (December 18, 05:30 Hong Kong)",
       "sourceUrl": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
       "sourceLabel": "Micron official November 19, 2026 Q1 FY2027 earnings call notice",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-07T18:55:00Z",
       "verifiedAt": "2026-11-20T17:07:14.977Z",
-      "basis": "On November 19, Micron officially announced a fiscal FIRST QUARTER earnings conference call for THURSDAY December 17, 2026 at 2:30 p.m. US Mountain time (MST, 21:30 UTC, Friday December 18 05:30 Hong Kong). Supersedes the previously displayed provider ESTIMATE of December 23. No fiscal Q1 results, guidance, or earnings release time beyond the webcast has been announced in this source.",
+      "basis": "On November 19, Micron officially announced a fiscal FIRST QUARTER earnings conference call for THURSDAY December 17, 2026 at 2:30 p.m. US Mountain time (MST, 21:30 UTC, Friday December 18 05:30 Hong Kong). Supersedes the previously displayed provider ESTIMATE of December 23. No fiscal Q1 results, guidance, or earnings release time beyond the webcast has been announced in this source. Rechecked December 7 on Micron's IR press-release feed: \"will hold its fiscal first quarter earnings conference call on Thursday, Dec. 17, 2026, at 2:30 p.m. Mountain time.\" The call time is now normalized (21:30 UTC).",
       "importance": "Official HBM/DRAM supply, AI memory pricing and FY27 guidance catalyst; previously inaccurate December 23 estimate replaced.",
       "sources": [
         {
           "label": "Micron Nov 19 FY2027 Q1 earnings confirmation",
           "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
           "kind": "official",
-          "checkedAt": "2026-11-20T17:07:14.977Z"
+          "checkedAt": "2026-12-07T18:55:00Z"
         }
       ],
-      "dateConflict": "MarketBeat estimates December 23 versus Stock Analysis December 16. No company-confirmed date was established."
+      "dateConflict": "Micron's November 19 announcement (December 17) supersedes earlier provider estimates of December 16 (Stock Analysis) and December 23 (MarketBeat).",
+      "startAt": "2026-12-17T21:30:00Z",
+      "sourceTimeZone": "America/Denver",
+      "timeCertainty": "verified",
+      "timeCheckedAt": "2026-12-07T18:55:00Z"
     },
     {
       "id": "AMZN-2026-10-earnings",

@@ -175,6 +175,14 @@ class ComposeTests(unittest.TestCase):
         self.assertNotIn('Warning 3', html + text)
         self.assertIn('+ 3 more', html)
 
+    def test_conflict_flag_only_for_unconfirmed_dates(self):
+        data = {'companies': DATA['companies'], 'events': [
+            event('nvda-old-conflict', ['NVDA'], '2026-11-27', dateConflict='Superseded provider estimate.'),
+            event('nvda-open-conflict', ['NVDA'], '2026-11-28', status='estimated', verifiedAt=None,
+                  dateConflict='Providers disagree.')]}
+        _subject, _text, html = brief.compose(data, TODAY, 'unchanged', {}, brief.DEFAULT_SITE)
+        self.assertEqual(html.count('dates differ by source'), 1)
+
     def test_short_labels(self):
         self.assertEqual(brief.short_title('Oracle Q2 FY2027 earnings · Dec 14 provider date (Oracle date release pending)'),
                          'Oracle Q2 FY2027 earnings')

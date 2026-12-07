@@ -482,7 +482,7 @@ def event_html(r, section_key):
         meta.append(esc(' · '.join(r['labels'][:3])))
     if r['status'] in STATUS_TAGS:
         meta.append(f'<span style="color:{WARN};font-style:italic">{STATUS_TAGS[r["status"]]}</span>')
-    if r['conflict']:
+    if r['conflict'] and r['status'] != 'confirmed':  # once confirmed, the note is only history
         meta.append(f'<span style="color:{WARN}">dates differ by source</span>')
     if section_key == 'today' and r['ongoing'] and r['timeShort']:
         meta.append(esc(r['timeShort']))
