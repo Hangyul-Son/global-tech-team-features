@@ -1,0 +1,154 @@
+/* Model updates page. Layout, sidebar, top bar, filters and dialogs come from events.css. */
+
+/* One colour per step, taken from the calendar's event palette. */
+.stage-needs{--stage:#925b10;--stage-bg:#fff6e8;--stage-border:#dfbd85}
+.stage-progress{--stage:#1e53b5;--stage-bg:#edf3ff;--stage-border:#a8bfe9}
+.stage-done{--stage:#7043ad;--stage-bg:#f4effb;--stage-border:#c4aee3}
+.stage-published{--stage:#116b60;--stage-bg:#edf8f5;--stage-border:#a2d1c6}
+.stage-upcoming,.stage-skipped{--stage:#4e6077;--stage-bg:#f0f3f7;--stage-border:#b9c4d2}
+.stage-tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:4px;background:var(--stage-bg);color:var(--stage);border:1px solid var(--stage-border);white-space:nowrap}
+
+/* Top bar: save state and edit access. */
+.models-page .topbar>div{gap:14px}
+.save-status{font-size:12px;color:#6c7c91;white-space:nowrap}
+.save-status.ok{color:#116b60}
+.save-status.failed{color:#9e3939;font-weight:600}
+.access-button{font-size:12px;font-weight:600;border:1px solid #285bb9;background:#285bb9;color:#fff;border-radius:4px;padding:5px 11px;white-space:nowrap}
+.access-button:hover{background:#214f9d}
+.access-button.unlocked{background:#fff;color:#345b8a;border-color:var(--line);font-weight:500}
+.access-button.unlocked:hover{background:#f5f8fd}
+.notice{margin:0 0 12px;padding:11px 14px;border:1px solid #dec48b;border-radius:6px;background:#fff8e9;color:#7d5c23;font-size:13px;line-height:1.6}
+.notice p{margin:0}
+.notice p+p{margin-top:8px}
+.notice-actions{display:flex;align-items:center;gap:12px;margin:7px 0 2px}
+.models-page .month-navigation h2{min-width:0}
+
+/* Buttons shared by cards, dialogs and notices. */
+.primary-action{font-size:12px;font-weight:600;border:1px solid #285bb9;background:#285bb9;color:#fff;border-radius:4px;padding:6px 11px;white-space:nowrap}
+.primary-action:hover{background:#214f9d}
+.primary-action:disabled{background:#8fa9d6;border-color:#8fa9d6;cursor:default}
+.secondary-action{font-size:12px;border:1px solid #cfd8e3;background:#fff;color:#394e69;border-radius:4px;padding:6px 11px;white-space:nowrap}
+.secondary-action:hover{background:#f5f8fd}
+.group-tag{font-size:10px;letter-spacing:.4px;text-transform:uppercase;color:#6c7c91;border:1px solid var(--line);border-radius:3px;padding:0 5px;white-space:nowrap}
+.group-tag.coverage{color:#916a13;border-color:#e5d6ab;background:#fffaf0}
+.blank{color:#a3afbe}
+
+/* Sidebar: every tracked model opens its history; a small count marks open work. */
+.model-row{width:100%;border:0;background:none;color:inherit;font:inherit;font-size:13px;text-align:left;padding:0 5px;margin:0 -5px;border-radius:4px}
+.model-row:hover{background:#263445}
+.model-flag{margin-left:auto;flex:none;min-width:17px;height:17px;padding:0 4px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;background:var(--stage-bg);color:var(--stage)}
+.model-flag+.coverage-star{margin-left:0}
+
+/* Board: four columns, one card per model and quarter. */
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:2px 16px 16px;align-items:start}
+.board>.empty,.board>.loading-error{grid-column:1 / -1}
+.board-column{min-width:0;padding:10px;background:#f7f9fb;border:1px solid var(--line);border-top:3px solid var(--stage);border-radius:7px}
+.column-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.column-head h3{display:flex;align-items:center;gap:7px;margin:0;font-size:13px;font-weight:650;color:#2c405a}
+.column-head .legend-dot{width:8px;height:8px;background:var(--stage)}
+.column-head .count-pill{background:#fff;border-color:var(--stage-border);color:var(--stage);font-weight:650}
+.column-hint{margin:3px 0 9px;font-size:11px;color:#76869b}
+.card-list{display:flex;flex-direction:column;gap:8px}
+.column-empty{margin:6px 2px 4px;font-size:12px;color:#7a889c}
+.model-card{display:flex;flex-direction:column;gap:5px;min-width:0;padding:9px 10px 10px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--stage);border-radius:6px}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.card-title{display:flex;align-items:baseline;gap:7px;min-width:0;padding:0;border:0;background:none;text-align:left;color:var(--ink)}
+.card-title:hover .card-name{text-decoration:underline}
+.card-ticker{flex:none;font-size:13px;font-weight:700;letter-spacing:.2px}
+.card-name{font-size:13px;color:#5b6c84;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card-quarter{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--stage)}
+.note-mark{font-size:10px;font-weight:500;color:#6c7c91;border:1px dashed #b9c4d2;border-radius:3px;padding:0 4px}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:#63748b}
+.wait-pill{flex:none;font-size:11px;padding:1px 7px;border-radius:10px;background:#f0f3f7;color:#53657b;white-space:nowrap;font-variant-numeric:tabular-nums}
+.wait-pill.long{background:#fdecec;color:#9e3939;font-weight:600}
+.card-actions{display:flex;align-items:center;gap:7px;margin-top:3px}
+.assigned-name{flex:1;font-size:12px;font-weight:600;color:#394e69}
+
+/* The analyst button of a card or plan row, and the one list of names it opens. */
+.assign-button{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:12px;font-weight:600;text-align:left;border:1px solid #9fb8e3;border-radius:4px;padding:6px 8px;background:#f5f8fd;color:#214f9d}
+.assign-button:hover{background:#eaf1fc}
+.assign-button.assigned{border-color:#cfd8e3;background:#fff;color:#394e69;font-weight:500}
+.assign-button.assigned:hover{background:#f5f8fd}
+.assign-button[aria-expanded=true]{border-color:#285bb9;box-shadow:0 0 0 2px #285bb922}
+.assign-text{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.assign-button .caret{flex:none;font-size:10px;color:#7b8ba1}
+.assign-menu{position:fixed;z-index:60;left:8px;top:8px;display:flex;flex-direction:column;min-width:240px;max-width:calc(100vw - 16px);max-height:calc(100vh - 16px);overflow:auto;padding:5px;background:#fff;border:1px solid #c9d3df;border-radius:7px;box-shadow:0 14px 36px #13253d33}
+.menu-title{margin:4px 8px 5px;font-size:11px;letter-spacing:.4px;text-transform:uppercase;color:#6c7c91}
+.assign-menu button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;border:0;border-radius:4px;background:none;padding:8px;font-size:13px;color:var(--ink);text-align:left}
+.assign-menu button:hover,.assign-menu button:focus-visible{background:#eef3fb}
+.assign-menu button[aria-checked=true]{font-weight:650;color:#214f9d}
+.assign-menu button[aria-checked=true] .menu-name::after{content:" ✓"}
+.menu-load{flex:none;font-size:11px;font-weight:400;color:#76869b;white-space:nowrap}
+.assign-menu .menu-remove{margin-top:4px;padding-top:10px;border-top:1px solid var(--line);border-radius:0 0 4px 4px;color:#9e3939}
+.assign-menu.sheet{left:8px;right:8px;top:auto;bottom:8px;max-width:none;padding:8px;box-shadow:0 0 0 100vmax #14243b47,0 14px 36px #13253d33}
+.assign-menu.sheet button{padding:13px 10px;font-size:15px}
+
+/* Plan and history tables. */
+.plan-section{padding:2px 16px 16px}
+.plan-section .section-heading{margin:8px 0 10px}
+.section-heading h3{margin:0;font-size:15px;font-weight:600}
+#history-panel{padding:2px 16px 16px}
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:6px}
+.data-table{width:100%;border-collapse:separate;border-spacing:0;text-align:left;font-size:13px}
+.data-table th,.data-table td{padding:10px 12px;vertical-align:top;border-bottom:1px solid var(--line)}
+.data-table thead th{background:#f8fafc;font-size:11px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;color:#6c7d92;white-space:nowrap}
+.data-table tbody tr:last-child>*{border-bottom:0}
+.data-table tbody th{font-weight:600;color:#263e5d;white-space:nowrap}
+.data-table small{display:block;margin-top:2px;font-size:11px;color:#78869a}
+.row-title,.row-link{padding:0;border:0;background:none;text-align:left;font-size:13px;color:#263e5d}
+.row-title b{margin-right:4px;font-weight:700}
+.row-link{color:#214f9d;font-weight:600;white-space:nowrap}
+.row-title:hover,.row-link:hover{text-decoration:underline}
+.cell-count{display:inline-block;min-width:22px;font-weight:700;color:#263e5d;font-variant-numeric:tabular-nums}
+.cell-count.zero{font-weight:400;color:#a3afbe}
+.chip-row{display:inline-flex;flex-wrap:wrap;gap:5px;vertical-align:top;max-width:calc(100% - 26px)}
+.item-chip{font-size:11px;font-weight:650;border:1px solid var(--stage-border);background:var(--stage-bg);color:var(--stage);border-radius:4px;padding:2px 6px;white-space:nowrap}
+.item-chip span{font-weight:400}
+.unassigned-row>*{background:#fffbf3}
+.table-note{margin:8px 2px 0;font-size:11px;color:#76869b}
+.plan-table tr.unconfirmed-row>td{border-bottom:1px dotted #9aaac0}
+.plan-table .assign-button{width:100%;min-width:150px;max-width:230px}
+.plan-table td:last-child{width:26%}
+.model-group th{background:#f4f6f9;padding-block:8px}
+.model-group:not(:first-child) th{border-top:1px solid var(--line)}
+.note-cell{max-width:260px;color:#5e6d80;overflow-wrap:anywhere}
+
+/* Dialogs: update details, model history, edit access. */
+#item-dialog{width:660px}
+#model-dialog{width:780px}
+.model-table td{white-space:nowrap}
+dialog .dialog-tags{display:flex;align-items:center;gap:8px;margin:14px 0 0}
+dialog h3{margin:20px 0 8px;font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:#63748b}
+dialog dl{margin:14px 0 4px}
+.model-id{font-size:14px;font-weight:500;letter-spacing:0;color:#74879e}
+.stack-form{display:flex;flex-direction:column;gap:12px;margin:16px 0 6px}
+.stack-form label{display:flex;flex-direction:column;gap:5px;font-size:12px;color:#5e6d80}
+.stack-form input,.stack-form select{min-width:0;font-size:14px;border:1px solid #cfd8e3;border-radius:5px;padding:8px 9px;background:#fff;color:var(--ink)}
+.stack-form input:disabled,.stack-form select:disabled{background:#f4f6f8;color:#5e6d80;opacity:1}
+.date-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.form-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.form-status{font-size:12px;color:#5e6d80}
+.form-status.failed{color:#9e3939;font-weight:600}
+.move-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.change-log{list-style:none;max-height:230px;margin:0;padding:0;overflow:auto;border:1px solid var(--line);border-radius:5px;font-size:13px}
+.change-log li{display:grid;grid-template-columns:140px minmax(0,1fr);gap:10px;padding:8px 10px;border-bottom:1px solid var(--line);color:#3d5270}
+.change-log li:last-child{border-bottom:0}
+.change-log time{font-size:12px;color:#7f8da1}
+.change-log span{overflow-wrap:anywhere}
+.log-empty{font-size:13px}
+.add-quarter{margin-top:16px;font-size:13px}
+.add-quarter summary{cursor:pointer;color:#546b8c}
+.add-quarter p{font-size:13px;margin:8px 0 0}
+
+/* Confirmation of each change, with undo. */
+.toast{position:fixed;left:50%;bottom:22px;z-index:40;transform:translateX(-50%);display:flex;align-items:center;gap:14px;max-width:calc(100% - 28px);padding:10px 14px;background:#1a2633;color:#fff;border-radius:7px;font-size:13px;box-shadow:0 12px 34px #13253d40}
+.toast.error{background:#8f2f2f}
+.toast-undo{flex:none;border:1px solid #6f7f93;background:none;color:#fff;border-radius:4px;padding:3px 10px;font-size:12px;font-weight:600}
+.toast-undo:hover{background:#2c3b4c}
+
+@media(max-width:1150px){.board{gap:9px;padding-inline:12px}.board-column{padding:8px}.plan-section,#history-panel{padding-inline:12px}}
+@media(max-width:1000px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.models-page .topbar>div{gap:9px}.save-status{font-size:11px}}
+@media(max-width:560px){.board{grid-template-columns:1fr;padding-inline:9px}.plan-section,#history-panel{padding-inline:9px}.models-page #help-button,.access-prefix,.save-status.ok{display:none}.access-button{max-width:42vw;overflow:hidden;text-overflow:ellipsis;padding:5px 8px;font-size:11px}.data-table th,.data-table td{padding:9px 8px}.history-table,.workload-table,.model-table{min-width:640px}.date-row{grid-template-columns:1fr}.change-log li{grid-template-columns:1fr;gap:2px}.toast{left:10px;right:10px;bottom:12px;transform:none;max-width:none;justify-content:space-between}.models-page .filters .export-actions{width:100%;margin-left:0}
+/* Upcoming earnings as stacked rows, so the analyst button is on screen without sideways scrolling. */
+.plan-table,.plan-table tbody{display:block}.plan-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.plan-table tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;align-items:center;padding:11px 10px;border-bottom:1px solid var(--line)}.plan-table tbody tr:last-child{border-bottom:0}.plan-table tbody tr.unconfirmed-row{border-bottom-style:dotted;border-bottom-color:#9aaac0}.plan-table tbody td,.plan-table tbody tr.unconfirmed-row>td{display:block;width:auto;padding:0;border:0;min-width:0}.plan-table td.plan-model{grid-area:1/1}.plan-table td.plan-quarter{grid-area:1/2;text-align:right}.plan-table td.plan-when{grid-area:2/1;font-size:12px;color:#5e6d80}.plan-table td.plan-when small{display:inline;margin-left:6px}.plan-table td.plan-status{grid-area:2/2;text-align:right}.plan-table td.plan-assign{grid-area:3/1/auto/-1;width:auto}.plan-table .assign-button{max-width:none;padding:9px 10px}.plan-table .badge.unannounced{display:none}}

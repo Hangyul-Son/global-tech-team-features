@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="description" content="Which earnings models need an update, who is doing each one, and when it was done and published.">
+<title>Model updates · Global Tech</title>
+<link rel="stylesheet" href="css/events.css">
+<link rel="stylesheet" href="css/models.css">
+<script src="js/calendar-utils.js" defer></script>
+<script src="js/model-tracker.js" defer></script>
+<script src="js/github-store.js" defer></script>
+<script src="js/models.js" defer></script>
+</head>
+<body class="models-page">
+<a class="skip-link" href="#main">Skip to model updates</a>
+<aside class="sidebar" id="sidebar" aria-label="Tracked models">
+  <div class="sidebar-head"><a class="brand" href="index.html">Global Tech</a><button id="close-universe" class="icon-button" aria-label="Close model list">×</button></div>
+  <nav class="side-nav" aria-label="Pages"><a href="index.html">Earnings &amp; events</a><a href="models.html" aria-current="page">Model updates</a></nav>
+  <section class="sidebar-section"><div class="section-label">OUR COVERAGE <span id="coverage-count"></span></div><div id="coverage-list"></div></section>
+  <section class="sidebar-section"><div class="section-label">OTHERS <span id="others-count"></span></div><div id="others-list"></div></section>
+  <div class="side-bottom"><span id="model-count"></span> models tracked · ★ Coverage<br>Earnings updates only</div>
+</aside>
+<div class="app">
+<header class="topbar">
+  <div><button id="open-universe" class="icon-button" aria-label="Open model list" aria-expanded="false" aria-controls="sidebar">☰</button><h1>Model updates</h1></div>
+  <div><time id="today-label"></time><span id="save-status" class="save-status" role="status" aria-live="polite"></span><button id="access-button" class="access-button" type="button">Unlock editing</button><button id="help-button" class="text-button" type="button">How it works</button></div>
+</header>
+<main id="main">
+<div id="notice" class="notice" role="alert" hidden></div>
+<section class="event-workspace" aria-label="Model updates">
+  <div class="toolbar">
+    <div class="view-switch" role="group" aria-label="View"><button id="view-board" type="button" aria-pressed="true">▦ Board</button><button id="view-plan" type="button" aria-pressed="false">☷ Plan</button><button id="view-history" type="button" aria-pressed="false">↺ History</button></div>
+    <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search models or analysts…" aria-label="Search models or analysts"></label>
+  </div>
+  <div class="filters">
+    <label>Models<select id="filter-group"><option value="all">All models</option><option value="coverage">★ Our coverage</option><option value="others">Others</option></select></label>
+    <label>Analyst<select id="filter-analyst"><option value="all">All analysts</option></select></label>
+    <button id="clear-filters" class="text-button" type="button">Reset</button>
+    <div class="export-actions"><button id="download-csv" type="button">Download history (.csv)</button></div>
+  </div>
+  <div class="month-toolbar"><div class="month-navigation"><h2 id="view-title">Board</h2></div><span id="results-count" role="status" aria-live="polite"></span></div>
+  <div id="board-panel" class="board" aria-label="Update board"><p class="empty">Loading model updates…</p></div>
+  <div id="plan-panel" hidden></div>
+  <div id="history-panel" hidden></div>
+</section>
+<p class="data-note" id="view-note"></p>
+<footer><p id="freshness">Loading…</p><div><a href="index.html">Earnings calendar</a><a id="history-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">Full change log ↗</a><button id="footer-help" class="text-button" type="button">How it works</button></div></footer>
+<noscript><p class="data-note">Enable JavaScript to use the model update tracker.</p></noscript>
+</main></div>
+
+<dialog id="item-dialog" aria-labelledby="item-title"><div class="dialog-top"><span class="eyebrow">UPDATE DETAILS</span><button class="close-dialog" type="button" aria-label="Close update details">×</button></div><div id="item-detail"></div></dialog>
+
+<dialog id="model-dialog" aria-labelledby="model-title"><div class="dialog-top"><span class="eyebrow">MODEL HISTORY</span><button class="close-dialog" type="button" aria-label="Close model history">×</button></div><div id="model-detail"></div></dialog>
+
+<dialog id="access-dialog" aria-labelledby="access-title"><div class="dialog-top"><span class="eyebrow">EDIT ACCESS</span><button class="close-dialog" type="button" aria-label="Close edit access">×</button></div>
+  <div id="access-locked">
+    <h2 id="access-title">Unlock editing</h2>
+    <p>Paste the team key once. It stays in this browser and is only ever sent to GitHub, where the updates are saved. Anyone can view this page without it.</p>
+    <form id="access-form" class="stack-form" autocomplete="off">
+      <label>Team key<input id="access-key" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" required></label>
+      <label>Your name<select id="access-name" required></select></label>
+      <div class="form-actions"><button class="primary-action" type="submit" id="access-submit">Unlock</button><span id="access-status" class="form-status" role="status" aria-live="polite"></span></div>
+    </form>
+  </div>
+  <div id="access-open" hidden>
+    <h2>Editing is unlocked</h2>
+    <p>Changes you make are saved under your name.</p>
+    <div class="stack-form">
+      <label>Your name<select id="access-me"></select></label>
+      <div class="form-actions"><button class="secondary-action" type="button" id="access-lock">Lock this browser</button><span class="form-status">Removes the team key from this browser.</span></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="help-dialog"><div class="dialog-top"><span class="eyebrow">ABOUT THIS PAGE</span><button class="close-dialog" type="button" aria-label="Close help">×</button></div>
+  <h2>Earnings model updates.</h2>
+  <p><strong>What appears here.</strong> Only earnings. When a company we track reports, the Global Tech calendar marks the quarter as reported and it shows up under <strong>Needs update</strong>, the longest-waiting first. Tracked models are our coverage list plus the models under Others.</p>
+  <p><strong>The steps.</strong> Pick an analyst and the update moves to <strong>In progress</strong>. <strong>Mark done</strong> when the model is updated. <strong>Mark published</strong> when the updated model has been published and converted to the final model. Each step records its date.</p>
+  <p><strong>Plan.</strong> Upcoming earnings can be given to an analyst in advance; a planned quarter moves to In progress by itself once the company reports. The workload table shows what each analyst has now and next.</p>
+  <p><strong>History.</strong> Every quarter of every model stays on record: who updated it and when it was assigned, done and published. Open an update to correct a date, change the analyst or add a note; every change is kept in its change log, so mistakes can be traced.</p>
+  <p><strong>Saving.</strong> Changes are saved to the team's GitHub repository, each one as a dated entry that is never removed. Editing needs the team key; without it this page is view-only. The key is stored only in your browser. All dates are Hong Kong dates.</p>
+</dialog>
+
+<div id="assign-menu" class="assign-menu" role="menu" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

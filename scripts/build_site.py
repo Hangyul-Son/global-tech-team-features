@@ -9,7 +9,7 @@ if DEST.is_symlink():
 if DEST.exists():
     shutil.rmtree(DEST)
 DEST.mkdir()
-for name in ['index.html', 'css', 'js', 'data', 'hong-kong-property']:
+for name in ['index.html', 'models.html', 'css', 'js', 'data', 'hong-kong-property']:
     source, target = ROOT / name, DEST / name
     if source.is_dir():
         shutil.copytree(source, target, dirs_exist_ok=True)

@@ -16,7 +16,6 @@
   if (typeof module === 'object' && module.exports) module.exports = api;
   else root.GitHubStore = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
-  const API_VERSION = '2022-11-28';
   const MESSAGES = {
     auth: 'This team key no longer works (expired, revoked or mistyped). Ask for the current key.',
     forbidden: 'This key is not allowed to save here. It needs "Contents: Read and write" on the repository.',
@@ -71,10 +70,12 @@
     let token = options.token || null;
 
     async function call(method, url, body, headers) {
+      // Only headers that GitHub documents as accepted from web pages (Accept, Authorization,
+      // Content-Type, If-None-Match): anything else would make the browser block the call.
       const init = {
         method,
         cache: 'no-store',
-        headers: { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': API_VERSION, ...(headers || {}) },
+        headers: { Accept: 'application/vnd.github+json', ...(headers || {}) },
       };
       if (token) init.headers.Authorization = `Bearer ${token}`;
       if (body !== undefined) {
@@ -100,7 +101,7 @@
       if (result.status === 401) return new StoreError('auth', message);
       if (result.status === 403 || result.status === 429) {
         if (result.status === 429 || header('x-ratelimit-remaining') === '0' || header('retry-after') || /rate limit/i.test(message)) {
-          return new StoreError('rate-limit', message, { resetAt: Number(header('x-ratelimit-reset')) || null });
+          return new StoreError('rate-limit', message, { resetAt: Number(header('x-ratelimit-reset')) || null, retryAfter: Number(header('retry-after')) || null });
         }
         return new StoreError('forbidden', message);
       }
@@ -150,7 +151,9 @@
     }
 
     function identity(author) {
-      return author && author.name ? { name: String(author.name).slice(0, 100), email: author.email || 'model-tracker@users.noreply.github.com' } : undefined;
+      // The saved history shows the analyst's name. The address is a placeholder that cannot
+      // belong to anyone, so no GitHub account or real mailbox is attached to the entry.
+      return author && author.name ? { name: String(author.name).slice(0, 100), email: author.email || 'model-tracker@noreply.invalid' } : undefined;
     }
 
     async function write(text, details) {
@@ -182,19 +185,28 @@
     }
 
     // Read the latest file, let `transform` produce the new text, save; repeat on top of
-    // the newer file whenever somebody else saved first.
+    // the newer file whenever somebody else saved first. `transform` returns the new text,
+    // or { text, message } to word the history entry itself, or null when there is nothing
+    // to change (the file is then left alone and its history gets no entry).
     async function update(transform, details) {
-      const attempts = (details && details.attempts) || 6;
+      const options = details || {};
+      const attempts = options.attempts || 6;
       let lastError = null;
       for (let attempt = 0; attempt < attempts; attempt += 1) {
         if (attempt) await wait(150 * attempt + Math.floor(Math.random() * 200));
         const current = await read();
-        const next = await transform(current.text, current);
-        if (typeof next !== 'string') throw new Error('Nothing to save.');
+        const produced = await transform(current.text, current);
+        const detailed = produced !== null && typeof produced === 'object';
+        const next = detailed ? produced.text : produced;
+        if (next === null || next === undefined || next === current.text) {
+          return { text: current.text, sha: current.sha, commit: null, unchanged: true, attempts: attempt + 1 };
+        }
+        if (typeof next !== 'string') throw new Error('The new tracker file must be text.');
+        const info = { ...options, message: (detailed && produced.message) || options.message };
         try {
           const saved = current.missing === 'branch'
-            ? await createBranch(next, details || {})
-            : await write(next, { ...(details || {}), sha: current.sha });
+            ? await createBranch(next, info)
+            : await write(next, { ...info, sha: current.sha });
           return { text: next, sha: saved.sha, commit: saved.commit, attempts: attempt + 1 };
         } catch (error) {
           // 'no-branch': the branch vanished between read and write; the next round starts it again.

@@ -1,6 +1,8 @@
 # Global Tech
 
-A public, read-only research calendar for semiconductor, software and AI infrastructure catalysts. Calendar and list views share the same dataset and filters. Visitors can browse, filter and open source briefs; there are no write endpoints, event editors or credentials in the client.
+A public, read-only research calendar for semiconductor, software and AI infrastructure catalysts. Calendar and list views share the same dataset and filters. Visitors can browse, filter and open source briefs; the calendar has no write endpoints, event editors or credentials in the client.
+
+A second page, **Model updates** (`models.html`), tracks which earnings models need updating, who is doing each one and when it was done and published. It is the only part of the site that saves anything, and only for teammates who hold the team key; see [Model updates](#model-updates).
 
 ## Run locally
 
@@ -17,7 +19,8 @@ Python 3.10+ is sufficient to serve, validate, build and refresh sources. There 
 python3 -m unittest discover -s tests -v
 node --check js/calendar-utils.js
 node --check js/events.js
-node --test tests/calendar-utils.test.cjs
+node --check js/model-tracker.js && node --check js/github-store.js && node --check js/models.js
+node --test tests/calendar-utils.test.cjs tests/model-tracker.test.cjs tests/github-store.test.cjs tests/model-tracker-script.test.cjs
 python3 scripts/build_site.py
 ```
 
@@ -31,6 +34,14 @@ python3 tests/timezone_export_smoke.py
 ```
 
 These checks exercise both views, priority filtering, source details, keyboard dismissal, empty states, safe text rendering, cross-month events and the mobile layout. They freeze the browser clock to the dataset's seed month. They do not validate external websites or licensed feeds.
+
+The Model updates page has its own browser check, which needs Node Playwright with Chromium and no running server:
+
+```sh
+node tests/models_smoke.cjs
+```
+
+It drives the page against an in-memory stand-in for GitHub (`tests/fake-github.cjs`): view-only mode, unlocking, assign → done → published with undo, planning, keyboard use, two people saving at once, a lost connection, a key that stops working, the daily snapshot fallback and the phone layout. Nothing is sent to the real GitHub.
 
 ## Coverage
 
@@ -77,6 +88,8 @@ All 12 coverage companies have a sourced day-level next earnings date as of Octo
 
 Dates and optional `endDate` use `YYYY-MM-DD` in the published event calendar. Conference sessions can be combined into their parent event, preserving their evidence and timing details in its brief; Oracle AI World uses this presentation. Other separately tracked keynotes remain distinct events. Published clock times are normalized to UTC instants with an IANA source timezone. The client converts those instants and their dates to the selected timezone, accounting for daylight saving. Hong Kong is the default, with an explicit Browser timezone option and common cities. Date-only entries retain their published source date; a clock time or day rollover is never invented for them. The today indicator follows the selected timezone. Past scheduled dates stay in their historical month and display “Past date”; they cannot appear in the undated radar. The October 14 ASML results, October 14 Anthropic investor day, October 12–15 OCP edition and October 6 Marvell investor day are dated entries. Future GTC editions, CEO keynotes, Ignite and re:Invent use published schedules.
 
+Every Earnings event also carries `fiscalPeriod` in the form `FY2027-Q3`: the company's own fiscal year and quarter, taken from its announcement and never worked out from the calendar month (NVIDIA's November 2026 report is `FY2027-Q3`; TSMC's October 2026 report is `FY2026-Q3`). The Model updates page uses it to name the quarter that needs a model update, so a dated earnings event of a tracked model without it fails the tests, as do two events for the same quarter.
+
 Dates checked more than 14 days ago display a recheck label. Check timestamps prove a source review, not a guarantee that the schedule cannot change. Status labels distinguish estimates and media-reported dates without changing event-type colors.
 
 ### Approximate timing is distinct from an exact date
@@ -101,11 +114,65 @@ The command never automatically modifies reviewed events or promotes a publicati
 
 The source-check report is linked from the website footer. Current reviewed earnings sources and their timestamps are also included in each event brief, including multiple sources where useful. Static publisher pages can lag; vendor estimates are not promises.
 
-There is no live licensed Bloomberg or Refinitiv API connection. Bloomberg reporting is attributed through public reporting; FT Markets' public forecasts page credits LSEG for data. Neither is represented as authenticated terminal access. Visitors cannot edit events. Manual changes remain available through Codex or Claude; the daily 3 a.m. Claude routine below is the recurring maintenance path.
+There is no live licensed Bloomberg or Refinitiv API connection. Bloomberg reporting is attributed through public reporting; FT Markets' public forecasts page credits LSEG for data. Neither is represented as authenticated terminal access. Visitors cannot edit events (the Model updates page saves only its own file, on its own branch). Manual changes remain available through Codex or Claude; the daily 3 a.m. Claude routine below is the recurring maintenance path.
+
+## Model updates
+
+`models.html` answers one question for the team: **which earnings models still need updating, and who has them?** It uses the calendar's theme and only looks at earnings.
+
+**Which models.** The 12 coverage companies (the same list as the calendar, marked ★) plus a second group, **Others**, listed in `data/model-tracker.json`: Qualcomm, Arm, Cloudflare, CrowdStrike and Palo Alto Networks.
+
+**Where the pending list comes from.** Nobody maintains it by hand. Each Earnings event of a tracked model is one quarter to update, named by the event's `fiscalPeriod`. A quarter moves to **Needs update** once its event is `confirmed` and its date has passed (the published clock time if there is one, otherwise the end of that Hong Kong day). An estimated or media-reported date never counts as reported. The daily routine keeps those events current, so the list follows the calendar.
+
+**The steps.** Needs update → *choose an analyst* → In progress → **Mark done** → Done · to publish → **Mark published** → Published. Published means the updated model is published and converted to the final model. Each step records its Hong Kong date, and the quarter that has waited longest is always at the top. Open a card to correct a date, change the analyst, add a note, move a quarter back, or mark it as needing no update.
+
+**Plan.** Upcoming earnings can be given to an analyst ahead of time; the workload table shows what each analyst has in progress, planned, done and recently published. A planned quarter moves to In progress by itself once the company reports. The address `models.html#plan` opens this view directly.
+
+**History.** Every quarter of every model stays on record with its analyst and its assigned, done and published dates, and each quarter keeps a change log of who changed what and when. History from before the tracker can be added from a model's page (*Add an earlier quarter*). The History view downloads as CSV.
+
+### Saving and the team key
+
+The site has no server. Saved updates live in one file, `model-updates.json`, on the **`model-tracker-data`** branch of this repository, and the page writes to it through the GitHub API. Every change is a commit under the analyst's name, so nothing is ever overwritten without a trace; the page's *Full change log* link opens that history. If two people save at the same moment, both changes are kept.
+
+Viewing needs nothing. Editing needs the **team key**, a GitHub fine-grained personal access token that each teammate pastes once per browser (*Unlock editing*) together with their name. The key stays in that browser's storage and is only ever sent to `api.github.com`.
+
+To create the key (repository owner, once):
+
+1. GitHub → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+2. Repository access: **Only select repositories** → `global-tech-team-features`.
+3. Permissions → Repository permissions → **Contents: Read and write**. Nothing else.
+4. Choose the longest expiry offered, generate, and share the `github_pat_…` value with the team privately. Never commit it.
+
+The first save creates the `model-tracker-data` branch by itself. When the key expires or is revoked, the page says so and asks for the current one; unsaved changes wait and are saved after unlocking again. To take access away from someone, revoke the key on the same GitHub page and share a new one.
+
+What the key allows: reading and changing files in this one repository, including the published site, and nothing else on the account. Share it only with people who may do that. The repository is public, so the saved updates (analyst names, dates and notes) are public too; do not put anything confidential in a note.
+
+To change the analysts or the Others group, edit `data/model-tracker.json`. A model taken off the list keeps its history.
+
+### Daily snapshot
+
+`node scripts/model_tracker.cjs --backup`, run by the daily routine, copies the saved updates into `data/model-tracker-backup.json` on the default branch. The page falls back to that snapshot, view-only and saying so, when GitHub cannot be reached, and it is a second copy of the team's history. The script only replaces the snapshot with data that is at least as complete: if the saved file is damaged, older or missing quarters, it keeps the snapshot and fails with an explanation. Without `--backup` it just prints the pending list and the calendar checks.
+
+### If updates go missing
+
+Nothing is deleted by the page, so the data can always be put back.
+
+- **A wrong change:** open the quarter and correct it, or use its *Move back* buttons. The change log keeps both.
+- **The saved file was damaged or reset:** on GitHub, open `model-updates.json` on the `model-tracker-data` branch → *History*, open the last good version, and commit its contents as the file again.
+- **The branch was deleted:** restore it from GitHub's *Branches* page if it is still offered there. Otherwise rebuild it from the snapshot (yesterday's, or an earlier one from that file's history on the default branch):
+
+  ```sh
+  git show origin/claude/build-tech-finance-site-HRNbI:data/model-tracker-backup.json > /tmp/snapshot.json
+  git switch --orphan model-tracker-data
+  python3 -c "import json; json.dump(json.load(open('/tmp/snapshot.json'))['state'], open('model-updates.json', 'w'), indent=1)"
+  git add model-updates.json && git commit -m "Restore model updates from the daily snapshot" && git push origin model-tracker-data
+  ```
+
+After putting back an earlier version, teammates reload the page (a page that had already loaded newer data refuses to save over an older file), and the next snapshot run needs `--replace-snapshot` once to accept it.
 
 ## Daily 3 a.m. routine and email brief
 
-The calendar is maintained by a **Claude Code scheduled task, "Global Tech 3am daily brief"**, which starts at **02:37 Asia/Hong_Kong every day** in a fresh cloud session. It researches what happened overnight and what is coming, edits `data/events.json` under the rules above, runs the checks, pushes the reviewed data to the default branch (which triggers `.github/workflows/deploy-pages.yml`), and then emails the team brief to `hangyul.son@clsa.com`.
+The calendar is maintained by a **Claude Code scheduled task, "Global Tech 3am daily brief"**, which starts at **02:37 Asia/Hong_Kong every day** in a fresh cloud session. It researches what happened overnight and what is coming, edits `data/events.json` under the rules above, runs the checks, refreshes the Model updates snapshot and prints that page's pending list, pushes the reviewed data to the default branch (which triggers `.github/workflows/deploy-pages.yml`), and then emails the team brief to `hangyul.son@clsa.com`.
 
 The brief (`scripts/daily_brief.py`) covers **Today**, the **next 7 days** and the **next 30 days (days 8–30)** in Hong Kong time, plus up to four overnight top stories and short calendar notes. It is written for quick reading: large type, generous line spacing, and each window grouped into Earnings, Conferences & keynotes (one row per conference), Coverage company events and Other companies (condensed). Coverage-company events are starred ★ and highlighted, as on the website, which keeps the full detail. The routine sends it from the owner's connected Gmail account through the Gmail connector attached to the scheduled task; the Resend API (key saved as a network secret for `api.resend.com`, never in the repository) is an optional fallback. Preview it with `python3 scripts/daily_brief.py --result unchanged --dry-run --html-out /tmp/brief.html`.
 

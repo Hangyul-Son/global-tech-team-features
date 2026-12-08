@@ -37,6 +37,17 @@ Preview without sending:
 python3 scripts/daily_brief.py --result unchanged --dry-run --html-out /tmp/brief.html --payload-out /tmp/payload.json
 ```
 
+## Model updates page
+
+The same run keeps the [Model updates](../models.html) page going. That page has no list of its own to maintain: it works out the pending list from the Earnings events in `data/events.json`. A tracked model's quarter appears under **Needs update** once its earnings event is `confirmed` and its date (or published clock time) has passed, labelled with the event's `fiscalPeriod`. Tracked models are the 12 coverage companies plus the ids under `others` in `data/model-tracker.json`.
+
+So the routine's part is small:
+
+1. Keep the earnings events right: the actual report date, status `confirmed`, and the fiscal quarter in `fiscalPeriod` (step 2 of the prompt).
+2. Run `node scripts/model_tracker.cjs --backup` (step 3). It prints the pending list with fiscal quarters and waiting days, points out calendar entries that would keep a reported quarter off the list, and refreshes `data/model-tracker-backup.json`, the daily snapshot of the team's saved updates (who is assigned, done and published dates, history).
+
+The team's saved updates themselves live in `model-updates.json` on the `model-tracker-data` branch and are written only by the page. The routine reads that branch and never changes it.
+
 ## Routine prompt
 
 The scheduled task's prompt points to this section; editing it here changes the next run.
@@ -58,17 +69,26 @@ You are the Global Tech daily 3 a.m. (Hong Kong) research-and-brief routine. Thi
 - Status semantics (confirmed / estimated / reported / unannounced), sources[], basis, sourceCheckedAt, verifiedAt only for first-party confirmations, startAt/endAt in UTC only for published clock times with the correct sourceTimeZone, timingWindow for approximate windows, dateConflict for disagreements.
 - Keep stable ids when a date changes; never duplicate a reporting period; never invent dates, times or durations; keep the 12 starred coverage companies unchanged; preserve history.
 - When results are released, update that event's basis with the headline facts and source rather than adding a duplicate.
+- Every Earnings event carries fiscalPeriod in the form FY2027-Q3: the company's own fiscal year and quarter, taken from its announcement (NVIDIA's November 2026 report is FY2027-Q3), never worked out from the calendar month. Set it when you add an earnings event and keep it when a date changes.
+- The Model updates page lists a quarter under "Needs update" once its Earnings event is confirmed and its date has passed. For the tracked models (the 12 coverage companies plus the ids under "others" in data/model-tracker.json): when the company has reported, make sure the event has the actual report date, status confirmed (the results release is first-party evidence) and its fiscalPeriod; add the next quarter's earnings event as soon as a date is published or estimated; never delete a past earnings event.
 - Update lastAttempt and verificationNote to describe this run honestly. Advance lastSuccessfulRefresh only after a complete review of every tracked company.
 - Do a separate skeptical review pass of every changed field against its source before finishing.
 
 3. Check
   python3 -m unittest discover -s tests -v
   node --check js/calendar-utils.js && node --check js/events.js
-  node --test tests/calendar-utils.test.cjs
+  node --check js/model-tracker.js && node --check js/github-store.js && node --check js/models.js
+  node --test tests/calendar-utils.test.cjs tests/model-tracker.test.cjs tests/github-store.test.cjs tests/model-tracker-script.test.cjs
+  node scripts/model_tracker.cjs --backup
   python3 scripts/build_site.py
 Fix data problems; never weaken tests to publish.
+- node scripts/model_tracker.cjs --backup prints the pending list of the Model updates page (reported quarters that need a model update, with fiscal quarter and days waited; NEW marks a quarter reported since yesterday) and refreshes data/model-tracker-backup.json, the daily snapshot of the team's saved updates. Keep its output for the final report.
+- A line marked ERROR or CHECK about the calendar means an earnings event is keeping a quarter off the list or mislabelling it (for example a date that has passed but is still estimated: check whether the company reported). Fix data/events.json from the sources and run it again.
+- A line saying the saved updates are behind the snapshot or cannot be read means the team's data may have been damaged. Change nothing on the model-tracker-data branch, do not use --replace-snapshot, and report it in the email warnings and the final report.
+- Never edit, rebase, force-push or delete the model-tracker-data branch. The Model updates page is the only writer.
 
 4. Publish
+- data/model-tracker-backup.json counts as data: commit it with the calendar when it changed. If it is the only change, commit and push it the same way ("Model updates snapshot · YYYY-MM-DD HKT"), but the result for the email still describes the calendar (unchanged).
 - If data changed: commit with a clear message ("Daily Global Tech update · YYYY-MM-DD HKT"), fetch and merge any newer commits on the default branch (never overwrite others' work), push, then watch the "Deploy to GitHub Pages" workflow run for that commit with the GitHub tools until it succeeds or fails. If hangyul-son.github.io is reachable, also run python3 scripts/verify_deployment.py --site-url https://hangyul-son.github.io/global-tech-team-features/.
 - Result for the email: published (deploy succeeded), unpublished (pushed but deploy failed or could not be checked), unchanged (no data changes needed), failed or blocked (research or push could not be completed; nothing invented was published).
 
@@ -86,12 +106,13 @@ Fix data problems; never weaken tests to publish.
 - If neither works, say "email not sent" and why in the final report. Never claim an email was sent without a Gmail message id or Resend id, and never send to any other address.
 - Do not commit .daily-brief/.
 
-6. Finish with a short report: Hong Kong run time, result, email status (message id or error), changes with sources, and open issues.
+6. Finish with a short report: Hong Kong run time, result, email status (message id or error), changes with sources, the Model updates summary (how many quarters need an update, are in progress and are done but not published; name the NEW ones with their fiscal quarter), and open issues.
 ```
 
 ## Changing the routine
 
 - Content and rules: edit the prompt above (or README.md) and push; the next run reads it.
+- Model updates: the analysts and the second group of tracked models are in `data/model-tracker.json`; see "Model updates" in README.md.
 - Time or pause: edit the scheduled task in Claude.
 - Recipient: `RECIPIENT` in `scripts/daily_brief.py` is fixed on purpose so a run report cannot redirect mail.
 - Email key: rotate it in the cloud environment's network secrets for `api.resend.com`.

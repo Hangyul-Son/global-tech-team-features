@@ -43,6 +43,8 @@ test('requests carry the key only as a bearer token and never use the browser ca
   const request = github.requests[0];
   assert.equal(request.headers.authorization, `Bearer ${KEY}`);
   assert.equal(request.headers.accept, 'application/vnd.github+json');
+  // Nothing beyond the headers GitHub accepts from web pages, or browsers would block the call.
+  assert.deepEqual(Object.keys(request.headers).sort(), ['accept', 'authorization']);
   assert.equal(request.search, '?ref=model-tracker-data');
   let seen = null;
   const spy = Store.createStore({ storage, token: KEY, fetch: async (url, init) => { seen = { url, init }; return { status: 404, headers: { get: () => null }, json: async () => ({ message: 'Not Found' }) }; } });
@@ -61,6 +63,7 @@ test('the first save starts the data branch as its own history with only the tra
   assert.equal(commit.root, true);
   assert.equal(commit.message, 'NVDA Q3 FY2027 → In progress (Ana)');
   assert.equal(commit.author.name, 'Ana');
+  assert.equal(commit.author.email, 'model-tracker@noreply.invalid');
   // Later saves are ordinary commits on that branch.
   await store.update(append('second'), { message: 'second', author: { name: 'Ben' } });
   assert.equal(github.file(storage.branch, storage.path), 'first\nsecond\n');
@@ -75,6 +78,30 @@ test('a save on a branch without the file creates it; later saves need the curre
   await assert.rejects(store.write('blind overwrite', { message: 'x' }), error => error.code === 'conflict');
   await assert.rejects(store.write('stale overwrite', { message: 'x', sha: blobSha('older') }), error => error.code === 'conflict');
   assert.equal(github.file(storage.branch, storage.path), 'one\n');
+});
+
+test('a save with nothing to change leaves the file and its history alone', async () => {
+  const { github, store } = setup();
+  github.seed(storage.branch, storage.path, 'start\n');
+  const commits = github.commits.length;
+  const same = await store.update(current => current, { message: 'x' });
+  assert.deepEqual([same.unchanged, same.text, same.sha, same.commit], [true, 'start\n', blobSha('start\n'), null]);
+  assert.equal((await store.update(() => null, { message: 'x' })).unchanged, true);
+  assert.equal(github.commits.length, commits);
+  // Nothing to change and no branch yet: the branch is not started either.
+  const fresh = setup();
+  assert.equal((await fresh.store.update(() => null, { message: 'x' })).unchanged, true);
+  assert.equal(fresh.github.branches.has(storage.branch), false);
+  await assert.rejects(store.update(() => 42, { message: 'x' }), /must be text/);
+});
+
+test('the save itself can word its history entry', async () => {
+  const { github, store } = setup();
+  await store.update(current => ({ text: (current || '') + 'one\n', message: 'worded by the save' }), { message: 'default wording', author: { name: 'Ana' } });
+  assert.equal(github.commits[github.commits.length - 1].message, 'worded by the save');
+  await store.update(current => ({ text: current + 'two\n' }), { message: 'default wording' });
+  assert.equal(github.commits[github.commits.length - 1].message, 'default wording');
+  assert.equal(github.file(storage.branch, storage.path), 'one\ntwo\n');
 });
 
 test('two people saving at the same moment both keep their change', async () => {
@@ -144,6 +171,8 @@ test('key problems are told apart: wrong key, read-only key, rate limit, GitHub 
   assert.deepEqual(await store.checkKey(), { ok: true });
   github.failNext = { status: 403, message: 'API rate limit exceeded', headers: { 'x-ratelimit-remaining': '0', 'x-ratelimit-reset': '1796700000' } };
   await assert.rejects(store.read(), error => error.code === 'rate-limit' && error.resetAt === 1796700000);
+  github.failNext = { status: 403, message: 'You have exceeded a secondary rate limit.', headers: { 'retry-after': '30' } };
+  await assert.rejects(store.read(), error => error.code === 'rate-limit' && error.retryAfter === 30);
   github.failNext = { status: 503, message: 'Service unavailable' };
   await assert.rejects(store.read(), error => error.code === 'server');
   github.offline = true;

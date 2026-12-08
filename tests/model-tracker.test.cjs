@@ -339,6 +339,72 @@ test('action descriptions read well in the change log', () => {
   assert.equal(Tracker.describeAction({ type: 'reopen', key: reported.key, to: 'needs' }, reported), 'NVDA Q3 FY2027 → moved back to Needs update');
 });
 
+test('a save that is repeated after a lost reply never applies a click twice', () => {
+  const result = build(Tracker.emptyState());
+  const key = 'NVDA:FY2027-Q3';
+  let state = act(Tracker.emptyState(), { id: 'a1', type: 'assign', key, seed: seedFor(result, key), analyst: 'Ana' });
+  const done = { id: 'a2', type: 'done', key, today: '2026-12-09' };
+  state = act(state, done);
+  assert.equal(act(state, done), state, 'the same click again changes nothing');
+  // A teammate moves it back; the repeated save of the earlier click must not undo that.
+  const reopened = act(state, { id: 'b1', type: 'reopen', key, to: 'progress', by: 'Ben' });
+  assert.equal(act(reopened, done), reopened);
+  assert.equal(reopened.records[key].doneAt, null);
+  assert.deepEqual(reopened.records[key].log.map(entry => entry.id), ['a1', 'a2', 'b1']);
+  // A new click (new id) is a new change.
+  assert.equal(act(reopened, { ...done, id: 'a3' }).records[key].doneAt, '2026-12-09');
+});
+
+test('saving a batch keeps what still applies and sets aside what a teammate overtook', () => {
+  const result = build(Tracker.emptyState());
+  const stamp = { by: 'Ana', at: '2026-12-08T04:00:00Z', today: '2026-12-08' };
+  const tsm = 'TSM:FY2026-Q3';
+  const nvda = 'NVDA:FY2027-Q3';
+  // Ben already marked TSM done; Ana's queued "remove analyst" no longer makes sense, her NVDA assignment does.
+  let theirs = act(Tracker.emptyState(), { type: 'assign', key: tsm, seed: seedFor(result, tsm), analyst: 'Ben', by: 'Ben' });
+  theirs = act(theirs, { type: 'done', key: tsm, by: 'Ben' });
+  const batch = [
+    { ...stamp, id: 'm1', type: 'assign', key: tsm, seed: seedFor(result, tsm), analyst: null },
+    { ...stamp, id: 'm2', type: 'assign', key: nvda, seed: seedFor(result, nvda), analyst: 'Ana' },
+  ];
+  const step = Tracker.applyBatch(theirs, batch);
+  assert.deepEqual(step.applied.map(action => action.id), ['m2']);
+  assert.deepEqual(step.dropped.map(entry => [entry.action.id, entry.message]), [['m1', 'This update is already done. Move it back before removing the analyst.']]);
+  assert.equal(step.state.records[tsm].doneAt, '2026-12-08');
+  assert.equal(step.state.records[nvda].analyst, 'Ana');
+  // The same batch again (its first save went through but the reply was lost): nothing left to do.
+  const again = Tracker.applyBatch(step.state, batch);
+  assert.deepEqual([again.applied.length, again.dropped.length], [0, 1]);
+  assert.equal(again.state, step.state);
+  // Anything other than an overtaken change is a real error and stops the save.
+  assert.throws(() => Tracker.applyBatch(null, batch), TypeError);
+});
+
+test('a click that changes nothing leaves no trace', () => {
+  const result = build(Tracker.emptyState());
+  const key = 'TSM:FY2026-Q3';
+  const seed = seedFor(result, key);
+  // Nothing to remove or move back on an untouched quarter: no empty entry is created.
+  const empty = Tracker.emptyState();
+  assert.equal(act(empty, { type: 'assign', key, seed, analyst: null }), empty);
+  assert.equal(act(empty, { type: 'reopen', key, seed, to: 'needs' }), empty);
+  let state = act(Tracker.emptyState(), { type: 'assign', key, seed, analyst: 'Ana' });
+  assert.equal(act(state, { type: 'assign', key, analyst: 'Ana' }), state, 'assigning the same analyst again');
+  state = act(state, { type: 'done', key, today: '2026-12-08' });
+  // Two people mark the same update done, the second a day later: the first date stands.
+  assert.equal(act(state, { type: 'done', key, by: 'Ben', today: '2026-12-09' }), state);
+  state = act(state, { type: 'publish', key, today: '2026-12-10' });
+  assert.equal(act(state, { type: 'publish', key, by: 'Ben', today: '2026-12-11' }), state);
+  assert.equal(state.records[key].log.length, 3);
+  // A date given on purpose still moves it.
+  assert.equal(act(state, { type: 'publish', key, date: '2026-12-12' }).records[key].publishedAt, '2026-12-12');
+  // Editing only the earnings date of a hand-added quarter is a real change.
+  const manualKey = 'TSM:FY2026-Q1';
+  let manual = act(Tracker.emptyState(), { type: 'add', key: manualKey, seed: { model: 'TSM', modelName: 'TSMC', period: 'FY2026-Q1', eventId: null, earningsDate: null } });
+  manual = act(manual, { type: 'edit', key: manualKey, fields: { earningsDate: '2026-04-16' } });
+  assert.equal(manual.records[manualKey].earningsDate, '2026-04-16');
+});
+
 test('the real calendar and settings produce a clean pending list', () => {
   const result = Tracker.buildItems({ events: dataset.events, companies: dataset.companies, config, state: Tracker.emptyState(), now: NOW });
   assert.deepEqual(result.problems, []);

@@ -86,7 +86,11 @@ jobs:
           python3 -m unittest discover -s tests -v
           node --check js/calendar-utils.js
           node --check js/events.js
-          node --test tests/calendar-utils.test.cjs
+          node --check js/model-tracker.js
+          node --check js/github-store.js
+          node --check js/models.js
+          node --check scripts/model_tracker.cjs
+          node --test tests/calendar-utils.test.cjs tests/model-tracker.test.cjs tests/github-store.test.cjs tests/model-tracker-script.test.cjs
           for script in hong-kong-property/*.js; do
             node --check "$script"
           done

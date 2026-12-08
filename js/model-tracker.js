@@ -71,8 +71,8 @@
 
   // ---- which earnings count as reported ----
   // Only a company-confirmed date counts. With a published clock time the quarter is
-  // reported once that time has passed; a date-only event counts from the next Hong Kong
-  // day, so a U.S. after-close release is never shown before it is out.
+  // reported once that time has passed; a date-only event counts from the Hong Kong day
+  // after its date.
   function isReported(event, now) {
     if (!event || event.status !== 'confirmed') return false;
     const moment = now || new Date();
@@ -350,6 +350,8 @@
     if (!action || !action.key) throw fail('Nothing to change.');
     const records = state.records || {};
     const existing = records[action.key];
+    // A change that is already in the log (a save repeated after a lost reply) is not applied twice.
+    if (action.id && existing && Array.isArray(existing.log) && existing.log.some(entry => entry.id === action.id)) return state;
     if (!existing && !action.seed) throw fail('This entry no longer exists. Reload the page.');
     if (!existing && (!action.seed.model || !parsePeriod(action.seed.period))) throw fail('This entry has no model or fiscal quarter.');
     const record = existing ? { ...existing, log: Array.isArray(existing.log) ? existing.log.slice() : [] } : blankRecord(action.seed);
@@ -360,6 +362,8 @@
     }
     const today = isDay(action.today) ? action.today : todayKey(action.at ? new Date(action.at) : new Date());
     const entry = { at: action.at || new Date().toISOString(), by: action.by || 'Unknown', action: action.type };
+    if (action.id) entry.id = action.id;
+    const before = existing || blankRecord(action.seed);
 
     switch (action.type) {
       case 'assign': {
@@ -378,7 +382,8 @@
       }
       case 'done': {
         if (!record.analyst) throw fail('Assign an analyst before marking the update done.');
-        record.doneAt = cleanDay(action.date, 'Done date') || today;
+        // The first done date stands unless a date is given on purpose.
+        record.doneAt = cleanDay(action.date, 'Done date') || record.doneAt || today;
         record.skippedAt = null;
         if (record.publishedAt && record.publishedAt < record.doneAt) throw fail('The done date cannot be after the published date.');
         entry.date = record.doneAt;
@@ -386,7 +391,7 @@
       }
       case 'publish': {
         if (!record.doneAt) throw fail('Mark the update done before marking it published.');
-        const date = cleanDay(action.date, 'Published date') || today;
+        const date = cleanDay(action.date, 'Published date') || record.publishedAt || today;
         if (date < record.doneAt) throw fail('The published date cannot be before the done date.');
         record.publishedAt = date;
         entry.date = date;
@@ -413,7 +418,7 @@
       }
       case 'skip': {
         if (record.doneAt || record.publishedAt) throw fail('This update is already done.');
-        record.skippedAt = today;
+        record.skippedAt = record.skippedAt || today;
         if (typeof action.note === 'string' && action.note.trim()) record.note = action.note.trim().slice(0, 500);
         break;
       }
@@ -457,12 +462,33 @@
       default:
         throw fail('Unknown change.');
     }
+    // A click that changes nothing (two people marking the same update done, say) leaves no trace.
+    const blank = value => (value === undefined || value === '' ? null : value);
+    if (action.type !== 'add' && action.type !== 'edit' && RECORD_FIELDS.every(field => blank(record[field]) === blank(before[field]))) return state;
     record.log.push(entry);
     return { ...state, records: { ...records, [action.key]: record } };
   }
 
   function applyActions(state, actions) {
     return actions.reduce((current, action) => applyAction(current, action), state);
+  }
+  // For saving: apply what can be applied. A change that no longer makes sense because a
+  // teammate got there first is set aside instead of blocking the others.
+  function applyBatch(state, actions) {
+    let current = state;
+    const applied = [];
+    const dropped = [];
+    for (const action of actions) {
+      try {
+        const next = applyAction(current, action);
+        if (next !== current) applied.push(action);
+        current = next;
+      } catch (error) {
+        if (error.code !== 'invalid-action') throw error;
+        dropped.push({ action, message: error.message });
+      }
+    }
+    return { state: current, applied, dropped };
   }
   function stampSave(state, meta) {
     return { ...state, schemaVersion: SCHEMA_VERSION, rev: (Number.isInteger(state.rev) ? state.rev : 0) + 1, updatedAt: meta.at, updatedBy: meta.by };
@@ -544,7 +570,7 @@
     parsePeriod, formatPeriod, nextPeriod, comparePeriods, recordKey,
     isReported, earningsDay, trackedModels,
     emptyState, normalizeState, buildItems, stageOf, compareItems, itemsInStage, recentlyPublished,
-    seedOf, applyAction, applyActions, stampSave, describeAction,
+    seedOf, applyAction, applyActions, applyBatch, stampSave, describeAction,
     workload, modelSummaries, toCSV,
   };
 });
