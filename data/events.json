@@ -2,7 +2,7 @@
   "schemaVersion": 4,
   "asOf": "2026-12-08",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-12-07T18:43:00Z",
+  "lastAttempt": "2026-12-08T02:00:00Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -303,7 +303,7 @@
       "id": "ANTHROPIC",
       "name": "Anthropic (ANT)",
       "sector": "AI ecosystem",
-      "coverage": false,
+      "coverage": true,
       "source": "https://www.anthropic.com/news",
       "months": [],
       "thesis": "Publicly listed on Nasdaq as ANT since November 19, 2026; monitor model economics, enterprise adoption, cloud and compute commitments, capital spending and SEC filings."
@@ -7794,7 +7794,7 @@
     {
       "endDate": null,
       "window": null,
-      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "sourceCheckedAt": "2026-12-08T02:00:00Z",
       "id": "anthropic-lockup-release-2026-12-15",
       "companies": [
         "ANTHROPIC"
@@ -7803,17 +7803,17 @@
       "type": "Financing",
       "status": "confirmed",
       "date": "2026-12-15",
-      "time": null,
+      "time": "6:00 a.m. ET (19:00 Hong Kong)",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
       "sourceLabel": "Anthropic final IPO prospectus (SEC 424B4) · shares eligible for future sale",
-      "basis": "Anthropic's final prospectus (424B4) lists: \"27th day after the date of this prospectus (December 15, 2026) Up to 174 million shares of Class A common stock. Up to 129 million shares of Class N common stock. Up to 303 million shares of Class A and Class N common stock.\" Earliest date available for sale; actual selling is not implied.",
+      "basis": "Anthropic's final prospectus (424B4) lists: \"27th day after the date of this prospectus (December 15, 2026) Up to 174 million shares of Class A common stock. Up to 129 million shares of Class N common stock. Up to 303 million shares of Class A and Class N common stock.\" Earliest date available for sale; actual selling is not implied. The lock-up terms in the same prospectus say each release applies \"on or after 6:00 AM Eastern Time\" on that date (rolling to the next trading day if it is not one).",
       "importance": "Share-supply overhang for ANT around index-inclusion dates.",
       "sources": [
         {
           "label": "Anthropic 424B4 prospectus · lock-up release schedule",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
           "kind": "official",
-          "checkedAt": "2026-12-01T18:46:19Z"
+          "checkedAt": "2026-12-08T02:00:00Z"
         },
         {
           "label": "Stock Analysis · Anthropic lock-up schedule (citing prospectus)",
@@ -7822,7 +7822,11 @@
           "checkedAt": "2026-11-30T18:46:19Z"
         }
       ],
-      "verifiedAt": "2026-12-01T18:46:19Z"
+      "verifiedAt": "2026-12-08T02:00:00Z",
+      "startAt": "2026-12-15T11:00:00Z",
+      "sourceTimeZone": "America/New_York",
+      "timeCheckedAt": "2026-12-08T02:00:00Z",
+      "timeCertainty": "verified"
     },
     {
       "endDate": null,
@@ -7901,8 +7905,8 @@
     {
       "endDate": null,
       "window": null,
-      "time": null,
-      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "time": "6:00 a.m. ET (19:00 Hong Kong)",
+      "sourceCheckedAt": "2026-12-08T02:00:00Z",
       "id": "anthropic-lockup-release-2027-01-05",
       "companies": [
         "ANTHROPIC"
@@ -7913,23 +7917,27 @@
       "date": "2027-01-05",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
       "sourceLabel": "Anthropic final IPO prospectus (SEC 424B4) · shares eligible for future sale",
-      "basis": "Anthropic's final prospectus (424B4) lists the 48th day after the date of the prospectus (2027-01-05) as the earliest date for up to 174 million Class A and up to 129 million Class N shares (up to 303 million in total) to be sold. Further releases are tied to the not-yet-announced FY2026 earnings release.",
+      "basis": "Anthropic's final prospectus (424B4) lists the 48th day after the date of the prospectus (2027-01-05) as the earliest date for up to 174 million Class A and up to 129 million Class N shares (up to 303 million in total) to be sold. Further releases are tied to the not-yet-announced FY2026 earnings release. The lock-up terms in the same prospectus say each release applies \"on or after 6:00 AM Eastern Time\" on that date (rolling to the next trading day if it is not one).",
       "importance": "Share-supply overhang for ANT after the IPO and index inclusion.",
       "sources": [
         {
           "label": "Anthropic 424B4 prospectus · lock-up release schedule",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
           "kind": "official",
-          "checkedAt": "2026-12-01T18:46:19Z"
+          "checkedAt": "2026-12-08T02:00:00Z"
         }
       ],
-      "verifiedAt": "2026-12-01T18:46:19Z"
+      "verifiedAt": "2026-12-08T02:00:00Z",
+      "startAt": "2027-01-05T11:00:00Z",
+      "sourceTimeZone": "America/New_York",
+      "timeCheckedAt": "2026-12-08T02:00:00Z",
+      "timeCertainty": "verified"
     },
     {
       "endDate": null,
       "window": null,
-      "time": null,
-      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "time": "6:00 a.m. ET (19:00 Hong Kong)",
+      "sourceCheckedAt": "2026-12-08T02:00:00Z",
       "id": "anthropic-lockup-release-2027-01-19",
       "companies": [
         "ANTHROPIC"
@@ -7940,23 +7948,27 @@
       "date": "2027-01-19",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
       "sourceLabel": "Anthropic final IPO prospectus (SEC 424B4) · shares eligible for future sale",
-      "basis": "Anthropic's final prospectus (424B4) lists the 62nd day after the date of the prospectus (2027-01-19) as the earliest date for up to 203 million Class A and up to 151 million Class N shares (up to 353 million in total) to be sold. Further releases are tied to the not-yet-announced FY2026 earnings release.",
+      "basis": "Anthropic's final prospectus (424B4) lists the 62nd day after the date of the prospectus (2027-01-19) as the earliest date for up to 203 million Class A and up to 151 million Class N shares (up to 353 million in total) to be sold. Further releases are tied to the not-yet-announced FY2026 earnings release. The lock-up terms in the same prospectus say each release applies \"on or after 6:00 AM Eastern Time\" on that date (rolling to the next trading day if it is not one).",
       "importance": "Share-supply overhang for ANT after the IPO and index inclusion.",
       "sources": [
         {
           "label": "Anthropic 424B4 prospectus · lock-up release schedule",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
           "kind": "official",
-          "checkedAt": "2026-12-01T18:46:19Z"
+          "checkedAt": "2026-12-08T02:00:00Z"
         }
       ],
-      "verifiedAt": "2026-12-01T18:46:19Z"
+      "verifiedAt": "2026-12-08T02:00:00Z",
+      "startAt": "2027-01-19T11:00:00Z",
+      "sourceTimeZone": "America/New_York",
+      "timeCheckedAt": "2026-12-08T02:00:00Z",
+      "timeCertainty": "verified"
     },
     {
       "endDate": null,
       "window": null,
-      "time": null,
-      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "time": "6:00 a.m. ET (19:00 Hong Kong)",
+      "sourceCheckedAt": "2026-12-08T02:00:00Z",
       "id": "anthropic-lockup-release-2027-02-02",
       "companies": [
         "ANTHROPIC"
@@ -7967,17 +7979,21 @@
       "date": "2027-02-02",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
       "sourceLabel": "Anthropic final IPO prospectus (SEC 424B4) · shares eligible for future sale",
-      "basis": "Anthropic's final prospectus (424B4) lists the 76th day after the date of the prospectus (2027-02-02) as the earliest date for up to 203 million Class A and up to 151 million Class N shares (up to 353 million in total) to be sold. Further releases are tied to the not-yet-announced FY2026 earnings release.",
+      "basis": "Anthropic's final prospectus (424B4) lists the 76th day after the date of the prospectus (2027-02-02) as the earliest date for up to 203 million Class A and up to 151 million Class N shares (up to 353 million in total) to be sold. Further releases are tied to the not-yet-announced FY2026 earnings release. The lock-up terms in the same prospectus say each release applies \"on or after 6:00 AM Eastern Time\" on that date (rolling to the next trading day if it is not one).",
       "importance": "Share-supply overhang for ANT after the IPO and index inclusion.",
       "sources": [
         {
           "label": "Anthropic 424B4 prospectus · lock-up release schedule",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
           "kind": "official",
-          "checkedAt": "2026-12-01T18:46:19Z"
+          "checkedAt": "2026-12-08T02:00:00Z"
         }
       ],
-      "verifiedAt": "2026-12-01T18:46:19Z"
+      "verifiedAt": "2026-12-08T02:00:00Z",
+      "startAt": "2027-02-02T11:00:00Z",
+      "sourceTimeZone": "America/New_York",
+      "timeCheckedAt": "2026-12-08T02:00:00Z",
+      "timeCertainty": "verified"
     },
     {
       "endDate": null,
@@ -8758,8 +8774,157 @@
       "timingWindow": null,
       "estimateKind": null,
       "dateConflict": "Provider estimate only; not company-confirmed."
+    },
+    {
+      "id": "anthropic-london-ai-science-2026-12-08",
+      "companies": [
+        "ANTHROPIC"
+      ],
+      "title": "Anthropic in London: AI and Science · Jared Kaplan with Sir John Bell (livestreamed)",
+      "type": "Product event",
+      "status": "confirmed",
+      "date": "2026-12-08",
+      "endDate": null,
+      "window": null,
+      "time": "8:30 am – 12:30 pm GMT (16:30–20:30 Hong Kong)",
+      "startAt": "2026-12-08T08:30:00Z",
+      "endAt": "2026-12-08T12:30:00Z",
+      "sourceTimeZone": "Europe/London",
+      "timeCheckedAt": "2026-12-08T02:00:00Z",
+      "timeCertainty": "verified",
+      "sourceUrl": "https://www.anthropic.com/events/anthropic-in-london-ai-and-science",
+      "sourceLabel": "Anthropic event page · Anthropic in London: AI and Science",
+      "sourceCheckedAt": "2026-12-08T02:00:00Z",
+      "verifiedAt": "2026-12-08T02:00:00Z",
+      "basis": "Anthropic's event page lists \"08 Dec 2026 - 8:30 am - 12:30 pm GMT\", London, with co-founder and Chief Science Officer Jared Kaplan, Sir John Bell and UK science, policy and business leaders, and a livestream.",
+      "importance": "Anthropic's AI-for-science positioning; first co-founder-led public event since the IPO.",
+      "sources": [
+        {
+          "label": "Anthropic event page · Anthropic in London: AI and Science",
+          "url": "https://www.anthropic.com/events/anthropic-in-london-ai-and-science",
+          "kind": "official",
+          "checkedAt": "2026-12-08T02:00:00Z"
+        }
+      ],
+      "estimateKind": null,
+      "timingWindow": null,
+      "dateConflict": null
+    },
+    {
+      "id": "anthropic-research-initiations-2026-12-14",
+      "companies": [
+        "ANTHROPIC"
+      ],
+      "title": "Anthropic (ANT) underwriter research initiations expected",
+      "type": "Investor event",
+      "status": "reported",
+      "date": "2026-12-14",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://www.fool.com/investing/2026/11/30/circle-your-calendars-dec-14-shaping-up-to-be-massive-day-for-anthropic/",
+      "sourceLabel": "The Motley Fool (Nov 30) · \"Circle your calendars: Dec. 14\" (media)",
+      "sourceCheckedAt": "2026-12-08T02:00:00Z",
+      "verifiedAt": null,
+      "basis": "The Motley Fool (Nov 30 and Dec 4) says Monday, Dec 14 is the first day most of Anthropic's IPO underwriters will initiate research coverage; this was seen in search results only, because fool.com could not be read from here. Anthropic's final prospectus confirms the 25-day dealer prospectus-delivery period runs \"through and including December 13, 2026\". Not a company event: non-syndicate brokers have already initiated (Stock Analysis lists Yorkville Ives and CLSA on Dec 1 and Baird on Dec 7).",
+      "importance": "Wave of sell-side ratings and price targets on a newly listed coverage name; often moves the stock.",
+      "sources": [
+        {
+          "label": "The Motley Fool (Nov 30) · Dec 14 underwriter initiations (search result; page not readable)",
+          "url": "https://www.fool.com/investing/2026/11/30/circle-your-calendars-dec-14-shaping-up-to-be-massive-day-for-anthropic/",
+          "kind": "report",
+          "checkedAt": "2026-12-08T02:00:00Z"
+        },
+        {
+          "label": "Anthropic 424B4 · 25-day prospectus-delivery period ends Dec 13",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-08T02:00:00Z"
+        },
+        {
+          "label": "Stock Analysis · ANT analyst ratings (initiations so far)",
+          "url": "https://stockanalysis.com/stocks/ant/ratings/",
+          "kind": "report",
+          "checkedAt": "2026-12-08T02:00:00Z"
+        }
+      ],
+      "estimateKind": null,
+      "timingWindow": null,
+      "dateConflict": "Leverage Shares instead says the syndicate banks' FINRA 10-day research quiet period ended around Nov 30; the Dec 14 date is a media expectation."
+    },
+    {
+      "id": "anthropic-main-lockup-deadline-2027-05-17",
+      "companies": [
+        "ANTHROPIC"
+      ],
+      "title": "Anthropic (ANT) main lock-up expiry, latest date · up to 3.0B Class A + Class N shares",
+      "type": "Financing",
+      "status": "confirmed",
+      "date": "2027-05-17",
+      "endDate": null,
+      "window": null,
+      "time": "After the U.S. close at the latest; earlier (6:00 a.m. ET, 2nd full trading day after Q1 2027 results) if those come first",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "sourceLabel": "Anthropic final IPO prospectus (SEC 424B4) · lock-up terms",
+      "sourceCheckedAt": "2026-12-08T02:00:00Z",
+      "verifiedAt": "2026-12-08T02:00:00Z",
+      "basis": "The 424B4 releases up to 2.7 billion Class A and 336 million Class N shares (up to 3.0 billion) on \"the earlier of (x) the second full trading day on Nasdaq immediately following the public release of our quarterly financial results for the fiscal quarter ending March 31, 2027 ... and (y) immediately after the close of trading on the 180th day after the date of this prospectus\". The prospectus is dated Nov 18, 2026, so day 180 is Monday, May 17, 2027 (computed). Up to 447 million more shares follow on each of the 34th, 48th, 62nd and 76th days after the Q1 release, and from day 195 (about June 1) certain holders may hedge up to 20% of still-locked shares (about 719 million).",
+      "importance": "Largest single share-supply event for ANT in the next six months.",
+      "sources": [
+        {
+          "label": "Anthropic 424B4 · shares eligible for future sale and lock-up terms",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-08T02:00:00Z"
+        }
+      ],
+      "estimateKind": null,
+      "timingWindow": null,
+      "dateConflict": null
+    },
+    {
+      "id": "anthropic-first-results-fy2026-watch",
+      "companies": [
+        "ANTHROPIC"
+      ],
+      "title": "Anthropic Q4 & FY2026 results (first as a public company) · date not announced",
+      "type": "Earnings",
+      "status": "unannounced",
+      "date": null,
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://www.anthropic.com/news",
+      "sourceLabel": "Anthropic newsroom (investor information is posted on anthropic.com)",
+      "sourceCheckedAt": "2026-12-08T02:00:00Z",
+      "verifiedAt": null,
+      "basis": "No date announced as of Dec 8: Anthropic's newsroom and SEC filings show none, and Stock Analysis and Nasdaq list no earnings date. The 424B4 includes unaudited interim statements as of Sep 30, 2026, so no Q3 10-Q is due; the first periodic report is the FY2026 Form 10-K (media put the deadline at Mar 31, 2027 for a non-accelerated filer). The 424B4 ties a release of up to 1.7 billion locked-up shares to 6:00 a.m. ET on the second full trading day after the FY2026 results, then up to 480 million on each of the 13th, 27th, 41st, 55th and 69th days after them. Search results show provider estimates of Mar 3, 2027 (Motley Fool and CoinCodex quote pages) and Feb 24, 2027 (attributed to Investing.com), but none of those pages could be read, so no date is shown.",
+      "importance": "First reported quarter for a coverage company: revenue run-rate, compute costs and guidance; also triggers the FY26-linked lock-up releases.",
+      "sources": [
+        {
+          "label": "Anthropic newsroom",
+          "url": "https://www.anthropic.com/news",
+          "kind": "official",
+          "checkedAt": "2026-12-08T02:00:00Z"
+        },
+        {
+          "label": "Anthropic 424B4 · FY26 earnings-linked lock-up releases",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-08T02:00:00Z"
+        },
+        {
+          "label": "Stock Analysis · ANT statistics (earnings date n/a on Dec 8)",
+          "url": "https://stockanalysis.com/stocks/ant/statistics/",
+          "kind": "estimate",
+          "checkedAt": "2026-12-08T02:00:00Z"
+        }
+      ],
+      "estimateKind": null,
+      "timingWindow": null,
+      "dateConflict": null
     }
   ],
-  "verificationNote": "Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
+  "verificationNote": "Dec 8 HKT (owner request): Anthropic (ANT) added to the starred coverage list; its lock-up releases now carry the prospectus's 6:00 a.m. ET effective time, and the main lock-up deadline (May 17, 2027), expected Dec 14 underwriter initiations (media), the Dec 8 London event and an undated first-results watch item were added. Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
   "lastPartialReview": "2026-12-06T18:55:00Z"
 }

@@ -18,7 +18,7 @@ class DatasetTests(unittest.TestCase):
 
     def test_exact_priority_universe(self):
         self.assertEqual({c['id'] for c in self.data['companies'] if c['coverage']},
-                         {'TSM','NVDA','AMD','AVGO','MRVL','AAPL','MSFT','ORCL','CRM','NOW','ADBE','WDAY'})
+                         {'TSM','NVDA','AMD','AVGO','MRVL','AAPL','MSFT','ORCL','CRM','NOW','ADBE','WDAY','ANTHROPIC'})
         self.assertEqual(len(self.companies), len(self.data['companies']))
         self.assertTrue({'ASML','LRCX','005930.KS','000660.KS','MU','2454.TW','AMZN','GOOGL','ANTHROPIC','CRWV','NBIS'} <= self.companies.keys())
 
@@ -72,7 +72,15 @@ class DatasetTests(unittest.TestCase):
             if not company['coverage']:
                 continue
             earnings=[e for e in self.data['events'] if e['type']=='Earnings' and ticker in e['companies'] and e['date']]
-            self.assertTrue(earnings,ticker)
+            if not earnings:
+                # A coverage company listed within the past year may not have reported or
+                # announced its first results yet. It needs a confirmed listing and an undated
+                # results watch item instead of an invented or unreadable provider date.
+                as_of=date.fromisoformat(self.data['asOf'])
+                listed=[e for e in self.data['events'] if ticker in e['companies'] and e['type']=='IPO watch' and e['status']=='confirmed'
+                        and e['date'] and 0<=(as_of-date.fromisoformat(e['date'])).days<=365]
+                pending=[e for e in self.data['events'] if ticker in e['companies'] and e['type']=='Earnings' and not e['date'] and e['status']=='unannounced' and e['sources']]
+                self.assertTrue(listed and pending,ticker)
             self.assertTrue(all(e['sourceCheckedAt'] and e['sources'] and e['window'] is None for e in earnings))
         # The weekly report flags missing next dates rather than inventing a day
         # to satisfy a completeness assertion when no provider publishes one.

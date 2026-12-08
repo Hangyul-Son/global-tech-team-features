@@ -34,7 +34,7 @@ These checks exercise both views, priority filtering, source details, keyboard d
 
 ## Coverage
 
-The original 12 coverage companies are TSMC (TSM), NVIDIA, AMD, Broadcom, Marvell Technology, Apple, Microsoft, Oracle, Salesforce, ServiceNow, Adobe and Workday. Stars identify their events in both views and event briefs. Multi-company events are priority events if at least one covered company participates.
+The 13 coverage companies are TSMC (TSM), NVIDIA, AMD, Broadcom, Marvell Technology, Apple, Microsoft, Oracle, Salesforce, ServiceNow, Adobe and Workday (the original 12), plus Anthropic (Nasdaq: ANT), which the owner added to coverage on December 8, 2026, after its November 19 listing. Stars identify their events in both views and event briefs. Multi-company events are priority events if at least one covered company participates.
 
 The wider universe includes ASML, Lam Research, Samsung, SK hynix, Micron, MediaTek, Amazon, Alphabet, Anthropic (Nasdaq: ANT), CoreWeave, Nebius, Cloudflare, OpenAI, Meta, Intel, Arm, Qualcomm, Snowflake, CrowdStrike, Palo Alto Networks and SpaceX (Nasdaq: SPCX). SpaceX completed its IPO in June 2026 and is tracked as a public issuer for quarterly earnings, Starlink, Starship, AI infrastructure, spectrum and government contracts. Anthropic completed its IPO in November 2026 and is tracked for post-IPO filings, earnings and compute economics. Hyperscaler earnings are included for capex context. GTC, OCP, re:Invent, Ignite and investor days are monitoring targets. An undated watch item does not assert that an event or IPO is scheduled. Dividends and routine corporate actions are not seeded.
 

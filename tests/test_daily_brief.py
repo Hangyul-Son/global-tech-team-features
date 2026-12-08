@@ -197,6 +197,12 @@ class ComposeTests(unittest.TestCase):
         self.assertEqual(brief.first_sentence('Shares fell in U.S. trading. More text.'), 'Shares fell in U.S. trading.')
         self.assertEqual(brief.first_sentence('The call is at 4:00 p.m. CT on Monday. More.'), 'The call is at 4:00 p.m. CT on Monday.')
         self.assertTrue(brief.clip('word ' * 50, 40).endswith('…'))
+        listed = {'ANTHROPIC': {'name': 'Anthropic (ANT)'}, 'SPACEX': {'name': 'SpaceX (SPCX)'},
+                  '005930.KS': {'name': 'Samsung Electronics'}}
+        self.assertEqual(brief.company_label('ANTHROPIC', listed), 'ANT')
+        self.assertEqual(brief.company_label('SPACEX', listed), 'SPCX')
+        self.assertEqual(brief.company_label('005930.KS', listed), 'Samsung Electronics')
+        self.assertEqual(brief.company_label('NVDA', listed), 'NVDA')
 
     def test_real_dataset_composes(self):
         data = json.loads((ROOT / 'data/events.json').read_text())

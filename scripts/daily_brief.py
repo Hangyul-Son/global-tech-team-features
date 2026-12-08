@@ -8,7 +8,7 @@ optional run report written by the daily routine. It lists, in Hong Kong time:
 * Next 7 days (the following seven calendar days)
 * Next 30 days (days 8-30, so nothing is repeated from the 7-day section)
 
-Events involving one of the 12 coverage companies carry a star and are
+Events involving a coverage company (data/events.json "coverage": true) carry a star and are
 highlighted, exactly as on the website. The email is deliberately short:
 large type, grouped sections and condensed non-coverage items; the website
 keeps the full detail. The daily routine delivers it through
@@ -572,7 +572,8 @@ def compose(data, today, result, report, site_url, generated_at=None):
     generated_at = generated_at or datetime.now(timezone.utc)
     sections = build_rows(data, today)
     coverage = {c['id'] for c in data.get('companies', []) if c.get('coverage')}
-    coverage_ids = ', '.join(c['id'] for c in data.get('companies', []) if c.get('coverage'))
+    company_map = {c['id']: c for c in data.get('companies', [])}
+    coverage_ids = ', '.join(company_label(c['id'], company_map) for c in data.get('companies', []) if c.get('coverage'))
     developments = report_items(report, 'developments')[:MAX_STORIES]
     added = report_items(report, 'added')
     updated = report_items(report, 'updated')

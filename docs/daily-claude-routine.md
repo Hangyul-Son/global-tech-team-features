@@ -29,7 +29,7 @@ The schedule lives in Claude (claude.ai → Code → scheduled tasks), not in Gi
    - **Other companies**: other companies' items, one short line each (at most 8, then a link to the calendar).
 5. **Calendar notes**: added and updated items (at most 4 each, short labels) and at most 3 open items.
 
-Events involving the 12 coverage companies (TSM, NVDA, AMD, AVGO, MRVL, AAPL, MSFT, ORCL, CRM, NOW, ADBE, WDAY) are starred **★** and highlighted. Titles are shortened to their headline; only non-confirmed items carry a tag (Estimate, Media report); clock times are shown only when verified (or as the published wording's first clause), never invented.
+Events involving the 13 coverage companies (TSM, NVDA, AMD, AVGO, MRVL, AAPL, MSFT, ORCL, CRM, NOW, ADBE, WDAY and Anthropic, shown as ANT) are starred **★** and highlighted. Titles are shortened to their headline; only non-confirmed items carry a tag (Estimate, Media report); clock times are shown only when verified (or as the published wording's first clause), never invented.
 
 Preview without sending:
 
@@ -57,7 +57,7 @@ You are the Global Tech daily 3 a.m. (Hong Kong) research-and-brief routine. Thi
 2. Edit data/events.json following README.md exactly
 - Status semantics (confirmed / estimated / reported / unannounced), sources[], basis, sourceCheckedAt, verifiedAt only for first-party confirmations, startAt/endAt in UTC only for published clock times with the correct sourceTimeZone, timingWindow for approximate windows, dateConflict for disagreements.
 - Use an existing event type where one fits; a genuinely new type also needs a color category in `TYPE_CATEGORY` (js/calendar-utils.js), or the node tests fail.
-- Keep stable ids when a date changes; never duplicate a reporting period; never invent dates, times or durations; keep the 12 starred coverage companies unchanged; preserve history.
+- Keep stable ids when a date changes; never duplicate a reporting period; never invent dates, times or durations; keep the 13 starred coverage companies unchanged (the original 12 plus Anthropic, added at the owner's request on December 8, 2026); preserve history.
 - When results are released, update that event's basis with the headline facts and source rather than adding a duplicate.
 - Update lastAttempt and verificationNote to describe this run honestly. Advance lastSuccessfulRefresh only after a complete review of every tracked company.
 - Do a separate skeptical review pass of every changed field against its source before finishing.
