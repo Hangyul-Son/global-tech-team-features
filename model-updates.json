@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 12,
+ "rev": 13,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -256,8 +256,30 @@
      "date": "2026-12-08"
     }
    ]
+  },
+  "MRVL:FY2027-Q3": {
+   "model": "MRVL",
+   "modelName": "Marvell Technology",
+   "period": "FY2027-Q3",
+   "eventId": "MRVL-2026-12-earnings",
+   "earningsDate": "2026-12-02",
+   "analyst": "Hitanshu Saini",
+   "assignedAt": "2026-12-08",
+   "doneAt": null,
+   "publishedAt": null,
+   "skippedAt": null,
+   "note": "",
+   "log": [
+    {
+     "at": "2026-12-08T12:53:14.568Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "2863ea86505e",
+     "analyst": "Hitanshu Saini"
+    }
+   ]
   }
  },
- "updatedAt": "2026-12-08T12:53:10.768Z",
+ "updatedAt": "2026-12-08T12:53:15.782Z",
  "updatedBy": "Hangyul Son"
 }
