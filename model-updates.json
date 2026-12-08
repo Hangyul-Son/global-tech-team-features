@@ -1,0 +1,30 @@
+{
+ "schemaVersion": 1,
+ "rev": 1,
+ "records": {
+  "TSM:FY2026-Q3": {
+   "model": "TSM",
+   "modelName": "TSMC",
+   "period": "FY2026-Q3",
+   "eventId": "TSM-2026-10-earnings",
+   "earningsDate": "2026-10-15",
+   "analyst": "Hangyul Son",
+   "assignedAt": "2026-12-08",
+   "doneAt": null,
+   "publishedAt": null,
+   "skippedAt": null,
+   "note": "",
+   "log": [
+    {
+     "at": "2026-12-08T12:49:25.868Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "150bfc4808ad",
+     "analyst": "Hangyul Son"
+    }
+   ]
+  }
+ },
+ "updatedAt": "2026-12-08T12:49:26.965Z",
+ "updatedBy": "Hangyul Son"
+}
