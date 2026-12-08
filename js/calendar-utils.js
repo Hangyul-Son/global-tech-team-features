@@ -46,5 +46,16 @@
     }
     lines.push('END:VCALENDAR');return lines.map(foldLine).join('\r\n')+'\r\n';
   }
-  return {DEFAULT_ZONE,validZone,dateKeyAt,eventDate,eventEndDate,eventTime,shortTime,orderKey,canExport,toICS,escapeText,foldLine};
+  // Four color categories, so every event type gets a box and the key stays short.
+  const CATEGORY_LABELS={earnings:'Earnings',events:'Conferences & keynotes',corporate:'Capital markets & corporate',business:'Business & product'};
+  const TYPE_CATEGORY={'Earnings':'earnings',
+    'Conference':'events','Keynote':'events','Investor day':'events','Investor event':'events','Product event':'events',
+    'Financing':'corporate','IPO watch':'corporate','Filing':'corporate','SEC filing':'corporate','M&A':'corporate','Acquisition':'corporate',
+    'Investment':'corporate','Shareholder meeting':'corporate','Governance':'corporate',
+    'Operating update':'business','Partnership':'business','Launch':'business','Product':'business','AI infrastructure':'business'};
+  function category(event){return TYPE_CATEGORY[event?.type]||'business';}
+  // Order inside a calendar day: coverage (starred) first, then earnings, then the rest.
+  function dayRank(event,isCoverage){return (isCoverage?0:2)+(event?.type==='Earnings'?0:1);}
+  return {DEFAULT_ZONE,validZone,dateKeyAt,eventDate,eventEndDate,eventTime,shortTime,orderKey,canExport,toICS,escapeText,foldLine,
+    CATEGORY_LABELS,TYPE_CATEGORY,category,dayRank};
 });

@@ -26,7 +26,7 @@ from refresh_events import PageText
 ROOT = Path(__file__).resolve().parents[1]
 POLICY = json.loads((ROOT / 'config/weekly-refresh.json').read_text())
 MODEL, EFFORT = POLICY['model'], POLICY['reasoning']
-COVERAGE = {'TSM','NVDA','AMD','AVGO','MRVL','AAPL','MSFT','ORCL','CRM','NOW','ADBE','WDAY'}
+COVERAGE = {'TSM','NVDA','AMD','AVGO','MRVL','AAPL','MSFT','ORCL','CRM','NOW','ADBE','WDAY','ANTHROPIC'}
 API = 'https://api.openai.com/v1/responses'
 
 
@@ -459,7 +459,7 @@ def run(report_path):
         current = json.loads((ROOT / 'data/events.json').read_text())
         companies = {c['id']: c for c in current['companies']}
         if {c['id'] for c in current['companies'] if c['coverage']} != COVERAGE:
-            raise RefreshError('Original12 coverage universe changed unexpectedly.')
+            raise RefreshError('Coverage universe changed unexpectedly.')
         groups = POLICY['researchGroups']
         if sorted(c for group in groups for c in group) != sorted(companies):
             raise RefreshError('Research groups do not cover all tracked companies exactly once.')
@@ -521,7 +521,7 @@ def run(report_path):
                 warnings.append(event['id'] + ': upcoming entry was not freshly approved; previous record retained.')
         result, added, updated = apply_approved(current, candidates, approved, now, warnings)
         for ticker in companies:
-            if ticker in ('ANTHROPIC','OPENAI'):
+            if ticker == 'OPENAI':  # private; no earnings to track
                 continue
             if not any(e['type']=='Earnings' and ticker in e['companies'] and e.get('date') and e['date'] >= today.isoformat() for e in result['events']):
                 warnings.append(ticker + ': no sourced next earnings date available; no date invented.')

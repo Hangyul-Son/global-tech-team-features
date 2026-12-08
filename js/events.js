@@ -12,6 +12,8 @@
   let today=Cal.dateKeyAt(new Date(),zone);
   const selected=new Set();
   let selecting=false, visibleEvents=[];
+  let showWeekends=false;
+  try{showWeekends=localStorage.getItem('globalTech.weekends')==='show';}catch{}
   const monthKey = d => `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2,'0')}`;
   const dayKey = d => `${monthKey(d)}-${String(d.getUTCDate()).padStart(2,'0')}`;
   const prettyDay = iso => date(iso).toLocaleDateString('en-GB', {day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
@@ -29,7 +31,7 @@
   const badge = e => `<span class="badge ${escape(e.status)}">${dateStatus(e)}${stale(e)?' · recheck':''}</span>`;
   const coverage = e => priority(e) ? '<span class="coverage-tag" role="img" aria-label="Coverage company" title="Coverage company">★</span>' : '';
   const sourceURL = url => {try {const u = new URL(url); return u.protocol === 'https:' ? u.href : null;} catch {return null;}};
-  const eventKind = e => 'kind-' + e.type.toLowerCase().replaceAll(' ', '-');
+  const eventKind = e => 'kind-' + e.type.toLowerCase().replaceAll(' ', '-') + ' cat-' + Cal.category(e);
   const temporalClass = e => !rangeStart(e) ? '' : rangeStart(e) > today ? 'upcoming' : rangeEnd(e) < today ? 'past' : 'current';
   function evidence(e) {
     const entries = [{url:e.sourceUrl,label:e.sourceLabel},...(e.sources || [])], seen = new Set();
@@ -70,7 +72,7 @@
     const query = $('search').value.trim().toLowerCase();
     const haystack = [e.title,e.type,e.importance,e.organizer,e.timingWindow?.label,...e.companies.flatMap(id => [id,companies.get(id)?.name])].join(' ').toLowerCase();
     return (!query || haystack.includes(query)) &&
-      ($('type').value === 'all' || e.type === $('type').value) &&
+      ($('type').value === 'all' || Cal.category(e) === $('type').value || e.type === $('type').value) &&
       ($('status').value === 'all' || e.status === $('status').value) &&
       ($('universe').value === 'all' || ($('universe').value === 'coverage' ? priority(e) : !priority(e)));
   }
@@ -100,6 +102,7 @@
     $('prev-month').hidden=view==='list';
     $('next-month').hidden=view==='list';
     $('today-button').textContent=view==='list'?'Jump to today':'This month';
+    $('weekend-toggle').hidden=view!=='calendar';
     $('calendar-view').setAttribute('aria-pressed', String(view === 'calendar'));
     $('list-view').setAttribute('aria-pressed', String(view === 'list'));
     renderCalendar(scheduled);
@@ -111,18 +114,28 @@
     else if(view==='list') $('list-panel').scrollTop=previousScroll;
   }
   function renderCalendar(events) {
-    let html = ['MON','TUE','WED','THU','FRI','SAT','SUN'].map(d => `<div class="weekday">${d}</div>`).join('');
+    // Weekends are hidden by default (Mon–Fri grid); events that fall only on a hidden
+    // Saturday/Sunday are counted in a small chip on Friday that reveals them.
+    const cols=showWeekends?7:5;
+    $('calendar').style.setProperty('--calendar-columns',cols);
+    $('calendar').classList.toggle('weekdays-only',!showWeekends);
+    const rank=e=>Cal.dayRank(e,priority(e));
+    let html = ['MON','TUE','WED','THU','FRI','SAT','SUN'].slice(0,cols).map(d => `<div class="weekday">${d}</div>`).join('');
     const offset = (month.getUTCDay()+6)%7;
     const days = new Date(Date.UTC(month.getUTCFullYear(),month.getUTCMonth()+1,0)).getUTCDate();
     const cells = Math.ceil((offset+days)/7)*7;
     const monthStart=dayKey(month), monthEnd=dayKey(new Date(Date.UTC(month.getUTCFullYear(),month.getUTCMonth()+1,0)));
     for (let week=0; week<cells/7; week++) {
       const dates=Array.from({length:7},(_,column)=>new Date(Date.UTC(month.getUTCFullYear(),month.getUTCMonth(),1-offset+week*7+column)));
-      const keys=dates.map(dayKey), first=keys[0]>monthStart?keys[0]:monthStart, last=keys[6]<monthEnd?keys[6]:monthEnd;
-      const segments=events.filter(e=>!e.timingWindow && rangeStart(e)<=last && rangeEnd(e)>=first).map(e=>{
+      const keys=dates.map(dayKey), first=keys[0]>monthStart?keys[0]:monthStart, last=keys[cols-1]<monthEnd?keys[cols-1]:monthEnd;
+      const shown=e=>!e.timingWindow && rangeStart(e)<=last && rangeEnd(e)>=first;
+      const weekendStart=keys[5]>monthStart?keys[5]:monthStart, weekendEnd=keys[6]<monthEnd?keys[6]:monthEnd;
+      const hidden=showWeekends || weekendStart>weekendEnd ? [] : events.filter(e=>!e.timingWindow && rangeStart(e)<=weekendEnd && rangeEnd(e)>=weekendStart && !shown(e));
+      if(!showWeekends && !hidden.length && dates.slice(0,5).every(d=>monthKey(d)!==monthKey(month))) continue;
+      const segments=events.filter(shown).map(e=>{
         const start=rangeStart(e)>first?rangeStart(e):first, end=rangeEnd(e)<last?rangeEnd(e):last;
         return {event:e,start,end,column:keys.indexOf(start),span:keys.indexOf(end)-keys.indexOf(start)+1,multiday:rangeStart(e)!==rangeEnd(e)};
-      }).sort((a,b)=>Number(b.multiday)-Number(a.multiday) || a.start.localeCompare(b.start) || Cal.orderKey(a.event,zone).localeCompare(Cal.orderKey(b.event,zone)) || a.event.title.localeCompare(b.event.title));
+      }).sort((a,b)=>Number(b.multiday)-Number(a.multiday) || a.start.localeCompare(b.start) || rank(a.event)-rank(b.event) || Cal.orderKey(a.event,zone).localeCompare(Cal.orderKey(b.event,zone)) || a.event.title.localeCompare(b.event.title));
       const lanes=[];
       for (const segment of segments) {
         const mask=((1<<segment.span)-1)<<segment.column;
@@ -131,18 +144,26 @@
         lanes[lane]=(lanes[lane] || 0) | mask;
         segment.lane=lane;
       }
-      html+=`<div class="calendar-week" role="group" aria-label="Week of ${escape(prettyDay(keys[0]))}" style="--event-rows:${Math.max(1,lanes.length)}">`;
-      html+=dates.map((d,column)=>{
+      const fridayBit=1<<(cols-1);
+      let chipLane=hidden.length?lanes.findIndex(used=>(used & fridayBit)===0):-1;
+      if(hidden.length && chipLane===-1)chipLane=lanes.length;
+      html+=`<div class="calendar-week" role="group" aria-label="Week of ${escape(prettyDay(keys[0]))}" style="--event-rows:${Math.max(1,lanes.length,chipLane+1)}">`;
+      html+=dates.slice(0,cols).map((d,column)=>{
         const key=keys[column], outside=monthKey(d)!==monthKey(month);
-        return `<div class="day ${outside?'outside':''} ${key===today?'today':''} ${column>=5?'weekend':''}" style="grid-column:${column+1}" data-date="${key}"><time class="day-number" datetime="${key}" ${key===today?'aria-current="date"':''}>${d.getUTCDate()}</time></div>`;
+        return `<div class="day ${outside?'outside':''} ${key===today?'today':''} ${column>=5?'weekend':''} ${column===cols-1?'last-column':''}" style="grid-column:${column+1}" data-date="${key}"><time class="day-number" datetime="${key}" ${key===today?'aria-current="date"':''}>${d.getUTCDate()}</time></div>`;
       }).join('');
       html+=segments.map(({event:e,start,end,column,span,lane,multiday})=>{
         const before=rangeStart(e)<start, after=rangeEnd(e)>end;
         const title=e.type==='Earnings'?`${e.companies.join(' / ')} earnings`:e.title;
         const continuation=(before?' Continued from the previous week or month.':'')+(after?' Continues into the next week or month.':'');
         const description=`${priority(e)?'Coverage: ':''}${e.title}. ${timingLabel(e)}. ${dateStatus(e)}.${e.startAt?' '+Cal.eventTime(e,zone):' Time not verified.'}${continuation} Open event details.`;
-        return `<div class="calendar-entry ${eventKind(e)} ${temporalClass(e)} ${certaintyClass(e)} ${multiday?'multi-day':''} ${before?'continues-before':''} ${after?'continues-after':''} ${selecting?'selecting':''}" data-event-id="${escape(e.id)}" data-start-date="${start}" data-end-date="${end}" style="grid-column:${column+1} / span ${span};grid-row:${lane+2}">${selectionControl(e)}<button class="calendar-event ${escape(e.status)}" data-event="${escape(e.id)}" title="${escape(e.title)}" aria-label="${escape(description)}">${before?'<span class="continuation-arrow" aria-hidden="true">←</span>':''}<span class="calendar-event-label">${priority(e)?'<b class="event-star" aria-hidden="true">★</b> ':''}${e.startAt?`<time class="calendar-time" datetime="${escape(e.startAt)}">${escape(Cal.shortTime(e,zone))}</time> `:''}${escape(title)}</span>${after?'<span class="continuation-arrow" aria-hidden="true">→</span>':''}</button></div>`;
+        return `<div class="calendar-entry ${eventKind(e)} ${priority(e)?'coverage-event':''} ${temporalClass(e)} ${certaintyClass(e)} ${multiday?'multi-day':''} ${before?'continues-before':''} ${after?'continues-after':''} ${selecting?'selecting':''}" data-event-id="${escape(e.id)}" data-start-date="${start}" data-end-date="${end}" style="grid-column:${column+1} / span ${span};grid-row:${lane+2}">${selectionControl(e)}<button class="calendar-event ${escape(e.status)}" data-event="${escape(e.id)}" title="${escape(e.title)}" aria-label="${escape(description)}">${before?'<span class="continuation-arrow" aria-hidden="true">←</span>':''}<span class="calendar-event-label">${priority(e)?'<b class="event-star" aria-hidden="true">★</b> ':''}${e.startAt?`<time class="calendar-time" datetime="${escape(e.startAt)}">${escape(Cal.shortTime(e,zone))}</time> `:''}${escape(title)}</span>${after?'<span class="continuation-arrow" aria-hidden="true">→</span>':''}</button></div>`;
       }).join('');
+      if(hidden.length){
+        const names=hidden.map(e=>`${prettyDay(rangeStart(e))}: ${e.title}`).join('\n');
+        const starred=hidden.some(priority);
+        html+=`<button class="weekend-more" data-show-weekends style="grid-column:${cols};grid-row:${chipLane+2}" title="${escape(names)}" aria-label="${hidden.length} weekend event${hidden.length>1?'s':''} hidden. Show weekends.">${starred?'<b class="event-star" aria-hidden="true">★</b> ':''}+${hidden.length} on Sat–Sun</button>`;
+      }
       html+='</div>';
     }
     $('calendar').innerHTML = html;
@@ -176,6 +197,7 @@
   document.addEventListener('click', event => {
     const trigger = event.target.closest('[data-event]');
     if (trigger) showEvent(trigger.dataset.event);
+    if (event.target.closest('[data-show-weekends]')) setWeekends(true);
     if (event.target.closest('.close-dialog')) event.target.closest('dialog').close();
   });
   for (const id of ['methodology-button','footer-methodology']) $(id).addEventListener('click', ()=>$('methodology-dialog').showModal());
@@ -184,6 +206,9 @@
   for (const [id,delta] of [['prev-month',-1],['next-month',1]]) $(id).addEventListener('click',()=>{month=new Date(Date.UTC(month.getUTCFullYear(),month.getUTCMonth()+delta,1));if(data)render();});
   $('today-button').addEventListener('click',()=>{if(view==='list'){jumpToToday();return;}month=date(`${today.slice(0,7)}-01`);if(data)render();});
   $('clear-filters').addEventListener('click',()=>{$('search').value='';for(const id of ['universe','type','status'])$(id).value='all';if(data)render({centerTimeline:view==='list'});});
+  function setWeekends(show){showWeekends=show;$('show-weekends').checked=show;try{localStorage.setItem('globalTech.weekends',show?'show':'hide');}catch{}if(data)render();}
+  $('show-weekends').checked=showWeekends;
+  $('show-weekends').addEventListener('change',()=>setWeekends($('show-weekends').checked));
   $('select-events').addEventListener('click',()=>{selecting=!selecting;if(data)render();});
   $('select-shown').addEventListener('click',()=>{visibleEvents.filter(Cal.canExport).forEach(e=>selected.add(e.id));updateSelection();});
   $('clear-selection').addEventListener('click',()=>{selected.clear();updateSelection();});
@@ -238,7 +263,8 @@
       const covered=data.companies.filter(c=>c.coverage), wider=data.companies.filter(c=>!c.coverage);
       $('coverage-count').textContent=covered.length;
       $('ecosystem-count').textContent=wider.length;
-      const companyRow=(c,covered)=>`<div class="${covered?'coverage-company':'universe-company'}"><span class="ticker">${escape(c.id)}</span><span class="company-name">${escape(c.name)}</span>${covered?'<span class="coverage-star" aria-label="Coverage">★</span>':''}</div>`;
+      const listed=c=>{const m=/^(.*\S)\s*\(([A-Z]{1,5})\)$/.exec(c.name||'');return !/^[A-Z]{1,5}$/.test(c.id)&&m?{ticker:m[2],name:m[1]}:{ticker:c.id,name:c.name};};
+      const companyRow=(c,covered)=>{const l=listed(c);return `<div class="${covered?'coverage-company':'universe-company'}" title="${escape(c.name)}"><span class="ticker">${escape(l.ticker)}</span><span class="company-name">${escape(l.name)}</span>${covered?'<span class="coverage-star" aria-label="Coverage">★</span>':''}</div>`;};
       $('coverage-list').innerHTML=covered.map(c=>companyRow(c,true)).join('');
       $('ecosystem-list').innerHTML=wider.map(c=>companyRow(c,false)).join('');
       $('freshness').textContent=`Dataset reviewed: ${prettyDay(data.asOf)}. ${data.lastSuccessfulRefresh?'Last source review: '+prettyDay(data.lastSuccessfulRefresh.slice(0,10))+'.':'No successful source check yet.'} ${data.lastPartialReview?'Latest targeted additions checked: '+prettyDay(data.lastPartialReview.slice(0,10))+'.':''} Published estimates are not company-confirmed.`;
