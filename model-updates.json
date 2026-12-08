@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 2,
+ "rev": 3,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -45,8 +45,30 @@
      "analyst": "Hangyul Son"
     }
    ]
+  },
+  "NVDA:FY2027-Q3": {
+   "model": "NVDA",
+   "modelName": "NVIDIA",
+   "period": "FY2027-Q3",
+   "eventId": "NVDA-2026-11-earnings",
+   "earningsDate": "2026-11-18",
+   "analyst": "Hangyul Son",
+   "assignedAt": "2026-12-08",
+   "doneAt": null,
+   "publishedAt": null,
+   "skippedAt": null,
+   "note": "",
+   "log": [
+    {
+     "at": "2026-12-08T12:50:38.034Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "91aeb5266130",
+     "analyst": "Hangyul Son"
+    }
+   ]
   }
  },
- "updatedAt": "2026-12-08T12:49:40.118Z",
+ "updatedAt": "2026-12-08T12:50:39.440Z",
  "updatedBy": "Hangyul Son"
 }
