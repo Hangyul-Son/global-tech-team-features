@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 4,
+ "rev": 5,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -89,8 +89,30 @@
      "analyst": "Kartikeye Nigam"
     }
    ]
+  },
+  "CRWD:FY2027-Q3": {
+   "model": "CRWD",
+   "modelName": "CrowdStrike",
+   "period": "FY2027-Q3",
+   "eventId": "CRWD-2026-11-earnings",
+   "earningsDate": "2026-11-23",
+   "analyst": "Shaun Sarker",
+   "assignedAt": "2026-12-08",
+   "doneAt": null,
+   "publishedAt": null,
+   "skippedAt": null,
+   "note": "",
+   "log": [
+    {
+     "at": "2026-12-08T12:50:53.684Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "dad68461f578",
+     "analyst": "Shaun Sarker"
+    }
+   ]
   }
  },
- "updatedAt": "2026-12-08T12:50:44.647Z",
+ "updatedAt": "2026-12-08T12:50:55.223Z",
  "updatedBy": "Hangyul Son"
 }
