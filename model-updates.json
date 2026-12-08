@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 7,
+ "rev": 8,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -177,8 +177,30 @@
      "analyst": "Hitanshu Saini"
     }
    ]
+  },
+  "AAPL:FY2026-Q4": {
+   "model": "AAPL",
+   "modelName": "Apple",
+   "period": "FY2026-Q4",
+   "eventId": "AAPL-2026-11-earnings",
+   "earningsDate": "2026-11-03",
+   "analyst": "Hangyul Son",
+   "assignedAt": "2026-12-08",
+   "doneAt": null,
+   "publishedAt": null,
+   "skippedAt": null,
+   "note": "",
+   "log": [
+    {
+     "at": "2026-12-08T12:51:47.867Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "c70d4f692758",
+     "analyst": "Hangyul Son"
+    }
+   ]
   }
  },
- "updatedAt": "2026-12-08T12:51:30.549Z",
+ "updatedAt": "2026-12-08T12:51:49.128Z",
  "updatedBy": "Hangyul Son"
 }
