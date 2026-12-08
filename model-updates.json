@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 6,
+ "rev": 7,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -155,8 +155,30 @@
      "analyst": "Shaun Sarker"
     }
    ]
+  },
+  "AMD:FY2026-Q3": {
+   "model": "AMD",
+   "modelName": "AMD",
+   "period": "FY2026-Q3",
+   "eventId": "AMD-2026-11-earnings",
+   "earningsDate": "2026-11-04",
+   "analyst": "Hitanshu Saini",
+   "assignedAt": "2026-12-08",
+   "doneAt": null,
+   "publishedAt": null,
+   "skippedAt": null,
+   "note": "",
+   "log": [
+    {
+     "at": "2026-12-08T12:51:29.601Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "f09f66f60e25",
+     "analyst": "Hitanshu Saini"
+    }
+   ]
   }
  },
- "updatedAt": "2026-12-08T12:50:59.406Z",
+ "updatedAt": "2026-12-08T12:51:30.549Z",
  "updatedBy": "Hangyul Son"
 }
