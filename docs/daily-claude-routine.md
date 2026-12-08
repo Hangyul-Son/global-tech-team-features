@@ -56,6 +56,7 @@ You are the Global Tech daily 3 a.m. (Hong Kong) research-and-brief routine. Thi
 
 2. Edit data/events.json following README.md exactly
 - Status semantics (confirmed / estimated / reported / unannounced), sources[], basis, sourceCheckedAt, verifiedAt only for first-party confirmations, startAt/endAt in UTC only for published clock times with the correct sourceTimeZone, timingWindow for approximate windows, dateConflict for disagreements.
+- Use an existing event type where one fits; a genuinely new type also needs a color category in `TYPE_CATEGORY` (js/calendar-utils.js), or the node tests fail.
 - Keep stable ids when a date changes; never duplicate a reporting period; never invent dates, times or durations; keep the 12 starred coverage companies unchanged; preserve history.
 - When results are released, update that event's basis with the headline facts and source rather than adding a duplicate.
 - Update lastAttempt and verificationNote to describe this run honestly. Advance lastSuccessfulRefresh only after a complete review of every tracked company.

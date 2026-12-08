@@ -38,6 +38,10 @@ with sync_playwright() as p:
     page.clock.install(time=datetime(2026,10,15,12,0,tzinfo=timezone.utc))
     page.goto('http://127.0.0.1:8000')
     expect(page.locator('#universe-count')).to_have_text(str(len(dataset['companies'])))
+    # Weekends are hidden by default; the checks below use the full seven-day grid.
+    expect(page.locator('.weekday')).to_have_count(5)
+    page.locator('#show-weekends').check()
+    expect(page.locator('.weekday')).to_have_count(7)
     expect(page.locator('.coverage-company')).to_have_count(sum(c['coverage'] for c in dataset['companies']))
     expect(page.locator('.universe-company')).to_have_count(sum(not c['coverage'] for c in dataset['companies']))
     expect(page.locator('#coverage-list')).to_contain_text('Apple')

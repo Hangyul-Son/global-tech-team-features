@@ -106,3 +106,13 @@ test('all scheduled events serialize; undated watch items never become fictitiou
  }
  for(const e of undated)assert.throws(()=>Cal.toICS([e]),/no sourced date/);
 });
+test('every event type has an explicit color category; days rank coverage, then earnings',()=>{
+ for(const type of new Set(data.events.map(e=>e.type))) assert.ok(Cal.TYPE_CATEGORY[type],`Unmapped event type: ${type} (add it to TYPE_CATEGORY)`);
+ assert.deepEqual(new Set(Object.values(Cal.TYPE_CATEGORY)),new Set(Object.keys(Cal.CATEGORY_LABELS)));
+ assert.equal(Cal.category({type:'Earnings'}),'earnings');
+ assert.equal(Cal.category({type:'Financing'}),'corporate');
+ assert.equal(Cal.category({type:'Something new'}),'business');
+ const ranked=[{type:'Conference',cov:false},{type:'Earnings',cov:false},{type:'Conference',cov:true},{type:'Earnings',cov:true}]
+  .sort((a,b)=>Cal.dayRank(a,a.cov)-Cal.dayRank(b,b.cov)).map(e=>(e.cov?'★':'')+e.type);
+ assert.deepEqual(ranked,['★Earnings','★Conference','Earnings','Conference']);
+});
