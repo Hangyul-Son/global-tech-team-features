@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 3,
+ "rev": 4,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -67,8 +67,30 @@
      "analyst": "Hangyul Son"
     }
    ]
+  },
+  "WDAY:FY2027-Q3": {
+   "model": "WDAY",
+   "modelName": "Workday",
+   "period": "FY2027-Q3",
+   "eventId": "WDAY-2026-11-earnings",
+   "earningsDate": "2026-11-25",
+   "analyst": "Kartikeye Nigam",
+   "assignedAt": "2026-12-08",
+   "doneAt": null,
+   "publishedAt": null,
+   "skippedAt": null,
+   "note": "",
+   "log": [
+    {
+     "at": "2026-12-08T12:50:43.334Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "aaf59dcd33d3",
+     "analyst": "Kartikeye Nigam"
+    }
+   ]
   }
  },
- "updatedAt": "2026-12-08T12:50:39.440Z",
+ "updatedAt": "2026-12-08T12:50:44.647Z",
  "updatedBy": "Hangyul Son"
 }
