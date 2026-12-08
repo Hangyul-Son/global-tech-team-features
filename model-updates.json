@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 1,
+ "rev": 2,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -23,8 +23,30 @@
      "analyst": "Hangyul Son"
     }
    ]
+  },
+  "MSFT:FY2027-Q1": {
+   "model": "MSFT",
+   "modelName": "Microsoft",
+   "period": "FY2027-Q1",
+   "eventId": "MSFT-2026-10-earnings",
+   "earningsDate": "2026-10-29",
+   "analyst": "Hangyul Son",
+   "assignedAt": "2026-12-08",
+   "doneAt": null,
+   "publishedAt": null,
+   "skippedAt": null,
+   "note": "",
+   "log": [
+    {
+     "at": "2026-12-08T12:49:38.984Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "9f6c97d7b8e1",
+     "analyst": "Hangyul Son"
+    }
+   ]
   }
  },
- "updatedAt": "2026-12-08T12:49:26.965Z",
+ "updatedAt": "2026-12-08T12:49:40.118Z",
  "updatedBy": "Hangyul Son"
 }
