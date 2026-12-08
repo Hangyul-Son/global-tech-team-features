@@ -1,9 +1,320 @@
 {
-  "snapshotAt": null,
-  "source": null,
-  "state": {
-    "schemaVersion": 1,
-    "rev": 0,
-    "records": {}
-  }
+ "snapshotAt": "2026-12-08T18:50:58.031Z",
+ "source": {
+  "branch": "model-tracker-data",
+  "path": "model-updates.json",
+  "commit": "31e78742520bdf231e678e61d3eca9935904074b"
+ },
+ "state": {
+  "schemaVersion": 1,
+  "rev": 17,
+  "records": {
+   "TSM:FY2026-Q3": {
+    "model": "TSM",
+    "modelName": "TSMC",
+    "period": "FY2026-Q3",
+    "eventId": "TSM-2026-10-earnings",
+    "earningsDate": "2026-10-15",
+    "analyst": "Hangyul Son",
+    "assignedAt": "2026-12-08",
+    "doneAt": "2026-12-08",
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-08T12:49:25.868Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "150bfc4808ad",
+      "analyst": "Hangyul Son"
+     },
+     {
+      "at": "2026-12-08T12:52:59.719Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "ecd409488a95",
+      "date": "2026-12-08"
+     }
+    ]
+   },
+   "MSFT:FY2027-Q1": {
+    "model": "MSFT",
+    "modelName": "Microsoft",
+    "period": "FY2027-Q1",
+    "eventId": "MSFT-2026-10-earnings",
+    "earningsDate": "2026-10-29",
+    "analyst": "Hangyul Son",
+    "assignedAt": "2026-12-08",
+    "doneAt": "2026-12-08",
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-08T12:49:38.984Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "9f6c97d7b8e1",
+      "analyst": "Hangyul Son"
+     },
+     {
+      "at": "2026-12-08T12:53:00.451Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "e6ccbe18cede",
+      "date": "2026-12-08"
+     }
+    ]
+   },
+   "NVDA:FY2027-Q3": {
+    "model": "NVDA",
+    "modelName": "NVIDIA",
+    "period": "FY2027-Q3",
+    "eventId": "NVDA-2026-11-earnings",
+    "earningsDate": "2026-11-18",
+    "analyst": "Hangyul Son",
+    "assignedAt": "2026-12-08",
+    "doneAt": "2026-12-08",
+    "publishedAt": "2026-12-08",
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-08T12:50:38.034Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "91aeb5266130",
+      "analyst": "Hangyul Son"
+     },
+     {
+      "at": "2026-12-08T12:53:28.301Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "9cae2c289b1a",
+      "date": "2026-12-08"
+     },
+     {
+      "at": "2026-12-08T12:53:31.803Z",
+      "by": "Hangyul Son",
+      "action": "publish",
+      "id": "7bbb4cd761b3",
+      "date": "2026-12-08"
+     }
+    ]
+   },
+   "WDAY:FY2027-Q3": {
+    "model": "WDAY",
+    "modelName": "Workday",
+    "period": "FY2027-Q3",
+    "eventId": "WDAY-2026-11-earnings",
+    "earningsDate": "2026-11-25",
+    "analyst": "Kartikeye Nigam",
+    "assignedAt": "2026-12-08",
+    "doneAt": "2026-12-08",
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-08T12:50:43.334Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "aaf59dcd33d3",
+      "analyst": "Kartikeye Nigam"
+     },
+     {
+      "at": "2026-12-08T12:53:21.434Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "97d47742075f",
+      "date": "2026-12-08"
+     }
+    ]
+   },
+   "CRWD:FY2027-Q3": {
+    "model": "CRWD",
+    "modelName": "CrowdStrike",
+    "period": "FY2027-Q3",
+    "eventId": "CRWD-2026-11-earnings",
+    "earningsDate": "2026-11-23",
+    "analyst": "Shaun Sarker",
+    "assignedAt": "2026-12-08",
+    "doneAt": null,
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-08T12:50:53.684Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "dad68461f578",
+      "analyst": "Shaun Sarker"
+     }
+    ]
+   },
+   "PANW:FY2027-Q1": {
+    "model": "PANW",
+    "modelName": "Palo Alto Networks",
+    "period": "FY2027-Q1",
+    "eventId": "PANW-2026-11-earnings",
+    "earningsDate": "2026-11-19",
+    "analyst": "Shaun Sarker",
+    "assignedAt": "2026-12-08",
+    "doneAt": null,
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-08T12:50:55.434Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "b850b0a4e491",
+      "analyst": "Shaun Sarker"
+     }
+    ]
+   },
+   "NET:FY2026-Q3": {
+    "model": "NET",
+    "modelName": "Cloudflare",
+    "period": "FY2026-Q3",
+    "eventId": "NET-2026-11-earnings",
+    "earningsDate": "2026-11-06",
+    "analyst": "Shaun Sarker",
+    "assignedAt": "2026-12-08",
+    "doneAt": null,
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-08T12:50:58.067Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "1013618de0eb",
+      "analyst": "Shaun Sarker"
+     }
+    ]
+   },
+   "AMD:FY2026-Q3": {
+    "model": "AMD",
+    "modelName": "AMD",
+    "period": "FY2026-Q3",
+    "eventId": "AMD-2026-11-earnings",
+    "earningsDate": "2026-11-04",
+    "analyst": "Hitanshu Saini",
+    "assignedAt": "2026-12-08",
+    "doneAt": "2026-12-08",
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-08T12:51:29.601Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "f09f66f60e25",
+      "analyst": "Hitanshu Saini"
+     },
+     {
+      "at": "2026-12-08T12:53:05.901Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "92826c38097b",
+      "date": "2026-12-08"
+     }
+    ]
+   },
+   "AAPL:FY2026-Q4": {
+    "model": "AAPL",
+    "modelName": "Apple",
+    "period": "FY2026-Q4",
+    "eventId": "AAPL-2026-11-earnings",
+    "earningsDate": "2026-11-03",
+    "analyst": "Hangyul Son",
+    "assignedAt": "2026-12-08",
+    "doneAt": "2026-12-08",
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-08T12:51:47.867Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "c70d4f692758",
+      "analyst": "Hangyul Son"
+     },
+     {
+      "at": "2026-12-08T12:53:02.618Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "1f69de205483",
+      "date": "2026-12-08"
+     }
+    ]
+   },
+   "NOW:FY2026-Q3": {
+    "model": "NOW",
+    "modelName": "ServiceNow",
+    "period": "FY2026-Q3",
+    "eventId": "NOW-2026-10-earnings",
+    "earningsDate": "2026-10-29",
+    "analyst": "Shaun Sarker",
+    "assignedAt": "2026-12-08",
+    "doneAt": "2026-12-08",
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-08T12:52:00.268Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "29e4d7bb6e7d",
+      "analyst": "Shaun Sarker"
+     },
+     {
+      "at": "2026-12-08T12:53:01.501Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "a75e20399d44",
+      "date": "2026-12-08"
+     }
+    ]
+   },
+   "MRVL:FY2027-Q3": {
+    "model": "MRVL",
+    "modelName": "Marvell Technology",
+    "period": "FY2027-Q3",
+    "eventId": "MRVL-2026-12-earnings",
+    "earningsDate": "2026-12-02",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-08T12:53:14.568Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "2863ea86505e",
+      "analyst": "Hitanshu Saini"
+     },
+     {
+      "at": "2026-12-08T12:53:18.235Z",
+      "by": "Hangyul Son",
+      "action": "undo",
+      "id": "e30baee5af08"
+     }
+    ]
+   }
+  },
+  "updatedAt": "2026-12-08T12:53:34.424Z",
+  "updatedBy": "Hangyul Son"
+ }
 }
