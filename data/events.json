@@ -411,6 +411,7 @@
   "events": [
     {
       "id": "TSM-2026-10-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "TSM"
       ],
@@ -443,6 +444,7 @@
     },
     {
       "id": "AMD-2026-11-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "AMD"
       ],
@@ -486,6 +488,7 @@
     },
     {
       "id": "MSFT-2026-10-earnings",
+      "fiscalPeriod": "FY2027-Q1",
       "companies": [
         "MSFT"
       ],
@@ -624,6 +627,7 @@
     },
     {
       "id": "NVDA-2026-11-earnings",
+      "fiscalPeriod": "FY2027-Q3",
       "companies": [
         "NVDA"
       ],
@@ -680,6 +684,7 @@
     },
     {
       "id": "AVGO-2026-12-earnings",
+      "fiscalPeriod": "FY2026-Q4",
       "companies": [
         "AVGO"
       ],
@@ -723,6 +728,7 @@
     },
     {
       "id": "MRVL-2026-12-earnings",
+      "fiscalPeriod": "FY2027-Q3",
       "companies": [
         "MRVL"
       ],
@@ -778,6 +784,7 @@
     },
     {
       "id": "ORCL-2026-12-earnings",
+      "fiscalPeriod": "FY2027-Q2",
       "companies": [
         "ORCL"
       ],
@@ -843,6 +850,7 @@
     },
     {
       "id": "CRM-2026-12-earnings",
+      "fiscalPeriod": "FY2027-Q3",
       "companies": [
         "CRM"
       ],
@@ -892,6 +900,7 @@
     },
     {
       "id": "ADBE-2026-12-earnings",
+      "fiscalPeriod": "FY2026-Q4",
       "companies": [
         "ADBE"
       ],
@@ -936,6 +945,7 @@
     },
     {
       "id": "WDAY-2026-11-earnings",
+      "fiscalPeriod": "FY2027-Q3",
       "companies": [
         "WDAY"
       ],
@@ -1003,6 +1013,7 @@
     },
     {
       "id": "MU-2026-12-earnings",
+      "fiscalPeriod": "FY2027-Q1",
       "companies": [
         "MU"
       ],
@@ -1035,6 +1046,7 @@
     },
     {
       "id": "AMZN-2026-10-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "AMZN"
       ],
@@ -1084,6 +1096,7 @@
     },
     {
       "id": "AAPL-2026-11-earnings",
+      "fiscalPeriod": "FY2026-Q4",
       "companies": [
         "AAPL"
       ],
@@ -1127,6 +1140,7 @@
     },
     {
       "id": "NOW-2026-10-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "NOW"
       ],
@@ -1158,6 +1172,7 @@
     },
     {
       "id": "META-2026-10-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "META"
       ],
@@ -1189,6 +1204,7 @@
     },
     {
       "id": "GOOGL-2026-10-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "GOOGL"
       ],
@@ -1251,6 +1267,7 @@
     },
     {
       "id": "005930.KS-2026-10-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "005930.KS"
       ],
@@ -1288,6 +1305,7 @@
     },
     {
       "id": "000660.KS-2026-10-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "000660.KS"
       ],
@@ -1325,6 +1343,7 @@
     },
     {
       "id": "2454.TW-2026-10-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "2454.TW"
       ],
@@ -1370,6 +1389,7 @@
     },
     {
       "id": "ASML-2027-01-earnings",
+      "fiscalPeriod": "FY2026-Q4",
       "companies": [
         "ASML"
       ],
@@ -1404,6 +1424,7 @@
     },
     {
       "id": "ASML-2026-10-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "ASML"
       ],
@@ -1799,6 +1820,7 @@
     },
     {
       "id": "CRWV-2026-11-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "CRWV"
       ],
@@ -1843,6 +1865,7 @@
     },
     {
       "id": "NBIS-2026-11-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "NBIS"
       ],
@@ -1899,6 +1922,7 @@
     },
     {
       "id": "INTC-2026-10-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "INTC"
       ],
@@ -1942,6 +1966,7 @@
     },
     {
       "id": "ARM-2026-11-earnings",
+      "fiscalPeriod": "FY2027-Q2",
       "companies": [
         "ARM"
       ],
@@ -1991,6 +2016,7 @@
     },
     {
       "id": "ARM-2027-02-earnings",
+      "fiscalPeriod": "FY2027-Q3",
       "companies": [
         "ARM"
       ],
@@ -2019,6 +2045,7 @@
     },
     {
       "id": "ARM-2027-05-earnings",
+      "fiscalPeriod": "FY2027-Q4",
       "companies": [
         "ARM"
       ],
@@ -2047,6 +2074,7 @@
     },
     {
       "id": "QCOM-2026-11-earnings",
+      "fiscalPeriod": "FY2026-Q4",
       "companies": [
         "QCOM"
       ],
@@ -2090,6 +2118,7 @@
     },
     {
       "id": "SNOW-2026-12-earnings",
+      "fiscalPeriod": "FY2027-Q3",
       "companies": [
         "SNOW"
       ],
@@ -2139,6 +2168,7 @@
     },
     {
       "id": "CRWD-2026-11-earnings",
+      "fiscalPeriod": "FY2027-Q3",
       "companies": [
         "CRWD"
       ],
@@ -2183,6 +2213,7 @@
     },
     {
       "id": "PANW-2026-11-earnings",
+      "fiscalPeriod": "FY2027-Q1",
       "companies": [
         "PANW"
       ],
@@ -2220,6 +2251,7 @@
     },
     {
       "id": "NET-2026-11-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "NET"
       ],
@@ -2825,6 +2857,7 @@
     },
     {
       "id": "asml-q1-2027",
+      "fiscalPeriod": "FY2027-Q1",
       "companies": [
         "ASML"
       ],
@@ -3143,6 +3176,7 @@
     },
     {
       "id": "spacex-financial-disclosure-watch",
+      "fiscalPeriod": "FY2026-Q4",
       "companies": [
         "SPACEX"
       ],
@@ -3224,6 +3258,7 @@
     },
     {
       "id": "spacex-q3-2026-earnings",
+      "fiscalPeriod": "FY2026-Q3",
       "companies": [
         "SPACEX"
       ],
@@ -3273,6 +3308,7 @@
     },
     {
       "id": "spacex-q2-2026-earnings",
+      "fiscalPeriod": "FY2026-Q2",
       "companies": [
         "SPACEX"
       ],
@@ -3681,6 +3717,7 @@
     },
     {
       "id": "TSM-2027-01-earnings",
+      "fiscalPeriod": "FY2026-Q4",
       "companies": [
         "TSM"
       ],
@@ -3743,6 +3780,7 @@
     },
     {
       "id": "META-2027-01-earnings",
+      "fiscalPeriod": "FY2026-Q4",
       "companies": [
         "META"
       ],
@@ -8315,6 +8353,7 @@
       "window": null,
       "time": null,
       "id": "INTC-2027-01-earnings",
+      "fiscalPeriod": "FY2026-Q4",
       "companies": [
         "INTC"
       ],
@@ -8704,6 +8743,7 @@
       "window": null,
       "time": null,
       "id": "005930.KS-2027-01-earnings",
+      "fiscalPeriod": "FY2026-Q4",
       "companies": [
         "005930.KS"
       ],
@@ -8734,6 +8774,7 @@
       "window": null,
       "time": null,
       "id": "2454.TW-2027-01-earnings",
+      "fiscalPeriod": "FY2026-Q4",
       "companies": [
         "2454.TW"
       ],

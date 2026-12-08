@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "about": "Settings for the Model updates page (models.html). Coverage models come from the companies marked coverage: true in data/events.json; the models listed under others are tracked in a second group. The team's saved work (assignments, dates, history) is not in this file: it lives in the storage file below.",
+  "analysts": [
+    "Bhavtosh Vajpayee",
+    "Hangyul Son",
+    "Hitanshu Saini",
+    "Kartikeye Nigam",
+    "Shaun Sarker",
+    "Others"
+  ],
+  "others": [
+    "QCOM",
+    "ARM",
+    "NET",
+    "CRWD",
+    "PANW"
+  ],
+  "storage": {
+    "owner": "Hangyul-Son",
+    "repo": "global-tech-team-features",
+    "branch": "model-tracker-data",
+    "path": "model-updates.json"
+  }
+}
