@@ -1,17 +1,17 @@
 /* Model updates page. Layout, sidebar, top bar, filters and dialogs come from events.css. */
 
-/* One colour per step, taken from the calendar's event palette. */
-.stage-needs{--stage:#925b10;--stage-bg:#fff6e8;--stage-border:#dfbd85}
-.stage-progress{--stage:#1e53b5;--stage-bg:#edf3ff;--stage-border:#a8bfe9}
-.stage-done{--stage:#7043ad;--stage-bg:#f4effb;--stage-border:#c4aee3}
-.stage-published{--stage:#116b60;--stage-bg:#edf8f5;--stage-border:#a2d1c6}
+/* One colour per step, taken from the calendar's four category colours. */
+.stage-needs{--stage:#8a5410;--stage-bg:#fdf5e8;--stage-border:#e4c798}
+.stage-progress{--stage:#1e53b5;--stage-bg:#edf3ff;--stage-border:#b3c7ec}
+.stage-done{--stage:#5b3fa0;--stage-bg:#f5f1fc;--stage-border:#cfc2ea}
+.stage-published{--stage:#0f6b5f;--stage-bg:#ebf7f4;--stage-border:#a9d4ca}
 .stage-upcoming,.stage-skipped{--stage:#4e6077;--stage-bg:#f0f3f7;--stage-border:#b9c4d2}
 .stage-tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:4px;background:var(--stage-bg);color:var(--stage);border:1px solid var(--stage-border);white-space:nowrap}
 
 /* Top bar: save state and edit access. */
 .models-page .topbar>div{gap:14px}
 .save-status{font-size:12px;color:#6c7c91;white-space:nowrap}
-.save-status.ok{color:#116b60}
+.save-status.ok{color:#0f6b5f}
 .save-status.failed{color:#9e3939;font-weight:600}
 .access-button{font-size:12px;font-weight:600;border:1px solid #285bb9;background:#285bb9;color:#fff;border-radius:4px;padding:5px 11px;white-space:nowrap}
 .access-button:hover{background:#214f9d}

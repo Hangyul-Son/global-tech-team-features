@@ -72,7 +72,7 @@ function checkCalendar(dataset, config, now) {
   for (const model of built.models) {
     const own = earnings.filter(event => (event.companies || []).includes(model.id));
     if (!own.length) {
-      reminders.push(`${model.id} has no earnings event in the calendar, so nothing appears for it.`);
+      reminders.push(`${model.ticker} has no earnings event in the calendar, so nothing appears for it.`);
       continue;
     }
     for (const event of own) {
@@ -85,14 +85,14 @@ function checkCalendar(dataset, config, now) {
     for (let index = 1; index < dated.length; index += 1) {
       const [earlier, later] = [dated[index - 1], dated[index]];
       if (Tracker.comparePeriods(later.fiscalPeriod, earlier.fiscalPeriod) < 0) {
-        errors.push(`${model.id}: ${Tracker.formatPeriod(later.fiscalPeriod)} is dated ${Tracker.earningsDay(later)}, after ${Tracker.formatPeriod(earlier.fiscalPeriod)} on ${Tracker.earningsDay(earlier)}. One of the fiscal quarters is wrong.`);
+        errors.push(`${model.ticker}: ${Tracker.formatPeriod(later.fiscalPeriod)} is dated ${Tracker.earningsDay(later)}, after ${Tracker.formatPeriod(earlier.fiscalPeriod)} on ${Tracker.earningsDay(earlier)}. One of the fiscal quarters is wrong.`);
       }
     }
     for (const event of own) {
       const day = Tracker.earningsDay(event);
       if (!day || event.status === 'confirmed' || day >= built.today) continue;
       const quarter = Tracker.parsePeriod(event.fiscalPeriod) ? Tracker.formatPeriod(event.fiscalPeriod) : event.title;
-      reminders.push(`${model.id} ${quarter}: the ${event.status} date ${day} has passed but the event is not confirmed, so the quarter is not on the pending list. Check whether the company has reported and update the event.`);
+      reminders.push(`${model.ticker} ${quarter}: the ${event.status} date ${day} has passed but the event is not confirmed, so the quarter is not on the pending list. Check whether the company has reported and update the event.`);
     }
   }
   return { errors, reminders };
@@ -107,6 +107,7 @@ function pendingList(dataset, config, state, now) {
   const row = item => ({
     key: item.key,
     model: item.model,
+    ticker: item.ticker,
     name: item.modelName,
     group: item.group,
     period: item.period,
@@ -201,7 +202,7 @@ function describe(result) {
   const lines = [];
   const pad = (text, width) => String(text).padEnd(width);
   const days = count => (count === null || count === undefined ? '' : count === 1 ? '1 day' : `${count} days`);
-  const line = (item, rest) => `  ${pad(item.model, 10)} ${pad(item.quarter, 10)} ${rest.filter(Boolean).join('  ')}${item.isNew ? '  NEW' : ''}`;
+  const line = (item, rest) => `  ${pad(item.ticker, 10)} ${pad(item.quarter, 10)} ${rest.filter(Boolean).join('  ')}${item.isNew ? '  NEW' : ''}`;
   const { saved } = result;
   lines.push(`Model updates · ${result.today} (Hong Kong)`);
   lines.push(saved.rev

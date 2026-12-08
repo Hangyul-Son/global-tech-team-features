@@ -39,7 +39,7 @@ python3 scripts/daily_brief.py --result unchanged --dry-run --html-out /tmp/brie
 
 ## Model updates page
 
-The same run keeps the [Model updates](../models.html) page going. That page has no list of its own to maintain: it works out the pending list from the Earnings events in `data/events.json`. A tracked model's quarter appears under **Needs update** once its earnings event is `confirmed` and its date (or published clock time) has passed, labelled with the event's `fiscalPeriod`. Tracked models are the 12 coverage companies plus the ids under `others` in `data/model-tracker.json`.
+The same run keeps the [Model updates](../models.html) page going. That page has no list of its own to maintain: it works out the pending list from the Earnings events in `data/events.json`. A tracked model's quarter appears under **Needs update** once its earnings event is `confirmed` and its date (or published clock time) has passed, labelled with the event's `fiscalPeriod`. Tracked models are the starred coverage companies plus the ids under `others` in `data/model-tracker.json`.
 
 So the routine's part is small:
 
@@ -71,7 +71,7 @@ You are the Global Tech daily 3 a.m. (Hong Kong) research-and-brief routine. Thi
 - Keep stable ids when a date changes; never duplicate a reporting period; never invent dates, times or durations; keep the 13 starred coverage companies unchanged (the original 12 plus Anthropic, added at the owner's request on December 8, 2026); preserve history.
 - When results are released, update that event's basis with the headline facts and source rather than adding a duplicate.
 - Every Earnings event carries fiscalPeriod in the form FY2027-Q3: the company's own fiscal year and quarter, taken from its announcement (NVIDIA's November 2026 report is FY2027-Q3), never worked out from the calendar month. Set it when you add an earnings event and keep it when a date changes.
-- The Model updates page lists a quarter under "Needs update" once its Earnings event is confirmed and its date has passed. For the tracked models (the 12 coverage companies plus the ids under "others" in data/model-tracker.json): when the company has reported, make sure the event has the actual report date, status confirmed (the results release is first-party evidence) and its fiscalPeriod; add the next quarter's earnings event as soon as a date is published or estimated; never delete a past earnings event.
+- The Model updates page lists a quarter under "Needs update" once its Earnings event is confirmed and its date has passed. For the tracked models (the starred coverage companies plus the ids under "others" in data/model-tracker.json): when the company has reported, make sure the event has the actual report date, status confirmed (the results release is first-party evidence) and its fiscalPeriod; add the next quarter's earnings event as soon as a date is published or estimated; never delete a past earnings event.
 - Update lastAttempt and verificationNote to describe this run honestly. Advance lastSuccessfulRefresh only after a complete review of every tracked company.
 - Do a separate skeptical review pass of every changed field against its source before finishing.
 

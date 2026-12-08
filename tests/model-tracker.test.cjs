@@ -63,6 +63,29 @@ test('tracked models are the coverage list plus the Others list, nothing else', 
   assert.equal(Tracker.trackedModels(companies, { others: ['ZZZ'] }).find(model => model.id === 'ZZZ').missing, true);
 });
 
+test('a company whose id is not a ticker is shown with the ticker from its name, as on the calendar', () => {
+  assert.deepEqual(Tracker.listing({ id: 'ANTHROPIC', name: 'Anthropic (ANT)' }), { ticker: 'ANT', name: 'Anthropic' });
+  assert.deepEqual(Tracker.listing({ id: 'TSM', name: 'TSMC' }), { ticker: 'TSM', name: 'TSMC' });
+  assert.deepEqual(Tracker.listing({ id: 'ARM', name: 'Arm (ARMH)' }), { ticker: 'ARM', name: 'Arm (ARMH)' }, 'an id that is a ticker wins');
+  assert.deepEqual(Tracker.listing({ id: 'OPENAI', name: 'OpenAI' }), { ticker: 'OPENAI', name: 'OpenAI' });
+  assert.deepEqual(Tracker.listing({ id: '005930.KS', name: 'Samsung' }), { ticker: '005930.KS', name: 'Samsung' });
+
+  const listed = [...companies, { id: 'ANTHROPIC', name: 'Anthropic (ANT)', coverage: true }];
+  const watch = earnings('ant-first', 'ANTHROPIC', 'FY2026-Q4', { status: 'unannounced', date: null });
+  const result = Tracker.buildItems({ events: [...events, watch], companies: listed, config: smallConfig, state: Tracker.emptyState(), now: NOW });
+  assert.deepEqual(result.models.map(model => [model.id, model.ticker, model.name]).pop(), ['ARM', 'ARM', 'Arm']);
+  assert.deepEqual(result.models.filter(model => model.id === 'ANTHROPIC').map(model => [model.ticker, model.name, model.group]), [['ANT', 'Anthropic', 'coverage']]);
+  const item = find(result, 'ANTHROPIC:FY2026-Q4');
+  assert.deepEqual([item.model, item.ticker, item.modelName, item.stage, item.earningsDate], ['ANTHROPIC', 'ANT', 'Anthropic', 'upcoming', null]);
+  assert.equal(Tracker.describeAction({ type: 'assign', key: item.key, analyst: 'Ana' }, item), 'ANT Q4 FY2026: planned for Ana');
+  assert.match(Tracker.toCSV([item]), /\r\nANT,Anthropic,Coverage,Q4 FY2026,,Upcoming,/);
+  // The saved record keeps the stable id; its history stays readable if the company leaves the list.
+  const planned = act(Tracker.emptyState(), { type: 'assign', key: item.key, analyst: 'Ana', seed: Tracker.seedOf(item) });
+  assert.deepEqual([planned.records[item.key].model, planned.records[item.key].modelName], ['ANTHROPIC', 'Anthropic']);
+  const later = Tracker.buildItems({ events, companies, config: smallConfig, state: planned, now: NOW });
+  assert.deepEqual([find(later, item.key).ticker, find(later, item.key).modelName, find(later, item.key).tracked], ['ANTHROPIC', 'Anthropic', false]);
+});
+
 test('the pending list comes from the calendar: reported quarters need an update, oldest first', () => {
   const result = build(Tracker.emptyState());
   assert.deepEqual(result.problems, []);
@@ -408,7 +431,9 @@ test('a click that changes nothing leaves no trace', () => {
 test('the real calendar and settings produce a clean pending list', () => {
   const result = Tracker.buildItems({ events: dataset.events, companies: dataset.companies, config, state: Tracker.emptyState(), now: NOW });
   assert.deepEqual(result.problems, []);
-  assert.equal(result.models.filter(model => model.group === 'coverage').length, 12);
+  // Coverage is whatever the calendar stars, in the calendar's order: nothing to keep in step by hand.
+  assert.deepEqual(result.models.filter(model => model.group === 'coverage').map(model => model.id), dataset.companies.filter(company => company.coverage).map(company => company.id));
+  assert.ok(result.models.filter(model => model.group === 'coverage').length >= 12);
   assert.deepEqual(result.models.filter(model => model.group === 'others').map(model => model.id), ['QCOM', 'ARM', 'NET', 'CRWD', 'PANW']);
   assert.ok(result.models.every(model => !model.missing));
   assert.deepEqual(config.analysts, ['Bhavtosh Vajpayee', 'Hangyul Son', 'Hitanshu Saini', 'Kartikeye Nigam', 'Shaun Sarker', 'Others']);

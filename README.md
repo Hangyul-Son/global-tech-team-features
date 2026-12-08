@@ -120,7 +120,7 @@ There is no live licensed Bloomberg or Refinitiv API connection. Bloomberg repor
 
 `models.html` answers one question for the team: **which earnings models still need updating, and who has them?** It uses the calendar's theme and only looks at earnings.
 
-**Which models.** The 12 coverage companies (the same list as the calendar, marked ★) plus a second group, **Others**, listed in `data/model-tracker.json`: Qualcomm, Arm, Cloudflare, CrowdStrike and Palo Alto Networks.
+**Which models.** The calendar's own coverage companies (marked ★; a company added to coverage there is tracked here from then on, as Anthropic was) plus a second group, **Others**, listed in `data/model-tracker.json`: Qualcomm, Arm, Cloudflare, CrowdStrike and Palo Alto Networks.
 
 **Where the pending list comes from.** Nobody maintains it by hand. Each Earnings event of a tracked model is one quarter to update, named by the event's `fiscalPeriod`. A quarter moves to **Needs update** once its event is `confirmed` and its date has passed (the published clock time if there is one, otherwise the end of that Hong Kong day). An estimated or media-reported date never counts as reported. The daily routine keeps those events current, so the list follows the calendar.
 

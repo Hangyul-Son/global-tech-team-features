@@ -330,7 +330,7 @@
       if (filter.analyst === UNASSIGNED ? Boolean(item.analyst) : item.analyst !== filter.analyst) return false;
     }
     if (filter.query) {
-      const haystack = [item.model, item.modelName, item.periodLabel, item.analyst, Tracker.STAGE_LABELS[item.stage], item.note].join(' ').toLowerCase();
+      const haystack = [item.ticker, item.model, item.modelName, item.periodLabel, item.analyst, Tracker.STAGE_LABELS[item.stage], item.note].join(' ').toLowerCase();
       if (!haystack.includes(filter.query)) return false;
     }
     return true;
@@ -422,7 +422,7 @@
       if (model.done) return `<span class="model-flag stage-done" title="Done, waiting to be published">${model.done}</span>`;
       return '';
     };
-    const row = model => `<button type="button" class="${model.group === 'coverage' ? 'coverage-company' : 'universe-company'} model-row" data-open-model="${escape(model.id)}"><span class="ticker">${escape(model.id)}</span><span class="company-name">${escape(model.name)}</span>${flag(model)}${model.group === 'coverage' ? '<span class="coverage-star" aria-label="Coverage">★</span>' : ''}</button>`;
+    const row = model => `<button type="button" class="${model.group === 'coverage' ? 'coverage-company' : 'universe-company'} model-row" data-open-model="${escape(model.id)}"><span class="ticker">${escape(model.ticker)}</span><span class="company-name">${escape(model.name)}</span>${flag(model)}${model.group === 'coverage' ? '<span class="coverage-star" aria-label="Coverage">★</span>' : ''}</button>`;
     const coverage = summaries.filter(model => model.group === 'coverage');
     const others = summaries.filter(model => model.group === 'others');
     setText($('coverage-count'), String(coverage.length));
@@ -436,7 +436,7 @@
   function assignControl(item, options = {}) {
     const verb = options.plan ? 'Plan' : 'Assign';
     const prompt = options.plan ? 'Plan analyst…' : 'Assign to…';
-    const subject = `${item.model} ${item.periodLabel}`;
+    const subject = `${item.ticker} ${item.periodLabel}`;
     if (!canEdit()) {
       return item.analyst
         ? `<span class="assigned-name">${escape(item.analyst)}</span>`
@@ -465,7 +465,7 @@
       meta = `<span>${escape(item.analyst || '')} · published ${escape(dayShort(item.publishedAt))}</span>`;
     }
     return `<article class="model-card stage-${item.stage}" data-key="${escape(item.key)}">
-      <div class="card-top"><button type="button" class="card-title" data-open-item="${escape(item.key)}" title="Open details and change log"><span class="card-ticker">${escape(item.model)}</span><span class="card-name">${escape(item.modelName)}</span></button>${groupMark(item)}</div>
+      <div class="card-top"><button type="button" class="card-title" data-open-item="${escape(item.key)}" title="Open details and change log"><span class="card-ticker">${escape(item.ticker)}</span><span class="card-name">${escape(item.modelName)}</span></button>${groupMark(item)}</div>
       <div class="card-quarter">${escape(item.periodLabel)}${item.note ? `<span class="note-mark" title="${escape(item.note)}">note</span>` : ''}</div>
       <div class="card-meta">${meta}</div>
       ${actions ? `<div class="card-actions">${actions}</div>` : ''}
@@ -488,10 +488,10 @@
     </section>`).join(''));
     const [needs, progress, done] = columns.map(column => column.items.length);
     const oldest = columns[0].items[0];
-    setText($('results-count'), waiting ? '' : `${plural(needs, 'needs', 'need')} update · ${progress} in progress · ${done} to publish${oldest && oldest.waitingDays !== null ? ` · longest wait ${oldest.model} ${days(oldest.waitingDays)}` : ''}`);
+    setText($('results-count'), waiting ? '' : `${plural(needs, 'needs', 'need')} update · ${progress} in progress · ${done} to publish${oldest && oldest.waitingDays !== null ? ` · longest wait ${oldest.ticker} ${days(oldest.waitingDays)}` : ''}`);
   }
 
-  const itemChip = item => `<button type="button" class="item-chip stage-${item.stage}" data-open-item="${escape(item.key)}" title="${escape(`${item.modelName} ${item.periodLabel}`)}">${escape(item.model)} <span>${escape(item.periodLabel)}</span></button>`;
+  const itemChip = item => `<button type="button" class="item-chip stage-${item.stage}" data-open-item="${escape(item.key)}" title="${escape(`${item.modelName} ${item.periodLabel}`)}">${escape(item.ticker)} <span>${escape(item.periodLabel)}</span></button>`;
   const chipCell = list => `<td><span class="cell-count ${list.length ? '' : 'zero'}">${list.length}</span>${list.length ? `<span class="chip-row">${list.map(itemChip).join('')}</span>` : ''}</td>`;
 
   function renderPlan(filter) {
@@ -521,7 +521,7 @@
       <thead><tr><th scope="col">Earnings date (HKT)</th><th scope="col">Model</th><th scope="col">Quarter</th><th scope="col">Date status</th><th scope="col">Planned analyst</th></tr></thead>
       <tbody data-list="upcoming">${upcoming.map(item => `<tr class="${item.dateStatus === 'confirmed' ? 'confirmed-row' : 'unconfirmed-row'}" data-key="${escape(item.key)}">
         <td class="plan-when">${when(item)}</td>
-        <td class="plan-model"><button type="button" class="row-title" data-open-model="${escape(item.model)}"><b>${escape(item.model)}</b> ${escape(item.modelName)}</button> ${groupMark(item)}</td>
+        <td class="plan-model"><button type="button" class="row-title" data-open-model="${escape(item.model)}"><b>${escape(item.ticker)}</b> ${escape(item.modelName)}</button> ${groupMark(item)}</td>
         <td class="plan-quarter"><button type="button" class="row-link" data-open-item="${escape(item.key)}">${escape(item.periodLabel)}</button></td>
         <td class="plan-status"><span class="badge ${escape(item.dateStatus)}">${escape(DATE_STATUS[item.dateStatus] || item.dateStatus)}</span></td>
         <td class="plan-assign">${assignControl(item, { plan: true })}</td></tr>`).join('')}</tbody></table></div>` : '<p class="empty">No upcoming earnings match these filters.</p>'}</section>`;
@@ -544,7 +544,7 @@
     const body = sorted.map(([id, list]) => {
       const first = list[0];
       list.sort((a, b) => Tracker.comparePeriods(b.period, a.period));
-      return `<tr class="model-group"><th colspan="8" scope="colgroup"><button type="button" class="row-title" data-open-model="${escape(id)}"><b>${escape(id)}</b> ${escape(first.modelName)}</button> ${groupMark(first)}</th></tr>${list.map(item => `<tr data-key="${escape(item.key)}">
+      return `<tr class="model-group"><th colspan="8" scope="colgroup"><button type="button" class="row-title" data-open-model="${escape(id)}"><b>${escape(first.ticker)}</b> ${escape(first.modelName)}</button> ${groupMark(first)}</th></tr>${list.map(item => `<tr data-key="${escape(item.key)}">
         <td><button type="button" class="row-link" data-open-item="${escape(item.key)}">${escape(item.periodLabel)}</button></td>
         <td>${stageTag(item)}</td>
         <td>${item.analyst ? escape(item.analyst) : '<span class="blank">—</span>'}</td>
@@ -593,7 +593,7 @@
       const own = load.get(name);
       return own ? [own.progress ? `${own.progress} in progress` : '', own.planned ? `${own.planned} planned` : ''].filter(Boolean).join(' · ') : '';
     };
-    const title = `${item.stage === 'upcoming' ? 'Plan' : 'Assign'} ${item.model} ${item.periodLabel}`;
+    const title = `${item.stage === 'upcoming' ? 'Plan' : 'Assign'} ${item.ticker} ${item.periodLabel}`;
     menu.setAttribute('aria-label', title);
     menu.innerHTML = `<p class="menu-title" aria-hidden="true">${escape(title)}</p>
       ${roster(item.analyst).map(name => `<button type="button" role="menuitemradio" aria-checked="${name === item.analyst}" data-assign-to="${escape(name)}"><span class="menu-name">${escape(name)}</span><span class="menu-load">${escape(hint(name))}</span></button>`).join('')}
@@ -695,7 +695,7 @@
       ${moveButtons || skip ? `<div class="move-actions">${moveButtons}${skip}</div>` : ''}
       <h3>Change log</h3>
       ${item.log.length ? `<ol class="change-log">${item.log.slice().reverse().map(logLine).join('')}</ol>` : '<p class="log-empty">No changes yet.</p>'}
-      <p><button type="button" class="row-link" data-open-model="${escape(item.model)}">All ${escape(item.model)} quarters</button></p>`, force);
+      <p><button type="button" class="row-link" data-open-model="${escape(item.model)}">All ${escape(item.ticker)} quarters</button></p>`, force);
   }
   function openItem(key) {
     if (!itemByKey(key)) return;
@@ -709,12 +709,13 @@
     const items = derived.items.filter(item => item.model === id).sort((a, b) => Tracker.comparePeriods(b.period, a.period));
     const model = derived.models.find(entry => entry.id === id);
     const name = model ? model.name : items[0] ? items[0].modelName : id;
+    const ticker = model ? model.ticker : items[0] ? items[0].ticker : id;
     const summary = model ? Tracker.modelSummaries([model], derived.items)[0] : null;
     const last = summary && summary.lastUpdated;
     const fiscalYear = Number(derived.today.slice(0, 4));
     const reported = item => (item.reported ? cellDay(item.earningsDate) : item.earningsDate ? `<span class="blank">due ${escape(dayFull(item.earningsDate))}</span>` : '<span class="blank">not announced</span>');
     paint($('model-detail'), `<p class="dialog-tags">${kindTag(model ? model.group : 'former')}</p>
-      <h2 id="model-title">${escape(name)} <span class="model-id">${escape(id)}</span></h2>
+      <h2 id="model-title">${escape(name)} <span class="model-id">${escape(ticker)}</span></h2>
       <p>${last ? `Last updated: ${escape(last.periodLabel)} by ${escape(last.analyst || 'unknown')}, ${last.publishedAt ? `published ${escape(dayFull(last.publishedAt))}` : `done ${escape(dayFull(last.doneAt))}, not yet published`}.` : 'No update has been logged for this model yet.'}</p>
       <div class="table-scroll"><table class="data-table model-table"><caption class="sr-only">All quarters of ${escape(name)}</caption>
       <thead><tr><th scope="col">Quarter</th><th scope="col">Status</th><th scope="col">Analyst</th><th scope="col">Reported</th><th scope="col">Done</th><th scope="col">Published</th></tr></thead>

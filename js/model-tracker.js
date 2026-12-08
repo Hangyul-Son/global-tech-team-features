@@ -83,6 +83,12 @@
   function earningsDay(event) { return Cal.eventDate(event, ZONE) || null; }
 
   // ---- tracked models ----
+  // The ticker and name to show. A company whose id is not itself a ticker carries the
+  // ticker in its name, as in "Anthropic (ANT)": the same rule as the calendar's sidebar.
+  function listing(company) {
+    const match = /^(.*\S)\s*\(([A-Z]{1,5})\)$/.exec(company.name || '');
+    return !/^[A-Z]{1,5}$/.test(company.id) && match ? { ticker: match[2], name: match[1] } : { ticker: company.id, name: company.name || company.id };
+  }
   function trackedModels(companies, config) {
     const list = Array.isArray(companies) ? companies : [];
     const byId = new Map(list.map(company => [company.id, company]));
@@ -91,13 +97,13 @@
     for (const company of list) {
       if (!company.coverage || seen.has(company.id)) continue;
       seen.add(company.id);
-      models.push({ id: company.id, name: company.name, sector: company.sector || '', group: 'coverage' });
+      models.push({ id: company.id, ...listing(company), sector: company.sector || '', group: 'coverage' });
     }
     for (const id of (config && config.others) || []) {
       if (seen.has(id)) continue;
       seen.add(id);
       const company = byId.get(id);
-      models.push({ id, name: company ? company.name : id, sector: company ? company.sector || '' : '', group: 'others', missing: !company });
+      models.push({ id, ...listing(company || { id }), sector: company ? company.sector || '' : '', group: 'others', missing: !company });
     }
     return models;
   }
@@ -128,7 +134,7 @@
     const today = todayKey(now);
     const state = input.state || emptyState();
     const companies = input.companies || [];
-    const companyName = new Map(companies.map(company => [company.id, company.name]));
+    const listed = new Map(companies.map(company => [company.id, listing(company)]));
     const models = trackedModels(companies, input.config);
     const modelById = new Map(models.map(model => [model.id, model]));
     const problems = [];
@@ -154,7 +160,7 @@
         }
         const derivedKey = recordKey(model.id, event.fiscalPeriod);
         if (byKey.has(derivedKey)) {
-          problems.push({ model: model.id, eventId: event.id, message: `${model.id} has two earnings events for ${formatPeriod(event.fiscalPeriod)}.` });
+          problems.push({ model: model.id, eventId: event.id, message: `${model.ticker} has two earnings events for ${formatPeriod(event.fiscalPeriod)}.` });
           continue;
         }
         // A record normally matches by key. If the calendar's quarter label was corrected
@@ -166,6 +172,7 @@
         const item = {
           key,
           model: model.id,
+          ticker: model.ticker,
           modelName: model.name,
           group: model.group,
           tracked: true,
@@ -193,11 +200,13 @@
     for (const [key, record] of Object.entries(records)) {
       if (usedRecords.has(key)) continue;
       const model = modelById.get(record.model);
+      const known = model || listed.get(record.model) || null;
       const earningsDate = isDay(record.earningsDate) ? record.earningsDate : null;
       const item = {
         key,
         model: record.model,
-        modelName: model ? model.name : record.modelName || companyName.get(record.model) || record.model,
+        ticker: known ? known.ticker : record.model,
+        modelName: known ? known.name : record.modelName || record.model,
         group: model ? model.group : 'former',
         tracked: Boolean(model),
         period: record.period,
@@ -230,6 +239,7 @@
       const item = {
         key,
         model: model.id,
+        ticker: model.ticker,
         modelName: model.name,
         group: model.group,
         tracked: true,
@@ -496,7 +506,7 @@
 
   // One line for the toast and for the saved change log.
   function describeAction(action, item) {
-    const subject = item ? `${item.model} ${item.periodLabel || formatPeriod(item.period)}` : action.key.replace(':', ' ');
+    const subject = item ? `${item.ticker || item.model} ${item.periodLabel || formatPeriod(item.period)}` : action.key.replace(':', ' ');
     switch (action.type) {
       case 'assign': {
         if (!action.analyst) return `${subject}: analyst removed`;
@@ -558,7 +568,7 @@
     const header = ['Ticker', 'Model', 'Group', 'Fiscal quarter', 'Earnings date (HKT)', 'Status', 'Analyst', 'Assigned', 'Done', 'Published', 'Note'];
     const groups = { coverage: 'Coverage', others: 'Others', former: 'No longer tracked' };
     const rows = items.filter(item => !item.placeholder).sort((a, b) => a.modelName.localeCompare(b.modelName) || comparePeriods(b.period, a.period)).map(item => [
-      item.model, item.modelName, groups[item.group] || item.group, item.periodLabel, item.earningsDate || '', STAGE_LABELS[item.stage] || item.stage,
+      item.ticker || item.model, item.modelName, groups[item.group] || item.group, item.periodLabel, item.earningsDate || '', STAGE_LABELS[item.stage] || item.stage,
       item.analyst || '', item.assignedAt || '', item.doneAt || '', item.publishedAt || '', item.note || '',
     ]);
     return [header, ...rows].map(row => row.map(csvCell).join(',')).join('\r\n') + '\r\n';
@@ -568,7 +578,7 @@
     ZONE, SCHEMA_VERSION, STAGES, STAGE_LABELS, QUARTER_DAYS, PUBLISHED_WINDOW_DAYS,
     isDay, todayKey, addDays, daysBetween,
     parsePeriod, formatPeriod, nextPeriod, comparePeriods, recordKey,
-    isReported, earningsDay, trackedModels,
+    isReported, earningsDay, listing, trackedModels,
     emptyState, normalizeState, buildItems, stageOf, compareItems, itemsInStage, recentlyPublished,
     seedOf, applyAction, applyActions, applyBatch, stampSave, describeAction,
     workload, modelSummaries, toCSV,

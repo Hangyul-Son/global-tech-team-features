@@ -41,6 +41,7 @@ const DATASET = {
     { id: 'NVDA', name: 'NVIDIA', coverage: true },
     { id: 'MSFT', name: 'Microsoft', coverage: true },
     { id: 'ADBE', name: 'Adobe', coverage: true },
+    { id: 'ANTHROPIC', name: 'Anthropic (ANT)', coverage: true }, // newly listed: no results date yet
     { id: 'ARM', name: 'Arm', coverage: false },
     { id: 'QCOM', name: 'Qualcomm <b>Inc</b>', coverage: false },
     { id: 'META', name: 'Meta', coverage: false },
@@ -54,6 +55,7 @@ const DATASET = {
     earnings('NVDA-q3', 'NVDA', 'FY2027-Q3', { date: '2026-11-17', startAt: '2026-11-17T22:00:00Z' }),
     earnings('ADBE-q4', 'ADBE', 'FY2026-Q4', { date: '2026-12-09', startAt: '2026-12-09T22:00:00Z' }),
     earnings('META-q3', 'META', 'FY2026-Q3', { date: '2026-10-21' }),
+    earnings('ANT-first', 'ANTHROPIC', 'FY2026-Q4', { status: 'unannounced', date: null }),
     { id: 'nvda-gtc', type: 'Conference', companies: ['NVDA'], title: 'GTC', status: 'confirmed', date: '2026-11-01' },
   ],
 };
@@ -196,7 +198,7 @@ scenario('view only: the pending list comes from the calendar, longest wait firs
   assert.equal(await ui.text('[data-key="QCOM:FY2026-Q4"] .card-name'), 'Qualcomm <b>Inc</b>');
   assert.equal(await page.locator('.card-name b').count(), 0);
   // Sidebar: coverage and Others, nothing else.
-  assert.deepEqual(await page.$$eval('#coverage-list .ticker', nodes => nodes.map(node => node.textContent)), ['TSM', 'NVDA', 'MSFT', 'ADBE']);
+  assert.deepEqual(await page.$$eval('#coverage-list .ticker', nodes => nodes.map(node => node.textContent)), ['TSM', 'NVDA', 'MSFT', 'ADBE', 'ANT'], 'tickers as the calendar shows them');
   assert.deepEqual(await page.$$eval('#others-list .ticker', nodes => nodes.map(node => node.textContent)), ['QCOM', 'ARM']);
   assert.equal(await page.locator('.sidebar', { hasText: 'META' }).count(), 0);
   // View only: no list of names, and the buttons lead to the key dialog.
@@ -209,7 +211,9 @@ scenario('view only: the pending list comes from the calendar, longest wait firs
   assert.match(await ui.text('#freshness'), /No updates have been logged yet\. View only/);
 
   await page.click('#view-plan');
-  assert.deepEqual(await ui.keys('upcoming'), ['ADBE:FY2026-Q4', 'TSM:FY2026-Q4', 'MSFT:FY2027-Q2', 'ARM:FY2027-Q3', 'QCOM:FY2027-Q1', 'NVDA:FY2027-Q4']);
+  assert.deepEqual(await ui.keys('upcoming'), ['ADBE:FY2026-Q4', 'TSM:FY2026-Q4', 'MSFT:FY2027-Q2', 'ARM:FY2027-Q3', 'QCOM:FY2027-Q1', 'NVDA:FY2027-Q4', 'ANTHROPIC:FY2026-Q4']);
+  assert.match(await ui.text('[data-key="ANTHROPIC:FY2026-Q4"] .plan-model'), /^ANT\s+Anthropic/);
+  assert.match(await ui.text('[data-key="ANTHROPIC:FY2026-Q4"] .plan-when'), /^Date not announced$/, 'a watch item without a date is listed last, with no guessed month');
   assert.match(await ui.text('[data-key="ADBE:FY2026-Q4"] .plan-when'), /10 Dec 2026\s*in 2 days/);
   assert.match(await ui.text('[data-key="MSFT:FY2027-Q2"] .plan-when'), /Date not announced\s*around Jan 2027/, 'the next quarter is offered for planning without inventing a date');
   assert.match(await ui.text('.unassigned-row'), /Not assigned\s*5/);
@@ -377,13 +381,13 @@ scenario('planning: upcoming earnings can be given to an analyst and move to In 
   await ui.assign('ADBE:FY2026-Q4', 'Kartikeye Nigam');
   assert.equal(await ui.text('#toast span'), 'ADBE Q4 FY2026: planned for Kartikeye Nigam');
   await ui.assign('NVDA:FY2027-Q4', 'Shaun Sarker'); // a quarter the calendar has no date for yet
-  assert.deepEqual(await ui.keys('upcoming'), ['ADBE:FY2026-Q4', 'TSM:FY2026-Q4', 'MSFT:FY2027-Q2', 'ARM:FY2027-Q3', 'QCOM:FY2027-Q1', 'NVDA:FY2027-Q4'], 'planning does not reorder the list');
+  assert.deepEqual(await ui.keys('upcoming'), ['ADBE:FY2026-Q4', 'TSM:FY2026-Q4', 'MSFT:FY2027-Q2', 'ARM:FY2027-Q3', 'QCOM:FY2027-Q1', 'NVDA:FY2027-Q4', 'ANTHROPIC:FY2026-Q4'], 'planning does not reorder the list');
   assert.match(await ui.text('[data-key="ADBE:FY2026-Q4"] [data-assign]'), /Kartikeye Nigam/);
   const workload = await page.$$eval('.workload-table tbody tr', rows => rows.map(row => [...row.cells].map(cell => cell.textContent.replace(/\s+/g, ' ').trim())));
   assert.deepEqual(workload.find(row => row[0] === 'Kartikeye Nigam'), ['Kartikeye Nigam', '0', '1ADBE Q4 FY2026', '0', '0']);
   assert.deepEqual(workload.find(row => row[0] === 'Shaun Sarker').slice(0, 3), ['Shaun Sarker', '0', '1NVDA Q4 FY2027']);
   assert.match(workload.find(row => row[0] === 'Not assigned')[1], /^5/);
-  assert.match(await ui.text('#results-count'), /6 upcoming quarters · 2 planned · 4 open/);
+  assert.match(await ui.text('#results-count'), /7 upcoming quarters · 2 planned · 5 open/);
   await ui.saved();
   assert.deepEqual([ui.record('ADBE:FY2026-Q4').analyst, ui.record('ADBE:FY2026-Q4').assignedAt, ui.record('NVDA:FY2027-Q4').eventId], ['Kartikeye Nigam', '2026-12-08', null]);
   await page.click('#view-board');
@@ -696,9 +700,16 @@ scenario('the real calendar and settings load cleanly, and the calendar links to
   const { page } = ui;
   const settings = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/model-tracker.json'), 'utf8'));
   const calendar = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/events.json'), 'utf8'));
-  const coverage = calendar.companies.filter(company => company.coverage).map(company => company.id);
+  // Tickers as the calendar's own sidebar shows them ("Anthropic (ANT)" is listed as ANT).
+  const shown = company => { const match = /^(.*\S)\s*\(([A-Z]{1,5})\)$/.exec(company.name); return !/^[A-Z]{1,5}$/.test(company.id) && match ? match[2] : company.id; };
+  const coverage = calendar.companies.filter(company => company.coverage).map(shown);
   assert.deepEqual(await page.$$eval('#coverage-list .ticker', nodes => nodes.map(node => node.textContent)), coverage);
   assert.deepEqual(await page.$$eval('#others-list .ticker', nodes => nodes.map(node => node.textContent)), settings.others);
+  await page.click('.side-nav a[href="index.html"]');
+  await page.waitForSelector('#coverage-list .ticker');
+  assert.deepEqual(await page.$$eval('#coverage-list .ticker', nodes => nodes.map(node => node.textContent)), coverage, 'the same coverage list, in the same order, as the calendar');
+  await page.goBack();
+  await page.waitForSelector('.board-column');
   assert.equal(await page.locator('.board-column').count(), 4);
   assert.equal(await page.locator('#notice').isHidden(), true, 'no calendar problems are reported');
   await page.click('#view-plan');
