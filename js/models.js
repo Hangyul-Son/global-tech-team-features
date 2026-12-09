@@ -454,6 +454,17 @@
     return `<button type="button" class="assign-button ${item.analyst ? 'assigned' : ''}" data-assign="${escape(item.key)}" aria-haspopup="menu" aria-expanded="false" aria-label="${escape(label)}"${since}><span class="assign-text">${escape(item.analyst || prompt)}</span><span class="caret" aria-hidden="true">▾</span></button>`;
   }
 
+  // After ‹ or ›, the focus goes to the same arrow on the moved card. If a filter hides the
+  // card now, it goes to Undo, never to another card's buttons: pressing again must not move
+  // a card that was not chosen.
+  function focusMoved(key, list, attribute) {
+    const column = document.querySelector(`[data-list="${list}"]`);
+    const holder = column ? [...column.querySelectorAll('[data-key]')].find(element => element.dataset.key === key) : null;
+    const target = holder ? holder.querySelector(`[${attribute}]`) || holder.querySelector('.card-title') : document.querySelector('#toast:not([hidden]) .toast-undo');
+    if (target) target.focus({ preventScroll: true });
+    else if (document.activeElement && document.activeElement.closest && document.activeElement.closest('[data-key]')) document.activeElement.blur();
+  }
+
   // ‹ and › at the top right of a card: one step back or forward without opening it.
   // Back puts right a click made by mistake; each move can be undone from its message too.
   function stepButtons(item) {
@@ -467,7 +478,7 @@
     const forwardLabel = forward && { progress: 'Start: choose the analyst', done: 'Mark done', published: 'Mark published' }[forward];
     const subject = `${item.ticker} ${item.periodLabel}`;
     const button = (direction, to, label, glyph) => (to
-      ? `<button type="button" class="step-arrow step-${direction}" data-step-${direction}="${escape(item.key)}" data-to="${to}" title="${escape(label)}" aria-label="${escape(`${subject}: ${label}`)}"><span aria-hidden="true">${glyph}</span></button>`
+      ? `<button type="button" class="step-arrow step-${direction}" data-step-${direction}="${escape(item.key)}" data-to="${to}"${to === 'progress' ? ' aria-haspopup="menu" aria-expanded="false"' : ''} title="${escape(label)}" aria-label="${escape(`${subject}: ${label}`)}"><span aria-hidden="true">${glyph}</span></button>`
       : `<button type="button" class="step-arrow step-${direction}" disabled aria-hidden="true" tabindex="-1"><span>${glyph}</span></button>`);
     return `<span class="card-steps">${button('back', back, backLabel, '‹')}${button('forward', forward, forwardLabel, '›')}</span>`;
   }
@@ -771,7 +782,7 @@
     menu.style.top = `${Math.round(top)}px`;
   }
   function openAssignMenu(trigger) {
-    const item = itemByKey(trigger.dataset.assign);
+    const item = itemByKey(trigger.dataset.assign || trigger.dataset.stepForward);
     if (!item) return;
     const menu = $('assign-menu');
     const load = analystLoad();
@@ -785,7 +796,7 @@
     menu.innerHTML = `<p class="menu-title" aria-hidden="true">${escape(title)}</p>
       ${roster(item.analyst).map(name => `<button type="button" role="menuitemradio" aria-checked="${name === item.analyst}" data-assign-to="${escape(name)}"><span class="menu-name">${escape(name)}</span><span class="menu-load">${escape(hint(name))}</span></button>`).join('')}
       ${item.analyst && !finished ? '<button type="button" role="menuitem" class="menu-remove" data-assign-to="">Remove analyst</button>' : ''}`;
-    menuState = { key: item.key, memo: focusMemo(trigger) };
+    menuState = { key: item.key, memo: focusMemo(trigger), anchor: trigger, fromArrow: 'stepForward' in trigger.dataset };
     menu.hidden = false;
     trigger.setAttribute('aria-expanded', 'true');
     placeMenu(trigger);
@@ -796,7 +807,7 @@
     if (!state) return null;
     menuState = null;
     $('assign-menu').hidden = true;
-    for (const trigger of document.querySelectorAll('[data-assign][aria-expanded="true"]')) trigger.setAttribute('aria-expanded', 'false');
+    for (const trigger of document.querySelectorAll('[data-assign][aria-expanded="true"], [data-step-forward][aria-expanded="true"]')) trigger.setAttribute('aria-expanded', 'false');
     if (returnFocus) restoreFocus(state.memo);
     return state;
   }
@@ -805,8 +816,10 @@
     if (!state) return;
     const analyst = choice.dataset.assignTo || null;
     const item = itemByKey(state.key);
-    if (item && (item.analyst || null) !== analyst) dispatch({ type: 'assign', key: state.key, analyst });
-    restoreFocus(state.memo);
+    const moved = item && (item.analyst || null) !== analyst && dispatch({ type: 'assign', key: state.key, analyst });
+    // Started with ›: the focus goes with the card, as for every other arrow move.
+    if (moved && state.fromArrow) focusMoved(state.key, 'progress', 'data-step-forward');
+    else restoreFocus(state.memo);
   }
   function menuKey(event) {
     const buttons = [...$('assign-menu').querySelectorAll('button')];
@@ -1113,7 +1126,7 @@
       if (back) {
         if (!canEdit()) { requestEdit(); return; }
         const key = back.dataset.stepBack;
-        if (dispatch({ type: 'reopen', key, to: back.dataset.to })) restoreFocus({ list: back.dataset.to, key, index: 0, attribute: 'data-step-back', value: key });
+        if (dispatch({ type: 'reopen', key, to: back.dataset.to })) focusMoved(key, back.dataset.to, 'data-step-back');
         return;
       }
       const forward = target.closest('[data-step-forward]');
@@ -1121,12 +1134,12 @@
         if (!canEdit()) { requestEdit(); return; }
         const key = forward.dataset.stepForward;
         const to = forward.dataset.to;
-        if (to === 'progress') { // In progress needs an analyst: open the list of names on the card
-          const trigger = forward.closest('[data-key]').querySelector('[data-assign]');
-          if (trigger) openAssignMenu(trigger);
+        if (to === 'progress') { // In progress needs an analyst: › opens the list of names
+          if (menuState && menuState.key === key) closeAssignMenu(true);
+          else openAssignMenu(forward);
           return;
         }
-        if (dispatch({ type: to === 'done' ? 'done' : 'publish', key })) restoreFocus({ list: to, key, index: 0, attribute: 'data-step-forward', value: key });
+        if (dispatch({ type: to === 'done' ? 'done' : 'publish', key })) focusMoved(key, to, 'data-step-forward');
         return;
       }
       const reopen = target.closest('[data-reopen]');
@@ -1167,11 +1180,13 @@
       if (!menuState || event.target.closest('#assign-menu')) return;
       const trigger = event.target.closest('[data-assign]');
       if (trigger && trigger.dataset.assign === menuState.key) return; // its click closes the list
+      const arrow = event.target.closest('[data-step-forward]');
+      if (arrow && arrow.dataset.stepForward === menuState.key) return; // the same: a second click keeps it open
       closeAssignMenu(false);
     }, true);
     const followTrigger = () => {
       if (!menuState) return;
-      const trigger = document.querySelector(`[data-assign="${CSS.escape(menuState.key)}"]`);
+      const trigger = menuState.anchor && menuState.anchor.isConnected ? menuState.anchor : document.querySelector(`[data-assign="${CSS.escape(menuState.key)}"]`);
       const box = trigger ? trigger.getBoundingClientRect() : null;
       if (!box || box.bottom < 0 || box.top > window.innerHeight) closeAssignMenu(false);
       else placeMenu(trigger);

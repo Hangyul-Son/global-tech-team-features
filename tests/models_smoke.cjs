@@ -388,10 +388,22 @@ scenario('a wrong click can be taken back: one step back on each card, and the a
   const key = 'TSM:FY2026-Q3';
   assert.equal(await page.locator(`${card(key)} .step-back`).isDisabled(), true, 'nothing before Needs update');
   assert.equal(await page.getAttribute(`${card(key)} .step-forward`, 'aria-label'), 'TSM Q3 FY2026: Start: choose the analyst');
+  // › on a Needs card opens the list of names right under the arrow. A double click leaves it
+  // open; a second single click closes it again.
+  await page.dblclick(`${card(key)} .step-forward`);
+  await page.waitForSelector('#assign-menu:not([hidden])');
+  assert.equal(await page.getAttribute(`${card(key)} .step-forward`, 'aria-expanded'), 'true');
+  const anchor = await page.evaluate(selector => { const arrow = document.querySelector(selector).getBoundingClientRect(); const menu = document.querySelector('#assign-menu').getBoundingClientRect(); return { gap: Math.round(menu.top - arrow.bottom), left: Math.round(menu.left - arrow.left) }; }, `${card(key)} .step-forward`);
+  assert.ok(anchor.gap >= 3 && anchor.gap <= 6 && Math.abs(anchor.left) <= 2, `the list opens under the ›, not under the name button: ${JSON.stringify(anchor)}`);
+  await page.click(`${card(key)} .step-forward`);
+  await page.waitForSelector('#assign-menu[hidden]', { state: 'attached' });
+  assert.equal(await page.getAttribute(`${card(key)} .step-forward`, 'aria-expanded'), 'false');
+  assert.deepEqual(await ui.keys('progress'), ['MSFT:FY2027-Q1'], 'opening and closing the list moves nothing');
   await page.click(`${card(key)} .step-forward`);
   await page.waitForSelector('#assign-menu:not([hidden])');
   await page.click('#assign-menu [data-assign-to="Bhavtosh Vajpayee"]');
   assert.deepEqual(await ui.keys('progress'), [key, 'MSFT:FY2027-Q1']);
+  assert.equal(await page.evaluate(() => `${document.activeElement.closest('[data-list]').dataset.list} ${document.activeElement.dataset.stepForward}`), `progress ${key}`, 'the focus goes with the card to In progress');
   await page.click(`${card(key)} .step-forward`);
   assert.deepEqual(await ui.keys('done'), [key]);
   assert.equal(await ui.text('#toast span'), 'TSM Q3 FY2026 → Done');
@@ -453,6 +465,28 @@ scenario('a wrong click can be taken back: one step back on each card, and the a
   // The arrows are small and sit in the card's top line, clear of its name.
   const top = await page.$eval(`${card(key)} .card-top`, node => { const steps = node.querySelector('.card-steps').getBoundingClientRect(); const box = node.getBoundingClientRect(); const title = node.querySelector('.card-title').getBoundingClientRect(); return { right: Math.round(box.right - steps.right), height: Math.round(steps.height), clear: title.right <= steps.left }; });
   assert.deepEqual(top, { right: 0, height: 22, clear: true });
+
+  // With a filter on, a card that leaves the view hands the focus to Undo, never to the card
+  // that took its place, so a second Enter cannot move another model.
+  await page.selectOption('#filter-analyst', 'Kartikeye Nigam');
+  assert.deepEqual(await ui.keys('progress'), ['MSFT:FY2027-Q1']);
+  await page.focus(`${card('MSFT:FY2027-Q1')} .step-back`);
+  await page.keyboard.press('Enter');
+  assert.deepEqual(await ui.keys('progress'), []);
+  assert.equal(await page.evaluate(() => document.activeElement.matches('#toast .toast-undo')), true, 'the focus is on Undo');
+  await page.keyboard.press('Enter');
+  assert.deepEqual(await ui.keys('progress'), ['MSFT:FY2027-Q1'], 'Undo brings it back');
+  await page.selectOption('#filter-analyst', 'all');
+  assert.deepEqual(await ui.keys('progress'), [key, 'MSFT:FY2027-Q1']);
+  await ui.saved();
+  assert.deepEqual(ui.record('MSFT:FY2027-Q1').analyst, 'Kartikeye Nigam');
+
+  // On narrower screens the cards shrink: the arrows and the OTHERS tag never cover the ticker.
+  for (const width of [1024, 1100, 1180, 1280]) {
+    await page.setViewportSize({ width, height: 1000 });
+    const crowded = await page.$$eval('.model-card', cards => cards.map(node => { const title = node.querySelector('.card-title').getBoundingClientRect(); const ticker = node.querySelector('.card-ticker').getBoundingClientRect(); const marks = node.querySelector('.card-marks').getBoundingClientRect(); return { key: node.dataset.key, over: title.right - marks.left, clipped: ticker.right - title.right }; }).filter(card => card.over > 0.5 || card.clipped > 0.5));
+    assert.deepEqual(crowded, [], `at ${width}px`);
+  }
   assert.deepEqual(ui.problems, []);
   await ui.context.close();
 });

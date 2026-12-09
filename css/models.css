@@ -30,6 +30,9 @@
 .secondary-action{font-size:12px;border:1px solid #cfd8e3;background:#fff;color:#394e69;border-radius:4px;padding:6px 11px;white-space:nowrap}
 .secondary-action:hover{background:#f5f8fd}
 .card-marks{display:inline-flex;align-items:center;gap:6px;flex:none}
+.model-card{container-type:inline-size}
+.card-title{overflow:hidden}
+@container (max-width:200px){.card-marks .group-tag{display:none}}
 .card-steps{display:inline-flex;gap:2px}
 .step-arrow{width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;line-height:1;border:1px solid #cfd8e3;background:#fff;color:#4f6178;border-radius:4px;padding:0 0 2px}
 .step-arrow:hover:not(:disabled){background:#f5f8fd;color:#214f9d;border-color:#9fb8e3}
