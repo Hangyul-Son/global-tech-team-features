@@ -406,25 +406,38 @@ scenario('a wrong click can be taken back: one step back on each card, and the a
   let record = ui.record(key);
   assert.deepEqual([record.analyst, record.assignedAt, record.doneAt, record.publishedAt], ['Shaun Sarker', '2026-12-08', '2026-12-08', null]);
 
-  // Not done after all, then not started: each step back keeps the analyst until the last.
+  // Not done after all. A double click acts once: the second click would land on the card
+  // that moved up under the pointer.
+  await page.click(`${card('MSFT:FY2027-Q1')} [data-done]`);
+  assert.deepEqual(await ui.keys('done'), ['MSFT:FY2027-Q1', key]);
+  await page.dblclick(`${card('MSFT:FY2027-Q1')} .step-back`);
+  assert.deepEqual(await ui.keys('done'), [key], 'only the card that was clicked moved back, not the one that moved up under the pointer');
+  assert.deepEqual(await ui.keys('progress'), ['MSFT:FY2027-Q1']);
   assert.equal(await page.getAttribute(`${card(key)} .step-back`, 'title'), 'Not done yet: back to In progress');
   await page.click(`${card(key)} .step-back`);
   assert.deepEqual(await ui.keys('progress'), [key, 'MSFT:FY2027-Q1'], 'longest waiting first: TSM reported before MSFT');
-  assert.equal(await ui.text(`${card(key)} [data-assign] .assign-text`), 'Shaun Sarker');
-  await page.click(`${card(key)} .step-back`);
+  assert.equal(await ui.text(`${card(key)} [data-assign] .assign-text`), 'Shaun Sarker', 'the analyst stays');
+  // By keyboard: the focus goes with the card, so a second Enter opens it instead of moving another.
+  await page.focus(`${card(key)} .step-back`);
+  await page.keyboard.press('Enter');
   assert.equal((await ui.keys('needs'))[0], key, 'back at the top of Needs update');
+  assert.equal(await page.evaluate(() => document.activeElement.closest('[data-list]').dataset.list + ' ' + document.activeElement.dataset.openItem), `needs ${key}`);
+  await page.keyboard.press('Enter');
+  await page.waitForSelector('#item-dialog[open]');
+  await page.keyboard.press('Escape');
+  assert.deepEqual(await ui.keys('progress'), ['MSFT:FY2027-Q1'], 'the second Enter moved nothing');
   // A step back can itself be undone.
   await page.click('#toast .toast-undo');
-  assert.deepEqual(await ui.keys('progress'), [key, 'MSFT:FY2027-Q1'], 'longest waiting first: TSM reported before MSFT');
+  assert.deepEqual(await ui.keys('progress'), [key, 'MSFT:FY2027-Q1']);
   await ui.saved();
   record = ui.record(key);
   assert.deepEqual([record.analyst, record.doneAt, record.publishedAt], ['Shaun Sarker', null, null]);
   assert.deepEqual(record.log.map(entry => [entry.action, entry.to || entry.analyst || '']), [['assign', 'Bhavtosh Vajpayee'], ['done', ''], ['publish', ''], ['reopen', 'done'], ['assign', 'Shaun Sarker'], ['reopen', 'progress'], ['reopen', 'needs'], ['undo', '']], 'every click and every correction stays in the log');
 
   // Keyboard: the step back is a real button with a name.
-  await page.focus(`${card('MSFT:FY2027-Q1')} [data-done]`);
+  await page.focus(`${card(key)} [data-done]`);
   await page.keyboard.press('Tab');
-  assert.equal(await page.evaluate(() => document.activeElement.getAttribute('aria-label')), 'MSFT Q1 FY2027: Back to Needs update (removes the analyst)');
+  assert.equal(await page.evaluate(() => document.activeElement.getAttribute('aria-label')), 'TSM Q3 FY2026: Back to Needs update (removes the analyst)');
   assert.deepEqual(ui.problems, []);
   await ui.context.close();
 });
@@ -760,6 +773,8 @@ scenario('lag: each model shows the quarter clients can download and how long it
   assert.match(await ui.text('#chart-tip'), /^MSFT Q1 FY2027\nReported 29 Oct 2026 · 40 days ago\nDone by Shaun Sarker · 5 Dec, not published yet$/);
   await page.keyboard.press('Escape');
   await page.waitForSelector('#chart-tip', { state: 'hidden' });
+  await page.evaluate(() => window.dispatchEvent(new Event('scroll')));
+  assert.equal(await page.locator('#chart-tip').isHidden(), true, 'closed with Escape, it stays closed when the page scrolls');
   await page.keyboard.press('Enter');
   await page.waitForSelector('#item-dialog[open]');
   assert.equal(await ui.text('#item-title'), 'Microsoft · Q1 FY2027');

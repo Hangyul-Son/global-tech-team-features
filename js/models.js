@@ -448,7 +448,8 @@
         ? `<span class="assigned-name">${escape(item.analyst)}</span>`
         : `<button type="button" class="assign-button locked" data-unlock aria-label="${escape(`${verb} ${subject} (unlock editing first)`)}"><span class="assign-text">${prompt}</span></button>`;
     }
-    const label = item.analyst ? `${subject}: ${item.analyst}. Change analyst` : `${verb} ${subject}`;
+    const finished = Boolean(item.doneAt || item.publishedAt);
+    const label = item.analyst ? `${subject}: ${item.analyst}. Change analyst` : finished ? `Who updated ${subject}` : `${verb} ${subject}`;
     const since = item.analyst && item.assignedAt ? ` title="Assigned ${escape(dayFull(item.assignedAt))}"` : '';
     return `<button type="button" class="assign-button ${item.analyst ? 'assigned' : ''}" data-assign="${escape(item.key)}" aria-haspopup="menu" aria-expanded="false" aria-label="${escape(label)}"${since}><span class="assign-text">${escape(item.analyst || prompt)}</span><span class="caret" aria-hidden="true">▾</span></button>`;
   }
@@ -461,7 +462,7 @@
     else if (item.stage === 'done') to = item.analyst ? 'progress' : 'needs';
     else if (item.stage === 'published' && item.doneAt) to = 'done';
     if (!to) return '';
-    const label = { needs: 'Back to Needs update (removes the analyst)', progress: 'Not done yet: back to In progress', done: 'Not published yet: back to Done' }[to];
+    const label = { needs: item.stage === 'done' ? 'Not done yet: back to Needs update' : 'Back to Needs update (removes the analyst)', progress: 'Not done yet: back to In progress', done: 'Not published yet: back to Done' }[to];
     return `<button type="button" class="step-back" data-step-back="${escape(item.key)}" data-to="${to}" title="${escape(label)}" aria-label="${escape(`${item.ticker} ${item.periodLabel}: ${label}`)}"><span aria-hidden="true">↶</span></button>`;
   }
 
@@ -1092,12 +1093,22 @@
         return;
       }
       if (target.closest('[data-unlock]')) { openAccess(); return; }
+      // A step button acts once per click: the second click of a double click lands on
+      // whatever card moved up under the pointer, so it is ignored.
+      const step = target.closest('[data-done], [data-publish], [data-step-back]');
+      if (step && event.detail > 1) return;
       const done = target.closest('[data-done]');
       if (done) { dispatch({ type: 'done', key: done.dataset.done }); return; }
       const publish = target.closest('[data-publish]');
       if (publish) { dispatch({ type: 'publish', key: publish.dataset.publish }); return; }
       const back = target.closest('[data-step-back]');
-      if (back) { if (canEdit()) dispatch({ type: 'reopen', key: back.dataset.stepBack, to: back.dataset.to }); else requestEdit(); return; }
+      if (back) {
+        if (!canEdit()) { requestEdit(); return; }
+        const key = back.dataset.stepBack;
+        // The focus follows the card back to its column, so a second Enter does not step back another card.
+        if (dispatch({ type: 'reopen', key, to: back.dataset.to })) restoreFocus({ list: back.dataset.to, key, index: 0, attribute: 'data-open-item', value: key });
+        return;
+      }
       const reopen = target.closest('[data-reopen]');
       if (reopen && openItemKey) { if (dispatch({ type: 'reopen', key: openItemKey, to: reopen.dataset.reopen })) $('item-dialog').close(); return; }
       if (target.closest('[data-skip]') && openItemKey) { if (dispatch({ type: 'skip', key: openItemKey })) $('item-dialog').close(); return; }
@@ -1158,7 +1169,7 @@
     window.addEventListener('resize', () => { hideTip(); if (view === 'lag') fitTicks($('lag-panel')); });
     document.addEventListener('focusout', event => { if (tipTarget(event)) hideTip(); });
     // Scrolling moves the bars: a keyboard-focused bar keeps its tooltip, in the new place.
-    window.addEventListener('scroll', () => { const active = document.activeElement; if (active && active.matches && active.matches('[data-tip-title]:focus-visible')) showTip(active); else hideTip(); }, true);
+    window.addEventListener('scroll', () => { const active = document.activeElement; if (!$('chart-tip').hidden && active && active.matches && active.matches('[data-tip-title]:focus-visible')) showTip(active); else hideTip(); }, true);
 
     window.addEventListener('beforeunload', event => { if (queue.length) { event.preventDefault(); event.returnValue = ''; } });
 
