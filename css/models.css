@@ -5,7 +5,7 @@
 .stage-progress{--stage:#1e53b5;--stage-bg:#edf3ff;--stage-border:#b3c7ec}
 .stage-done{--stage:#5b3fa0;--stage-bg:#f5f1fc;--stage-border:#cfc2ea}
 .stage-published{--stage:#0f6b5f;--stage-bg:#ebf7f4;--stage-border:#a9d4ca}
-.stage-upcoming,.stage-skipped{--stage:#4e6077;--stage-bg:#f0f3f7;--stage-border:#b9c4d2}
+.stage-upcoming,.stage-skipped,.stage-covered{--stage:#4e6077;--stage-bg:#f0f3f7;--stage-border:#b9c4d2}
 .stage-tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:4px;background:var(--stage-bg);color:var(--stage);border:1px solid var(--stage-border);white-space:nowrap}
 
 /* Top bar: save state and edit access. */
@@ -113,6 +113,45 @@
 .model-group:not(:first-child) th{border-top:1px solid var(--line)}
 .note-cell{max-width:260px;color:#5e6d80;overflow-wrap:anywhere}
 
+/* Lag: the quarter clients can download, and how long it has trailed the results.
+   Bar colours follow the board's steps, lightened where needed so that all three stay
+   apart for colour-blind readers; every row also says its step in words. */
+.status-needs{--lag:#c27c1e}
+.status-progress{--lag:#6fa0ec}
+.status-done{--lag:#5b3fa0}
+#lag-panel{padding:2px 16px 16px}
+.lag-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:4px 2px 10px;font-size:12px;color:#4f6178}
+.lag-legend span{display:inline-flex;align-items:center;gap:6px}
+.lag-legend .swatch{width:12px;height:12px;border-radius:3px;background:var(--lag)}
+.lag-legend .legend-note{color:#76869b}
+.lag-table td,.lag-table tbody th{vertical-align:middle}
+.lag-table thead th.lag-axis-head{padding-bottom:6px}
+.lag-table .lag-bar,.lag-table .lag-axis-head{width:38%;min-width:240px}
+.lag-table td.lag-next{min-width:270px}
+.lag-table .lag-sees,.lag-table .lag-behind{white-space:nowrap}
+.lag-axis{position:relative;height:15px;margin-top:2px}
+.lag-tick{position:absolute;top:0;padding-left:3px;font-size:11px;font-weight:500;letter-spacing:0;text-transform:none;color:#6c7d92;white-space:nowrap}
+.lag-today{position:absolute;top:0;right:0;font-size:11px;font-weight:600;letter-spacing:0;text-transform:none;color:#4f6178}
+.lag-plot{position:relative;height:22px}
+.lag-grid{position:absolute;top:-10px;bottom:-10px;width:1px;background:#eef1f5}
+.lag-track{position:absolute;inset:4px 0}
+.lag-seg{position:absolute;top:0;height:14px;min-width:4px;padding:0;border:0;border-radius:0;background:var(--lag);cursor:pointer}
+.lag-seg:first-child{border-radius:4px 0 0 4px}
+.lag-seg.lag-point{z-index:1}
+.lag-seg:hover{filter:brightness(1.15)}
+.lag-seg:focus-visible{outline:2px solid #285bb9;outline-offset:2px}
+.lag-text{display:flex;align-items:center;font-size:12px}
+.lag-ok,.lag-zero{color:#0f6b5f;font-weight:600}
+.lag-none{color:#7a889c}
+.lag-step{font-size:12px;color:#394e69}
+.lag-next small{margin-top:4px}
+.lag-building{margin-top:22px}
+.lag-building .section-heading{margin:0 0 4px}
+.lag-building .table-note{margin:0 2px 10px}
+.chart-tip{position:fixed;z-index:70;left:0;top:0;max-width:300px;padding:8px 10px;background:#1a2633;color:#fff;border-radius:6px;font-size:12px;line-height:1.5;box-shadow:0 10px 28px #13253d40;pointer-events:none}
+.chart-tip strong{display:block;font-size:13px}
+.chart-tip span{display:block;color:#d5dde8;white-space:pre-line}
+
 /* Dialogs: update details, model history, edit access. */
 #item-dialog{width:660px}
 #model-dialog{width:780px}
@@ -146,9 +185,11 @@ dialog dl{margin:14px 0 4px}
 .toast-undo{flex:none;border:1px solid #6f7f93;background:none;color:#fff;border-radius:4px;padding:3px 10px;font-size:12px;font-weight:600}
 .toast-undo:hover{background:#2c3b4c}
 
-@media(max-width:1150px){.board{gap:9px;padding-inline:12px}.board-column{padding:8px}.plan-section,#history-panel{padding-inline:12px}}
+@media(max-width:1150px){.board{gap:9px;padding-inline:12px}.board-column{padding:8px}.plan-section,#history-panel,#lag-panel{padding-inline:12px}}
 @media(max-width:1000px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.models-page .topbar>div{gap:9px}.save-status{font-size:11px}}
-@media(max-width:560px){.board{grid-template-columns:1fr;padding-inline:9px}.plan-section,#history-panel{padding-inline:9px}.models-page #help-button,.access-prefix,.save-status.ok{display:none}.access-button{max-width:42vw;overflow:hidden;text-overflow:ellipsis;padding:5px 8px;font-size:11px}.data-table th,.data-table td{padding:9px 8px}.history-table,.workload-table,.model-table{min-width:640px}.date-row{grid-template-columns:1fr}.change-log li{grid-template-columns:1fr;gap:2px}.toast{left:10px;right:10px;bottom:12px;transform:none;max-width:none;justify-content:space-between}.models-page .filters .export-actions{width:100%;margin-left:0}
+/* Lag on a phone: one block per model, the bar across the full width. */
+@media(max-width:640px){.lag-table,.lag-table tbody{display:block}.lag-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.lag-table tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 10px;align-items:center;padding:11px 10px;border-bottom:1px solid var(--line)}.lag-table tbody tr:last-child{border-bottom:0}.lag-table tbody tr>*,.lag-table tbody tr>td.lag-bar{display:block;width:auto;min-width:0;padding:0;border:0}.lag-table tbody th{grid-area:1/1}.lag-table .lag-behind{grid-area:1/2;text-align:right}.lag-table td.lag-bar{grid-area:2/1/auto/-1}.lag-table td.lag-sees{grid-area:3/1/auto/-1;font-size:12px;color:#5e6d80}.lag-table td.lag-sees::before{content:"Clients see "}.lag-table td.lag-next{grid-area:4/1/auto/-1;min-width:0}.lag-table .lag-behind small,.lag-table .lag-sees small{display:inline;margin-left:6px}.building-table{min-width:560px}}
+@media(max-width:560px){.board{grid-template-columns:1fr;padding-inline:9px}.plan-section,#history-panel,#lag-panel{padding-inline:9px}.models-page #help-button,.access-prefix,.save-status.ok{display:none}.access-button{max-width:42vw;overflow:hidden;text-overflow:ellipsis;padding:5px 8px;font-size:11px}.data-table th,.data-table td{padding:9px 8px}.history-table,.workload-table,.model-table{min-width:640px}.date-row{grid-template-columns:1fr}.change-log li{grid-template-columns:1fr;gap:2px}.toast{left:10px;right:10px;bottom:12px;transform:none;max-width:none;justify-content:space-between}.models-page .filters .export-actions{width:100%;margin-left:0}
 /* Upcoming earnings as stacked rows, so the analyst button is on screen without sideways scrolling. */
 .plan-table,.plan-table tbody{display:block}.plan-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.plan-table tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;align-items:center;padding:11px 10px;border-bottom:1px solid var(--line)}.plan-table tbody tr:last-child{border-bottom:0}.plan-table tbody tr.unconfirmed-row{border-bottom-style:dotted;border-bottom-color:#9aaac0}.plan-table tbody td,.plan-table tbody tr.unconfirmed-row>td{display:block;width:auto;padding:0;border:0;min-width:0}.plan-table td.plan-model{grid-area:1/1}.plan-table td.plan-quarter{grid-area:1/2;text-align:right}.plan-table td.plan-when{grid-area:2/1;font-size:12px;color:#5e6d80}.plan-table td.plan-when small{display:inline;margin-left:6px}.plan-table td.plan-status{grid-area:2/2;text-align:right}.plan-table td.plan-assign{grid-area:3/1/auto/-1;width:auto}.plan-table .assign-button{max-width:none;padding:9px 10px}.plan-table .badge.unannounced{display:none}}

@@ -16,7 +16,7 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (Cal) {
   const ZONE = 'Asia/Hong_Kong';
   const SCHEMA_VERSION = 1;
-  const STAGES = ['upcoming', 'needs', 'progress', 'done', 'published', 'skipped'];
+  const STAGES = ['upcoming', 'needs', 'progress', 'done', 'published', 'skipped', 'covered'];
   const STAGE_LABELS = {
     upcoming: 'Upcoming',
     needs: 'Needs update',
@@ -24,6 +24,7 @@
     done: 'Done',
     published: 'Published',
     skipped: 'No update needed',
+    covered: 'In a later update',
   };
   // A placeholder for the quarter after the last known one sits about a quarter later.
   const QUARTER_DAYS = 91;
@@ -281,12 +282,44 @@
       item.note = record.note || '';
       item.log = Array.isArray(record.log) ? record.log : [];
       item.stage = stageOf(item);
+      item.baseStage = item.stage;
+      item.coveredBy = null;
+      item.coveredByLabel = null;
       item.waitingDays = null;
       if ((item.stage === 'needs' || item.stage === 'progress') && item.earningsDate) item.waitingDays = Math.max(0, daysBetween(item.earningsDate, today));
       if (item.stage === 'done') item.waitingDays = Math.max(0, daysBetween(item.doneAt, today));
       item.sortDate = item.earningsDate || item.approxDate || null;
     }
+    coverEarlierQuarters(items);
     return { models, items, problems, today };
+  }
+
+  // A quarter whose results are already in a later update has no work of its own left: a
+  // later quarter went out published (so did these results), or nobody has taken it yet and
+  // a later quarter is done. It leaves the board; History says which update includes it.
+  function coverEarlierQuarters(items) {
+    const byModel = new Map();
+    for (const item of items) {
+      if (!parsePeriod(item.period)) continue;
+      if (!byModel.has(item.model)) byModel.set(item.model, []);
+      byModel.get(item.model).push(item);
+    }
+    const latest = (list, stages) => list.filter(item => stages.includes(item.stage))
+      .reduce((best, item) => (!best || comparePeriods(item.period, best.period) > 0 ? item : best), null);
+    for (const own of byModel.values()) {
+      const published = latest(own, ['published']);
+      const finished = latest(own, ['published', 'done']);
+      for (const item of own) {
+        let by = null;
+        if (published && ['needs', 'progress', 'done'].includes(item.stage) && comparePeriods(item.period, published.period) < 0) by = published;
+        else if (finished && item.stage === 'needs' && comparePeriods(item.period, finished.period) < 0) by = finished;
+        if (!by) continue;
+        item.stage = 'covered';
+        item.coveredBy = by.key;
+        item.coveredByLabel = by.periodLabel;
+        item.waitingDays = null;
+      }
+    }
   }
 
   function stageOf(item) {
@@ -409,8 +442,12 @@
       }
       case 'reopen': {
         if (action.to === 'done') {
+          // A quarter entered by hand as published may have no done date to go back to.
+          if (!record.doneAt) throw fail('This update has no done date. Set one first, or move it back further.');
           record.publishedAt = null;
         } else if (action.to === 'progress') {
+          if (!record.analyst) throw fail('This update has no analyst. Choose one first, or move it back to Needs update.');
+          if (!record.assignedAt) record.assignedAt = today;
           record.publishedAt = null;
           record.doneAt = null;
           record.skippedAt = null;
@@ -447,11 +484,14 @@
         if ('publishedAt' in fields) set('publishedAt', cleanDay(fields.publishedAt, 'Published date'));
         if ('earningsDate' in fields) set('earningsDate', cleanDay(fields.earningsDate, 'Earnings date'));
         if ('note' in fields) set('note', typeof fields.note === 'string' ? fields.note.trim().slice(0, 500) : '');
-        if (record.analyst && !record.assignedAt) record.assignedAt = today;
+        // A quarter added by hand is history from before this tracker: who updated it and when
+        // it was done may not have been written down, so its published date can stand alone.
+        const past = Boolean(record.manual);
+        if (record.analyst && !record.assignedAt && !(past && (record.doneAt || record.publishedAt))) record.assignedAt = today;
         if (!record.analyst) record.assignedAt = null;
-        if (record.doneAt && !record.analyst) throw fail('Choose the analyst who did this update.');
-        if (record.publishedAt && !record.doneAt) throw fail('Set the done date before the published date.');
-        if (record.publishedAt && record.publishedAt < record.doneAt) throw fail('The published date cannot be before the done date.');
+        if (record.doneAt && !record.analyst && !past) throw fail('Choose the analyst who did this update.');
+        if (record.publishedAt && !record.doneAt && !past) throw fail('Set the done date before the published date.');
+        if (record.publishedAt && record.doneAt && record.publishedAt < record.doneAt) throw fail('The published date cannot be before the done date.');
         if (record.doneAt || record.publishedAt) record.skippedAt = null;
         if (!Object.keys(changes).length) return state;
         entry.changes = changes;
@@ -558,6 +598,50 @@
     });
   }
 
+  // ---- what clients see: the latest published model, and how far it trails the results ----
+  // Clients can only download published models. For each model: its latest published quarter,
+  // every quarter reported since then (a quarter marked "no update needed" leaves the published
+  // model current), and how long the published model has been missing those results.
+  function lagSummaries(models, items, today) {
+    const descending = (a, b) => comparePeriods(b.period, a.period);
+    return models.map(model => {
+      const all = items.filter(item => item.model === model.id && parsePeriod(item.period));
+      const known = all.filter(item => !item.placeholder && item.stage !== 'upcoming');
+      const latest = known.slice().sort(descending)[0] || null;
+      const published = known.filter(item => item.stage === 'published').sort(descending)[0] || null;
+      const next = all.filter(item => item.stage === 'upcoming').sort(compareItems('upcoming'))[0] || null;
+      const base = { ...model, latest, published, next, behind: [], behindCount: 0, since: null, sinceExact: false, lagDays: null, newest: null };
+      if (!published) return { ...base, status: 'unpublished' };
+      const behind = [];
+      for (let period = nextPeriod(published.period); latest && comparePeriods(period, latest.period) <= 0 && behind.length < 40; period = nextPeriod(period)) {
+        // A quarter the tracker has no entry for (between two it knows) was still reported.
+        const item = known.find(entry => entry.period === period) || null;
+        if (item && item.stage === 'skipped') continue;
+        behind.push({ period, periodLabel: formatPeriod(period), item, earningsDate: item ? item.earningsDate : null, stage: item ? item.stage : 'missing' });
+      }
+      if (!behind.length) return { ...base, status: 'current' };
+      const dated = behind.find(entry => entry.earningsDate) || null;
+      const since = behind[0].earningsDate || (dated ? dated.earningsDate : null);
+      const newest = behind[behind.length - 1];
+      return {
+        ...base,
+        behind,
+        behindCount: behind.length,
+        since,
+        sinceExact: Boolean(behind[0].earningsDate),
+        lagDays: since ? Math.max(0, daysBetween(since, today)) : null,
+        newest,
+        status: ['progress', 'done'].includes(newest.stage) ? newest.stage : 'needs',
+      };
+    });
+  }
+  // Furthest behind first; then the models that are current; then those never published.
+  function compareLag(a, b) {
+    const rank = summary => (summary.status === 'unpublished' ? 2 : summary.status === 'current' ? 1 : 0);
+    const lag = summary => (summary.lagDays === null ? -1 : summary.lagDays);
+    return rank(a) - rank(b) || lag(b) - lag(a) || b.behindCount - a.behindCount || String(a.ticker).localeCompare(String(b.ticker));
+  }
+
   function csvCell(value) {
     const text = value === null || value === undefined ? '' : String(value);
     // Keep spreadsheet apps from reading a note as a formula.
@@ -568,7 +652,7 @@
     const header = ['Ticker', 'Model', 'Group', 'Fiscal quarter', 'Earnings date (HKT)', 'Status', 'Analyst', 'Assigned', 'Done', 'Published', 'Note'];
     const groups = { coverage: 'Coverage', others: 'Others', former: 'No longer tracked' };
     const rows = items.filter(item => !item.placeholder).sort((a, b) => a.modelName.localeCompare(b.modelName) || comparePeriods(b.period, a.period)).map(item => [
-      item.ticker || item.model, item.modelName, groups[item.group] || item.group, item.periodLabel, item.earningsDate || '', STAGE_LABELS[item.stage] || item.stage,
+      item.ticker || item.model, item.modelName, groups[item.group] || item.group, item.periodLabel, item.earningsDate || '', item.stage === 'covered' ? `In the ${item.coveredByLabel} update` : STAGE_LABELS[item.stage] || item.stage,
       item.analyst || '', item.assignedAt || '', item.doneAt || '', item.publishedAt || '', item.note || '',
     ]);
     return [header, ...rows].map(row => row.map(csvCell).join(',')).join('\r\n') + '\r\n';
@@ -581,6 +665,6 @@
     isReported, earningsDay, listing, trackedModels,
     emptyState, normalizeState, buildItems, stageOf, compareItems, itemsInStage, recentlyPublished,
     seedOf, applyAction, applyActions, applyBatch, stampSave, describeAction,
-    workload, modelSummaries, toCSV,
+    workload, modelSummaries, lagSummaries, compareLag, toCSV,
   };
 });

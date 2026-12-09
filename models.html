@@ -33,7 +33,7 @@
 <div id="notice" class="notice" role="alert" hidden></div>
 <section class="event-workspace" aria-label="Model updates">
   <div class="toolbar">
-    <div class="view-switch" role="group" aria-label="View"><button id="view-board" type="button" aria-pressed="true">▦ Board</button><button id="view-plan" type="button" aria-pressed="false">☷ Plan</button><button id="view-history" type="button" aria-pressed="false">↺ History</button></div>
+    <div class="view-switch" role="group" aria-label="View"><button id="view-board" type="button" aria-pressed="true">▦ Board</button><button id="view-lag" type="button" aria-pressed="false">▤ Lag</button><button id="view-plan" type="button" aria-pressed="false">☷ Plan</button><button id="view-history" type="button" aria-pressed="false">↺ History</button></div>
     <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search models or analysts…" aria-label="Search models or analysts"></label>
   </div>
   <div class="filters">
@@ -44,6 +44,7 @@
   </div>
   <div class="month-toolbar"><div class="month-navigation"><h2 id="view-title">Board</h2></div><span id="results-count" role="status" aria-live="polite"></span></div>
   <div id="board-panel" class="board" aria-label="Update board"><p class="empty">Loading model updates…</p></div>
+  <div id="lag-panel" hidden></div>
   <div id="plan-panel" hidden></div>
   <div id="history-panel" hidden></div>
 </section>
@@ -80,6 +81,7 @@
   <h2>Earnings model updates.</h2>
   <p><strong>What appears here.</strong> Only earnings. When a company we track reports, the Global Tech calendar marks the quarter as reported and it shows up under <strong>Needs update</strong>, the longest-waiting first. Tracked models are our coverage list plus the models under Others.</p>
   <p><strong>The steps.</strong> Pick an analyst and the update moves to <strong>In progress</strong>. <strong>Mark done</strong> when the model is updated. <strong>Mark published</strong> when the updated model has been published and converted to the final model. Each step records its date.</p>
+  <p><strong>Lag.</strong> Clients can only download published models. For each model the Lag view shows the latest published quarter and how far it trails the results: how many quarters have been reported since, and for how many days. The longest lag is at the top.</p>
   <p><strong>Plan.</strong> Upcoming earnings can be given to an analyst in advance; a planned quarter moves to In progress by itself once the company reports. The workload table shows what each analyst has now and next.</p>
   <p><strong>History.</strong> Every quarter of every model stays on record: who updated it and when it was assigned, done and published. Open an update to correct a date, change the analyst or add a note; every change is kept in its change log, so mistakes can be traced.</p>
   <p><strong>Saving.</strong> Changes are saved to the team's GitHub repository, each one as a dated entry that is never removed. Editing needs the team key; without it this page is view-only. The key is stored only in your browser. All dates are Hong Kong dates.</p>
@@ -87,5 +89,6 @@
 
 <div id="assign-menu" class="assign-menu" role="menu" hidden></div>
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<div id="chart-tip" class="chart-tip" aria-hidden="true" hidden></div>
 </body>
 </html>

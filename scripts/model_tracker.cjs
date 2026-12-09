@@ -4,8 +4,9 @@
 
    Prints the pending list exactly as the page works it out: which earnings of tracked
    models have been reported and still need a model update, with the fiscal quarter and
-   the days waited; what is in progress; what is done but not yet published; and who
-   reports next. It reads the same calendar with the same rules (js/model-tracker.js),
+   the days waited; what is in progress; what is done but not yet published; who
+   reports next; and, for each model, the latest published quarter (what clients can
+   download) and how far it trails the results. It reads the same calendar with the same rules (js/model-tracker.js),
    so the page and this list cannot disagree.
 
      node scripts/model_tracker.cjs            the pending list and calendar checks
@@ -121,8 +122,26 @@ function pendingList(dataset, config, state, now) {
     // Reported since yesterday's run: new on the list.
     isNew: Boolean(item.reported && item.earningsDate && item.earningsDate >= yesterday && !item.manual),
   });
+  // What clients can download: models being built that were never published are left out.
+  const lag = Tracker.lagSummaries(built.models, built.items, built.today)
+    .filter(summary => summary.group === 'coverage' || summary.status !== 'unpublished')
+    .sort(Tracker.compareLag)
+    .map(summary => ({
+      model: summary.id,
+      ticker: summary.ticker,
+      name: summary.name,
+      group: summary.group,
+      status: summary.status,
+      published: summary.published ? { quarter: summary.published.periodLabel, period: summary.published.period, publishedAt: summary.published.publishedAt } : null,
+      behind: summary.behind.map(entry => entry.periodLabel),
+      since: summary.since,
+      sinceExact: summary.sinceExact,
+      lagDays: summary.lagDays,
+      newest: summary.newest ? { quarter: summary.newest.periodLabel, step: summary.status, analyst: summary.newest.item ? summary.newest.item.analyst : null } : null,
+    }));
   return {
     today: built.today,
+    lag,
     needs: Tracker.itemsInStage(tracked, 'needs').map(row),
     progress: Tracker.itemsInStage(tracked, 'progress').map(row),
     done: Tracker.itemsInStage(tracked, 'done').map(row),
@@ -217,6 +236,21 @@ function describe(result) {
   for (const item of result.done) lines.push(line(item, [`done ${item.doneAt}`, days(item.waitingDays), item.analyst]));
   lines.push(`Reporting in the next ${UPCOMING_DAYS} days: ${result.upcoming.length}`);
   for (const item of result.upcoming) lines.push(line(item, [`${item.earningsDate} (${item.dateStatus})`, item.analyst ? `planned: ${item.analyst}` : 'not planned']));
+  const published = result.lag.filter(model => model.published);
+  const behind = published.filter(model => model.behind.length);
+  const unrecorded = result.lag.length - published.length;
+  lines.push(`Published models (what clients can download): ${behind.length} of ${published.length} behind the results${behind.length ? ', furthest behind first' : ''}${unrecorded ? `; ${unrecorded} with no published model recorded` : ''}`);
+  const steps = { needs: 'needs update', progress: 'in progress', done: 'done, ready to publish' };
+  for (const model of result.lag) {
+    const head = `  ${pad(model.ticker, 10)} `;
+    if (!model.published) { lines.push(`${head}no published model recorded`); continue; }
+    const published = `${pad(model.published.quarter, 10)} published ${model.published.publishedAt}`;
+    if (!model.behind.length) { lines.push(`${head}${published}  up to date`); continue; }
+    const quarters = `${model.behind.length} ${model.behind.length === 1 ? 'quarter' : 'quarters'} behind (${model.behind.join(', ')})`;
+    const time = model.lagDays === null ? '' : `${model.sinceExact ? '' : 'at least '}${days(model.lagDays)}`;
+    const newest = model.newest ? `${model.newest.quarter} ${steps[model.newest.step]}${model.newest.analyst ? ` (${model.newest.analyst})` : ''}` : '';
+    lines.push(`${head}${published}  ${[quarters, time, newest].filter(Boolean).join('  ')}`);
+  }
   lines.push('');
   if (!result.errors.length && !result.reminders.length) lines.push('Checks: no problems.');
   for (const message of result.errors) lines.push(`ERROR  ${message}`);

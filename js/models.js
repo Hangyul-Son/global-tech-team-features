@@ -6,7 +6,7 @@
   const $ = id => document.getElementById(id);
   const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const KEYS = { token: 'globalTech.models.key', me: 'globalTech.models.me' };
-  const VIEWS = ['board', 'plan', 'history'];
+  const VIEWS = ['board', 'lag', 'plan', 'history'];
   const POLL_MS = 60000;
   const REQUEST_TIMEOUT_MS = 15000;
   const SAVE_GAP_MS = 1000; // GitHub asks for about a second between one save and the next
@@ -64,6 +64,7 @@
   };
   const clock = when => when.toLocaleTimeString('en-GB', { timeZone: Tracker.ZONE, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
   const days = count => (count === 0 ? 'today' : count === 1 ? '1 day' : `${count} days`);
+  const lagFor = summary => (summary.lagDays === null ? '' : summary.lagDays === 0 ? 'since today' : `for ${summary.sinceExact ? '' : 'at least '}${days(summary.lagDays)}`);
   const plural = (count, one, many) => `${count} ${count === 1 ? one : many}`;
   const safeUrl = url => { try { const parsed = new URL(url); return parsed.protocol === 'https:' ? parsed.href : null; } catch { return null; } };
   const roster = extra => { const names = (config.analysts || []).slice(); if (extra && !names.includes(extra)) names.push(extra); return names; };
@@ -71,7 +72,9 @@
   const star = '<span class="coverage-tag" role="img" aria-label="Coverage" title="Coverage">★</span>';
   const groupMark = item => (item.group === 'coverage' ? star : `<span class="group-tag">${escape(GROUP_LABELS[item.group] || '')}</span>`);
   const kindTag = group => (group === 'coverage' ? '<span class="group-tag coverage">★ Coverage</span>' : `<span class="group-tag">${escape(GROUP_LABELS[group] || '')}</span>`);
-  const stageTag = item => `<span class="stage-tag stage-${item.stage}">${escape(item.stage === 'upcoming' && item.analyst ? 'Planned' : Tracker.STAGE_LABELS[item.stage])}</span>`;
+  const stageName = item => (item.stage === 'upcoming' && item.analyst ? 'Planned' : item.stage === 'covered' ? `In ${item.coveredByLabel} update` : Tracker.STAGE_LABELS[item.stage]);
+  const stageTag = item => `<span class="stage-tag stage-${item.stage}"${item.stage === 'covered' ? ` title="${escape(`Its results are in the ${item.coveredByLabel} update`)}"` : ''}>${escape(stageName(item))}</span>`;
+  const joined = (...parts) => parts.filter(Boolean).join(' · ');
 
   function timedFetch(url, init) {
     const controller = new AbortController();
@@ -107,7 +110,7 @@
       const list = root.querySelector(`[data-list="${memo.list}"]`);
       const holders = list ? [...list.querySelectorAll('[data-key]')] : [];
       const holder = holders.find(element => element.dataset.key === memo.key) || holders[Math.min(memo.index, holders.length - 1)];
-      if (holder) target = (memo.attribute && holder.querySelector(`[${memo.attribute}]`)) || holder.querySelector('button');
+      if (holder) target = (memo.attribute && (holder.querySelector(`[${memo.attribute}="${CSS.escape(memo.value || '')}"]`) || holder.querySelector(`[${memo.attribute}]`))) || holder.querySelector('button');
     } else if (memo.attribute) {
       target = root.querySelector(`[${memo.attribute}="${CSS.escape(memo.value)}"]`);
     }
@@ -353,6 +356,7 @@
     renderSidebar();
     const filter = filters();
     if (view === 'board') renderBoard(filter);
+    if (view === 'lag') renderLag(filter);
     if (view === 'plan') renderPlan(filter);
     if (view === 'history') renderHistory(filter);
     if (openItemKey && $('item-dialog').open && !$('item-dialog').querySelector('form.dirty')) renderItemDialog(openItemKey);
@@ -364,10 +368,12 @@
       $(`view-${name}`).setAttribute('aria-pressed', String(view === name));
       $(`${name}-panel`).hidden = view !== name;
     }
-    setText($('view-title'), { board: 'Board', plan: 'Plan', history: 'History' }[view]);
+    setText($('view-title'), { board: 'Board', lag: 'Lag', plan: 'Plan', history: 'History' }[view]);
     $('download-csv').hidden = view !== 'history';
+    $('filter-analyst').closest('label').hidden = view === 'lag'; // the lag is per model, not per analyst
     setText($('view-note'), {
       board: 'Quarters appear here when the company has reported. Choose an analyst to start; each step records its date. Published means the updated model is published and converted to the final model. Dates are Hong Kong dates.',
+      lag: 'Clients can only download published models. Each bar starts when results came out that the published model does not have yet and runs to today; a break in the bar is the next quarter reported. Publishing the newest quarter clears the bar. Dates are Hong Kong dates.',
       plan: 'Assign upcoming earnings ahead of time to see the workload. A planned quarter moves to In progress by itself once the company reports. Dotted rows have dates that are not company-confirmed.',
       history: 'Every quarter of every model stays here. Open a quarter to correct dates, change the analyst, add a note or see its change log.',
     }[view]);
@@ -459,10 +465,10 @@
       meta = `<span>${escape(reported)}</span>${wait}`;
       actions = `${assignControl(item)}<button type="button" class="primary-action" data-done="${escape(item.key)}">Mark done</button>`;
     } else if (item.stage === 'done') {
-      meta = `<span>${escape(item.analyst || '')} · done ${escape(dayShort(item.doneAt))}</span>${wait}`;
+      meta = `<span>${escape(joined(item.analyst, `done ${dayShort(item.doneAt)}`))}</span>${wait}`;
       actions = `<button type="button" class="primary-action" data-publish="${escape(item.key)}">Mark published</button>`;
     } else {
-      meta = `<span>${escape(item.analyst || '')} · published ${escape(dayShort(item.publishedAt))}</span>`;
+      meta = `<span>${escape(joined(item.analyst, `published ${dayShort(item.publishedAt)}`))}</span>`;
     }
     return `<article class="model-card stage-${item.stage}" data-key="${escape(item.key)}">
       <div class="card-top"><button type="button" class="card-title" data-open-item="${escape(item.key)}" title="Open details and change log"><span class="card-ticker">${escape(item.ticker)}</span><span class="card-name">${escape(item.modelName)}</span></button>${groupMark(item)}</div>
@@ -490,6 +496,162 @@
     const oldest = columns[0].items[0];
     setText($('results-count'), waiting ? '' : `${plural(needs, 'needs', 'need')} update · ${progress} in progress · ${done} to publish${oldest && oldest.waitingDays !== null ? ` · longest wait ${oldest.ticker} ${days(oldest.waitingDays)}` : ''}`);
   }
+
+  // ---- lag: the quarter clients can download, and how long it has trailed the results ----
+  const LAG_STATUS = { needs: 'Needs update', progress: 'In progress', done: 'Done · to publish' };
+  const monthStart = day => `${day.slice(0, 7)}-01`;
+  const nextMonth = day => { const next = date(day); next.setUTCMonth(next.getUTCMonth() + 1, 1); return next.toISOString().slice(0, 10); };
+  const monthTick = day => date(day).toLocaleDateString('en-GB', { month: 'short', timeZone: 'UTC' }) + (day.slice(5, 7) === '01' ? ` ${day.slice(0, 4)}` : '');
+
+  // What became of one quarter reported after the published one.
+  function lagNote(entry) {
+    const item = entry.item;
+    if (!item) return 'Not on the tracker';
+    if (item.stage === 'covered') return `Its results are in the ${item.coveredByLabel} update`;
+    if (item.stage === 'done') return `${joined(item.analyst ? `Done by ${item.analyst}` : 'Done', dayShort(item.doneAt))}, not published yet`;
+    if (item.stage === 'progress') return `In progress with ${item.analyst}`;
+    return 'Needs update, nobody assigned';
+  }
+  const nextResults = summary => {
+    const next = summary.next;
+    if (!next) return '';
+    const when = next.earningsDate ? dayShort(next.earningsDate) : next.approxDate ? `around ${monthYear(next.approxDate)}` : 'date not announced';
+    return `<small>Next results ${escape(when)} · ${escape(next.periodLabel)}</small>`;
+  };
+
+  function lagBar(summary, at, grid) {
+    const text = html => `<div class="lag-plot lag-text">${html}</div>`;
+    if (summary.status === 'current') return text('<span class="lag-ok"><span aria-hidden="true">✓</span> Up to date</span>');
+    if (summary.status === 'unpublished') return text(`<span class="lag-none">No published model recorded${canEdit() ? ` · <button type="button" class="row-link" data-open-model="${escape(summary.id)}">add it</button>` : ''}</span>`);
+    const dated = summary.behind.filter(entry => entry.earningsDate);
+    if (!dated.length) return text('<span class="lag-none">Behind; the report dates are not recorded</span>');
+    const today = derived.today;
+    const undated = summary.behind.filter(entry => !entry.earningsDate).map(entry => entry.periodLabel);
+    let floor = dated[0].earningsDate;
+    const segments = dated.map((entry, index) => {
+      const from = entry.earningsDate > floor ? entry.earningsDate : floor;
+      floor = from;
+      const following = index + 1 < dated.length ? dated[index + 1].earningsDate : today;
+      const to = following > from ? following : from;
+      const away = Tracker.daysBetween(from, today);
+      const title = `${summary.ticker} ${entry.periodLabel}`;
+      const body = [`Reported ${dayFull(entry.earningsDate)} · ${away === 0 ? 'today' : `${days(away)} ago`}`, lagNote(entry)];
+      if (index === 0 && undated.length) body.push(`Also missing: ${undated.join(', ')} (report date not recorded)`);
+      const open = entry.item ? `data-open-item="${escape(entry.item.key)}"` : `data-open-model="${escape(summary.id)}"`;
+      const point = to === from ? ' lag-point' : '';
+      return `<button type="button" class="lag-seg${point}" ${open} data-x="${at(from).toFixed(2)}" data-w="${Math.max(0, at(to) - at(from)).toFixed(2)}" data-tip-title="${escape(title)}" data-tip-body="${escape(body.join('\n'))}" aria-label="${escape(`${title}: ${body.join('. ')}`)}"></button>`;
+    });
+    return `<div class="lag-plot">${grid}<div class="lag-track status-${summary.status}">${segments.join('')}</div></div>`;
+  }
+
+  function renderLag(filter) {
+    const keep = model => (filter.group === 'all' || model.group === filter.group)
+      && (!filter.query || `${model.ticker} ${model.id} ${model.name}`.toLowerCase().includes(filter.query));
+    const all = Tracker.lagSummaries(derived.models, derived.items, derived.today).filter(keep);
+    // Models being built have never been published: no lag to show, only their progress.
+    const rows = all.filter(summary => summary.group === 'coverage' || summary.status !== 'unpublished').sort(Tracker.compareLag);
+    const building = all.filter(summary => summary.group !== 'coverage' && summary.status === 'unpublished');
+    const today = derived.today;
+    const starts = rows.filter(summary => summary.since).map(summary => summary.since);
+    const start = monthStart([Tracker.addDays(today, -75), ...starts].sort()[0]);
+    const span = Math.max(1, Tracker.daysBetween(start, today));
+    const at = day => Math.min(100, Math.max(0, (Tracker.daysBetween(start, day) / span) * 100));
+    const ticks = [];
+    for (let month = start; month <= today; month = nextMonth(month)) ticks.push(month);
+    const grid = ticks.map(month => `<i class="lag-grid" aria-hidden="true" data-x="${at(month).toFixed(2)}"></i>`).join('');
+    const waiting = !loaded && !loadError;
+
+    const row = summary => {
+      const published = summary.published;
+      const sees = published
+        ? `<button type="button" class="row-link" data-open-item="${escape(published.key)}">${escape(published.periodLabel)}</button><small>published ${escape(dayShort(published.publishedAt))}</small>`
+        : '<span class="blank">—</span>';
+      let behind = '<span class="blank">—</span>';
+      if (summary.status === 'current') behind = '<span class="blank">None</span>';
+      else if (summary.behindCount) behind = `<b>${escape(plural(summary.behindCount, 'quarter', 'quarters'))}</b>${summary.lagDays === null ? '' : `<small>${escape(summary.lagDays === 0 ? 'since today' : `${summary.sinceExact ? '' : 'at least '}${days(summary.lagDays)}`)}</small>`}`;
+      let step = '';
+      if (summary.newest) {
+        const newest = summary.newest;
+        const who = newest.item && newest.item.analyst ? ` · ${newest.item.analyst}` : '';
+        step = `<span class="stage-tag stage-${summary.status}">${escape(LAG_STATUS[summary.status])}</span> <span class="lag-step">${escape(`${newest.periodLabel}${who}`)}</span>`;
+      }
+      return `<tr data-key="${escape(summary.id)}" class="lag-row lag-${summary.status}">
+        <th scope="row"><button type="button" class="row-title" data-open-model="${escape(summary.id)}"><b>${escape(summary.ticker)}</b> ${escape(summary.name)}</button></th>
+        <td class="lag-sees">${sees}</td>
+        <td class="lag-bar">${lagBar(summary, at, grid)}</td>
+        <td class="lag-behind">${behind}</td>
+        <td class="lag-next">${step}${nextResults(summary)}</td></tr>`;
+    };
+    const legend = `<div class="lag-legend" aria-hidden="true"><span><i class="swatch status-needs"></i>Needs update</span><span><i class="swatch status-progress"></i>In progress</span><span><i class="swatch status-done"></i>Done · to publish</span><span class="legend-note">Colour: the newest quarter's step. A break: the next quarter reported.</span></div>`;
+    const chart = rows.length ? `${legend}<div class="table-scroll"><table class="data-table lag-table"><caption class="sr-only">For each model: the latest published quarter, and how many quarters and days the published model trails the results</caption>
+      <thead><tr><th scope="col">Model</th><th scope="col">Clients see</th><th scope="col" class="lag-axis-head"><span class="sr-only">Time since newer results</span><div class="lag-axis" aria-hidden="true">${ticks.map(month => `<span class="lag-tick" data-x="${at(month).toFixed(2)}">${escape(monthTick(month))}</span>`).join('')}<span class="lag-today">Today</span></div></th><th scope="col">Behind</th><th scope="col">Next step</th></tr></thead>
+      <tbody data-list="lag">${waiting ? '<tr><td colspan="5" class="column-empty">Loading…</td></tr>' : rows.map(row).join('')}</tbody></table></div>` : '<p class="empty">No models match these filters.</p>';
+
+    const latestWork = summary => {
+      const own = derived.items.filter(item => item.model === summary.id && (item.stage === 'done' || item.stage === 'published')).sort((a, b) => Tracker.comparePeriods(b.period, a.period));
+      const last = own[0];
+      return last ? `${escape(last.periodLabel)}<small>${escape(joined(last.analyst, `done ${dayShort(last.doneAt)}`))}</small>` : '<span class="blank">None yet</span>';
+    };
+    const openWork = summary => {
+      const open = derived.items.filter(item => item.model === summary.id && ['needs', 'progress', 'done'].includes(item.stage)).sort((a, b) => Tracker.comparePeriods(a.period, b.period));
+      return open.length ? `<span class="chip-row">${open.map(itemChip).join('')}</span>` : '<span class="blank">Nothing open</span>';
+    };
+    const others = building.length && !waiting ? `<section class="lag-building"><div class="section-heading"><h3>Others · being built</h3><span class="count-pill">${building.length}</span></div>
+      <p class="table-note">Not published to clients yet, so there is no lag to show. Once a quarter is marked published, the model moves into the chart above.</p>
+      <div class="table-scroll"><table class="data-table building-table"><caption class="sr-only">Models being built: latest update and open work</caption>
+      <thead><tr><th scope="col">Model</th><th scope="col">Latest update</th><th scope="col">Open work</th><th scope="col">Next results</th></tr></thead>
+      <tbody data-list="building">${building.map(summary => `<tr data-key="${escape(summary.id)}"><th scope="row"><button type="button" class="row-title" data-open-model="${escape(summary.id)}"><b>${escape(summary.ticker)}</b> ${escape(summary.name)}</button></th><td>${latestWork(summary)}</td><td>${openWork(summary)}</td><td class="lag-next">${nextResults(summary) || '<span class="blank">—</span>'}</td></tr>`).join('')}</tbody></table></div></section>` : '';
+
+    paint($('lag-panel'), `<div class="lag-chart">${chart}</div>${others}`);
+    placeMarks($('lag-panel'));
+    fitTicks($('lag-panel'));
+    const behind = rows.filter(summary => summary.behindCount);
+    const ready = behind.filter(summary => summary.status === 'done').length;
+    const worst = behind.find(summary => summary.lagDays !== null);
+    setText($('results-count'), waiting ? '' : `${behind.length} of ${plural(rows.length, 'model', 'models')} behind · ${ready} ready to publish${worst ? ` · longest ${worst.ticker} ${worst.lagDays === 0 ? 'since today' : days(worst.lagDays)}` : ''}`);
+  }
+
+  // Bar and tick positions come from data attributes: the page allows no inline styles.
+  function placeMarks(root) {
+    for (const mark of root.querySelectorAll('[data-x]')) {
+      mark.style.left = `${mark.dataset.x}%`;
+      if (mark.dataset.w === undefined) continue;
+      mark.style.left = `min(${mark.dataset.x}%, calc(100% - 4px))`; // a segment is at least 4px wide
+      // A 2px gap separates one quarter from the next; the last runs to today.
+      mark.style.width = mark.nextElementSibling ? `calc(${mark.dataset.w}% - 2px)` : `${mark.dataset.w}%`;
+    }
+  }
+
+  // Month labels that would run into the previous one or into "Today" are left out.
+  function fitTicks(root) {
+    const axis = root.querySelector('.lag-axis');
+    if (!axis || !axis.getClientRects().length) return;
+    const end = axis.querySelector('.lag-today').getBoundingClientRect().left - 6;
+    let last = -Infinity;
+    for (const tick of axis.querySelectorAll('.lag-tick')) {
+      tick.hidden = false;
+      const box = tick.getBoundingClientRect();
+      tick.hidden = box.left < last + 6 || box.right > end;
+      if (!tick.hidden) last = box.right;
+    }
+  }
+
+  // One tooltip for every bar segment, on hover and on keyboard focus.
+  function showTip(target) {
+    const tip = $('chart-tip');
+    const title = document.createElement('strong');
+    title.textContent = target.dataset.tipTitle;
+    const body = document.createElement('span');
+    body.textContent = target.dataset.tipBody;
+    tip.replaceChildren(title, body);
+    tip.hidden = false;
+    const box = target.getBoundingClientRect();
+    const left = Math.max(8, Math.min(box.left + box.width / 2 - tip.offsetWidth / 2, window.innerWidth - tip.offsetWidth - 8));
+    const above = box.top - tip.offsetHeight - 8;
+    tip.style.left = `${Math.round(left)}px`;
+    tip.style.top = `${Math.round(above >= 8 ? above : box.bottom + 8)}px`;
+  }
+  function hideTip() { $('chart-tip').hidden = true; }
 
   const itemChip = item => `<button type="button" class="item-chip stage-${item.stage}" data-open-item="${escape(item.key)}" title="${escape(`${item.modelName} ${item.periodLabel}`)}">${escape(item.ticker)} <span>${escape(item.periodLabel)}</span></button>`;
   const chipCell = list => `<td><span class="cell-count ${list.length ? '' : 'zero'}">${list.length}</span>${list.length ? `<span class="chip-row">${list.map(itemChip).join('')}</span>` : ''}</td>`;
@@ -670,14 +832,16 @@
     else facts.push(`<dt>Earnings date</dt><dd>Not announced${item.approxDate ? ` · around ${escape(monthYear(item.approxDate))}` : ''}</dd>`);
     if (item.eventTitle) facts.push(`<dt>Calendar event</dt><dd>${escape(item.eventTitle)}${source ? ` · <a href="${escape(source)}" target="_blank" rel="noopener noreferrer">source ↗</a>` : ''}</dd>`);
     if (item.manual) facts.push('<dt>Origin</dt><dd>Added by hand (not from the earnings calendar)</dd>');
+    if (item.stage === 'covered') facts.push(`<dt>Covered by</dt><dd>The ${escape(item.coveredByLabel)} update, which includes these results · <button type="button" class="row-link" data-open-item="${escape(item.coveredBy)}">open it</button></dd>`);
     const moves = [];
+    const stage = item.baseStage || item.stage; // a covered quarter keeps the steps it was at
     if (editable) {
-      if (item.stage === 'published') moves.push(['done', 'Move back to Done']);
-      if ((item.stage === 'published' || item.stage === 'done' || item.stage === 'skipped') && item.analyst) moves.push(['progress', 'Move back to In progress']);
-      if (['progress', 'done', 'published', 'skipped'].includes(item.stage)) moves.push(['needs', 'Move back to Needs update']);
+      if (stage === 'published' && item.doneAt) moves.push(['done', 'Move back to Done']);
+      if ((stage === 'published' || stage === 'done' || stage === 'skipped') && item.analyst) moves.push(['progress', 'Move back to In progress']);
+      if (['progress', 'done', 'published', 'skipped'].includes(stage)) moves.push(['needs', 'Move back to Needs update']);
     }
     const moveButtons = moves.map(([to, label]) => `<button type="button" class="secondary-action" data-reopen="${escape(to)}">${escape(label)}</button>`).join('');
-    const skip = editable && (item.stage === 'needs' || item.stage === 'progress') ? '<button type="button" class="secondary-action" data-skip>No update needed</button>' : '';
+    const skip = editable && (stage === 'needs' || stage === 'progress') ? '<button type="button" class="secondary-action" data-skip>No update needed</button>' : '';
     paint($('item-detail'), `<p class="dialog-tags">${stageTag(item)}${kindTag(item.group)}</p>
       <h2 id="item-title">${escape(item.modelName)} · ${escape(item.periodLabel)}</h2>
       <dl>${facts.join('')}</dl>
@@ -712,11 +876,19 @@
     const ticker = model ? model.ticker : items[0] ? items[0].ticker : id;
     const summary = model ? Tracker.modelSummaries([model], derived.items)[0] : null;
     const last = summary && summary.lastUpdated;
+    const lag = model ? Tracker.lagSummaries([model], derived.items, derived.today)[0] : null;
+    let sees = '';
+    if (lag && lag.published) {
+      const behind = lag.behindCount ? `${plural(lag.behindCount, 'quarter', 'quarters')} behind the results${lagFor(lag) ? ` ${lagFor(lag)}` : ''}` : 'up to date with the results';
+      sees = `<p>Clients see: ${escape(lag.published.periodLabel)}, published ${escape(dayFull(lag.published.publishedAt))}, ${escape(behind)}.</p>`;
+    } else if (lag && model.group === 'coverage') {
+      sees = `<p>Clients see: no published model is recorded yet.${canEdit() ? ' Add the latest published quarter below.' : ''}</p>`;
+    }
     const fiscalYear = Number(derived.today.slice(0, 4));
     const reported = item => (item.reported ? cellDay(item.earningsDate) : item.earningsDate ? `<span class="blank">due ${escape(dayFull(item.earningsDate))}</span>` : '<span class="blank">not announced</span>');
     paint($('model-detail'), `<p class="dialog-tags">${kindTag(model ? model.group : 'former')}</p>
       <h2 id="model-title">${escape(name)} <span class="model-id">${escape(ticker)}</span></h2>
-      <p>${last ? `Last updated: ${escape(last.periodLabel)} by ${escape(last.analyst || 'unknown')}, ${last.publishedAt ? `published ${escape(dayFull(last.publishedAt))}` : `done ${escape(dayFull(last.doneAt))}, not yet published`}.` : 'No update has been logged for this model yet.'}</p>
+      <p>${last ? `Last updated: ${escape(last.periodLabel)}${last.analyst ? ` by ${escape(last.analyst)}` : ''}, ${last.publishedAt ? `published ${escape(dayFull(last.publishedAt))}` : `done ${escape(dayFull(last.doneAt))}, not yet published`}.` : 'No update has been logged for this model yet.'}</p>${sees}
       <div class="table-scroll"><table class="data-table model-table"><caption class="sr-only">All quarters of ${escape(name)}</caption>
       <thead><tr><th scope="col">Quarter</th><th scope="col">Status</th><th scope="col">Analyst</th><th scope="col">Reported</th><th scope="col">Done</th><th scope="col">Published</th></tr></thead>
       <tbody data-list="model">${items.map(item => `<tr data-key="${escape(item.key)}"><td><button type="button" class="row-link" data-open-item="${escape(item.key)}">${escape(item.periodLabel)}</button></td><td>${stageTag(item)}</td><td>${item.analyst ? escape(item.analyst) : '<span class="blank">—</span>'}</td><td>${reported(item)}</td><td>${cellDay(item.doneAt)}</td><td>${cellDay(item.publishedAt)}</td></tr>`).join('')}</tbody></table></div>
@@ -955,6 +1127,17 @@
     };
     window.addEventListener('scroll', followTrigger, true);
     window.addEventListener('resize', followTrigger);
+
+    // The lag chart's tooltip follows the pointer and the keyboard focus.
+    const tipTarget = event => (event.target.closest ? event.target.closest('[data-tip-title]') : null);
+    document.addEventListener('pointerover', event => { const target = tipTarget(event); if (target) showTip(target); });
+    const keyboardOn = target => document.activeElement === target && target.matches(':focus-visible');
+    document.addEventListener('pointerout', event => { const target = tipTarget(event); if (target && !target.contains(event.relatedTarget) && !keyboardOn(target)) hideTip(); });
+    document.addEventListener('focusin', event => { const target = tipTarget(event); if (target && target.matches(':focus-visible')) showTip(target); else hideTip(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') hideTip(); });
+    window.addEventListener('resize', () => { hideTip(); if (view === 'lag') fitTicks($('lag-panel')); });
+    document.addEventListener('focusout', event => { if (tipTarget(event)) hideTip(); });
+    window.addEventListener('scroll', hideTip, true);
 
     window.addEventListener('beforeunload', event => { if (queue.length) { event.preventDefault(); event.returnValue = ''; } });
 

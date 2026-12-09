@@ -103,7 +103,25 @@ test('the pending list names each reported quarter, longest wait first', t => {
 
   const text = site.run().out;
   assert.match(text, /^Model updates · 2026-12-08 \(Hong Kong\)\nSaved updates: none yet\n\nNeeds update: 3 \(longest wait first\)\n {2}TSM {8}Q3 FY2026 {2}reported 2026-10-15 {2}54 days\n/);
-  assert.match(text, /Reporting in the next 14 days: 1\n {2}ADBE {7}Q4 FY2026 {2}2026-12-10 \(confirmed\) {2}not planned\n\nChecks: no problems\.\n$/);
+  assert.match(text, /Reporting in the next 14 days: 1\n {2}ADBE {7}Q4 FY2026 {2}2026-12-10 \(confirmed\) {2}not planned\nPublished models \(what clients can download\): 0 of 0 behind the results; 3 with no published model recorded\n {2}ADBE {7}no published model recorded\n {2}NVDA {7}no published model recorded\n {2}TSM {8}no published model recorded\n\nChecks: no problems\.\n$/);
+});
+
+test('for each model: the quarter clients can download and how far it trails the results', t => {
+  const state = savedState(9, {
+    'TSM:FY2026-Q2': record('TSM', 'FY2026-Q2', { manual: true, earningsDate: '2026-07-16', publishedAt: '2026-08-18' }),
+    'NVDA:FY2027-Q2': record('NVDA', 'FY2027-Q2', { manual: true, analyst: 'Others', publishedAt: '2026-09-30' }),
+    'ADBE:FY2026-Q3': record('ADBE', 'FY2026-Q3', { manual: true, earningsDate: '2026-09-12', analyst: 'Hangyul Son', doneAt: '2026-09-20', publishedAt: '2026-09-25' }),
+  });
+  const site = checkout(t, { git: false, snapshot: { snapshotAt: '2026-12-07T18:50:00Z', source: null, state } });
+  const result = JSON.parse(site.run('--json').out);
+  assert.deepEqual(result.lag.map(model => [model.ticker, model.status, model.published && model.published.quarter, model.behind, model.lagDays]), [
+    ['TSM', 'needs', 'Q2 FY2026', ['Q3 FY2026'], 54],
+    ['NVDA', 'needs', 'Q2 FY2027', ['Q3 FY2027'], 19],
+    ['ADBE', 'current', 'Q3 FY2026', [], null],
+  ]);
+  assert.ok(!result.lag.some(model => model.model === 'ARM'), 'a model being built that was never published has no lag');
+  const text = site.run().out;
+  assert.match(text, /Published models \(what clients can download\): 2 of 3 behind the results, furthest behind first\n {2}TSM {8}Q2 FY2026 {2}published 2026-08-18 {2}1 quarter behind \(Q3 FY2026\) {2}54 days {2}Q3 FY2026 needs update\n {2}NVDA {7}Q2 FY2027 {2}published 2026-09-30 {2}1 quarter behind \(Q3 FY2027\) {2}19 days {2}Q3 FY2027 needs update\n {2}ADBE {7}Q3 FY2026 {2}published 2026-09-25 {2}up to date\n/);
 });
 
 test('a quarter reported since yesterday is marked as new', t => {

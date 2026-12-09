@@ -645,6 +645,156 @@ scenario('history from before the tracker can be added by hand, and a quarter ca
   await ui.context.close();
 });
 
+// Published models from before the tracker, and work since: what clients can download.
+function lagState() {
+  const entry = (model, period, fields) => ({ model, modelName: model, period, eventId: null, earningsDate: null, analyst: null, assignedAt: null, doneAt: null, publishedAt: null, skippedAt: null, note: '', log: [], ...fields });
+  const records = {
+    'TSM:FY2026-Q2': entry('TSM', 'FY2026-Q2', { manual: true, earningsDate: '2026-07-16', publishedAt: '2026-08-18', note: 'Entered from the team\'s records.' }),
+    'MSFT:FY2026-Q4': entry('MSFT', 'FY2026-Q4', { manual: true, earningsDate: '2026-07-30', publishedAt: '2026-08-11' }),
+    'MSFT:FY2027-Q1': entry('MSFT', 'FY2027-Q1', { eventId: 'MSFT-q1', earningsDate: '2026-10-29', analyst: 'Shaun Sarker', assignedAt: '2026-11-02', doneAt: '2026-12-05' }),
+    'NVDA:FY2027-Q1': entry('NVDA', 'FY2027-Q1', { manual: true, earningsDate: '2026-05-29', analyst: 'Others', publishedAt: '2026-06-10' }),
+    'NVDA:FY2027-Q2': entry('NVDA', 'FY2027-Q2', { manual: true, earningsDate: '2026-08-27' }),
+    'NVDA:FY2027-Q3': entry('NVDA', 'FY2027-Q3', { eventId: 'NVDA-q3', earningsDate: '2026-11-18', analyst: 'Hitanshu Saini', assignedAt: '2026-11-20', doneAt: '2026-12-01' }),
+    'ADBE:FY2026-Q3': entry('ADBE', 'FY2026-Q3', { manual: true, earningsDate: '2026-09-12', analyst: 'Hangyul Son', doneAt: '2026-09-25', publishedAt: '2026-09-30' }),
+  };
+  return JSON.stringify({ schemaVersion: 1, rev: 4, updatedAt: '2026-12-07T09:00:00Z', updatedBy: 'Hangyul Son', records }, null, 1) + '\n';
+}
+
+scenario('lag: each model shows the quarter clients can download and how long it has trailed the results', async () => {
+  const github = new FakeGitHub().addToken(KEY);
+  github.seed(BRANCH, FILE, lagState());
+  const ui = await open({ github });
+  const { page } = ui;
+  // The board: a quarter whose results are in a later update is not waiting for work.
+  assert.ok(!(await ui.keys('needs')).includes('NVDA:FY2027-Q2'));
+  assert.deepEqual(await ui.keys('done'), ['NVDA:FY2027-Q3', 'MSFT:FY2027-Q1']);
+  assert.match(await ui.text('[data-key="TSM:FY2026-Q2"] .card-meta').catch(() => 'not on the board'), /not on the board/, 'published before the 90-day window');
+
+  await page.click('#view-lag');
+  assert.match(page.url(), /\/models\.html#lag$/);
+  assert.equal(await page.locator('#filter-analyst').isVisible(), false, 'the lag is per model, so the analyst filter is put away');
+  assert.deepEqual(await ui.keys('lag'), ['NVDA', 'TSM', 'MSFT', 'ADBE', 'ANTHROPIC'], 'furthest behind first, then current, then never published');
+  assert.equal(await ui.text('#results-count'), '3 of 5 models behind · 2 ready to publish · longest NVDA 103 days');
+  const cells = key => page.$$eval(`[data-list="lag"] [data-key="${key}"] > *`, nodes => nodes.map(node => node.innerText.replace(/\s+/g, ' ').trim()));
+  assert.deepEqual(await cells('NVDA'), ['NVDA NVIDIA', 'Q1 FY2027 published 10 Jun', '', '2 quarters 103 days', 'Done · to publish Q3 FY2027 · Hitanshu Saini Next results around Feb 2027 · Q4 FY2027']);
+  assert.deepEqual(await cells('TSM'), ['TSM TSMC', 'Q2 FY2026 published 18 Aug', '', '1 quarter 54 days', 'Needs update Q3 FY2026 Next results 21 Jan 2027 · Q4 FY2026']);
+  assert.deepEqual(await cells('ADBE'), ['ADBE Adobe', 'Q3 FY2026 published 30 Sept', '✓ Up to date', 'None', 'Next results 10 Dec · Q4 FY2026']);
+  assert.match((await cells('ANTHROPIC'))[2], /^No published model recorded$/);
+  assert.deepEqual(await ui.keys('building'), ['QCOM', 'ARM'], 'models being built have no published model and no lag');
+
+  // One bar per model: a segment per quarter reported since, laid out on the shared time axis.
+  const bars = await page.$$eval('[data-key="NVDA"] .lag-seg', nodes => nodes.map(node => ({ left: node.getBoundingClientRect().left, width: node.style.width, rect: node.getBoundingClientRect().width })));
+  assert.equal(bars.length, 2);
+  assert.ok(bars[0].left < bars[1].left && bars[0].rect > bars[1].rect, 'Q2 (since 27 Aug) is longer than Q3 (since 18 Nov)');
+  assert.match(bars[0].width, /^calc\(.*- 2px\)$/, 'a 2px gap between quarters');
+  const ends = await page.$$eval('[data-list="lag"] .lag-track', tracks => tracks.map(track => { const last = track.lastElementChild.getBoundingClientRect(); return Math.round(track.getBoundingClientRect().right - last.right); }));
+  assert.deepEqual([...new Set(ends)], [0], 'every bar ends at today');
+
+  // The tooltip on hover and on keyboard focus; a click opens the quarter.
+  await page.hover('[data-key="NVDA"] .lag-seg >> nth=0');
+  await page.waitForSelector('#chart-tip:not([hidden])');
+  assert.equal(await ui.text('#chart-tip'), 'NVDA Q2 FY2027\nReported 27 Aug 2026 · 103 days ago\nIts results are in the Q3 FY2027 update');
+  await page.mouse.move(5, 5);
+  await page.waitForSelector('#chart-tip', { state: 'hidden' });
+  await page.focus('[data-key="MSFT"] .lag-sees .row-link');
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => document.activeElement.dataset.openItem), 'MSFT:FY2027-Q1');
+  assert.match(await ui.text('#chart-tip'), /^MSFT Q1 FY2027\nReported 29 Oct 2026 · 40 days ago\nDone by Shaun Sarker · 5 Dec, not published yet$/);
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('#chart-tip', { state: 'hidden' });
+  await page.keyboard.press('Enter');
+  await page.waitForSelector('#item-dialog[open]');
+  assert.equal(await ui.text('#item-title'), 'Microsoft · Q1 FY2027');
+  await page.keyboard.press('Escape');
+  await page.click('[data-key="NVDA"] .lag-seg >> nth=0');
+  await page.waitForSelector('#item-dialog[open]');
+  assert.match(await ui.text('#item-detail'), /Covered by\s*The Q3 FY2027 update, which includes these results/);
+  await page.click('#item-dialog .close-dialog'); // by mouse: the focus handed back to the bar shows no tooltip
+  await page.mouse.move(5, 5);
+  await page.waitForSelector('#chart-tip', { state: 'hidden' });
+
+  // The model's history says what clients see; History names the update that covers a quarter.
+  await page.click('[data-list="lag"] [data-open-model="TSM"]');
+  assert.match(await ui.text('#model-detail'), /Last updated: Q2 FY2026, published 18 Aug 2026\.\s*Clients see: Q2 FY2026, published 18 Aug 2026, 1 quarter behind the results for 54 days\./);
+  await page.keyboard.press('Escape');
+  await page.click('[data-list="lag"] [data-open-model="ANTHROPIC"]');
+  assert.match(await ui.text('#model-detail'), /Clients see: no published model is recorded yet\.\n/);
+  assert.doesNotMatch(await ui.text('#model-detail'), /Add the latest/, 'view only: nothing to add');
+  await page.keyboard.press('Escape');
+
+  // A teammate's save repaints the chart; the keyboard focus stays on the same quarter.
+  await page.focus('[data-key="NVDA"] .lag-seg >> nth=0');
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => document.activeElement.dataset.openItem), 'NVDA:FY2027-Q3');
+  github.seed(BRANCH, FILE, teammateState(github.file(BRANCH, FILE), 'TSM:FY2026-Q3', 'Bhavtosh Vajpayee', 'Bhavtosh Vajpayee'));
+  await ui.wake();
+  await page.waitForFunction(() => /In progress/.test(document.querySelector('[data-list="lag"] [data-key="TSM"] .lag-next').textContent));
+  assert.equal(await page.evaluate(() => document.activeElement.dataset.openItem), 'NVDA:FY2027-Q3');
+
+  await page.click('#view-history');
+  assert.equal(await ui.text('[data-list="history"] [data-key="NVDA:FY2027-Q2"] .stage-tag'), 'In Q3 FY2027 update');
+  assert.equal(await ui.text('[data-list="history"] [data-key="TSM:FY2026-Q2"] td:nth-child(3)'), '—', 'an analyst that was not recorded stays blank');
+
+  // Filters apply: Others only leaves the models being built.
+  await page.click('#view-lag');
+  await page.selectOption('#filter-group', 'others');
+  assert.deepEqual(await ui.keys('lag'), []);
+  assert.deepEqual(await ui.keys('building'), ['QCOM', 'ARM']);
+  assert.deepEqual(ui.problems, [], 'no console errors, so no style was blocked by the page\'s security policy');
+  await ui.context.close();
+});
+
+scenario('lag: a quarter reported today stays inside the chart, month labels never overlap, and moves match the dates', async () => {
+  const state = JSON.parse(lagState());
+  const manual = (model, period, fields) => ({ model, modelName: model, period, manual: true, eventId: null, earningsDate: null, analyst: null, assignedAt: null, doneAt: null, publishedAt: null, skippedAt: null, note: '', log: [], ...fields });
+  state.records['MSFT:FY2026-Q4'].publishedAt = null;
+  state.records['MSFT:FY2026-Q2'] = manual('MSFT', 'FY2026-Q2', { earningsDate: '2026-01-29', publishedAt: '2026-02-10' });
+  state.records['MSFT:FY2026-Q3'] = manual('MSFT', 'FY2026-Q3', { earningsDate: '2026-04-30' });
+  const github = new FakeGitHub().addToken(KEY);
+  github.seed(BRANCH, FILE, JSON.stringify(state, null, 1) + '\n');
+  // 10 Dec, noon in Hong Kong: Adobe reported this morning.
+  const ui = await open({ github, now: '2026-12-10T04:00:00Z', viewport: { width: 1100, height: 900 } });
+  const { page } = ui;
+  await page.click('#view-lag');
+  assert.deepEqual(await ui.keys('lag'), ['MSFT', 'NVDA', 'TSM', 'ADBE', 'ANTHROPIC']);
+  const cells = key => page.$$eval(`[data-list="lag"] [data-key="${key}"] > *`, nodes => nodes.map(node => node.innerText.replace(/\s+/g, ' ').trim()));
+  assert.deepEqual((await cells('MSFT')).slice(1, 4), ['Q2 FY2026 published 10 Feb', '', '3 quarters 224 days']);
+  assert.deepEqual((await cells('ADBE')).slice(1, 4), ['Q3 FY2026 published 30 Sept', '', '1 quarter since today']);
+
+  // The day's quarter is a short mark that ends at Today, not past it.
+  const mark = await page.$eval('[data-key="ADBE"] .lag-seg', node => { const box = node.getBoundingClientRect(); const track = node.parentElement.getBoundingClientRect(); return { point: node.classList.contains('lag-point'), left: box.left - track.left, right: track.right - box.right, width: box.width }; });
+  assert.ok(mark.point && mark.width >= 4 && Math.abs(mark.right) < 0.5 && mark.left > 0, JSON.stringify(mark));
+  await page.hover('[data-key="ADBE"] .lag-seg');
+  assert.match(await ui.text('#chart-tip'), /^ADBE Q4 FY2026\nReported 10 Dec 2026 · today\nNeeds update, nobody assigned$/);
+
+  // Month labels: every one shown is clear of the next and of "Today".
+  const labels = () => page.$$eval('.lag-axis .lag-tick:not([hidden]), .lag-axis .lag-today', nodes => nodes.map(node => { const box = node.getBoundingClientRect(); return { text: node.textContent, left: box.left, right: box.right }; }).sort((a, b) => a.left - b.left));
+  const clear = list => list.every((box, index) => index === 0 || box.left >= list[index - 1].right);
+  const narrow = await labels();
+  assert.ok(clear(narrow) && narrow.length >= 4, JSON.stringify(narrow));
+  assert.equal(await page.$$eval('[data-key="MSFT"] .lag-plot .lag-grid', nodes => nodes.length), 9, 'a gridline for every month, April to December');
+  await page.setViewportSize({ width: 1600, height: 900 });
+  await page.waitForFunction(count => document.querySelectorAll('.lag-axis .lag-tick:not([hidden])').length > count, narrow.length - 1);
+  const wide = await labels();
+  assert.ok(clear(wide) && wide.length > narrow.length, JSON.stringify(wide));
+
+  // An editor is offered only the moves the dates allow.
+  await ui.unlocked();
+  await page.click('[data-list="lag"] [data-key="MSFT"] .lag-sees .row-link');
+  await page.waitForSelector('#item-dialog[open]');
+  assert.equal(await ui.text('#item-title'), 'Microsoft · Q2 FY2026');
+  assert.deepEqual(await page.$$eval('#item-detail [data-reopen]', nodes => nodes.map(node => node.textContent)), ['Move back to Needs update'], 'no done date and no analyst: nothing else to go back to');
+  await page.keyboard.press('Escape');
+  await page.click('[data-list="lag"] [data-key="NVDA"] .lag-sees .row-link');
+  assert.deepEqual(await page.$$eval('#item-detail [data-reopen]', nodes => nodes.map(node => node.textContent)), ['Move back to In progress', 'Move back to Needs update'], 'an analyst was recorded, so In progress is possible');
+  await page.keyboard.press('Escape');
+  await page.click('[data-list="lag"] [data-key="ADBE"] .lag-sees .row-link');
+  assert.deepEqual(await page.$$eval('#item-detail [data-reopen]', nodes => nodes.map(node => node.textContent)), ['Move back to Done', 'Move back to In progress', 'Move back to Needs update']);
+  await page.keyboard.press('Escape');
+  assert.deepEqual(ui.problems, []);
+  await ui.context.close();
+});
+
 scenario('when GitHub cannot be reached, the daily snapshot is shown and says so', async () => {
   const snapshot = teammateState(null, 'TSM:FY2026-Q3', 'Bhavtosh Vajpayee', 'Bhavtosh Vajpayee');
   const backup = { snapshotAt: '2026-12-07T18:50:00Z', source: { branch: BRANCH, path: FILE }, state: JSON.parse(snapshot) };
@@ -684,6 +834,11 @@ scenario('on a phone: one column, names in a sheet, the plan without sideways sc
   const button = await page.locator('[data-key="ADBE:FY2026-Q4"] [data-assign]').evaluate(node => { const box = node.getBoundingClientRect(); return { left: box.left, right: box.right, width: box.width }; });
   assert.ok(button.left >= 0 && button.right <= 390 && button.width > 250, 'the plan button is fully on screen');
   assert.equal(await page.locator('.plan-table').evaluate(node => node.scrollWidth <= node.parentElement.clientWidth + 1), true);
+
+  await page.tap('#view-lag');
+  await page.waitForSelector('[data-list="lag"]');
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true, 'the lag view needs no sideways scrolling');
+  assert.equal(await page.locator('.lag-table').evaluate(node => node.scrollWidth <= node.parentElement.clientWidth + 1), true);
 
   await page.tap('#open-universe');
   await page.waitForSelector('#sidebar.open');

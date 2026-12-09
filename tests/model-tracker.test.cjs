@@ -448,3 +448,128 @@ test('the real calendar and settings produce a clean pending list', () => {
   assert.ok(needs.length > 0);
   for (let index = 1; index < needs.length; index += 1) assert.ok(needs[index - 1].earningsDate <= needs[index].earningsDate, 'longest waiting first');
 });
+
+test('a quarter whose results are in a later update leaves the board and says which update has it', () => {
+  const addQ2 = state => act(state, { type: 'add', key: 'TSM:FY2026-Q2', seed: { model: 'TSM', modelName: 'TSMC', period: 'FY2026-Q2', earningsDate: '2026-07-16' } });
+  const q3 = 'TSM:FY2026-Q3';
+  let state = addQ2(Tracker.emptyState());
+  let result = build(state);
+  assert.equal(find(result, 'TSM:FY2026-Q2').stage, 'needs');
+
+  // Nobody took Q2, and the Q3 update is done: Q2's results are in it.
+  state = act(state, { type: 'assign', key: q3, analyst: 'Ben', seed: seedFor(result, q3) });
+  assert.equal(find(build(state), 'TSM:FY2026-Q2').stage, 'needs', 'an update still in progress does not cover anything yet');
+  state = act(state, { type: 'done', key: q3 });
+  result = build(state);
+  const q2 = find(result, 'TSM:FY2026-Q2');
+  assert.deepEqual([q2.stage, q2.baseStage, q2.coveredBy, q2.coveredByLabel, q2.waitingDays], ['covered', 'needs', q3, 'Q3 FY2026', null]);
+  assert.deepEqual(Tracker.itemsInStage(result.items, 'needs').map(item => item.key), ['ARM:FY2027-Q2', 'NVDA:FY2027-Q3']);
+  assert.equal(find(result, 'TSM:FY2026-Q4').stage, 'upcoming', 'a later quarter is never covered');
+  assert.equal(Tracker.modelSummaries(result.models, result.items).find(model => model.id === 'TSM').needs, 0);
+  assert.match(Tracker.toCSV(result.items), /TSM,TSMC,Coverage,Q2 FY2026,2026-07-16,In the Q3 FY2026 update,/);
+
+  // Someone working on Q2 keeps it on the board until a later quarter is published.
+  let working = act(addQ2(Tracker.emptyState()), { type: 'edit', key: 'TSM:FY2026-Q2', fields: { analyst: 'Ana' } });
+  working = act(working, { type: 'assign', key: q3, analyst: 'Ben', seed: seedFor(build(working), q3) });
+  working = act(working, { type: 'done', key: q3 });
+  assert.equal(find(build(working), 'TSM:FY2026-Q2').stage, 'progress');
+  working = act(working, { type: 'publish', key: q3 });
+  assert.equal(find(build(working), 'TSM:FY2026-Q2').stage, 'covered');
+
+  // A finished Q2 that was never published separately went out with the Q3 model.
+  let finished = act(addQ2(Tracker.emptyState()), { type: 'edit', key: 'TSM:FY2026-Q2', fields: { analyst: 'Ana', doneAt: '2026-08-01' } });
+  finished = act(finished, { type: 'assign', key: q3, analyst: 'Ben', seed: seedFor(build(finished), q3) });
+  finished = act(finished, { type: 'done', key: q3 });
+  assert.equal(find(build(finished), 'TSM:FY2026-Q2').stage, 'done', 'still to publish until the later quarter is published');
+  finished = act(finished, { type: 'publish', key: q3 });
+  result = build(finished);
+  assert.deepEqual([find(result, 'TSM:FY2026-Q2').stage, find(result, 'TSM:FY2026-Q2').baseStage], ['covered', 'done']);
+  assert.deepEqual(Tracker.itemsInStage(result.items, 'done'), []);
+  assert.deepEqual(Tracker.workload(result.items, ['Ana', 'Ben'], result.today).map(row => row.done.length), [0, 0]);
+
+  // Moving the later quarter back brings the earlier one back to the board.
+  state = act(state, { type: 'reopen', key: q3, to: 'needs' });
+  assert.equal(find(build(state), 'TSM:FY2026-Q2').stage, 'needs');
+});
+
+test('a past quarter added by hand can be published without an analyst or done date; calendar quarters cannot', () => {
+  let state = act(Tracker.emptyState(), { type: 'add', key: 'NVDA:FY2027-Q2', seed: { model: 'NVDA', modelName: 'NVIDIA', period: 'FY2027-Q2', earningsDate: '2026-08-27' } });
+  state = act(state, { type: 'edit', key: 'NVDA:FY2027-Q2', fields: { publishedAt: '2026-11-16', note: 'Analyst not recorded.' } });
+  let record = state.records['NVDA:FY2027-Q2'];
+  assert.deepEqual([record.analyst, record.assignedAt, record.doneAt, record.publishedAt], [null, null, null, '2026-11-16']);
+  assert.equal(find(build(state), 'NVDA:FY2027-Q2').stage, 'published');
+  // Naming the analyst later does not invent an assignment date after the fact.
+  state = act(state, { type: 'edit', key: 'NVDA:FY2027-Q2', fields: { analyst: 'Ben' } });
+  record = state.records['NVDA:FY2027-Q2'];
+  assert.deepEqual([record.analyst, record.assignedAt], ['Ben', null]);
+  assert.throws(() => act(state, { type: 'edit', key: 'NVDA:FY2027-Q2', fields: { doneAt: '2026-11-20' } }), /cannot be before the done date/);
+  // With no done date there is no Done to go back to; In progress needs an analyst.
+  assert.throws(() => act(state, { type: 'reopen', key: 'NVDA:FY2027-Q2', to: 'done' }), /no done date/);
+  const unnamed = act(Tracker.emptyState(), { type: 'add', key: 'AMD:FY2026-Q2', seed: { model: 'AMD', modelName: 'AMD', period: 'FY2026-Q2', earningsDate: '2026-08-05' } });
+  const published = act(unnamed, { type: 'edit', key: 'AMD:FY2026-Q2', fields: { publishedAt: '2026-09-08' } });
+  assert.throws(() => act(published, { type: 'reopen', key: 'AMD:FY2026-Q2', to: 'progress' }), /no analyst/);
+  const moved = act(state, { type: 'reopen', key: 'NVDA:FY2027-Q2', to: 'progress' });
+  assert.equal(find(build(moved), 'NVDA:FY2027-Q2').stage, 'progress');
+  assert.equal(moved.records['NVDA:FY2027-Q2'].assignedAt, '2026-12-08', 'back in progress from today');
+  assert.equal(find(build(act(published, { type: 'reopen', key: 'AMD:FY2026-Q2', to: 'needs' })), 'AMD:FY2026-Q2').stage, 'needs');
+
+  // A done-but-not-published past quarter may also leave the analyst out.
+  state = act(state, { type: 'add', key: 'TSM:FY2026-Q2', seed: { model: 'TSM', modelName: 'TSMC', period: 'FY2026-Q2', earningsDate: '2026-07-16' } });
+  state = act(state, { type: 'edit', key: 'TSM:FY2026-Q2', fields: { doneAt: '2026-08-01' } });
+  assert.equal(find(build(state), 'TSM:FY2026-Q2').stage, 'done');
+
+  // A quarter from the calendar still needs the analyst and the done date.
+  const result = build(Tracker.emptyState());
+  const q3 = { key: 'TSM:FY2026-Q3', seed: seedFor(result, 'TSM:FY2026-Q3') };
+  assert.throws(() => act(Tracker.emptyState(), { type: 'edit', ...q3, fields: { publishedAt: '2026-11-01' } }), /done date before the published date/);
+  assert.throws(() => act(Tracker.emptyState(), { type: 'edit', ...q3, fields: { doneAt: '2026-11-01' } }), /Choose the analyst/);
+  const tracked = act(Tracker.emptyState(), { type: 'edit', ...q3, fields: { analyst: 'Ana' } });
+  assert.equal(tracked.records['TSM:FY2026-Q3'].assignedAt, '2026-12-08');
+});
+
+test('lag: the quarter clients can download and how long it has trailed the results', () => {
+  const add = (state, key, earningsDate, fields) => {
+    const [model, period] = key.split(':');
+    const next = act(state, { type: 'add', key, seed: { model, modelName: model, period, earningsDate } });
+    return fields ? act(next, { type: 'edit', key, fields }) : next;
+  };
+  let state = add(Tracker.emptyState(), 'TSM:FY2026-Q2', '2026-07-16', { publishedAt: '2026-08-18' });
+  // NVDA's published model has Q1; Q2 is not on the tracker at all and Q3 is on the calendar.
+  state = add(state, 'NVDA:FY2027-Q1', '2026-05-28', { analyst: 'Ana', doneAt: '2026-06-05', publishedAt: '2026-06-10' });
+  let result = build(state);
+  const lag = () => Object.fromEntries(Tracker.lagSummaries(result.models, result.items, result.today).map(summary => [summary.id, summary]));
+  let summary = lag();
+
+  const tsm = summary.TSM;
+  assert.deepEqual([tsm.status, tsm.published.key, tsm.behindCount, tsm.since, tsm.sinceExact, tsm.lagDays], ['needs', 'TSM:FY2026-Q2', 1, '2026-10-15', true, 54]);
+  assert.deepEqual(tsm.behind.map(entry => [entry.period, entry.stage, entry.earningsDate]), [['FY2026-Q3', 'needs', '2026-10-15']]);
+  assert.equal(tsm.next.key, 'TSM:FY2026-Q4');
+  assert.equal(tsm.latest.key, 'TSM:FY2026-Q3');
+
+  const nvda = summary.NVDA;
+  assert.deepEqual(nvda.behind.map(entry => [entry.period, entry.stage, entry.item ? entry.item.key : null]), [['FY2027-Q2', 'missing', null], ['FY2027-Q3', 'needs', 'NVDA:FY2027-Q3']]);
+  assert.deepEqual([nvda.behindCount, nvda.since, nvda.sinceExact, nvda.lagDays], [2, '2026-11-18', false, 20], 'with no date for Q2 the lag counts from Q3, marked as at least');
+  assert.equal(summary.ARM.status, 'unpublished');
+  assert.equal(summary.ARM.published, null);
+
+  // The newest quarter sets the status: done means ready to publish.
+  state = act(state, { type: 'assign', key: 'TSM:FY2026-Q3', analyst: 'Ben', seed: seedFor(result, 'TSM:FY2026-Q3') });
+  result = build(state);
+  assert.equal(lag().TSM.status, 'progress');
+  state = act(state, { type: 'done', key: 'TSM:FY2026-Q3' });
+  result = build(state);
+  assert.deepEqual([lag().TSM.status, lag().TSM.newest.period], ['done', 'FY2026-Q3']);
+  state = act(state, { type: 'publish', key: 'TSM:FY2026-Q3' });
+  result = build(state);
+  summary = lag();
+  assert.deepEqual([summary.TSM.status, summary.TSM.behindCount, summary.TSM.lagDays, summary.TSM.published.key], ['current', 0, null, 'TSM:FY2026-Q3']);
+
+  // Furthest behind first, then the models that are current, then those never published.
+  assert.deepEqual(Object.values(summary).sort(Tracker.compareLag).map(entry => entry.id), ['NVDA', 'TSM', 'ARM']);
+
+  // "No update needed" leaves the published model current.
+  let skipped = add(Tracker.emptyState(), 'TSM:FY2026-Q2', '2026-07-16', { publishedAt: '2026-08-18' });
+  skipped = act(skipped, { type: 'skip', key: 'TSM:FY2026-Q3', seed: seedFor(build(skipped), 'TSM:FY2026-Q3') });
+  result = build(skipped);
+  assert.equal(lag().TSM.status, 'current');
+});

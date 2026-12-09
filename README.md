@@ -41,7 +41,7 @@ The Model updates page has its own browser check, which needs Node Playwright wi
 node tests/models_smoke.cjs
 ```
 
-It drives the page against an in-memory stand-in for GitHub (`tests/fake-github.cjs`): view-only mode, unlocking, assign → done → published with undo, planning, keyboard use, two people saving at once, a lost connection, a key that stops working, the daily snapshot fallback and the phone layout. Nothing is sent to the real GitHub.
+It drives the page against an in-memory stand-in for GitHub (`tests/fake-github.cjs`): view-only mode, unlocking, assign → done → published with undo, planning, keyboard use, two people saving at once, a lost connection, a key that stops working, earlier quarters added by hand, the Lag view (order, bars, tooltips, quarters covered by a later update), the daily snapshot fallback and the phone layout. Nothing is sent to the real GitHub.
 
 ## Coverage
 
@@ -126,9 +126,13 @@ There is no live licensed Bloomberg or Refinitiv API connection. Bloomberg repor
 
 **The steps.** Needs update → *choose an analyst* → In progress → **Mark done** → Done · to publish → **Mark published** → Published. Published means the updated model is published and converted to the final model. Each step records its Hong Kong date, and the quarter that has waited longest is always at the top. Open a card to correct a date, change the analyst, add a note, move a quarter back, or mark it as needing no update.
 
+A quarter whose results are already in a later update leaves the board by itself and is shown as *In the Q3 FY2026 update*: any quarter earlier than the model's latest published quarter, and a quarter still under Needs update that is earlier than one already done. Moving that later quarter back brings it back.
+
+**Lag.** Clients can only download published models, so the Lag view (next to Board; `models.html#lag`) shows for each model the latest published quarter and how far it trails the results: one horizontal bar per model on a shared time axis that ends today, with a segment for each quarter reported since, starting on its Hong Kong report date and coloured by where its update stands (needs update, in progress, done but not published). Next to it: how many quarters behind, for how many days, and the next step. The longest lag is at the top; models with nothing behind say *Up to date*, and Others that have never been published are listed separately as being built. Hover over or tab to a segment for its dates; click it to open that quarter. A quarter reported before the tracker started and not yet updated can be added from the model's page with its report date, so the lag is measured from the right day.
+
 **Plan.** Upcoming earnings can be given to an analyst ahead of time; the workload table shows what each analyst has in progress, planned, done and recently published. A planned quarter moves to In progress by itself once the company reports. The address `models.html#plan` opens this view directly.
 
-**History.** Every quarter of every model stays on record with its analyst and its assigned, done and published dates, and each quarter keeps a change log of who changed what and when. History from before the tracker can be added from a model's page (*Add an earlier quarter*). The History view downloads as CSV.
+**History.** Every quarter of every model stays on record with its analyst and its assigned, done and published dates, and each quarter keeps a change log of who changed what and when. History from before the tracker can be added from a model's page (*Add an earlier quarter*); a past quarter can be recorded as published even when the analyst or the done date was not kept. The History view downloads as CSV.
 
 ### Saving and the team key
 
@@ -151,7 +155,7 @@ To change the analysts or the Others group, edit `data/model-tracker.json`. A mo
 
 ### Daily snapshot
 
-`node scripts/model_tracker.cjs --backup`, run by the daily routine, copies the saved updates into `data/model-tracker-backup.json` on the default branch. The page falls back to that snapshot, view-only and saying so, when GitHub cannot be reached, and it is a second copy of the team's history. The script only replaces the snapshot with data that is at least as complete: if the saved file is damaged, older or missing quarters, it keeps the snapshot and fails with an explanation. Without `--backup` it just prints the pending list and the calendar checks.
+`node scripts/model_tracker.cjs --backup`, run by the daily routine, copies the saved updates into `data/model-tracker-backup.json` on the default branch. The page falls back to that snapshot, view-only and saying so, when GitHub cannot be reached, and it is a second copy of the team's history. The script only replaces the snapshot with data that is at least as complete: if the saved file is damaged, older or missing quarters, it keeps the snapshot and fails with an explanation. Without `--backup` it just prints the pending list, the lag of each published model (the quarter clients can download and the quarters reported since) and the calendar checks.
 
 ### If updates go missing
 
