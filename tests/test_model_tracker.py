@@ -104,6 +104,12 @@ class ModelTrackerDataTests(unittest.TestCase):
             with self.subTest(asset=asset):
                 self.assertIn(asset, page)
                 self.assertTrue((ROOT / asset).is_file())
+        # One version tag on every style sheet and script, so a browser never pairs this page
+        # with an older script from its cache.
+        local = re.findall(r'(?:src|href)="((?:css|js)/[^"]+)"', page)
+        self.assertEqual(len(local), 6)
+        self.assertEqual(len({re.sub(r'^[^?]*', '', asset) for asset in local}), 1, local)
+        self.assertTrue(all(re.search(r'\?v=\w+$', asset) for asset in local), local)
         # No inline code: the page's content security policy only allows its own files.
         self.assertNotRegex(page, r'<script(?![^>]*\bsrc=)')
         self.assertNotIn('<style', page)

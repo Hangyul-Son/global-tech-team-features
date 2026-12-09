@@ -384,12 +384,22 @@ scenario('a wrong click can be taken back: one step back on each card, and the a
   assert.equal(await page.locator('.step-back').count(), 0, 'view only: nothing to take back');
   await ui.unlocked('Hangyul Son');
 
-  // Forward through every step, then back one step at a time.
+  // Forward through every step with the small › at the top right of the card.
   const key = 'TSM:FY2026-Q3';
-  await ui.assign(key, 'Bhavtosh Vajpayee');
-  await page.click(`${card(key)} [data-done]`);
-  await page.click(`${card(key)} [data-publish]`);
+  assert.equal(await page.locator(`${card(key)} .step-back`).isDisabled(), true, 'nothing before Needs update');
+  assert.equal(await page.getAttribute(`${card(key)} .step-forward`, 'aria-label'), 'TSM Q3 FY2026: Start: choose the analyst');
+  await page.click(`${card(key)} .step-forward`);
+  await page.waitForSelector('#assign-menu:not([hidden])');
+  await page.click('#assign-menu [data-assign-to="Bhavtosh Vajpayee"]');
+  assert.deepEqual(await ui.keys('progress'), [key, 'MSFT:FY2027-Q1']);
+  await page.click(`${card(key)} .step-forward`);
+  assert.deepEqual(await ui.keys('done'), [key]);
+  assert.equal(await ui.text('#toast span'), 'TSM Q3 FY2026 → Done');
+  // The focus goes with the card, so a key press moves the same card on.
+  assert.equal(await page.evaluate(() => `${document.activeElement.closest('[data-list]').dataset.list} ${document.activeElement.dataset.stepForward}`), `done ${key}`);
+  await page.keyboard.press('Enter');
   assert.deepEqual(await ui.keys('published'), [key]);
+  assert.equal(await page.locator(`${card(key)} .step-forward`).isDisabled(), true, 'nothing after Published');
   assert.equal(await page.getAttribute(`${card(key)} .step-back`, 'aria-label'), 'TSM Q3 FY2026: Not published yet: back to Done');
   await page.click(`${card(key)} .step-back`);
   assert.deepEqual(await ui.keys('done'), [key]);
@@ -435,9 +445,14 @@ scenario('a wrong click can be taken back: one step back on each card, and the a
   assert.deepEqual(record.log.map(entry => [entry.action, entry.to || entry.analyst || '']), [['assign', 'Bhavtosh Vajpayee'], ['done', ''], ['publish', ''], ['reopen', 'done'], ['assign', 'Shaun Sarker'], ['reopen', 'progress'], ['reopen', 'needs'], ['undo', '']], 'every click and every correction stays in the log');
 
   // Keyboard: the step back is a real button with a name.
-  await page.focus(`${card(key)} [data-done]`);
+  await page.focus(`${card(key)} .card-title`);
   await page.keyboard.press('Tab');
   assert.equal(await page.evaluate(() => document.activeElement.getAttribute('aria-label')), 'TSM Q3 FY2026: Back to Needs update (removes the analyst)');
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => document.activeElement.getAttribute('aria-label')), 'TSM Q3 FY2026: Mark done');
+  // The arrows are small and sit in the card's top line, clear of its name.
+  const top = await page.$eval(`${card(key)} .card-top`, node => { const steps = node.querySelector('.card-steps').getBoundingClientRect(); const box = node.getBoundingClientRect(); const title = node.querySelector('.card-title').getBoundingClientRect(); return { right: Math.round(box.right - steps.right), height: Math.round(steps.height), clear: title.right <= steps.left }; });
+  assert.deepEqual(top, { right: 0, height: 22, clear: true });
   assert.deepEqual(ui.problems, []);
   await ui.context.close();
 });

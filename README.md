@@ -118,13 +118,15 @@ There is no live licensed Bloomberg or Refinitiv API connection. Bloomberg repor
 
 ## Model updates
 
+`models.html` loads its styles and scripts with a version tag (`?v=…`), so a browser never pairs a new page with yesterday's script; change the tag in `models.html` whenever its CSS or JS changes.
+
 `models.html` answers one question for the team: **which earnings models still need updating, and who has them?** It uses the calendar's theme and only looks at earnings.
 
 **Which models.** The calendar's own coverage companies (marked ★; a company added to coverage there is tracked here from then on, as Anthropic was) plus a second group, **Others**, listed in `data/model-tracker.json`: Qualcomm, Arm, Cloudflare, CrowdStrike and Palo Alto Networks.
 
 **Where the pending list comes from.** Nobody maintains it by hand. Each Earnings event of a tracked model is one quarter to update, named by the event's `fiscalPeriod`. A quarter moves to **Needs update** once its event is `confirmed` and its date has passed (the published clock time if there is one, otherwise the end of that Hong Kong day). An estimated or media-reported date never counts as reported. The daily routine keeps those events current, so the list follows the calendar.
 
-**The steps.** Needs update → *choose an analyst* → In progress → **Mark done** → Done · to publish → **Mark published** → Published. Published means the updated model is published and converted to the final model. Each step records its Hong Kong date, and the quarter that has waited longest is always at the top. Mistakes are easy to take back: every click can be undone from the message that follows it, and **↶** on a card goes back one step at any time (In progress → Needs update, Done → In progress, Published → Done). The analyst's name on a card is a menu, so a wrong name can be corrected in place, also after the update is done or published (the assigned date stays). Open a card to correct a date, change the analyst, add a note, move a quarter back further, or mark it as needing no update.
+**The steps.** Needs update → *choose an analyst* → In progress → **Mark done** → Done · to publish → **Mark published** → Published. Published means the updated model is published and converted to the final model. Each step records its Hong Kong date, and the quarter that has waited longest is always at the top. Mistakes are easy to take back: every click can be undone from the message that follows it, and the small **‹** and **›** at the top right of each card move it one step back or forward at any time without opening it (back: In progress → Needs update, Done → In progress, Published → Done; forward on a Needs update card opens the list of names). The analyst's name on a card is a menu, so a wrong name can be corrected in place, also after the update is done or published (the assigned date stays). Open a card to correct a date, change the analyst, add a note, move a quarter back further, or mark it as needing no update.
 
 A quarter whose results are already in a later update leaves the board by itself and is shown as *In the Q3 FY2026 update*: any quarter earlier than the model's latest published quarter, and a quarter still under Needs update that is earlier than one already done. Moving that later quarter back brings it back.
 

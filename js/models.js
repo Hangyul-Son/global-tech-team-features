@@ -84,7 +84,7 @@
 
   // ---- drawing: touch the page only where something changed, and keep the keyboard focus ----
   const painted = new WeakMap();
-  const CONTROLS = ['data-assign', 'data-done', 'data-publish', 'data-step-back', 'data-open-item', 'data-open-model', 'data-unlock'];
+  const CONTROLS = ['data-assign', 'data-done', 'data-publish', 'data-step-back', 'data-step-forward', 'data-open-item', 'data-open-model', 'data-unlock'];
   const setText = (element, text) => { if (element.textContent !== text) element.textContent = text; };
 
   // Where the focus is, described so it can be found again after the list is redrawn.
@@ -454,16 +454,22 @@
     return `<button type="button" class="assign-button ${item.analyst ? 'assigned' : ''}" data-assign="${escape(item.key)}" aria-haspopup="menu" aria-expanded="false" aria-label="${escape(label)}"${since}><span class="assign-text">${escape(item.analyst || prompt)}</span><span class="caret" aria-hidden="true">▾</span></button>`;
   }
 
-  // One click back to the previous step, for a click made by mistake (it can be undone too).
-  function stepBack(item) {
+  // ‹ and › at the top right of a card: one step back or forward without opening it.
+  // Back puts right a click made by mistake; each move can be undone from its message too.
+  function stepButtons(item) {
     if (!canEdit()) return '';
-    let to = null;
-    if (item.stage === 'progress') to = 'needs';
-    else if (item.stage === 'done') to = item.analyst ? 'progress' : 'needs';
-    else if (item.stage === 'published' && item.doneAt) to = 'done';
-    if (!to) return '';
-    const label = { needs: item.stage === 'done' ? 'Not done yet: back to Needs update' : 'Back to Needs update (removes the analyst)', progress: 'Not done yet: back to In progress', done: 'Not published yet: back to Done' }[to];
-    return `<button type="button" class="step-back" data-step-back="${escape(item.key)}" data-to="${to}" title="${escape(label)}" aria-label="${escape(`${item.ticker} ${item.periodLabel}: ${label}`)}"><span aria-hidden="true">↶</span></button>`;
+    let back = null;
+    if (item.stage === 'progress') back = 'needs';
+    else if (item.stage === 'done') back = item.analyst ? 'progress' : 'needs';
+    else if (item.stage === 'published' && item.doneAt) back = 'done';
+    const forward = { needs: 'progress', progress: 'done', done: 'published' }[item.stage] || null;
+    const backLabel = back && { needs: item.stage === 'done' ? 'Not done yet: back to Needs update' : 'Back to Needs update (removes the analyst)', progress: 'Not done yet: back to In progress', done: 'Not published yet: back to Done' }[back];
+    const forwardLabel = forward && { progress: 'Start: choose the analyst', done: 'Mark done', published: 'Mark published' }[forward];
+    const subject = `${item.ticker} ${item.periodLabel}`;
+    const button = (direction, to, label, glyph) => (to
+      ? `<button type="button" class="step-arrow step-${direction}" data-step-${direction}="${escape(item.key)}" data-to="${to}" title="${escape(label)}" aria-label="${escape(`${subject}: ${label}`)}"><span aria-hidden="true">${glyph}</span></button>`
+      : `<button type="button" class="step-arrow step-${direction}" disabled aria-hidden="true" tabindex="-1"><span>${glyph}</span></button>`);
+    return `<span class="card-steps">${button('back', back, backLabel, '‹')}${button('forward', forward, forwardLabel, '›')}</span>`;
   }
 
   function card(item) {
@@ -476,20 +482,20 @@
       actions = assignControl(item);
     } else if (item.stage === 'progress') {
       meta = `<span>${escape(reported)}</span>${wait}`;
-      actions = `${assignControl(item)}<button type="button" class="primary-action" data-done="${escape(item.key)}">Mark done</button>${stepBack(item)}`;
+      actions = `${assignControl(item)}<button type="button" class="primary-action" data-done="${escape(item.key)}">Mark done</button>`;
     } else {
       // Finished: the analyst's name is a control, so a wrong name can be corrected in place.
       const who = item.analyst || canEdit() ? assignControl(item) : '';
       if (item.stage === 'done') {
         meta = `<span>${escape(`done ${dayShort(item.doneAt)}`)}</span>${wait}`;
-        actions = `${who}<button type="button" class="primary-action" data-publish="${escape(item.key)}">Mark published</button>${stepBack(item)}`;
+        actions = `${who}<button type="button" class="primary-action" data-publish="${escape(item.key)}">Mark published</button>`;
       } else {
         meta = `<span>${escape(`published ${dayShort(item.publishedAt)}`)}</span>`;
-        actions = `${who}${stepBack(item)}`;
+        actions = who;
       }
     }
     return `<article class="model-card stage-${item.stage}" data-key="${escape(item.key)}">
-      <div class="card-top"><button type="button" class="card-title" data-open-item="${escape(item.key)}" title="Open details and change log"><span class="card-ticker">${escape(item.ticker)}</span><span class="card-name">${escape(item.modelName)}</span></button>${groupMark(item)}</div>
+      <div class="card-top"><button type="button" class="card-title" data-open-item="${escape(item.key)}" title="Open details and change log"><span class="card-ticker">${escape(item.ticker)}</span><span class="card-name">${escape(item.modelName)}</span></button><span class="card-marks">${groupMark(item)}${stepButtons(item)}</span></div>
       <div class="card-quarter">${escape(item.periodLabel)}${item.note ? `<span class="note-mark" title="${escape(item.note)}">note</span>` : ''}</div>
       <div class="card-meta">${meta}</div>
       ${actions ? `<div class="card-actions">${actions}</div>` : ''}
@@ -1095,18 +1101,32 @@
       if (target.closest('[data-unlock]')) { openAccess(); return; }
       // A step button acts once per click: the second click of a double click lands on
       // whatever card moved up under the pointer, so it is ignored.
-      const step = target.closest('[data-done], [data-publish], [data-step-back]');
+      const step = target.closest('[data-done], [data-publish], [data-step-back], [data-step-forward]');
       if (step && event.detail > 1) return;
       const done = target.closest('[data-done]');
       if (done) { dispatch({ type: 'done', key: done.dataset.done }); return; }
       const publish = target.closest('[data-publish]');
       if (publish) { dispatch({ type: 'publish', key: publish.dataset.publish }); return; }
+      // ‹ and ›: the focus goes with the card to its new column, so pressing again moves the
+      // same card on, never the next one.
       const back = target.closest('[data-step-back]');
       if (back) {
         if (!canEdit()) { requestEdit(); return; }
         const key = back.dataset.stepBack;
-        // The focus follows the card back to its column, so a second Enter does not step back another card.
-        if (dispatch({ type: 'reopen', key, to: back.dataset.to })) restoreFocus({ list: back.dataset.to, key, index: 0, attribute: 'data-open-item', value: key });
+        if (dispatch({ type: 'reopen', key, to: back.dataset.to })) restoreFocus({ list: back.dataset.to, key, index: 0, attribute: 'data-step-back', value: key });
+        return;
+      }
+      const forward = target.closest('[data-step-forward]');
+      if (forward) {
+        if (!canEdit()) { requestEdit(); return; }
+        const key = forward.dataset.stepForward;
+        const to = forward.dataset.to;
+        if (to === 'progress') { // In progress needs an analyst: open the list of names on the card
+          const trigger = forward.closest('[data-key]').querySelector('[data-assign]');
+          if (trigger) openAssignMenu(trigger);
+          return;
+        }
+        if (dispatch({ type: to === 'done' ? 'done' : 'publish', key })) restoreFocus({ list: to, key, index: 0, attribute: 'data-step-forward', value: key });
         return;
       }
       const reopen = target.closest('[data-reopen]');
