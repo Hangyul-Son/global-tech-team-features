@@ -29,6 +29,9 @@
 .primary-action:disabled{background:#8fa9d6;border-color:#8fa9d6;cursor:default}
 .secondary-action{font-size:12px;border:1px solid #cfd8e3;background:#fff;color:#394e69;border-radius:4px;padding:6px 11px;white-space:nowrap}
 .secondary-action:hover{background:#f5f8fd}
+.step-back{flex:none;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font-size:15px;line-height:1;border:1px solid #cfd8e3;background:#fff;color:#4f6178;border-radius:4px;padding:0}
+.step-back:hover{background:#f5f8fd;color:#214f9d;border-color:#9fb8e3}
+.step-back:focus-visible{outline:2px solid #285bb9;outline-offset:2px}
 .group-tag{font-size:10px;letter-spacing:.4px;text-transform:uppercase;color:#6c7c91;border:1px solid var(--line);border-radius:3px;padding:0 5px;white-space:nowrap}
 .group-tag.coverage{color:#916a13;border-color:#e5d6ab;background:#fffaf0}
 .blank{color:#a3afbe}
@@ -61,7 +64,8 @@
 .card-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:#63748b}
 .wait-pill{flex:none;font-size:11px;padding:1px 7px;border-radius:10px;background:#f0f3f7;color:#53657b;white-space:nowrap;font-variant-numeric:tabular-nums}
 .wait-pill.long{background:#fdecec;color:#9e3939;font-weight:600}
-.card-actions{display:flex;align-items:center;gap:7px;margin-top:3px}
+.card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:3px}
+.card-actions .assign-button{min-width:118px}
 .assigned-name{flex:1;font-size:12px;font-weight:600;color:#394e69}
 
 /* The analyst button of a card or plan row, and the one list of names it opens. */

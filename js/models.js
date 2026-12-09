@@ -84,7 +84,7 @@
 
   // ---- drawing: touch the page only where something changed, and keep the keyboard focus ----
   const painted = new WeakMap();
-  const CONTROLS = ['data-assign', 'data-done', 'data-publish', 'data-open-item', 'data-open-model', 'data-unlock'];
+  const CONTROLS = ['data-assign', 'data-done', 'data-publish', 'data-step-back', 'data-open-item', 'data-open-model', 'data-unlock'];
   const setText = (element, text) => { if (element.textContent !== text) element.textContent = text; };
 
   // Where the focus is, described so it can be found again after the list is redrawn.
@@ -441,7 +441,7 @@
   // The analyst button of a card or plan row. It opens the one shared list of names.
   function assignControl(item, options = {}) {
     const verb = options.plan ? 'Plan' : 'Assign';
-    const prompt = options.plan ? 'Plan analyst…' : 'Assign to…';
+    const prompt = options.plan ? 'Plan analyst…' : item.doneAt || item.publishedAt ? 'Who updated…' : 'Assign to…';
     const subject = `${item.ticker} ${item.periodLabel}`;
     if (!canEdit()) {
       return item.analyst
@@ -451,6 +451,18 @@
     const label = item.analyst ? `${subject}: ${item.analyst}. Change analyst` : `${verb} ${subject}`;
     const since = item.analyst && item.assignedAt ? ` title="Assigned ${escape(dayFull(item.assignedAt))}"` : '';
     return `<button type="button" class="assign-button ${item.analyst ? 'assigned' : ''}" data-assign="${escape(item.key)}" aria-haspopup="menu" aria-expanded="false" aria-label="${escape(label)}"${since}><span class="assign-text">${escape(item.analyst || prompt)}</span><span class="caret" aria-hidden="true">▾</span></button>`;
+  }
+
+  // One click back to the previous step, for a click made by mistake (it can be undone too).
+  function stepBack(item) {
+    if (!canEdit()) return '';
+    let to = null;
+    if (item.stage === 'progress') to = 'needs';
+    else if (item.stage === 'done') to = item.analyst ? 'progress' : 'needs';
+    else if (item.stage === 'published' && item.doneAt) to = 'done';
+    if (!to) return '';
+    const label = { needs: 'Back to Needs update (removes the analyst)', progress: 'Not done yet: back to In progress', done: 'Not published yet: back to Done' }[to];
+    return `<button type="button" class="step-back" data-step-back="${escape(item.key)}" data-to="${to}" title="${escape(label)}" aria-label="${escape(`${item.ticker} ${item.periodLabel}: ${label}`)}"><span aria-hidden="true">↶</span></button>`;
   }
 
   function card(item) {
@@ -463,12 +475,17 @@
       actions = assignControl(item);
     } else if (item.stage === 'progress') {
       meta = `<span>${escape(reported)}</span>${wait}`;
-      actions = `${assignControl(item)}<button type="button" class="primary-action" data-done="${escape(item.key)}">Mark done</button>`;
-    } else if (item.stage === 'done') {
-      meta = `<span>${escape(joined(item.analyst, `done ${dayShort(item.doneAt)}`))}</span>${wait}`;
-      actions = `<button type="button" class="primary-action" data-publish="${escape(item.key)}">Mark published</button>`;
+      actions = `${assignControl(item)}<button type="button" class="primary-action" data-done="${escape(item.key)}">Mark done</button>${stepBack(item)}`;
     } else {
-      meta = `<span>${escape(joined(item.analyst, `published ${dayShort(item.publishedAt)}`))}</span>`;
+      // Finished: the analyst's name is a control, so a wrong name can be corrected in place.
+      const who = item.analyst || canEdit() ? assignControl(item) : '';
+      if (item.stage === 'done') {
+        meta = `<span>${escape(`done ${dayShort(item.doneAt)}`)}</span>${wait}`;
+        actions = `${who}<button type="button" class="primary-action" data-publish="${escape(item.key)}">Mark published</button>${stepBack(item)}`;
+      } else {
+        meta = `<span>${escape(`published ${dayShort(item.publishedAt)}`)}</span>`;
+        actions = `${who}${stepBack(item)}`;
+      }
     }
     return `<article class="model-card stage-${item.stage}" data-key="${escape(item.key)}">
       <div class="card-top"><button type="button" class="card-title" data-open-item="${escape(item.key)}" title="Open details and change log"><span class="card-ticker">${escape(item.ticker)}</span><span class="card-name">${escape(item.modelName)}</span></button>${groupMark(item)}</div>
@@ -755,11 +772,12 @@
       const own = load.get(name);
       return own ? [own.progress ? `${own.progress} in progress` : '', own.planned ? `${own.planned} planned` : ''].filter(Boolean).join(' · ') : '';
     };
-    const title = `${item.stage === 'upcoming' ? 'Plan' : 'Assign'} ${item.ticker} ${item.periodLabel}`;
+    const finished = Boolean(item.doneAt || item.publishedAt);
+    const title = `${item.stage === 'upcoming' ? 'Plan' : finished ? 'Who updated' : 'Assign'} ${item.ticker} ${item.periodLabel}`;
     menu.setAttribute('aria-label', title);
     menu.innerHTML = `<p class="menu-title" aria-hidden="true">${escape(title)}</p>
       ${roster(item.analyst).map(name => `<button type="button" role="menuitemradio" aria-checked="${name === item.analyst}" data-assign-to="${escape(name)}"><span class="menu-name">${escape(name)}</span><span class="menu-load">${escape(hint(name))}</span></button>`).join('')}
-      ${item.analyst ? '<button type="button" role="menuitem" class="menu-remove" data-assign-to="">Remove analyst</button>' : ''}`;
+      ${item.analyst && !finished ? '<button type="button" role="menuitem" class="menu-remove" data-assign-to="">Remove analyst</button>' : ''}`;
     menuState = { key: item.key, memo: focusMemo(trigger) };
     menu.hidden = false;
     trigger.setAttribute('aria-expanded', 'true');
@@ -1078,6 +1096,8 @@
       if (done) { dispatch({ type: 'done', key: done.dataset.done }); return; }
       const publish = target.closest('[data-publish]');
       if (publish) { dispatch({ type: 'publish', key: publish.dataset.publish }); return; }
+      const back = target.closest('[data-step-back]');
+      if (back) { if (canEdit()) dispatch({ type: 'reopen', key: back.dataset.stepBack, to: back.dataset.to }); else requestEdit(); return; }
       const reopen = target.closest('[data-reopen]');
       if (reopen && openItemKey) { if (dispatch({ type: 'reopen', key: openItemKey, to: reopen.dataset.reopen })) $('item-dialog').close(); return; }
       if (target.closest('[data-skip]') && openItemKey) { if (dispatch({ type: 'skip', key: openItemKey })) $('item-dialog').close(); return; }
@@ -1137,7 +1157,8 @@
     document.addEventListener('keydown', event => { if (event.key === 'Escape') hideTip(); });
     window.addEventListener('resize', () => { hideTip(); if (view === 'lag') fitTicks($('lag-panel')); });
     document.addEventListener('focusout', event => { if (tipTarget(event)) hideTip(); });
-    window.addEventListener('scroll', hideTip, true);
+    // Scrolling moves the bars: a keyboard-focused bar keeps its tooltip, in the new place.
+    window.addEventListener('scroll', () => { const active = document.activeElement; if (active && active.matches && active.matches('[data-tip-title]:focus-visible')) showTip(active); else hideTip(); }, true);
 
     window.addEventListener('beforeunload', event => { if (queue.length) { event.preventDefault(); event.returnValue = ''; } });
 

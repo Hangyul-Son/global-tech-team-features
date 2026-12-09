@@ -294,7 +294,8 @@ scenario('assign, done, published: one click each, every date kept, every step s
   // Done, then published.
   await page.click('[data-key="TSM:FY2026-Q3"] [data-done]');
   assert.deepEqual(await ui.keys('done'), ['TSM:FY2026-Q3']);
-  assert.match(await ui.text('[data-key="TSM:FY2026-Q3"] .card-meta'), /Bhavtosh Vajpayee · done 8 Dec/);
+  assert.match(await ui.text('[data-key="TSM:FY2026-Q3"] .card-meta'), /^done 8 Dec/);
+  assert.equal(await ui.text('[data-key="TSM:FY2026-Q3"] [data-assign] .assign-text'), 'Bhavtosh Vajpayee', 'the name stays a control once done');
   await page.click('[data-key="TSM:FY2026-Q3"] [data-publish]');
   assert.deepEqual(await ui.keys('published'), ['TSM:FY2026-Q3']);
   await ui.saved();
@@ -369,6 +370,61 @@ scenario('assign, done, published: one click each, every date kept, every step s
   // Every save is its own entry in the saved history, with the wording shown on the page.
   assert.ok(github.commits.every(commit => commit.author.name === 'Hangyul Son' && commit.branch === BRANCH));
   assert.ok(github.commits.some(commit => commit.message.includes('TSM Q3 FY2026 → moved back to Done')));
+  assert.deepEqual(ui.problems, []);
+  await ui.context.close();
+});
+
+scenario('a wrong click can be taken back: one step back on each card, and the analyst corrected after done', async () => {
+  const github = new FakeGitHub().addToken(KEY);
+  github.seed(BRANCH, FILE, teammateState(null, 'MSFT:FY2027-Q1', 'Kartikeye Nigam', 'Kartikeye Nigam'));
+  const ui = await open({ github });
+  const { page } = ui;
+  const card = key => `[data-key="${key}"]`;
+  assert.deepEqual(await ui.keys('progress'), ['MSFT:FY2027-Q1']);
+  assert.equal(await page.locator('.step-back').count(), 0, 'view only: nothing to take back');
+  await ui.unlocked('Hangyul Son');
+
+  // Forward through every step, then back one step at a time.
+  const key = 'TSM:FY2026-Q3';
+  await ui.assign(key, 'Bhavtosh Vajpayee');
+  await page.click(`${card(key)} [data-done]`);
+  await page.click(`${card(key)} [data-publish]`);
+  assert.deepEqual(await ui.keys('published'), [key]);
+  assert.equal(await page.getAttribute(`${card(key)} .step-back`, 'aria-label'), 'TSM Q3 FY2026: Not published yet: back to Done');
+  await page.click(`${card(key)} .step-back`);
+  assert.deepEqual(await ui.keys('done'), [key]);
+  assert.equal(await ui.text('#toast span'), 'TSM Q3 FY2026 → moved back to Done');
+
+  // Done by someone else: correct the name in place; the dates stay as they were.
+  await page.click(`${card(key)} [data-assign]`);
+  assert.equal(await page.textContent('#assign-menu .menu-title'), 'Who updated TSM Q3 FY2026');
+  assert.equal(await page.locator('#assign-menu .menu-remove').count(), 0, 'a finished update keeps an analyst');
+  await page.click('#assign-menu [data-assign-to="Shaun Sarker"]');
+  assert.equal(await ui.text('#toast span'), 'TSM Q3 FY2026: analyst changed to Shaun Sarker');
+  assert.deepEqual(await ui.keys('done'), [key]);
+  await ui.saved();
+  let record = ui.record(key);
+  assert.deepEqual([record.analyst, record.assignedAt, record.doneAt, record.publishedAt], ['Shaun Sarker', '2026-12-08', '2026-12-08', null]);
+
+  // Not done after all, then not started: each step back keeps the analyst until the last.
+  assert.equal(await page.getAttribute(`${card(key)} .step-back`, 'title'), 'Not done yet: back to In progress');
+  await page.click(`${card(key)} .step-back`);
+  assert.deepEqual(await ui.keys('progress'), [key, 'MSFT:FY2027-Q1'], 'longest waiting first: TSM reported before MSFT');
+  assert.equal(await ui.text(`${card(key)} [data-assign] .assign-text`), 'Shaun Sarker');
+  await page.click(`${card(key)} .step-back`);
+  assert.equal((await ui.keys('needs'))[0], key, 'back at the top of Needs update');
+  // A step back can itself be undone.
+  await page.click('#toast .toast-undo');
+  assert.deepEqual(await ui.keys('progress'), [key, 'MSFT:FY2027-Q1'], 'longest waiting first: TSM reported before MSFT');
+  await ui.saved();
+  record = ui.record(key);
+  assert.deepEqual([record.analyst, record.doneAt, record.publishedAt], ['Shaun Sarker', null, null]);
+  assert.deepEqual(record.log.map(entry => [entry.action, entry.to || entry.analyst || '']), [['assign', 'Bhavtosh Vajpayee'], ['done', ''], ['publish', ''], ['reopen', 'done'], ['assign', 'Shaun Sarker'], ['reopen', 'progress'], ['reopen', 'needs'], ['undo', '']], 'every click and every correction stays in the log');
+
+  // Keyboard: the step back is a real button with a name.
+  await page.focus(`${card('MSFT:FY2027-Q1')} [data-done]`);
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => document.activeElement.getAttribute('aria-label')), 'MSFT Q1 FY2027: Back to Needs update (removes the analyst)');
   assert.deepEqual(ui.problems, []);
   await ui.context.close();
 });
@@ -584,12 +640,14 @@ scenario('saved work survives a reload and is visible to a teammate who only loo
   await page.reload();
   await page.waitForSelector('[data-list="done"] [data-key="NVDA:FY2027-Q3"]');
   assert.equal(await ui.text('#access-button'), 'Editing as Shaun Sarker', 'the key and the name are remembered in this browser');
-  assert.match(await ui.text('[data-key="NVDA:FY2027-Q3"] .card-meta'), /Shaun Sarker · done 8 Dec/);
+  assert.match(await ui.text('[data-key="NVDA:FY2027-Q3"] .card-meta'), /^done 8 Dec/);
+  assert.equal(await ui.text('[data-key="NVDA:FY2027-Q3"] [data-assign] .assign-text'), 'Shaun Sarker');
   await ui.context.close();
 
   const viewer = await open({ github });
   assert.deepEqual(await viewer.keys('done'), ['NVDA:FY2027-Q3']);
   assert.equal(await viewer.page.locator('[data-assign]').count(), 0);
+  assert.equal(await viewer.text('[data-key="NVDA:FY2027-Q3"] .assigned-name'), 'Shaun Sarker', 'a viewer sees who did it');
   // The model's own history: which analyst did which quarter.
   await viewer.page.click('#coverage-list [data-open-model="NVDA"]');
   await viewer.page.waitForSelector('#model-dialog[open]');

@@ -416,7 +416,8 @@
           record.analyst = null;
           record.assignedAt = null;
         } else {
-          if (analyst !== record.analyst) record.assignedAt = today;
+          // Correcting who did a finished update keeps its assigned date.
+          if (analyst !== record.analyst && !record.doneAt && !record.publishedAt) record.assignedAt = today;
           record.analyst = analyst;
           record.skippedAt = null;
         }
@@ -550,6 +551,7 @@
     switch (action.type) {
       case 'assign': {
         if (!action.analyst) return `${subject}: analyst removed`;
+        if (item && (item.doneAt || item.publishedAt)) return `${subject}: analyst changed to ${action.analyst}`;
         return item && !item.reported ? `${subject}: planned for ${action.analyst}` : `${subject} → In progress (${action.analyst})`;
       }
       case 'done': return `${subject} → Done`;

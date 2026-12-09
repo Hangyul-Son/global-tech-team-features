@@ -503,6 +503,11 @@ test('a past quarter added by hand can be published without an analyst or done d
   record = state.records['NVDA:FY2027-Q2'];
   assert.deepEqual([record.analyst, record.assignedAt], ['Ben', null]);
   assert.throws(() => act(state, { type: 'edit', key: 'NVDA:FY2027-Q2', fields: { doneAt: '2026-11-20' } }), /cannot be before the done date/);
+  // The analyst of a finished update can be corrected; it keeps its assigned date.
+  const named = act(state, { type: 'assign', key: 'NVDA:FY2027-Q2', analyst: 'Ana' });
+  assert.deepEqual([named.records['NVDA:FY2027-Q2'].analyst, named.records['NVDA:FY2027-Q2'].assignedAt], ['Ana', null]);
+  assert.equal(Tracker.describeAction({ type: 'assign', key: 'NVDA:FY2027-Q2', analyst: 'Ana' }, find(build(state), 'NVDA:FY2027-Q2')), 'NVDA Q2 FY2027: analyst changed to Ana');
+  assert.throws(() => act(state, { type: 'assign', key: 'NVDA:FY2027-Q2', analyst: '' }), /already done/);
   // With no done date there is no Done to go back to; In progress needs an analyst.
   assert.throws(() => act(state, { type: 'reopen', key: 'NVDA:FY2027-Q2', to: 'done' }), /no done date/);
   const unnamed = act(Tracker.emptyState(), { type: 'add', key: 'AMD:FY2026-Q2', seed: { model: 'AMD', modelName: 'AMD', period: 'FY2026-Q2', earningsDate: '2026-08-05' } });
