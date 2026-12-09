@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-12-08T18:50:00Z",
+  "lastAttempt": "2026-12-09T18:49:00Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -605,7 +605,7 @@
       "verifiedAt": "2026-11-26T19:30:00Z",
       "basis": "AMD's official IR calendar detail page for the Barclays 24th Annual Global Technology Conference lists \"Dec 9, 2026\" at \"9:55 am PST\". No speaker or session length is published; none is assumed.",
       "importance": "Management commentary on AI accelerators, server demand and the semiconductor outlook.",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "sources": [
         {
           "label": "AMD IR calendar detail · Barclays 24th Annual Global Technology Conference",
@@ -697,7 +697,7 @@
       "time": "17:00 EST · 06:00 HKT Dec 10",
       "sourceUrl": "https://investors.broadcom.com/company-information/events-presentations",
       "sourceLabel": "Broadcom official IR events calendar · Q4 2026 call Dec 9 at 5:00 p.m. EST",
-      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-11-09T17:03:46.793Z",
       "basis": "Broadcom's official Events & Presentations calendar now explicitly lists its Q4 2026 earnings conference call on December 9, 2026 at 5:00 PM EST (December 10, 06:00 Hong Kong). This replaces the October 28 MarketBeat provider estimate that coincidentally matched the official date. Call/webcast date and time are company-confirmed; no actual results or guidance for the quarter are assumed ahead of release.",
       "importance": "Near-term custom AI accelerator, hyperscaler networking, VMware and AI semiconductor outlook; issuer-confirmed call timing supersedes third-party estimate.",
@@ -797,7 +797,7 @@
       "time": "Results after U.S. market close; call 4:00 p.m. CT (December 15, 06:00 Hong Kong)",
       "sourceUrl": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
       "sourceLabel": "Oracle IR · Dec 7 earnings date announcement",
-      "sourceCheckedAt": "2026-12-07T18:50:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-12-07T18:50:00Z",
       "basis": "Oracle's December 7, 2026 release (08:00 ET, PR Newswire; also on its IR site) says \"Oracle Corporation today announced that its second quarter fiscal year 2027 results will be released on Monday, December 14th, after the close of the market. Oracle will host a conference call and live webcast at 4:00 p.m. Central Time to discuss the financial results.\" Oracle's IR event feed lists \"Q2 FY27 Earnings\" on December 14, 2026, 16:00–17:00 CT. This company confirmation replaces the provider estimate carried since November 26. No clock time is given for the results release itself beyond \"after the close of the market\".",
       "importance": "OCI growth, AI data-center capex, RPO conversion, margins and funding requirements.",
@@ -806,37 +806,37 @@
           "label": "Oracle IR · Sets the Date for Q2 FY2027 earnings (Dec 7)",
           "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
           "kind": "official",
-          "checkedAt": "2026-12-07T18:50:00Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         },
         {
           "label": "Oracle IR event · Q2 FY27 Earnings, Dec 14 4:00 p.m. CT",
           "url": "https://investor.oracle.com/events-and-presentations/event-details/2026/Q2-FY27-Earnings/default.aspx",
           "kind": "official",
-          "checkedAt": "2026-12-07T18:50:00Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         },
         {
           "label": "PR Newswire · Oracle Sets the Date for Q2 FY2027 earnings (Dec 7, 08:00 ET)",
           "url": "https://www.prnewswire.com/news-releases/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-302958203.html",
           "kind": "official",
-          "checkedAt": "2026-12-07T18:50:00Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         },
         {
           "label": "Stock Analysis · next earnings date Dec 14, after market close",
           "url": "https://stockanalysis.com/stocks/orcl/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-11-29T06:39:59Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         },
         {
           "label": "Oracle IR FAQ · stated Dec 14 on Oct 29 (no longer shown)",
           "url": "https://investor.oracle.com/faq/default.aspx",
           "kind": "official",
-          "checkedAt": "2026-10-29T17:06:45.349Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         },
         {
           "label": "Stock Analysis · Est. Earnings Dec 9, 2026",
           "url": "https://stockanalysis.com/stocks/orcl/",
           "kind": "estimate",
-          "checkedAt": "2026-11-26T19:30:00Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "timingWindow": null,
@@ -1026,7 +1026,7 @@
       "time": "2:30 p.m. MT call (December 18, 05:30 Hong Kong)",
       "sourceUrl": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
       "sourceLabel": "Micron official November 19, 2026 Q1 FY2027 earnings call notice",
-      "sourceCheckedAt": "2026-12-07T18:55:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-11-20T17:07:14.977Z",
       "basis": "On November 19, Micron officially announced a fiscal FIRST QUARTER earnings conference call for THURSDAY December 17, 2026 at 2:30 p.m. US Mountain time (MST, 21:30 UTC, Friday December 18 05:30 Hong Kong). Supersedes the previously displayed provider ESTIMATE of December 23. No fiscal Q1 results, guidance, or earnings release time beyond the webcast has been announced in this source. Rechecked December 7 on Micron's IR press-release feed: \"will hold its fiscal first quarter earnings conference call on Thursday, Dec. 17, 2026, at 2:30 p.m. Mountain time.\" The call time is now normalized (21:30 UTC).",
       "importance": "Official HBM/DRAM supply, AI memory pricing and FY27 guidance catalyst; previously inaccurate December 23 estimate replaced.",
@@ -2842,7 +2842,7 @@
       "time": null,
       "sourceUrl": "https://www.mediatek.com/investor-relations/ir-events",
       "sourceLabel": "MediaTek official investor events",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-10-28T03:04:31.746796+00:00",
       "basis": "MediaTek's official investor calendar lists monthly sales for November 2026 on 2026-12-10; the 17:00–18:00 GMT+8 calendar slot is not treated as a verified release instant.",
       "importance": "Monthly semiconductor sales trends and handset/edge-AI demand.",
@@ -3080,9 +3080,9 @@
       "time": null,
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
       "sourceLabel": "SpaceX Q3 SEC earnings release",
-      "sourceCheckedAt": "2026-10-23T17:04:38Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
-      "basis": "Monitor Starship's next test flight, orbital refueling and full reusability milestones. The Q3 2026 SEC filing confirms Flight 14's V3 deployment but provides no exact next flight date.",
+      "basis": "Monitor Starship's next test flight, orbital refueling and full reusability milestones. The Q3 2026 SEC filing confirms Flight 14's V3 deployment but provides no exact next flight date. At the Wells Fargo TMT Summit on December 8, the CFO said SpaceX would next \"bring back hardware and refly it, and you should see that really in the first half of next year.\" No next-flight date has been announced.",
       "importance": "Starship V3 capability, reusable launch economics and next-generation Starlink deployment.",
       "sources": [
         {
@@ -3090,6 +3090,12 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
           "kind": "official",
           "checkedAt": "2026-10-23T17:04:38Z"
+        },
+        {
+          "label": "Stock Analysis · SpaceX at Wells Fargo TMT Summit transcript (Dec 8)",
+          "url": "https://stockanalysis.com/stocks/spcx/transcripts/825546-10th-annual-wells-fargo-tmt-summit/",
+          "kind": "report",
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ]
     },
@@ -3730,7 +3736,7 @@
       "time": null,
       "sourceUrl": "https://www.zacks.com/stock/research/TSM/earnings-calendar",
       "sourceLabel": "Zacks explicitly published next-earnings estimate",
-      "sourceCheckedAt": "2026-12-07T19:05:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
       "basis": "Zacks' current earnings calendar explicitly says the next TSM earnings release is expected on 2027-01-21. Its estimate disclaimer applies; this is not first-party confirmation. Other reviewed public calendars still show the completed October quarter. No release or call time is inferred.",
       "importance": "Next-quarter results, guidance, capital spending and technology demand.",
@@ -3745,7 +3751,7 @@
           "label": "Stock Analysis statistics · next estimated earnings Jan 14, 2027",
           "url": "https://stockanalysis.com/stocks/tsm/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-08T18:50:00Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "dateConflict": "Provider estimates disagree: Zacks (checked Oct 28; not reachable Nov 26) gave January 21, 2027; Stock Analysis (checked Nov 26) says \"The next estimated earnings date is Thursday, January 14, 2027.\" TSMC's official financial calendar has no Q4 results date yet. Generic FAQ wording about an announced date is not treated as company confirmation."
@@ -3764,9 +3770,9 @@
       "time": null,
       "sourceUrl": "https://www.zacks.com/stock/research/LRCX/earnings-calendar",
       "sourceLabel": "Zacks explicitly published next-earnings estimate",
-      "sourceCheckedAt": "2026-10-28T03:04:31.746796+00:00",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
-      "basis": "Zacks' current earnings calendar explicitly says the next LRCX earnings release is expected on 2027-01-27. Its estimate disclaimer applies; this is not first-party confirmation. Other reviewed public calendars still show the completed October quarter. No release or call time is inferred.",
+      "basis": "Zacks' current earnings calendar explicitly says the next LRCX earnings release is expected on 2027-01-27. Its estimate disclaimer applies; this is not first-party confirmation. Other reviewed public calendars still show the completed October quarter. No release or call time is inferred. Stock Analysis (checked December 9) agrees: \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\"",
       "importance": "Next-quarter results, guidance, capital spending and technology demand.",
       "sources": [
         {
@@ -3774,6 +3780,12 @@
           "label": "Zacks explicitly published next-earnings estimate",
           "kind": "estimate",
           "checkedAt": "2026-10-28T03:04:31.746796+00:00"
+        },
+        {
+          "label": "Stock Analysis · next estimated earnings Jan 27, 2027 (after market close)",
+          "url": "https://stockanalysis.com/stocks/lrcx/statistics/",
+          "kind": "estimate",
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "dateConflict": "Provider estimate only. Generic FAQ wording about an announced date is not treated as company confirmation."
@@ -3793,7 +3805,7 @@
       "time": null,
       "sourceUrl": "https://www.zacks.com/stock/research/META/earnings-calendar",
       "sourceLabel": "Zacks explicitly published next-earnings estimate",
-      "sourceCheckedAt": "2026-12-08T18:50:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
       "basis": "Zacks' current earnings calendar explicitly says the next META earnings release is expected on 2027-01-27. Its estimate disclaimer applies; this is not first-party confirmation. Other reviewed public calendars still show the completed October quarter. No release or call time is inferred. Stock Analysis (checked December 8) also says \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\"",
       "importance": "Next-quarter results, guidance, capital spending and technology demand.",
@@ -3827,7 +3839,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/quote/krx/000660/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 28, 2027",
-      "sourceCheckedAt": "2026-12-08T18:50:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Thursday, January 28, 2027.\" SK hynix has not announced its Q4 2026 results date (its last two calls, July 29 and October 28, were at 9:00 a.m. KST, but no Q4 time is published). Provider estimate only; no release or call time is inferred. This entry previously tracked the date as unannounced.",
       "importance": "Next memory/HBM results, capacity investment, pricing and guidance.",
@@ -4076,7 +4088,7 @@
       "time": null,
       "sourceUrl": "https://www.mediatek.com/investor-relations/ir-events",
       "sourceLabel": "MediaTek investor calendar",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-10-31T17:02:18.674Z",
       "basis": "The issuer's official IR Events page lists Jan 5, 2027 as an ex-dividend date. No specific clock time or dividend cash amount is asserted by this card.",
       "importance": "Cash shareholder returns; adjust yield calculations and Taiwan share price for the ex-dividend date.",
@@ -6832,9 +6844,9 @@
       "time": "11:00 a.m. PST (December 9, 03:00 Hong Kong)",
       "sourceUrl": "https://www.intc.com/news-events/press-releases/detail/1788/intel-corporation-to-participate-in-upcoming-investor",
       "sourceLabel": "Intel official Nov 23 investor-events release",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-11-26T19:30:00Z",
-      "basis": "Intel's official November 23, 2026 release states that on December 8 at 11:00 a.m. PST, John Pitzer, corporate vice president, global treasury and investor relations, will participate in a fireside chat at the Wells Fargo TMT Summit. No duration is published.",
+      "basis": "Intel's official November 23, 2026 release states that on December 8 at 11:00 a.m. PST, John Pitzer, corporate vice president, global treasury and investor relations, will participate in a fireside chat at the Wells Fargo TMT Summit. No duration is published. Held: Intel's IR calendar lists it under past events, and a December 8 transcript is posted.",
       "importance": "Foundry execution, data-center CPU share, margins and capital funding.",
       "sources": [
         {
@@ -6842,6 +6854,12 @@
           "url": "https://www.intc.com/news-events/press-releases/detail/1788/intel-corporation-to-participate-in-upcoming-investor",
           "kind": "official",
           "checkedAt": "2026-11-26T19:30:00Z"
+        },
+        {
+          "label": "Stock Analysis · Intel at Wells Fargo TMT Summit transcript (Dec 8)",
+          "url": "https://stockanalysis.com/stocks/intc/transcripts/798471-10th-annual-wells-fargo-tmt-summit/",
+          "kind": "report",
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "startAt": "2026-12-08T19:00:00Z",
@@ -6863,7 +6881,7 @@
       "time": "12:50 p.m. PST (December 10, 04:50 Hong Kong)",
       "sourceUrl": "https://www.intc.com/news-events/press-releases/detail/1788/intel-corporation-to-participate-in-upcoming-investor",
       "sourceLabel": "Intel official Nov 23 investor-events release",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-11-26T19:30:00Z",
       "basis": "Intel's official November 23, 2026 release states that on December 9 at 12:50 p.m. PST, David Zinsner, executive vice president and chief financial officer, will participate in a fireside chat at the Barclays Global Technology Conference. No duration is published.",
       "importance": "Foundry execution, data-center CPU share, margins and capital funding.",
@@ -6894,7 +6912,7 @@
       "time": "12:15 p.m. PT (December 11, 04:15 Hong Kong)",
       "sourceUrl": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-present-at-upcoming-investor-event-302946210.html",
       "sourceLabel": "Palo Alto Networks official Nov 20 release (PR Newswire)",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-11-26T19:30:00Z",
       "basis": "Palo Alto Networks' official November 20, 2026 release says \"members of its management team will be presenting\" at the Barclays 2026 Global Technology Conference on Thursday, December 10, 2026 at 12:15 p.m. PT. Presenters are not named.",
       "importance": "Platformization, next-gen security ARR and the Applied Compute acquisition.",
@@ -6925,9 +6943,9 @@
       "time": "11:00 a.m. PT (December 9, 03:00 Hong Kong)",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001327567/000130817926000432/panw-20261027.htm",
       "sourceLabel": "Palo Alto Networks definitive proxy statement (SEC DEF 14A)",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-11-26T19:30:00Z",
-      "basis": "Palo Alto Networks' definitive proxy statement says the annual meeting is \"to be held on Tuesday, December 8, 2026 at 11:00 A.M., Pacific Time\" and \"This year's annual meeting will be a virtual meeting conducted via a live webcast.\" No end time is published.",
+      "basis": "Palo Alto Networks' definitive proxy statement says the annual meeting is \"to be held on Tuesday, December 8, 2026 at 11:00 A.M., Pacific Time\" and \"This year's annual meeting will be a virtual meeting conducted via a live webcast.\" No end time is published. Held December 8: per the meeting transcript, the Class III director nominees were elected; Ernst & Young, say-on-pay and the 2021 Equity Incentive Plan amendment were approved; the shareholder proposal on an employee-ownership study was not approved (preliminary; final results to follow in an 8-K).",
       "importance": "Shareholder votes on directors, say-on-pay and governance items.",
       "sources": [
         {
@@ -6935,6 +6953,12 @@
           "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000130817926000432/panw-20261027.htm",
           "kind": "official",
           "checkedAt": "2026-11-26T19:30:00Z"
+        },
+        {
+          "label": "Stock Analysis · Palo Alto Networks 2026 annual meeting transcript",
+          "url": "https://stockanalysis.com/stocks/panw/transcripts/790069-agm-2026/",
+          "kind": "report",
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "startAt": "2026-12-08T19:00:00Z",
@@ -6956,7 +6980,7 @@
       "time": null,
       "sourceUrl": "https://www.mediatek.com/investor-relations/ir-events",
       "sourceLabel": "MediaTek official investor events",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-11-26T19:30:00Z",
       "basis": "MediaTek's official investor calendar lists \"Monthly Sales - December 2026\" on 2027-01-08; the 17:00–18:00 GMT+8 calendar slot is not treated as a verified release instant.",
       "importance": "Monthly semiconductor sales trends and handset/edge-AI demand.",
@@ -7222,7 +7246,7 @@
       "time": "2:00 p.m. PT (December 10, 06:00 Hong Kong)",
       "sourceUrl": "https://www.microsoft.com/en-us/investor/events/events-upcoming",
       "sourceLabel": "Microsoft official investor events · upcoming",
-      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-11-29T06:39:59Z",
       "basis": "Microsoft's official upcoming investor events page lists the Barclays 24th Annual Global Technology Conference on December 9, 2026 at 14:00 PT (22:00 UTC) with a webcast; speaker shown as Kirk Koenigsbauer, President & Chief Operating Officer (as listed). Conference appearance.",
       "importance": "Microsoft 365 Copilot adoption, seat growth and pricing.",
@@ -7231,7 +7255,7 @@
           "label": "Microsoft official investor events · upcoming",
           "url": "https://www.microsoft.com/en-us/investor/events/events-upcoming",
           "kind": "official",
-          "checkedAt": "2026-11-29T06:39:59Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "startAt": "2026-12-09T22:00:00Z",
@@ -7247,27 +7271,33 @@
       "title": "Microsoft at Wells Fargo TMT Summit · Hayete Gallot (EVP, Microsoft Security)",
       "type": "Conference",
       "status": "confirmed",
-      "date": "2026-12-09",
+      "date": "2026-12-08",
       "endDate": null,
       "window": null,
-      "time": "3:45 p.m. PT (December 10, 07:45 Hong Kong)",
+      "time": "3:45 p.m. PT (December 9, 07:45 Hong Kong)",
       "sourceUrl": "https://www.microsoft.com/en-us/investor/events/events-upcoming",
       "sourceLabel": "Microsoft official investor events · upcoming",
-      "sourceCheckedAt": "2026-11-29T06:39:59Z",
-      "verifiedAt": "2026-11-29T06:39:59Z",
-      "basis": "Microsoft's official upcoming investor events page lists the Wells Fargo TMT Summit on December 9, 2026 at 15:45 PT (23:45 UTC) with a webcast; speaker shown as Hayete Gallot, EVP Microsoft Security. Conference appearance.",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
+      "verifiedAt": "2026-12-09T18:49:00Z",
+      "basis": "Microsoft's official upcoming investor events page lists the Wells Fargo TMT Summit at 15:45 PT on December 8, 2026 (UTC 2026-12-08T23:45) with a webcast; speaker Hayete Gallot, EVP Microsoft Security. The calendar previously carried December 9; the December 8 date is confirmed by the transcript (\"This is day two of the 10th Annual Wells Fargo TMT Summit\"). Held.",
       "importance": "Security business growth and AI-security product attach.",
       "sources": [
         {
           "label": "Microsoft official investor events · upcoming",
           "url": "https://www.microsoft.com/en-us/investor/events/events-upcoming",
           "kind": "official",
-          "checkedAt": "2026-11-29T06:39:59Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
+        },
+        {
+          "label": "Stock Analysis · Microsoft at Wells Fargo TMT Summit transcript (Dec 8)",
+          "url": "https://stockanalysis.com/stocks/msft/transcripts/825553-10th-annual-wells-fargo-tmt-summit/",
+          "kind": "report",
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
-      "startAt": "2026-12-09T23:45:00Z",
+      "startAt": "2026-12-08T23:45:00Z",
       "sourceTimeZone": "America/Los_Angeles",
-      "timeCheckedAt": "2026-11-29T06:39:59Z",
+      "timeCheckedAt": "2026-12-09T18:49:00Z",
       "timeCertainty": "verified"
     },
     {
@@ -7380,25 +7410,32 @@
       "date": "2026-12-09",
       "endDate": null,
       "window": null,
-      "time": "7:35 a.m. PT (December 9, 23:35 Hong Kong)",
+      "time": "7:35–8:35 a.m. PT (December 9, 23:35 Hong Kong)",
       "sourceUrl": "https://investors.snowflake.com/news/news-details/2026/Snowflake-to-Present-at-Upcoming-Investor-Conferences-ea9e94b64/default.aspx",
       "sourceLabel": "Snowflake official Nov 2 investor-conference release",
-      "sourceCheckedAt": "2026-11-29T06:39:59Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-11-29T06:39:59Z",
-      "basis": "Snowflake's official November 2, 2026 release lists the \"Barclays Global Technology Conference on Wednesday, December 9th at 7:35am PT\". Read via the company IR press-release feed.",
+      "basis": "Snowflake's official November 2, 2026 release lists the \"Barclays Global Technology Conference on Wednesday, December 9th at 7:35am PT\". Read via the company IR press-release feed. Snowflake's investor events feed lists \"Barclays 2026 Global Technology Conference\" 12/09/2026 07:35–08:35 PT. Held.",
       "importance": "Product consumption, AI Data Cloud adoption and competitive positioning.",
       "sources": [
         {
           "label": "Snowflake official Nov 2 investor-conference release",
           "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-to-Present-at-Upcoming-Investor-Conferences-ea9e94b64/default.aspx",
           "kind": "official",
-          "checkedAt": "2026-11-29T06:39:59Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
+        },
+        {
+          "label": "Snowflake investor events feed · Barclays 2026 Global Technology Conference",
+          "url": "https://investors.snowflake.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=3&pageSize=3&pageNumber=0&sortOperator=1",
+          "kind": "official",
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "startAt": "2026-12-09T15:35:00Z",
       "sourceTimeZone": "America/Los_Angeles",
-      "timeCheckedAt": "2026-11-29T06:39:59Z",
-      "timeCertainty": "verified"
+      "timeCheckedAt": "2026-12-09T18:49:00Z",
+      "timeCertainty": "verified",
+      "endAt": "2026-12-09T16:35:00Z"
     },
     {
       "id": "net-barclays-global-tech-2026-12-09",
@@ -7546,9 +7583,9 @@
       "time": "12:00 p.m. PST (December 9, 04:00 Hong Kong)",
       "sourceUrl": "https://www.nasdaq.com/press-release/crowdstrike-participate-upcoming-investor-conferences-2026-11-25",
       "sourceLabel": "CrowdStrike official Nov 25 investor-conference release (Business Wire via Nasdaq)",
-      "sourceCheckedAt": "2026-11-29T06:41:33Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-11-29T06:41:33Z",
-      "basis": "CrowdStrike's official November 25, 2026 release lists \"Wells Fargo TMT Summit Location: Rancho Palos Verdes, CA Date: Tuesday, December 8, 2026 Presentation Time: 12:00 p.m. PST\".",
+      "basis": "CrowdStrike's official November 25, 2026 release lists \"Wells Fargo TMT Summit Location: Rancho Palos Verdes, CA Date: Tuesday, December 8, 2026 Presentation Time: 12:00 p.m. PST\". Held: CrowdStrike filed the December 8 session transcript with the SEC on Form 425.",
       "importance": "Falcon platform ARR momentum, Zscaler acquisition integration and margin outlook.",
       "sources": [
         {
@@ -7556,6 +7593,12 @@
           "url": "https://www.nasdaq.com/press-release/crowdstrike-participate-upcoming-investor-conferences-2026-11-25",
           "kind": "official",
           "checkedAt": "2026-11-29T06:41:33Z"
+        },
+        {
+          "label": "CrowdStrike Form 425 · Wells Fargo TMT Summit transcript",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926135628/tm2630454d22_425.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "startAt": "2026-12-08T20:00:00Z",
@@ -7577,7 +7620,7 @@
       "time": "9:20 a.m. PST (December 11, 01:20 Hong Kong)",
       "sourceUrl": "https://www.nasdaq.com/press-release/crowdstrike-participate-upcoming-investor-conferences-2026-11-25",
       "sourceLabel": "CrowdStrike official Nov 25 investor-conference release (Business Wire via Nasdaq)",
-      "sourceCheckedAt": "2026-11-29T06:41:33Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-11-29T06:41:33Z",
       "basis": "CrowdStrike's official November 25, 2026 release lists \"Barclays Global Technology Conference Location: San Francisco, CA Date: Thursday, December 10, 2026 Presentation Time: 9:20 a.m. PST\".",
       "importance": "Falcon platform ARR momentum, Zscaler acquisition integration and margin outlook.",
@@ -7639,9 +7682,9 @@
       "time": "Effective prior to U.S. market open (no exact time given)",
       "sourceUrl": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
       "sourceLabel": "Nasdaq official Dec 3 index announcement",
-      "sourceCheckedAt": "2026-12-08T18:50:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-12-04T18:44:00Z",
-      "basis": "Nasdaq's December 3, 2026 announcement (8:00 p.m. EST, GlobeNewswire) says \"Anthropic, PBC (Nasdaq: ANT) will become a component of the Nasdaq-100 Index® as part of the regularly scheduled annual December reconstitution, effective prior to market open on Monday, December 21, 2026,\" implemented \"pursuant to the Fast Entry provisions\" of the index methodology. This index-provider notice confirms the date previously carried as media-reported (Stock Analysis citing Bloomberg, Nov 17). No clock time is given beyond \"prior to market open\". Index inclusion is not a company event. On December 7, financial officers from five U.S. states (Massachusetts, New Mexico, Maryland, Illinois and Washington) sent letters asking Nasdaq and FTSE Russell to hold off adding Anthropic to their indexes this month and to review the fast-entry rules (Reuters, via Stock Analysis, December 8). The same report still gives the December 21 Nasdaq-100 date; no change has been announced as of this check.",
+      "basis": "Nasdaq's December 3, 2026 announcement (8:00 p.m. EST, GlobeNewswire) says \"Anthropic, PBC (Nasdaq: ANT) will become a component of the Nasdaq-100 Index® as part of the regularly scheduled annual December reconstitution, effective prior to market open on Monday, December 21, 2026,\" implemented \"pursuant to the Fast Entry provisions\" of the index methodology. This index-provider notice confirms the date previously carried as media-reported (Stock Analysis citing Bloomberg, Nov 17). No clock time is given beyond \"prior to market open\". Index inclusion is not a company event. On December 7, financial officers from five U.S. states (Massachusetts, New Mexico, Maryland, Illinois and Washington) sent letters asking Nasdaq and FTSE Russell to hold off adding Anthropic to their indexes this month and to review the fast-entry rules (Reuters, via Stock Analysis, December 8). The same report still gives the December 21 Nasdaq-100 date; no change has been announced as of this check. No response from Nasdaq or FTSE Russell to the request had been found as of December 9.",
       "importance": "Index-fund demand for ANT shares and weight shifts across Nasdaq-100 constituents.",
       "sources": [
         {
@@ -7860,7 +7903,7 @@
     {
       "endDate": null,
       "window": null,
-      "sourceCheckedAt": "2026-12-08T02:00:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "id": "anthropic-lockup-release-2026-12-15",
       "companies": [
         "ANTHROPIC"
@@ -7972,7 +8015,7 @@
       "endDate": null,
       "window": null,
       "time": "6:00 a.m. ET (19:00 Hong Kong)",
-      "sourceCheckedAt": "2026-12-08T02:00:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "id": "anthropic-lockup-release-2027-01-05",
       "companies": [
         "ANTHROPIC"
@@ -8279,7 +8322,7 @@
       "date": "2026-12-10",
       "sourceUrl": "https://investor.salesforce.com/events-and-presentations/events/event-details/2026/Barclays-Annual-Global-Technology-Conference-2026-YVer_r8dI0/default.aspx",
       "sourceLabel": "Salesforce IR event · Barclays Annual Global Technology Conference",
-      "sourceCheckedAt": "2026-12-03T18:42:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-12-03T18:42:00Z",
       "basis": "Salesforce's IR event feed lists \"Barclays Annual Global Technology Conference\" on December 10, 2026, 08:10–09:10 PT, with \"Robin Washington, Chief Operating & Financial Officer\". Read via the company IR JSON feed (HTML page is bot-protected).",
       "importance": "Post-earnings commentary on Q4 guidance, margins, Informatica integration and M&A.",
@@ -8288,7 +8331,7 @@
           "label": "Salesforce IR event · Barclays, Dec 10 08:10 PT",
           "url": "https://investor.salesforce.com/events-and-presentations/events/event-details/2026/Barclays-Annual-Global-Technology-Conference-2026-YVer_r8dI0/default.aspx",
           "kind": "official",
-          "checkedAt": "2026-12-03T18:42:00Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "startAt": "2026-12-10T16:10:00Z",
@@ -8311,7 +8354,7 @@
       "date": "2026-12-10",
       "sourceUrl": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-CEO-to-Present-at-Barclays-24th-Annual-Global-Technology-Conference-on-December-10-2026/default.aspx",
       "sourceLabel": "Workday official Dec 3 conference release",
-      "sourceCheckedAt": "2026-12-03T18:42:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-12-03T18:42:00Z",
       "basis": "Workday's December 3, 2026 release says \"Aneel Bhusri, co-founder, CEO, and chair, Workday, will present at the Barclays 24th Annual Global Technology Conference on Thursday, December 10, 2026 at 8:45 a.m. Pacific Time / 11:45 a.m. Eastern Time.\" The IR event feed lists 08:45–09:15 PT. Read via the company IR JSON feeds.",
       "importance": "CEO view on AI agents, seat-based pricing pressure and FY28 framing after Q3 FY27 results.",
@@ -8320,13 +8363,13 @@
           "label": "Workday Dec 3 release · CEO at Barclays Dec 10",
           "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-CEO-to-Present-at-Barclays-24th-Annual-Global-Technology-Conference-on-December-10-2026/default.aspx",
           "kind": "official",
-          "checkedAt": "2026-12-03T18:42:00Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         },
         {
           "label": "Workday IR event · Barclays 24th Annual Global Technology",
           "url": "https://investor.workday.com/news-and-events/investor-relations-events/event-details/2026/Barclays-24th-Annual-Global-Technology--2026-nSNgCUV6VX/default.aspx",
           "kind": "official",
-          "checkedAt": "2026-12-03T18:42:00Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "startAt": "2026-12-10T16:45:00Z",
@@ -8349,7 +8392,7 @@
       "date": "2026-12-10",
       "sourceUrl": "https://investor.qualcomm.com/news-events/investor-events/events/event-details/2026/Barclays-24th-Annual-Global-Technology-Conference-2026-BRNFioq7Zn/default.aspx",
       "sourceLabel": "Qualcomm IR event · Barclays 24th Annual Global Technology Conference",
-      "sourceCheckedAt": "2026-12-03T18:42:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-12-03T18:42:00Z",
       "basis": "Qualcomm's IR event feed lists \"Barclays 24th Annual Global Technology Conference\" with \"StartDate\":\"12/10/2026 09:55:00\" to 10:55, \"TimeZone\":\"PT\". No speaker or webcast link is listed yet. Read via the company IR JSON feed (detail page needs JavaScript).",
       "importance": "Handset, AI PC, automotive and data-center CPU/AI commentary.",
@@ -8381,7 +8424,7 @@
       "date": "2027-01-04",
       "sourceUrl": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
       "sourceLabel": "Samsung Newsroom Dec 3 invitation",
-      "sourceCheckedAt": "2026-12-03T18:42:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-12-03T18:42:00Z",
       "basis": "Samsung's December 3, 2026 newsroom invitation says \"The event will begin with a press conference at Wynn and Encore Las Vegas on Jan. 4, 2027, at 7 p.m. PST (Jan. 5 at noon KST), two days ahead of the official opening of CES 2027\", with exhibitions running through January 7. TM Roh, CEO and Head of the DX Division, gives the keynote; livestreamed.",
       "importance": "Samsung device/TV/appliance AI roadmap for 2027 and on-device AI read-across for memory and mobile SoCs.",
@@ -8413,7 +8456,7 @@
       "date": "2027-01-21",
       "sourceUrl": "https://stockanalysis.com/stocks/intc/",
       "sourceLabel": "Stock Analysis · Est. Earnings Jan 21, 2027",
-      "sourceCheckedAt": "2026-12-03T18:42:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis shows \"Est. Earnings Jan 21, 2027\" for Intel. Intel has not announced its Q4 2026 results date (no release on intc.com as of December 3). Provider estimate only; no release or call time is inferred.",
       "importance": "Foundry progress, 18A/14A ramp, data-center CPU share and 2027 outlook.",
@@ -8500,7 +8543,7 @@
       "date": "2027-01-05",
       "sourceUrl": "https://www.ces.tech/press-releases/waymo-co-ceo-tekedra-mawakana-to-keynote-at-ces-2027",
       "sourceLabel": "CES (CTA) official keynote announcement",
-      "sourceCheckedAt": "2026-12-08T18:50:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-12-03T18:50:00Z",
       "basis": "The CES organizer's press release says \"Mawakana speaks at 6:30 p.m. PST on Tuesday, Jan. 5, 2027, in the Palazzo Ballroom at the Venetian.\" Waymo is an Alphabet subsidiary; Waymo also exhibits at LVCC West Hall January 6–9. The CES schedule lists the keynote as \"Tuesday, January 5 6:30 PM - 7:45 PM Venetian, Level 5, Palazzo Ballroom.\"",
       "importance": "Robotaxi scale-up, new-market timing and Alphabet Other Bets monetization.",
@@ -8592,7 +8635,7 @@
       "time": "8:45 a.m. PST (December 10, 00:45 Hong Kong)",
       "sourceUrl": "https://investor.marvell.com/news-events/ir-calendar/detail/20261209-barclays-24th-annual-global-technology-conference",
       "sourceLabel": "Marvell official IR calendar · Barclays 24th Annual Global Technology Conference",
-      "sourceCheckedAt": "2026-12-04T18:55:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-12-04T18:55:00Z",
       "basis": "Marvell's investor-relations calendar lists \"Barclays 24th Annual Global Technology Conference Dec 9, 2026 8:45 am PST\" with a webcast link. No speaker is named on the page.",
       "importance": "Custom AI silicon, optical interconnect demand and Lumentum deal commentary after Q3 FY2027 results.",
@@ -8677,9 +8720,9 @@
       "date": "2026-12-09",
       "sourceUrl": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/",
       "sourceLabel": "Stock Analysis · Dec 4 report on NVIDIA 10-Q delay",
-      "sourceCheckedAt": "2026-12-08T18:50:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
-      "basis": "NVIDIA's December 4 Form 12b-25 says it intends to file the 10-Q \"within the extension period\" but gives no date. Stock Analysis (December 4) reports the extension runs \"five calendar days past Friday's deadline, which puts it on Wednesday, December 9.\" The date is the report's calculation, not a company statement; media-reported only. As of about 1:45 p.m. ET on December 8, NVIDIA had still not filed the 10-Q (EDGAR). Semafor, via Stock Analysis (December 8), reports that some NVIDIA directors would prefer more time rather than rush to file by Wednesday's deadline, while the finance team still expects to file Wednesday.",
+      "basis": "NVIDIA's December 4 Form 12b-25 says it intends to file the 10-Q \"within the extension period\" but gives no date. Stock Analysis (December 4) reports the extension runs \"five calendar days past Friday's deadline, which puts it on Wednesday, December 9.\" The date is the report's calculation, not a company statement; media-reported only. As of about 1:45 p.m. ET on December 8, NVIDIA had still not filed the 10-Q (EDGAR). Semafor, via Stock Analysis (December 8), reports that some NVIDIA directors would prefer more time rather than rush to file by Wednesday's deadline, while the finance team still expects to file Wednesday. As of about 1:45 p.m. ET on December 9, EDGAR still showed no Q3 FY2027 10-Q (latest NVIDIA filings: the NT 10-Q of December 4 and a Form 144 on December 7).",
       "importance": "Whether NVIDIA files its Q3 10-Q on time and what it discloses on the investigation, export compliance and controls.",
       "sources": [
         {
@@ -8782,9 +8825,9 @@
       "date": "2026-12-09",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
       "sourceLabel": "CoreWeave final prospectus supplement (424B2) filed Dec 7",
-      "sourceCheckedAt": "2026-12-07T19:05:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": "2026-12-07T19:05:00Z",
-      "basis": "CoreWeave's December 7, 2026 release (8:37 a.m. ET) announces \"the pricing of a $3.0 billion equity offering\": 7,000,000 Class A shares and pre-funded warrants for 43,000,000 shares at $60.00 (about a 25% premium to the December 4 close), plus detachable five-year warrants for 50,000,000 shares exercisable at $95.00. \"CoreWeave and its directors and executive officers agreed to a lock-up period of 60 days\" and \"The Offering is expected to close on December 9, 2026, subject to customary closing conditions.\" J.P. Morgan is lead book-running manager. The final prospectus supplement (424B2, accepted 08:33 EST) says delivery is expected \"on or about December 9, 2026\". A separate same-day release priced a $4.3 billion delayed-draw term loan. No closing time is given.",
+      "basis": "CoreWeave's December 7, 2026 release (8:37 a.m. ET) announces \"the pricing of a $3.0 billion equity offering\": 7,000,000 Class A shares and pre-funded warrants for 43,000,000 shares at $60.00 (about a 25% premium to the December 4 close), plus detachable five-year warrants for 50,000,000 shares exercisable at $95.00. \"CoreWeave and its directors and executive officers agreed to a lock-up period of 60 days\" and \"The Offering is expected to close on December 9, 2026, subject to customary closing conditions.\" J.P. Morgan is lead book-running manager. The final prospectus supplement (424B2, accepted 08:33 EST) says delivery is expected \"on or about December 9, 2026\". A separate same-day release priced a $4.3 billion delayed-draw term loan. No closing time is given. As of about 18:40 UTC on December 9, no closing 8-K or press release had been found.",
       "importance": "Dilution and funding of CoreWeave's 2027 backlog build-out; AI-infrastructure capital-markets read-across for NVIDIA and peers.",
       "sources": [
         {
@@ -8816,7 +8859,7 @@
       "date": "2027-01-28",
       "sourceUrl": "https://stockanalysis.com/quote/krx/005930/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 28, 2027",
-      "sourceCheckedAt": "2026-12-07T19:10:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Thursday, January 28, 2027.\" Samsung has not announced its Q4 2026 results date or its preliminary earnings-guidance date (no item on Samsung Newsroom as of December 7; Samsung IR could not be reached). Provider estimate only; no release or call time is inferred.",
       "importance": "Memory pricing (HBM, DRAM, NAND), foundry losses and 2027 capex; read-across for SK hynix and Micron.",
@@ -8847,7 +8890,7 @@
       "date": "2027-01-29",
       "sourceUrl": "https://stockanalysis.com/quote/tpe/2454/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 29, 2027",
-      "sourceCheckedAt": "2026-12-07T19:10:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Friday, January 29, 2027.\" MediaTek's IR events calendar lists monthly-sales and dividend dates but no Q4 2026 results or investor conference as of December 7. Provider estimate only; no release or call time is inferred.",
       "importance": "Smartphone SoC demand, AI ASIC/data-center progress and 2027 margin outlook.",
@@ -9028,7 +9071,7 @@
       "date": "2027-01-27",
       "sourceUrl": "https://stockanalysis.com/stocks/msft/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 27, 2027",
-      "sourceCheckedAt": "2026-12-08T18:50:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\" Microsoft has not announced its Q2 FY2027 results date (not on its investor events page as of December 8). Provider estimate only; no release or call time is inferred.",
       "importance": "Azure growth, AI capacity and capex, Copilot monetization and OpenAI economics.",
@@ -9037,7 +9080,7 @@
           "label": "Stock Analysis · next estimated earnings Jan 27, 2027",
           "url": "https://stockanalysis.com/stocks/msft/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-08T18:50:00Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "timingWindow": null,
@@ -9059,7 +9102,7 @@
       "date": "2027-01-27",
       "sourceUrl": "https://stockanalysis.com/stocks/now/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 27, 2027",
-      "sourceCheckedAt": "2026-12-08T18:50:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\" ServiceNow has not announced its Q4 2026 results date (not on its investor events page as of December 8). Provider estimate only; no release or call time is inferred.",
       "importance": "Subscription growth, AI (Now Assist) monetization, federal demand and 2027 guidance.",
@@ -9068,7 +9111,7 @@
           "label": "Stock Analysis · next estimated earnings Jan 27, 2027",
           "url": "https://stockanalysis.com/stocks/now/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-08T18:50:00Z"
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "timingWindow": null,
@@ -9090,7 +9133,7 @@
       "date": "2027-01-28",
       "sourceUrl": "https://stockanalysis.com/stocks/aapl/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 28, 2027",
-      "sourceCheckedAt": "2026-12-08T18:50:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Thursday, January 28, 2027, after market close.\" Apple has not announced its fiscal Q1 2027 results date (no date on its investor earnings-call page as of December 8). Provider estimate only; no release or call time is inferred.",
       "importance": "Holiday-quarter iPhone demand, services growth, China and gross-margin guidance.",
@@ -9150,7 +9193,7 @@
       "time": "After the U.S. close (December 12 morning in Hong Kong)",
       "sourceUrl": "https://stockanalysis.com/news/state-treasurers-delay-anthropic-index-entry/",
       "sourceLabel": "Stock Analysis (Reuters) · December 8 report",
-      "sourceCheckedAt": "2026-12-08T18:50:00Z",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis, reporting Reuters on December 8, says \"FTSE Russell plans to add Anthropic to the Russell 1000 after the close on Friday, December 11.\" FTSE Russell's own notice was not checked, so the date is media-reported. On December 7, officials from five states asked FTSE Russell and Nasdaq to pause the addition; no change has been announced as of this check. Index inclusion is not a company event.",
       "importance": "Index-fund buying of ANT shares; a pause request from state pension officials is pending.",
@@ -9187,7 +9230,7 @@
       "sourceLabel": "SpaceX investor relations · December 3 release",
       "sourceCheckedAt": "2026-12-08T18:50:00Z",
       "verifiedAt": "2026-12-08T18:50:00Z",
-      "basis": "SpaceX's December 3, 2026 release says \"Bret Johnsen, Chief Financial Officer, will participate in the Wells Fargo TMT Summit on Tuesday, December 8 at 4:30 p.m. PT,\" with a live audio webcast. Its investor events list shows 4:30–5:05 p.m. PT.",
+      "basis": "SpaceX's December 3, 2026 release says \"Bret Johnsen, Chief Financial Officer, will participate in the Wells Fargo TMT Summit on Tuesday, December 8 at 4:30 p.m. PT,\" with a live audio webcast. Its investor events list shows 4:30–5:05 p.m. PT. Held: a December 8 transcript is posted; the CFO said the next step for Starship is to \"bring back hardware and refly it, and you should see that really in the first half of next year.\"",
       "importance": "CFO commentary just after the 180-day lock-up expiry and the end of the Tesla combination review; capex, GPU leasing and Starlink.",
       "sources": [
         {
@@ -9201,6 +9244,12 @@
           "url": "https://ir.spacex.com/events/event-details/2026/Wells-Fargo-10th-Annual-TMT-Summit-2026-_5XyDQC5fT/default.aspx",
           "kind": "official",
           "checkedAt": "2026-12-08T18:50:00Z"
+        },
+        {
+          "label": "Stock Analysis · SpaceX at Wells Fargo TMT Summit transcript (Dec 8)",
+          "url": "https://stockanalysis.com/stocks/spcx/transcripts/825546-10th-annual-wells-fargo-tmt-summit/",
+          "kind": "report",
+          "checkedAt": "2026-12-09T18:49:00Z"
         }
       ],
       "estimateKind": null,
@@ -9270,8 +9319,110 @@
       "estimateKind": null,
       "timingWindow": null,
       "dateConflict": null
+    },
+    {
+      "id": "oracle-ai-world-2027",
+      "companies": [
+        "ORCL"
+      ],
+      "title": "Oracle AI World 2027 · Las Vegas",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2027-10-18",
+      "endDate": "2027-10-21",
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://www.oracle.com/ai-world/",
+      "sourceLabel": "Oracle · AI World 2027 save the date",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
+      "verifiedAt": "2026-12-09T18:49:00Z",
+      "basis": "Oracle's AI World page says \"Save the date: Oracle AI World 2027 October 18–21 | Mandalay Bay, Las Vegas\". Keynote times are not yet published.",
+      "importance": "OCI capacity, AI infrastructure and database/applications roadmap; enterprise AI strategy.",
+      "sources": [
+        {
+          "label": "Oracle · AI World 2027 save the date",
+          "url": "https://www.oracle.com/ai-world/",
+          "kind": "official",
+          "checkedAt": "2026-12-09T18:49:00Z"
+        }
+      ],
+      "estimateKind": null,
+      "timingWindow": null,
+      "dateConflict": null
+    },
+    {
+      "id": "amd-executive-appointments-2026-12-08",
+      "companies": [
+        "AMD"
+      ],
+      "title": "AMD leadership changes · Mark Papermaster promoted to president and CTO; Norrod and Wang to retire in 2027",
+      "type": "Governance",
+      "status": "confirmed",
+      "date": "2026-12-08",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+      "sourceLabel": "AMD investor relations · December 8 press release",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
+      "verifiedAt": "2026-12-09T18:49:00Z",
+      "basis": "AMD's December 8, 2026 release says \"Mark Papermaster has been promoted to president and chief technology officer\" and that Dan McNamara, Vamsi Boppana, Jack Huynh and Salil Raje were promoted to executive vice president; \"Forrest Norrod and David Wang to retire in 2027.\" AMD filed a Form 8-K (Item 5.02) the same day, accepted 4:09 p.m. EST.",
+      "importance": "Data center and GPU leadership succession as AMD scales its AI business.",
+      "sources": [
+        {
+          "label": "AMD press release · executive appointments and leadership transitions",
+          "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+          "kind": "official",
+          "checkedAt": "2026-12-09T18:49:00Z"
+        },
+        {
+          "label": "AMD Form 8-K (Item 5.02) filed Dec 8",
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-09T18:49:00Z"
+        }
+      ],
+      "estimateKind": null,
+      "timingWindow": null,
+      "dateConflict": null
+    },
+    {
+      "id": "samsung-modexus-acquisition-2026-12-09",
+      "companies": [
+        "005930.KS"
+      ],
+      "title": "Samsung agrees to acquire Modexus Solutions (NYSE: MOD) for ~$14.5B · close expected mid-2027",
+      "type": "M&A",
+      "status": "confirmed",
+      "date": "2026-12-09",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "sourceLabel": "Samsung Newsroom · December 9 (Korea) announcement",
+      "sourceCheckedAt": "2026-12-09T18:49:00Z",
+      "verifiedAt": "2026-12-09T18:49:00Z",
+      "basis": "Samsung's newsroom release (dated \"Korea on December 9, 2026\"; issued December 8 evening U.S. time) says \"Samsung signed a definitive agreement to acquire Modexus (NYSE: MOD) for an equity value of approximately USD 14.5 billion, and plans to turn it into a wholly owned, standalone subsidiary of Samsung.\" \"The transaction is expected to close in mid-2027,\" subject to a two-thirds Modexus shareholder vote and regulatory approvals. Stock Analysis adds $267.35 per share in cash, paid from cash on hand. Modexus was called Modine Manufacturing until November.",
+      "importance": "Samsung's largest acquisition push into AI data-center cooling and HVAC; capital allocation alongside memory capex.",
+      "sources": [
+        {
+          "label": "Samsung Newsroom · Samsung to acquire Modexus Solutions",
+          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+          "kind": "official",
+          "checkedAt": "2026-12-09T18:49:00Z"
+        },
+        {
+          "label": "Stock Analysis · Samsung strikes $14.5B cash deal for Modexus (Dec 8)",
+          "url": "https://stockanalysis.com/news/samsung-to-buy-modexus-14-5b/",
+          "kind": "report",
+          "checkedAt": "2026-12-09T18:49:00Z"
+        }
+      ],
+      "estimateKind": null,
+      "timingWindow": null,
+      "dateConflict": null
     }
   ],
-  "verificationNote": "Dec 9 HKT 02:37 scheduled daily run (targeted, not a full universe review). Added provider-estimate January results dates for Microsoft, ServiceNow and Apple (Jan 27–28; not company-confirmed) and SK hynix (Jan 28, previously unannounced); Marvell's Dec 8 AEC product launch; SpaceX and CoreWeave CFO conference appearances (Dec 8); a media-reported Russell 1000 addition for Anthropic after the Dec 11 close; and Google Cloud Next 2027 (Apr 13–15). Noted the Microsoft AGM results, the Salesforce webinar, NVIDIA's still-unfiled 10-Q ahead of the Dec 9 deadline, and state officials' request to pause Anthropic's index entry. Dec 8 HKT (owner request): Anthropic (ANT) added to the starred coverage list; its lock-up releases now carry the prospectus's 6:00 a.m. ET effective time, and the main lock-up deadline (May 17, 2027), expected Dec 14 underwriter initiations (media), the Dec 8 London event and an undated first-results watch item were added. Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
-  "lastPartialReview": "2026-12-08T18:50:00Z"
+  "verificationNote": "Dec 10 HKT 02:37 scheduled daily run (targeted, not a full universe review). Corrected Microsoft's Wells Fargo TMT appearance to December 8 (3:45 p.m. PT; the calendar had December 9). Added Samsung's ~$14.5B agreement to acquire Modexus (Dec 9 Korea), AMD's December 8 leadership changes and Oracle AI World 2027 (Oct 18–21). Noted results of the Palo Alto Networks annual meeting, held sessions (SpaceX, CrowdStrike, Intel, Snowflake), NVIDIA's 10-Q still not on EDGAR at about 1:45 p.m. ET Dec 9, and CoreWeave's offering closing not yet confirmed. Dec 9 HKT 02:37 scheduled daily run (targeted, not a full universe review). Added provider-estimate January results dates for Microsoft, ServiceNow and Apple (Jan 27–28; not company-confirmed) and SK hynix (Jan 28, previously unannounced); Marvell's Dec 8 AEC product launch; SpaceX and CoreWeave CFO conference appearances (Dec 8); a media-reported Russell 1000 addition for Anthropic after the Dec 11 close; and Google Cloud Next 2027 (Apr 13–15). Noted the Microsoft AGM results, the Salesforce webinar, NVIDIA's still-unfiled 10-Q ahead of the Dec 9 deadline, and state officials' request to pause Anthropic's index entry. Dec 8 HKT (owner request): Anthropic (ANT) added to the starred coverage list; its lock-up releases now carry the prospectus's 6:00 a.m. ET effective time, and the main lock-up deadline (May 17, 2027), expected Dec 14 underwriter initiations (media), the Dec 8 London event and an undated first-results watch item were added. Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-12-09T18:49:00Z"
 }

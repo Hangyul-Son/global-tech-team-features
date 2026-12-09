@@ -1,13 +1,13 @@
 {
- "snapshotAt": "2026-12-08T18:50:58.031Z",
+ "snapshotAt": "2026-12-09T18:49:36.570Z",
  "source": {
   "branch": "model-tracker-data",
   "path": "model-updates.json",
-  "commit": "31e78742520bdf231e678e61d3eca9935904074b"
+  "commit": "d4ea9747550bd2eda85b440b9e4bf422f364d7a1"
  },
  "state": {
   "schemaVersion": 1,
-  "rev": 17,
+  "rev": 42,
   "records": {
    "TSM:FY2026-Q3": {
     "model": "TSM",
@@ -44,7 +44,7 @@
     "period": "FY2027-Q1",
     "eventId": "MSFT-2026-10-earnings",
     "earningsDate": "2026-10-29",
-    "analyst": "Hangyul Son",
+    "analyst": "Shaun Sarker",
     "assignedAt": "2026-12-08",
     "doneAt": "2026-12-08",
     "publishedAt": null,
@@ -64,6 +64,32 @@
       "action": "done",
       "id": "e6ccbe18cede",
       "date": "2026-12-08"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "4e34afa4daec",
+      "changes": {
+       "analyst": [
+        "Hangyul Son",
+        "Shaun Sarker"
+       ]
+      }
+     },
+     {
+      "at": "2026-12-09T07:31:23.245Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "4dc3b18fa001",
+      "analyst": "Bhavtosh Vajpayee"
+     },
+     {
+      "at": "2026-12-09T07:31:26.207Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "9d4c41bdb8c4",
+      "analyst": "Shaun Sarker"
      }
     ]
    },
@@ -73,10 +99,10 @@
     "period": "FY2027-Q3",
     "eventId": "NVDA-2026-11-earnings",
     "earningsDate": "2026-11-18",
-    "analyst": "Hangyul Son",
-    "assignedAt": "2026-12-08",
-    "doneAt": "2026-12-08",
-    "publishedAt": "2026-12-08",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": null,
     "skippedAt": null,
     "note": "",
     "log": [
@@ -100,6 +126,27 @@
       "action": "publish",
       "id": "7bbb4cd761b3",
       "date": "2026-12-08"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "reopen",
+      "id": "af533161ec8c",
+      "to": "done"
+     },
+     {
+      "at": "2026-12-09T09:30:52.090Z",
+      "by": "Hangyul Son",
+      "action": "reopen",
+      "id": "4452ec7ec0a9",
+      "to": "progress"
+     },
+     {
+      "at": "2026-12-09T09:30:53.891Z",
+      "by": "Hangyul Son",
+      "action": "reopen",
+      "id": "d159e03c3ee7",
+      "to": "needs"
      }
     ]
    },
@@ -140,7 +187,7 @@
     "earningsDate": "2026-11-23",
     "analyst": "Shaun Sarker",
     "assignedAt": "2026-12-08",
-    "doneAt": null,
+    "doneAt": "2026-12-09",
     "publishedAt": null,
     "skippedAt": null,
     "note": "",
@@ -151,6 +198,13 @@
       "action": "assign",
       "id": "dad68461f578",
       "analyst": "Shaun Sarker"
+     },
+     {
+      "at": "2026-12-09T03:23:42.289Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "d80869d30293",
+      "date": "2026-12-09"
      }
     ]
    },
@@ -162,7 +216,7 @@
     "earningsDate": "2026-11-19",
     "analyst": "Shaun Sarker",
     "assignedAt": "2026-12-08",
-    "doneAt": null,
+    "doneAt": "2026-12-09",
     "publishedAt": null,
     "skippedAt": null,
     "note": "",
@@ -173,6 +227,13 @@
       "action": "assign",
       "id": "b850b0a4e491",
       "analyst": "Shaun Sarker"
+     },
+     {
+      "at": "2026-12-09T03:23:47.405Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "f9cca182004d",
+      "date": "2026-12-09"
      }
     ]
    },
@@ -184,7 +245,7 @@
     "earningsDate": "2026-11-06",
     "analyst": "Shaun Sarker",
     "assignedAt": "2026-12-08",
-    "doneAt": null,
+    "doneAt": "2026-12-09",
     "publishedAt": null,
     "skippedAt": null,
     "note": "",
@@ -195,6 +256,13 @@
       "action": "assign",
       "id": "1013618de0eb",
       "analyst": "Shaun Sarker"
+     },
+     {
+      "at": "2026-12-09T03:23:58.155Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "77a2a6123ea3",
+      "date": "2026-12-09"
      }
     ]
    },
@@ -204,9 +272,9 @@
     "period": "FY2026-Q3",
     "eventId": "AMD-2026-11-earnings",
     "earningsDate": "2026-11-04",
-    "analyst": "Hitanshu Saini",
-    "assignedAt": "2026-12-08",
-    "doneAt": "2026-12-08",
+    "analyst": "Shaun Sarker",
+    "assignedAt": "2026-12-09",
+    "doneAt": "2026-12-09",
     "publishedAt": null,
     "skippedAt": null,
     "note": "",
@@ -224,6 +292,34 @@
       "action": "done",
       "id": "92826c38097b",
       "date": "2026-12-08"
+     },
+     {
+      "at": "2026-12-09T09:25:32.502Z",
+      "by": "Hangyul Son",
+      "action": "reopen",
+      "id": "f406d83d912d",
+      "to": "progress"
+     },
+     {
+      "at": "2026-12-09T09:25:34.962Z",
+      "by": "Hangyul Son",
+      "action": "reopen",
+      "id": "ed963d6d7252",
+      "to": "needs"
+     },
+     {
+      "at": "2026-12-09T09:50:42.652Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "d95b78141156",
+      "analyst": "Shaun Sarker"
+     },
+     {
+      "at": "2026-12-09T09:50:44.203Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "8265ce11de40",
+      "date": "2026-12-09"
      }
     ]
    },
@@ -233,7 +329,7 @@
     "period": "FY2026-Q4",
     "eventId": "AAPL-2026-11-earnings",
     "earningsDate": "2026-11-03",
-    "analyst": "Hangyul Son",
+    "analyst": "Shaun Sarker",
     "assignedAt": "2026-12-08",
     "doneAt": "2026-12-08",
     "publishedAt": null,
@@ -253,6 +349,18 @@
       "action": "done",
       "id": "1f69de205483",
       "date": "2026-12-08"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "ec11a45b3d57",
+      "changes": {
+       "analyst": [
+        "Hangyul Son",
+        "Shaun Sarker"
+       ]
+      }
      }
     ]
    },
@@ -291,8 +399,8 @@
     "period": "FY2027-Q3",
     "eventId": "MRVL-2026-12-earnings",
     "earningsDate": "2026-12-02",
-    "analyst": null,
-    "assignedAt": null,
+    "analyst": "Hangyul Son",
+    "assignedAt": "2026-12-09",
     "doneAt": null,
     "publishedAt": null,
     "skippedAt": null,
@@ -310,11 +418,831 @@
       "by": "Hangyul Son",
       "action": "undo",
       "id": "e30baee5af08"
+     },
+     {
+      "at": "2026-12-09T09:20:56.753Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "8373c69549a6",
+      "analyst": "Hangyul Son"
+     },
+     {
+      "at": "2026-12-09T09:20:57.750Z",
+      "by": "Hangyul Son",
+      "action": "reopen",
+      "id": "278b61df8c3a",
+      "to": "needs"
+     },
+     {
+      "at": "2026-12-09T09:20:59.407Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "56496365b9ee",
+      "analyst": "Hangyul Son"
      }
     ]
+   },
+   "CRM:FY2027-Q3": {
+    "model": "CRM",
+    "modelName": "Salesforce",
+    "period": "FY2027-Q3",
+    "eventId": "CRM-2026-12-earnings",
+    "earningsDate": "2026-12-03",
+    "analyst": "Shaun Sarker",
+    "assignedAt": "2026-12-09",
+    "doneAt": "2026-12-09",
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-09T03:21:46.673Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "83c8c4678dfe",
+      "analyst": "Shaun Sarker"
+     },
+     {
+      "at": "2026-12-09T03:21:51.056Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "de7279fb17d2",
+      "date": "2026-12-09"
+     }
+    ]
+   },
+   "TSM:FY2026-Q2": {
+    "model": "TSM",
+    "modelName": "TSMC",
+    "period": "FY2026-Q2",
+    "eventId": null,
+    "earningsDate": "2026-07-16",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": "2026-08-18",
+    "skippedAt": null,
+    "note": "Entered from the team's records on 9 Dec 2026.",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "8954cc3c9ae9"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "22594eaf46ce",
+      "changes": {
+       "publishedAt": [
+        null,
+        "2026-08-18"
+       ],
+       "note": [
+        null,
+        "Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "NVDA:FY2027-Q2": {
+    "model": "NVDA",
+    "modelName": "NVIDIA",
+    "period": "FY2027-Q2",
+    "eventId": null,
+    "earningsDate": "2026-08-27",
+    "analyst": "Hangyul Son",
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": "2026-11-16",
+    "skippedAt": null,
+    "note": "Entered from the team's records on 9 Dec 2026.",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "9d8917f21770"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "9b7dc3c040cc",
+      "changes": {
+       "publishedAt": [
+        null,
+        "2026-11-16"
+       ],
+       "note": [
+        null,
+        "Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     },
+     {
+      "at": "2026-12-09T07:29:56.095Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "86066f4ff5d7",
+      "analyst": "Hangyul Son"
+     }
+    ],
+    "manual": true
+   },
+   "AMD:FY2026-Q2": {
+    "model": "AMD",
+    "modelName": "AMD",
+    "period": "FY2026-Q2",
+    "eventId": null,
+    "earningsDate": "2026-08-05",
+    "analyst": "Hitanshu Saini",
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": "2026-09-08",
+    "skippedAt": null,
+    "note": "Entered from the team's records on 9 Dec 2026.",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "68f51ce164d8"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "9196a2d747dd",
+      "changes": {
+       "publishedAt": [
+        null,
+        "2026-09-08"
+       ],
+       "note": [
+        null,
+        "Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     },
+     {
+      "at": "2026-12-09T09:37:52.484Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "eb25c9959d7c",
+      "changes": {
+       "analyst": [
+        null,
+        "Hitanshu Saini"
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "AVGO:FY2026-Q2": {
+    "model": "AVGO",
+    "modelName": "Broadcom",
+    "period": "FY2026-Q2",
+    "eventId": null,
+    "earningsDate": "2026-06-04",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": "2026-06-25",
+    "skippedAt": null,
+    "note": "Entered from the team's records on 9 Dec 2026.",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "561b2f1cc48e"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "8ddc00cfeb86",
+      "changes": {
+       "publishedAt": [
+        null,
+        "2026-06-25"
+       ],
+       "note": [
+        null,
+        "Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "AAPL:FY2026-Q3": {
+    "model": "AAPL",
+    "modelName": "Apple",
+    "period": "FY2026-Q3",
+    "eventId": null,
+    "earningsDate": "2026-07-31",
+    "analyst": "Shaun Sarker",
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": "2026-09-10",
+    "skippedAt": null,
+    "note": "https://www.clsa.com/member/reports/608000991.pdf?source=search_result",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "2cb174969721"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "39122003e666",
+      "changes": {
+       "publishedAt": [
+        null,
+        "2026-09-10"
+       ],
+       "note": [
+        null,
+        "Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     },
+     {
+      "at": "2026-12-09T07:30:02.310Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "9124cc5bf7cb",
+      "analyst": "Shaun Sarker"
+     },
+     {
+      "at": "2026-12-09T09:22:33.160Z",
+      "by": "Hangyul Son",
+      "action": "edit",
+      "id": "afc577d4be44",
+      "changes": {
+       "note": [
+        "Entered from the team's records on 9 Dec 2026.",
+        "https://www.clsa.com/member/reports/608000991.pdf?source=search_result"
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "MSFT:FY2026-Q4": {
+    "model": "MSFT",
+    "modelName": "Microsoft",
+    "period": "FY2026-Q4",
+    "eventId": null,
+    "earningsDate": "2026-07-30",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": "2026-08-11",
+    "skippedAt": null,
+    "note": "Entered from the team's records on 9 Dec 2026.",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "f6859d85bbce"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "71f48190679d",
+      "changes": {
+       "publishedAt": [
+        null,
+        "2026-08-11"
+       ],
+       "note": [
+        null,
+        "Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "ORCL:FY2026-Q4": {
+    "model": "ORCL",
+    "modelName": "Oracle",
+    "period": "FY2026-Q4",
+    "eventId": null,
+    "earningsDate": "2026-06-11",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": "2026-07-20",
+    "skippedAt": null,
+    "note": "Entered from the team's records on 9 Dec 2026.",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "7f06918d4b6e"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "3eb83b6c43f2",
+      "changes": {
+       "publishedAt": [
+        null,
+        "2026-07-20"
+       ],
+       "note": [
+        null,
+        "Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "NOW:FY2026-Q1": {
+    "model": "NOW",
+    "modelName": "ServiceNow",
+    "period": "FY2026-Q1",
+    "eventId": null,
+    "earningsDate": "2026-04-23",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": "2026-07-20",
+    "skippedAt": null,
+    "note": "Entered from the team's records on 9 Dec 2026.",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "9f257f346ff8"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "fdd8c9782efc",
+      "changes": {
+       "publishedAt": [
+        null,
+        "2026-07-20"
+       ],
+       "note": [
+        null,
+        "Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "ADBE:FY2026-Q2": {
+    "model": "ADBE",
+    "modelName": "Adobe",
+    "period": "FY2026-Q2",
+    "eventId": null,
+    "earningsDate": "2026-06-12",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": "2026-07-20",
+    "skippedAt": null,
+    "note": "Entered from the team's records on 9 Dec 2026.",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "877aca21ab1a"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "a581613787b8",
+      "changes": {
+       "publishedAt": [
+        null,
+        "2026-07-20"
+       ],
+       "note": [
+        null,
+        "Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "CRM:FY2027-Q1": {
+    "model": "CRM",
+    "modelName": "Salesforce",
+    "period": "FY2027-Q1",
+    "eventId": null,
+    "earningsDate": "2026-05-28",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": "2026-07-20",
+    "skippedAt": null,
+    "note": "Entered from the team's records on 9 Dec 2026.",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "08e0f47026b5"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "90594bd739f2",
+      "changes": {
+       "publishedAt": [
+        null,
+        "2026-07-20"
+       ],
+       "note": [
+        null,
+        "Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "WDAY:FY2027-Q1": {
+    "model": "WDAY",
+    "modelName": "Workday",
+    "period": "FY2027-Q1",
+    "eventId": null,
+    "earningsDate": "2026-05-22",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": "2026-07-20",
+    "skippedAt": null,
+    "note": "Entered from the team's records on 9 Dec 2026.",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "4f48b539cf52"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "3aa24f486c05",
+      "changes": {
+       "publishedAt": [
+        null,
+        "2026-07-20"
+       ],
+       "note": [
+        null,
+        "Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "MRVL:FY2027-Q2": {
+    "model": "MRVL",
+    "modelName": "Marvell Technology",
+    "period": "FY2027-Q2",
+    "eventId": null,
+    "earningsDate": "2026-08-28",
+    "analyst": "Hitanshu Saini",
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": "2026-10-07",
+    "skippedAt": null,
+    "note": "https://www.clsa.com/member/reports/608002629.pdf?source=search_result",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "60f1eac5da92"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "32281e1c23a7",
+      "changes": {
+       "analyst": [
+        null,
+        "Hitanshu Saini"
+       ],
+       "publishedAt": [
+        null,
+        "2026-10-07"
+       ],
+       "note": [
+        null,
+        "Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     },
+     {
+      "at": "2026-12-09T09:22:17.164Z",
+      "by": "Hangyul Son",
+      "action": "edit",
+      "id": "5f7fa50fe726",
+      "changes": {
+       "note": [
+        "Entered from the team's records on 9 Dec 2026.",
+        "https://www.clsa.com/member/reports/608002629.pdf?source=search_result"
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "ANTHROPIC:FY2026-Q3": {
+    "model": "ANTHROPIC",
+    "modelName": "Anthropic",
+    "period": "FY2026-Q3",
+    "eventId": null,
+    "earningsDate": null,
+    "analyst": "Hangyul Son",
+    "assignedAt": "2026-11-01",
+    "doneAt": "2026-11-30",
+    "publishedAt": "2026-12-01",
+    "skippedAt": null,
+    "note": "https://www.clsa.com/member/reports/608007738.pdf?source=search_result",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "cb4c232482a7"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "a627c781275d",
+      "changes": {
+       "analyst": [
+        null,
+        "Hangyul Son"
+       ],
+       "publishedAt": [
+        null,
+        "2026-12-01"
+       ],
+       "note": [
+        null,
+        "Initiation model on the IPO prospectus (financials to 30 Sep 2026). Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     },
+     {
+      "at": "2026-12-09T07:19:37.450Z",
+      "by": "Hangyul Son",
+      "action": "edit",
+      "id": "e87d5bea6606",
+      "changes": {
+       "assignedAt": [
+        null,
+        "2026-11-01"
+       ],
+       "doneAt": [
+        null,
+        "2026-11-30"
+       ],
+       "note": [
+        "Initiation model on the IPO prospectus (financials to 30 Sep 2026). Entered from the team's records on 9 Dec 2026.",
+        "Fantastic initiation report - Initiation model on the IPO prospectus (financials to 30 Sep 2026). Entered from the team's records on 9 Dec 2026."
+       ]
+      }
+     },
+     {
+      "at": "2026-12-09T09:22:00.296Z",
+      "by": "Hangyul Son",
+      "action": "edit",
+      "id": "6d912bfdee80",
+      "changes": {
+       "note": [
+        "Fantastic initiation report - Initiation model on the IPO prospectus (financials to 30 Sep 2026). Entered from the team's records on 9 Dec 2026.",
+        "https://www.clsa.com/member/reports/608007738.pdf?source=search_result"
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "ORCL:FY2027-Q1": {
+    "model": "ORCL",
+    "modelName": "Oracle",
+    "period": "FY2027-Q1",
+    "eventId": null,
+    "earningsDate": "2026-09-11",
+    "analyst": "Kartikeye Nigam",
+    "assignedAt": null,
+    "doneAt": "2026-12-09",
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "Done before 9 Dec 2026 (exact date not recorded); entered from the team's records.",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "a07c3cce5176"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "809a9c80201a",
+      "changes": {
+       "analyst": [
+        null,
+        "Kartikeye Nigam"
+       ],
+       "doneAt": [
+        null,
+        "2026-12-09"
+       ],
+       "note": [
+        null,
+        "Done before 9 Dec 2026 (exact date not recorded); entered from the team's records."
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "ADBE:FY2026-Q3": {
+    "model": "ADBE",
+    "modelName": "Adobe",
+    "period": "FY2026-Q3",
+    "eventId": null,
+    "earningsDate": "2026-09-11",
+    "analyst": "Shaun Sarker",
+    "assignedAt": null,
+    "doneAt": "2026-12-09",
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "Done before 9 Dec 2026 (exact date not recorded); entered from the team's records.",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "2d5b6a1cc308"
+     },
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "edit",
+      "id": "984da48f77d5",
+      "changes": {
+       "analyst": [
+        null,
+        "Shaun Sarker"
+       ],
+       "doneAt": [
+        null,
+        "2026-12-09"
+       ],
+       "note": [
+        null,
+        "Done before 9 Dec 2026 (exact date not recorded); entered from the team's records."
+       ]
+      }
+     }
+    ],
+    "manual": true
+   },
+   "NOW:FY2026-Q2": {
+    "model": "NOW",
+    "modelName": "ServiceNow",
+    "period": "FY2026-Q2",
+    "eventId": null,
+    "earningsDate": "2026-07-23",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "09e453bbdb86"
+     }
+    ],
+    "manual": true
+   },
+   "CRM:FY2027-Q2": {
+    "model": "CRM",
+    "modelName": "Salesforce",
+    "period": "FY2027-Q2",
+    "eventId": null,
+    "earningsDate": "2026-08-27",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "bcf552881e8d"
+     }
+    ],
+    "manual": true
+   },
+   "WDAY:FY2027-Q2": {
+    "model": "WDAY",
+    "modelName": "Workday",
+    "period": "FY2027-Q2",
+    "eventId": null,
+    "earningsDate": "2026-08-28",
+    "analyst": null,
+    "assignedAt": null,
+    "doneAt": null,
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "82bb2cc0d5f7"
+     }
+    ],
+    "manual": true
+   },
+   "AVGO:FY2026-Q3": {
+    "model": "AVGO",
+    "modelName": "Broadcom",
+    "period": "FY2026-Q3",
+    "eventId": null,
+    "earningsDate": "2026-09-03",
+    "analyst": "Hangyul Son",
+    "assignedAt": "2026-12-09",
+    "doneAt": "2026-12-09",
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-09T07:13:17.184Z",
+      "by": "Claude",
+      "action": "add",
+      "id": "1a4e0a07b758"
+     },
+     {
+      "at": "2026-12-09T08:37:12.934Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "194009b237aa",
+      "analyst": "Hangyul Son"
+     },
+     {
+      "at": "2026-12-09T08:37:14.447Z",
+      "by": "Hangyul Son",
+      "action": "done",
+      "id": "d4cd56637af1",
+      "date": "2026-12-09"
+     }
+    ],
+    "manual": true
    }
   },
-  "updatedAt": "2026-12-08T12:53:34.424Z",
+  "updatedAt": "2026-12-09T09:50:48.001Z",
   "updatedBy": "Hangyul Son"
  }
 }
