@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 41,
+ "rev": 42,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -267,7 +267,7 @@
    "earningsDate": "2026-11-04",
    "analyst": "Shaun Sarker",
    "assignedAt": "2026-12-09",
-   "doneAt": null,
+   "doneAt": "2026-12-09",
    "publishedAt": null,
    "skippedAt": null,
    "note": "",
@@ -306,6 +306,13 @@
      "action": "assign",
      "id": "d95b78141156",
      "analyst": "Shaun Sarker"
+    },
+    {
+     "at": "2026-12-09T09:50:44.203Z",
+     "by": "Hangyul Son",
+     "action": "done",
+     "id": "8265ce11de40",
+     "date": "2026-12-09"
     }
    ]
   },
@@ -1228,6 +1235,6 @@
    "manual": true
   }
  },
- "updatedAt": "2026-12-09T09:50:43.488Z",
+ "updatedAt": "2026-12-09T09:50:48.001Z",
  "updatedBy": "Hangyul Son"
 }
