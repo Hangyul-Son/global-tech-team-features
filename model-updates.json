@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 40,
+ "rev": 41,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -265,8 +265,8 @@
    "period": "FY2026-Q3",
    "eventId": "AMD-2026-11-earnings",
    "earningsDate": "2026-11-04",
-   "analyst": null,
-   "assignedAt": null,
+   "analyst": "Shaun Sarker",
+   "assignedAt": "2026-12-09",
    "doneAt": null,
    "publishedAt": null,
    "skippedAt": null,
@@ -299,6 +299,13 @@
      "action": "reopen",
      "id": "ed963d6d7252",
      "to": "needs"
+    },
+    {
+     "at": "2026-12-09T09:50:42.652Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "d95b78141156",
+     "analyst": "Shaun Sarker"
     }
    ]
   },
@@ -1221,6 +1228,6 @@
    "manual": true
   }
  },
- "updatedAt": "2026-12-09T09:37:52.484Z",
- "updatedBy": "Claude"
+ "updatedAt": "2026-12-09T09:50:43.488Z",
+ "updatedBy": "Hangyul Son"
 }
