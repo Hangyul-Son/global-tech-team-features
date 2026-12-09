@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 25,
+ "rev": 26,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -552,7 +552,7 @@
    "period": "FY2026-Q3",
    "eventId": null,
    "earningsDate": "2026-07-31",
-   "analyst": null,
+   "analyst": "Shaun Sarker",
    "assignedAt": null,
    "doneAt": null,
    "publishedAt": "2026-09-10",
@@ -580,6 +580,13 @@
        "Entered from the team's records on 9 Dec 2026."
       ]
      }
+    },
+    {
+     "at": "2026-12-09T07:30:02.310Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "9124cc5bf7cb",
+     "analyst": "Shaun Sarker"
     }
    ],
    "manual": true
@@ -1089,6 +1096,6 @@
    "manual": true
   }
  },
- "updatedAt": "2026-12-09T07:29:57.190Z",
+ "updatedAt": "2026-12-09T07:30:03.127Z",
  "updatedBy": "Hangyul Son"
 }
