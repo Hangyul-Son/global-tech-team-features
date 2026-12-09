@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 39,
+ "rev": 40,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -539,7 +539,7 @@
    "period": "FY2026-Q2",
    "eventId": null,
    "earningsDate": "2026-08-05",
-   "analyst": null,
+   "analyst": "Hitanshu Saini",
    "assignedAt": null,
    "doneAt": null,
    "publishedAt": "2026-09-08",
@@ -565,6 +565,18 @@
       "note": [
        null,
        "Entered from the team's records on 9 Dec 2026."
+      ]
+     }
+    },
+    {
+     "at": "2026-12-09T09:37:52.484Z",
+     "by": "Claude",
+     "action": "edit",
+     "id": "eb25c9959d7c",
+     "changes": {
+      "analyst": [
+       null,
+       "Hitanshu Saini"
       ]
      }
     }
@@ -1209,6 +1221,6 @@
    "manual": true
   }
  },
- "updatedAt": "2026-12-09T09:30:57.072Z",
- "updatedBy": "Hangyul Son"
+ "updatedAt": "2026-12-09T09:37:52.484Z",
+ "updatedBy": "Claude"
 }
