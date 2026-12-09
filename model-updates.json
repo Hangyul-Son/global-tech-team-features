@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 33,
+ "rev": 34,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -865,7 +865,7 @@
    "doneAt": null,
    "publishedAt": "2026-10-07",
    "skippedAt": null,
-   "note": "Entered from the team's records on 9 Dec 2026.",
+   "note": "https://www.clsa.com/member/reports/608002629.pdf?source=search_result",
    "log": [
     {
      "at": "2026-12-09T07:13:17.184Z",
@@ -890,6 +890,18 @@
       "note": [
        null,
        "Entered from the team's records on 9 Dec 2026."
+      ]
+     }
+    },
+    {
+     "at": "2026-12-09T09:22:17.164Z",
+     "by": "Hangyul Son",
+     "action": "edit",
+     "id": "5f7fa50fe726",
+     "changes": {
+      "note": [
+       "Entered from the team's records on 9 Dec 2026.",
+       "https://www.clsa.com/member/reports/608002629.pdf?source=search_result"
       ]
      }
     }
@@ -1157,6 +1169,6 @@
    "manual": true
   }
  },
- "updatedAt": "2026-12-09T09:22:01.442Z",
+ "updatedAt": "2026-12-09T09:22:18.173Z",
  "updatedBy": "Hangyul Son"
 }
