@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 26,
+ "rev": 27,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -37,7 +37,7 @@
    "period": "FY2027-Q1",
    "eventId": "MSFT-2026-10-earnings",
    "earningsDate": "2026-10-29",
-   "analyst": "Shaun Sarker",
+   "analyst": "Bhavtosh Vajpayee",
    "assignedAt": "2026-12-08",
    "doneAt": "2026-12-08",
    "publishedAt": null,
@@ -69,6 +69,13 @@
        "Shaun Sarker"
       ]
      }
+    },
+    {
+     "at": "2026-12-09T07:31:23.245Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "4dc3b18fa001",
+     "analyst": "Bhavtosh Vajpayee"
     }
    ]
   },
@@ -1096,6 +1103,6 @@
    "manual": true
   }
  },
- "updatedAt": "2026-12-09T07:30:03.127Z",
+ "updatedAt": "2026-12-09T07:31:24.099Z",
  "updatedBy": "Hangyul Son"
 }
