@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 28,
+ "rev": 29,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -1093,8 +1093,8 @@
    "period": "FY2026-Q3",
    "eventId": null,
    "earningsDate": "2026-09-03",
-   "analyst": null,
-   "assignedAt": null,
+   "analyst": "Hangyul Son",
+   "assignedAt": "2026-12-09",
    "doneAt": null,
    "publishedAt": null,
    "skippedAt": null,
@@ -1105,11 +1105,18 @@
      "by": "Claude",
      "action": "add",
      "id": "1a4e0a07b758"
+    },
+    {
+     "at": "2026-12-09T08:37:12.934Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "194009b237aa",
+     "analyst": "Hangyul Son"
     }
    ],
    "manual": true
   }
  },
- "updatedAt": "2026-12-09T07:31:28.152Z",
+ "updatedAt": "2026-12-09T08:37:13.573Z",
  "updatedBy": "Hangyul Son"
 }
