@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 35,
+ "rev": 36,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -253,7 +253,7 @@
    "earningsDate": "2026-11-04",
    "analyst": "Hitanshu Saini",
    "assignedAt": "2026-12-08",
-   "doneAt": "2026-12-08",
+   "doneAt": null,
    "publishedAt": null,
    "skippedAt": null,
    "note": "",
@@ -271,6 +271,13 @@
      "action": "done",
      "id": "92826c38097b",
      "date": "2026-12-08"
+    },
+    {
+     "at": "2026-12-09T09:25:32.502Z",
+     "by": "Hangyul Son",
+     "action": "reopen",
+     "id": "f406d83d912d",
+     "to": "progress"
     }
    ]
   },
@@ -1181,6 +1188,6 @@
    "manual": true
   }
  },
- "updatedAt": "2026-12-09T09:22:34.197Z",
+ "updatedAt": "2026-12-09T09:25:33.583Z",
  "updatedBy": "Hangyul Son"
 }
