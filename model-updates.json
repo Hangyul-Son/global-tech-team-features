@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 23,
+ "rev": 24,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -854,11 +854,11 @@
    "eventId": null,
    "earningsDate": null,
    "analyst": "Hangyul Son",
-   "assignedAt": null,
-   "doneAt": null,
+   "assignedAt": "2026-11-01",
+   "doneAt": "2026-11-30",
    "publishedAt": "2026-12-01",
    "skippedAt": null,
-   "note": "Initiation model on the IPO prospectus (financials to 30 Sep 2026). Entered from the team's records on 9 Dec 2026.",
+   "note": "Fantastic initiation report - Initiation model on the IPO prospectus (financials to 30 Sep 2026). Entered from the team's records on 9 Dec 2026.",
    "log": [
     {
      "at": "2026-12-09T07:13:17.184Z",
@@ -883,6 +883,26 @@
       "note": [
        null,
        "Initiation model on the IPO prospectus (financials to 30 Sep 2026). Entered from the team's records on 9 Dec 2026."
+      ]
+     }
+    },
+    {
+     "at": "2026-12-09T07:19:37.450Z",
+     "by": "Hangyul Son",
+     "action": "edit",
+     "id": "e87d5bea6606",
+     "changes": {
+      "assignedAt": [
+       null,
+       "2026-11-01"
+      ],
+      "doneAt": [
+       null,
+       "2026-11-30"
+      ],
+      "note": [
+       "Initiation model on the IPO prospectus (financials to 30 Sep 2026). Entered from the team's records on 9 Dec 2026.",
+       "Fantastic initiation report - Initiation model on the IPO prospectus (financials to 30 Sep 2026). Entered from the team's records on 9 Dec 2026."
       ]
      }
     }
@@ -1062,6 +1082,6 @@
    "manual": true
   }
  },
- "updatedAt": "2026-12-09T07:13:17.184Z",
- "updatedBy": "Claude"
+ "updatedAt": "2026-12-09T07:19:39.023Z",
+ "updatedBy": "Hangyul Son"
 }
