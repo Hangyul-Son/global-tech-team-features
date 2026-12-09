@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 31,
+ "rev": 32,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -375,6 +375,20 @@
      "by": "Hangyul Son",
      "action": "assign",
      "id": "8373c69549a6",
+     "analyst": "Hangyul Son"
+    },
+    {
+     "at": "2026-12-09T09:20:57.750Z",
+     "by": "Hangyul Son",
+     "action": "reopen",
+     "id": "278b61df8c3a",
+     "to": "needs"
+    },
+    {
+     "at": "2026-12-09T09:20:59.407Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "56496365b9ee",
      "analyst": "Hangyul Son"
     }
    ]
@@ -1131,6 +1145,6 @@
    "manual": true
   }
  },
- "updatedAt": "2026-12-09T09:20:57.497Z",
+ "updatedAt": "2026-12-09T09:21:01.396Z",
  "updatedBy": "Hangyul Son"
 }
