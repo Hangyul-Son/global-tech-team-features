@@ -1,13 +1,13 @@
 {
- "snapshotAt": "2026-12-09T18:49:36.570Z",
+ "snapshotAt": "2026-12-11T18:49:04.739Z",
  "source": {
   "branch": "model-tracker-data",
   "path": "model-updates.json",
-  "commit": "d4ea9747550bd2eda85b440b9e4bf422f364d7a1"
+  "commit": "a4325db80c698d6a0bc44c5d83d5198c2c5905bc"
  },
  "state": {
   "schemaVersion": 1,
-  "rev": 42,
+  "rev": 46,
   "records": {
    "TSM:FY2026-Q3": {
     "model": "TSM",
@@ -99,8 +99,8 @@
     "period": "FY2027-Q3",
     "eventId": "NVDA-2026-11-earnings",
     "earningsDate": "2026-11-18",
-    "analyst": null,
-    "assignedAt": null,
+    "analyst": "Hitanshu Saini",
+    "assignedAt": "2026-12-11",
     "doneAt": null,
     "publishedAt": null,
     "skippedAt": null,
@@ -147,6 +147,13 @@
       "action": "reopen",
       "id": "d159e03c3ee7",
       "to": "needs"
+     },
+     {
+      "at": "2026-12-11T04:21:39.937Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "91885d4f0a8e",
+      "analyst": "Hitanshu Saini"
      }
     ]
    },
@@ -399,8 +406,8 @@
     "period": "FY2027-Q3",
     "eventId": "MRVL-2026-12-earnings",
     "earningsDate": "2026-12-02",
-    "analyst": "Hangyul Son",
-    "assignedAt": "2026-12-09",
+    "analyst": "Hitanshu Saini",
+    "assignedAt": "2026-12-11",
     "doneAt": null,
     "publishedAt": null,
     "skippedAt": null,
@@ -439,6 +446,13 @@
       "action": "assign",
       "id": "56496365b9ee",
       "analyst": "Hangyul Son"
+     },
+     {
+      "at": "2026-12-11T04:17:41.174Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "56e0800e2511",
+      "analyst": "Hitanshu Saini"
      }
     ]
    },
@@ -1240,9 +1254,53 @@
      }
     ],
     "manual": true
+   },
+   "AVGO:FY2026-Q4": {
+    "model": "AVGO",
+    "modelName": "Broadcom",
+    "period": "FY2026-Q4",
+    "eventId": "AVGO-2026-12-earnings",
+    "earningsDate": "2026-12-10",
+    "analyst": "Hitanshu Saini",
+    "assignedAt": "2026-12-11",
+    "doneAt": null,
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-11T04:21:45.653Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "b733048f3514",
+      "analyst": "Hitanshu Saini"
+     }
+    ]
+   },
+   "ADBE:FY2026-Q4": {
+    "model": "ADBE",
+    "modelName": "Adobe",
+    "period": "FY2026-Q4",
+    "eventId": "ADBE-2026-12-earnings",
+    "earningsDate": "2026-12-10",
+    "analyst": "Shaun Sarker",
+    "assignedAt": "2026-12-11",
+    "doneAt": null,
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-11T04:21:54.303Z",
+      "by": "Hangyul Son",
+      "action": "assign",
+      "id": "d63f4d89bc24",
+      "analyst": "Shaun Sarker"
+     }
+    ]
    }
   },
-  "updatedAt": "2026-12-09T09:50:48.001Z",
+  "updatedAt": "2026-12-11T04:21:55.141Z",
   "updatedBy": "Hangyul Son"
  }
 }
