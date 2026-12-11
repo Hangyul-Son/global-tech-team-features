@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 42,
+ "rev": 43,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -392,8 +392,8 @@
    "period": "FY2027-Q3",
    "eventId": "MRVL-2026-12-earnings",
    "earningsDate": "2026-12-02",
-   "analyst": "Hangyul Son",
-   "assignedAt": "2026-12-09",
+   "analyst": "Hitanshu Saini",
+   "assignedAt": "2026-12-11",
    "doneAt": null,
    "publishedAt": null,
    "skippedAt": null,
@@ -432,6 +432,13 @@
      "action": "assign",
      "id": "56496365b9ee",
      "analyst": "Hangyul Son"
+    },
+    {
+     "at": "2026-12-11T04:17:41.174Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "56e0800e2511",
+     "analyst": "Hitanshu Saini"
     }
    ]
   },
@@ -1235,6 +1242,6 @@
    "manual": true
   }
  },
- "updatedAt": "2026-12-09T09:50:48.001Z",
+ "updatedAt": "2026-12-11T04:17:42.828Z",
  "updatedBy": "Hangyul Son"
 }
