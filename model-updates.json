@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 44,
+ "rev": 45,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -1247,8 +1247,30 @@
     }
    ],
    "manual": true
+  },
+  "AVGO:FY2026-Q4": {
+   "model": "AVGO",
+   "modelName": "Broadcom",
+   "period": "FY2026-Q4",
+   "eventId": "AVGO-2026-12-earnings",
+   "earningsDate": "2026-12-10",
+   "analyst": "Hitanshu Saini",
+   "assignedAt": "2026-12-11",
+   "doneAt": null,
+   "publishedAt": null,
+   "skippedAt": null,
+   "note": "",
+   "log": [
+    {
+     "at": "2026-12-11T04:21:45.653Z",
+     "by": "Hangyul Son",
+     "action": "assign",
+     "id": "b733048f3514",
+     "analyst": "Hitanshu Saini"
+    }
+   ]
   }
  },
- "updatedAt": "2026-12-11T04:21:41.350Z",
+ "updatedAt": "2026-12-11T04:21:46.702Z",
  "updatedBy": "Hangyul Son"
 }
