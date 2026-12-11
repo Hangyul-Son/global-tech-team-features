@@ -449,47 +449,96 @@ test('the real calendar and settings produce a clean pending list', () => {
   for (let index = 1; index < needs.length; index += 1) assert.ok(needs[index - 1].earningsDate <= needs[index].earningsDate, 'longest waiting first');
 });
 
-test('a quarter whose results are in a later update leaves the board and says which update has it', () => {
-  const addQ2 = state => act(state, { type: 'add', key: 'TSM:FY2026-Q2', seed: { model: 'TSM', modelName: 'TSMC', period: 'FY2026-Q2', earningsDate: '2026-07-16' } });
+test('one entry per model: its latest reported quarter, with earlier unfinished work rolled into it', () => {
+  const addQ2 = (state, fields) => {
+    const added = act(state, { type: 'add', key: 'TSM:FY2026-Q2', seed: { model: 'TSM', modelName: 'TSMC', period: 'FY2026-Q2', earningsDate: '2026-07-16' } });
+    return fields ? act(added, { type: 'edit', key: 'TSM:FY2026-Q2', fields }) : added;
+  };
+  const q2 = 'TSM:FY2026-Q2';
   const q3 = 'TSM:FY2026-Q3';
-  let state = addQ2(Tracker.emptyState());
-  let result = build(state);
-  assert.equal(find(result, 'TSM:FY2026-Q2').stage, 'needs');
+  const onBoard = result => Tracker.currentItems(result.items).map(item => `${item.key} ${item.stage}`).sort();
 
-  // Nobody took Q2, and the Q3 update is done: Q2's results are in it.
-  state = act(state, { type: 'assign', key: q3, analyst: 'Ben', seed: seedFor(result, q3) });
-  assert.equal(find(build(state), 'TSM:FY2026-Q2').stage, 'needs', 'an update still in progress does not cover anything yet');
-  state = act(state, { type: 'done', key: q3 });
+  // Nobody took Q2 and Q3 is out: one TSM entry, for Q3.
+  let result = build(addQ2(Tracker.emptyState()));
+  assert.deepEqual(onBoard(result), ['ARM:FY2027-Q2 needs', 'NVDA:FY2027-Q3 needs', 'TSM:FY2026-Q3 needs']);
+  let earlier = find(result, q2);
+  assert.deepEqual([earlier.stage, earlier.baseStage, earlier.coveredBy, earlier.coveredByLabel, earlier.waitingDays, earlier.current], ['covered', 'needs', q3, 'Q3 FY2026', null, false]);
+  assert.equal(find(result, 'TSM:FY2026-Q4').stage, 'upcoming', 'a quarter not yet reported is never the current one');
+  assert.match(Tracker.toCSV(result.items), /TSM,TSMC,Coverage,Q2 FY2026,2026-07-16,Rolled into the Q3 FY2026 update,/);
+
+  // Q2 was done but never published, and Q3 is out: the model is not ready to publish.
+  let state = addQ2(Tracker.emptyState(), { analyst: 'Ana', doneAt: '2026-08-01' });
   result = build(state);
-  const q2 = find(result, 'TSM:FY2026-Q2');
-  assert.deepEqual([q2.stage, q2.baseStage, q2.coveredBy, q2.coveredByLabel, q2.waitingDays], ['covered', 'needs', q3, 'Q3 FY2026', null]);
-  assert.deepEqual(Tracker.itemsInStage(result.items, 'needs').map(item => item.key), ['ARM:FY2027-Q2', 'NVDA:FY2027-Q3']);
-  assert.equal(find(result, 'TSM:FY2026-Q4').stage, 'upcoming', 'a later quarter is never covered');
-  assert.equal(Tracker.modelSummaries(result.models, result.items).find(model => model.id === 'TSM').needs, 0);
-  assert.match(Tracker.toCSV(result.items), /TSM,TSMC,Coverage,Q2 FY2026,2026-07-16,In the Q3 FY2026 update,/);
-
-  // Someone working on Q2 keeps it on the board until a later quarter is published.
-  let working = act(addQ2(Tracker.emptyState()), { type: 'edit', key: 'TSM:FY2026-Q2', fields: { analyst: 'Ana' } });
-  working = act(working, { type: 'assign', key: q3, analyst: 'Ben', seed: seedFor(build(working), q3) });
-  working = act(working, { type: 'done', key: q3 });
-  assert.equal(find(build(working), 'TSM:FY2026-Q2').stage, 'progress');
-  working = act(working, { type: 'publish', key: q3 });
-  assert.equal(find(build(working), 'TSM:FY2026-Q2').stage, 'covered');
-
-  // A finished Q2 that was never published separately went out with the Q3 model.
-  let finished = act(addQ2(Tracker.emptyState()), { type: 'edit', key: 'TSM:FY2026-Q2', fields: { analyst: 'Ana', doneAt: '2026-08-01' } });
-  finished = act(finished, { type: 'assign', key: q3, analyst: 'Ben', seed: seedFor(build(finished), q3) });
-  finished = act(finished, { type: 'done', key: q3 });
-  assert.equal(find(build(finished), 'TSM:FY2026-Q2').stage, 'done', 'still to publish until the later quarter is published');
-  finished = act(finished, { type: 'publish', key: q3 });
-  result = build(finished);
-  assert.deepEqual([find(result, 'TSM:FY2026-Q2').stage, find(result, 'TSM:FY2026-Q2').baseStage], ['covered', 'done']);
-  assert.deepEqual(Tracker.itemsInStage(result.items, 'done'), []);
+  earlier = find(result, q2);
+  let current = find(result, q3);
+  assert.deepEqual([earlier.stage, earlier.baseStage], ['covered', 'done']);
+  assert.deepEqual([current.stage, current.current, current.analyst, current.earlier.key, current.carriedFrom], ['needs', true, null, q2, null]);
+  assert.deepEqual(Tracker.itemsInStage(result.items, 'done'), [], 'nothing is waiting to be published');
   assert.deepEqual(Tracker.workload(result.items, ['Ana', 'Ben'], result.today).map(row => row.done.length), [0, 0]);
+  const tsm = Tracker.modelSummaries(result.models, result.items).find(model => model.id === 'TSM');
+  assert.deepEqual([tsm.stage, tsm.needs, tsm.done, tsm.lastUpdated.key], ['needs', 1, 0, q2]);
 
-  // Moving the later quarter back brings the earlier one back to the board.
+  // The Q3 update goes through the steps as usual; Q2 stays rolled into it.
+  state = act(state, { type: 'assign', key: q3, analyst: 'Ben', seed: seedFor(result, q3) });
+  state = act(state, { type: 'done', key: q3 });
+  assert.deepEqual(onBoard(build(state)).filter(line => line.startsWith('TSM')), ['TSM:FY2026-Q3 done']);
+  state = act(state, { type: 'publish', key: q3 });
+  result = build(state);
+  assert.deepEqual(onBoard(result).filter(line => line.startsWith('TSM')), ['TSM:FY2026-Q3 published']);
+  assert.equal(find(result, q2).stage, 'covered');
+  // Moving Q3 back does not bring Q2 back: Q2 alone was never going to be published.
   state = act(state, { type: 'reopen', key: q3, to: 'needs' });
-  assert.equal(find(build(state), 'TSM:FY2026-Q2').stage, 'needs');
+  assert.deepEqual([find(build(state), q2).stage, find(build(state), q3).stage], ['covered', 'needs']);
+
+  // A quarter that was published stays published; the next one decides the model's status.
+  result = build(addQ2(Tracker.emptyState(), { analyst: 'Ana', doneAt: '2026-08-01', publishedAt: '2026-08-05' }));
+  assert.deepEqual([find(result, q2).stage, find(result, q3).stage, find(result, q3).earlier], ['published', 'needs', null]);
+
+  // A quarter marked "no update needed" is passed over: the model is ready to publish with Q2.
+  state = addQ2(Tracker.emptyState(), { analyst: 'Ana', doneAt: '2026-08-01' });
+  state = act(state, { type: 'skip', key: q3, seed: seedFor(build(state), q3) });
+  result = build(state);
+  assert.deepEqual([find(result, q2).stage, find(result, q2).current, find(result, q3).stage], ['done', true, 'skipped']);
+});
+
+test('an update still in progress when newer results come out stays in progress with the same analyst', () => {
+  const q2 = 'TSM:FY2026-Q2';
+  const q3 = 'TSM:FY2026-Q3';
+  let state = act(Tracker.emptyState(), { type: 'add', key: q2, seed: { model: 'TSM', modelName: 'TSMC', period: 'FY2026-Q2', earningsDate: '2026-07-16' } });
+  state = act(state, { type: 'edit', key: q2, fields: { analyst: 'Ana', assignedAt: '2026-07-20' }, today: '2026-07-20' });
+  let result = build(state);
+  let current = find(result, q3);
+  assert.deepEqual([current.stage, current.analyst, current.assignedAt, current.carriedFrom, current.record], ['progress', 'Ana', '2026-07-20', q2, null]);
+  assert.deepEqual([find(result, q2).stage, find(result, q2).baseStage], ['covered', 'progress']);
+  assert.equal(state.records[q3], undefined, 'nothing is saved until someone acts on the model');
+  assert.equal(Tracker.workload(result.items, ['Ana'], result.today)[0].progress.map(item => item.key).join(), q3);
+
+  // The first click on the model saves the carried-over analyst with it, and says where it came from.
+  const done = act(state, { type: 'done', key: q3, seed: seedFor(result, q3) });
+  assert.deepEqual([done.records[q3].analyst, done.records[q3].assignedAt, done.records[q3].doneAt], ['Ana', '2026-07-20', '2026-12-08']);
+  assert.deepEqual(done.records[q3].log.map(entry => [entry.action, entry.carriedFrom]), [['done', q2]]);
+  assert.equal(find(build(done), q3).stage, 'done');
+  // Taking the analyst off is kept: the work is not carried over again.
+  const removed = act(state, { type: 'reopen', key: q3, to: 'needs', seed: seedFor(result, q3) });
+  assert.deepEqual([removed.records[q3].analyst, find(build(removed), q3).stage], [null, 'needs']);
+  // Choosing the same analyst again changes nothing and saves nothing.
+  assert.equal(act(state, { type: 'assign', key: q3, analyst: 'Ana', seed: seedFor(result, q3) }), state);
+
+  // Someone already planned for Q3 keeps it; Q2's analyst is only noted.
+  state = act(state, { type: 'assign', key: q3, analyst: 'Ben', seed: seedFor(result, q3) });
+  result = build(state);
+  current = find(result, q3);
+  assert.deepEqual([current.stage, current.analyst, current.carriedFrom, current.earlier.key], ['progress', 'Ben', null, q2]);
+});
+
+test('the real calendar and saved snapshot give every tracked model exactly one entry', () => {
+  const backup = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/model-tracker-backup.json'), 'utf8'));
+  const result = Tracker.buildItems({ events: dataset.events, companies: dataset.companies, config, state: Tracker.normalizeState(backup.state), now: new Date(`${dataset.asOf}T04:00:00Z`) });
+  const current = Tracker.currentItems(result.items).filter(item => item.tracked);
+  assert.deepEqual(current.map(item => item.model).sort(), result.models.map(model => model.id).sort());
+  for (const item of current) assert.ok(['needs', 'progress', 'done', 'published'].includes(item.stage), `${item.key} is ${item.stage}`);
+  // Every unfinished earlier quarter is rolled into its model's current one.
+  for (const item of result.items.filter(entry => entry.tracked && ['needs', 'progress', 'done'].includes(entry.stage))) assert.ok(item.current, `${item.key} is open but not current`);
 });
 
 test('a past quarter added by hand can be published without an analyst or done date; calendar quarters cannot', () => {
@@ -514,14 +563,16 @@ test('a past quarter added by hand can be published without an analyst or done d
   const published = act(unnamed, { type: 'edit', key: 'AMD:FY2026-Q2', fields: { publishedAt: '2026-09-08' } });
   assert.throws(() => act(published, { type: 'reopen', key: 'AMD:FY2026-Q2', to: 'progress' }), /no analyst/);
   const moved = act(state, { type: 'reopen', key: 'NVDA:FY2027-Q2', to: 'progress' });
-  assert.equal(find(build(moved), 'NVDA:FY2027-Q2').stage, 'progress');
+  // Q3 is already out, so the reopened Q2 is rolled into it and its analyst carries over.
+  assert.deepEqual([find(build(moved), 'NVDA:FY2027-Q2').baseStage, find(build(moved), 'NVDA:FY2027-Q2').stage], ['progress', 'covered']);
+  assert.deepEqual([find(build(moved), 'NVDA:FY2027-Q3').stage, find(build(moved), 'NVDA:FY2027-Q3').analyst], ['progress', 'Ben']);
   assert.equal(moved.records['NVDA:FY2027-Q2'].assignedAt, '2026-12-08', 'back in progress from today');
   assert.equal(find(build(act(published, { type: 'reopen', key: 'AMD:FY2026-Q2', to: 'needs' })), 'AMD:FY2026-Q2').stage, 'needs');
 
   // A done-but-not-published past quarter may also leave the analyst out.
   state = act(state, { type: 'add', key: 'TSM:FY2026-Q2', seed: { model: 'TSM', modelName: 'TSMC', period: 'FY2026-Q2', earningsDate: '2026-07-16' } });
   state = act(state, { type: 'edit', key: 'TSM:FY2026-Q2', fields: { doneAt: '2026-08-01' } });
-  assert.equal(find(build(state), 'TSM:FY2026-Q2').stage, 'done');
+  assert.equal(find(build(state), 'TSM:FY2026-Q2').baseStage, 'done'); // rolled into Q3, which is already out
 
   // A quarter from the calendar still needs the analyst and the done date.
   const result = build(Tracker.emptyState());

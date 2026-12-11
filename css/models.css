@@ -45,10 +45,10 @@
 /* Sidebar: every tracked model opens its history; a small count marks open work. */
 .model-row{width:100%;border:0;background:none;color:inherit;font:inherit;font-size:13px;text-align:left;padding:0 5px;margin:0 -5px;border-radius:4px}
 .model-row:hover{background:#263445}
-.model-flag{margin-left:auto;flex:none;min-width:17px;height:17px;padding:0 4px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;background:var(--stage-bg);color:var(--stage)}
+.model-flag{margin-left:auto;flex:none;width:8px;height:8px;border-radius:50%;background:var(--stage);box-shadow:0 0 0 2px var(--stage-bg)}
 .model-flag+.coverage-star{margin-left:0}
 
-/* Board: four columns, one card per model and quarter. */
+/* Board: four columns, one card per model. */
 .board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:2px 16px 16px;align-items:start}
 .board>.empty,.board>.loading-error{grid-column:1 / -1}
 .board-column{min-width:0;padding:10px;background:#f7f9fb;border:1px solid var(--line);border-top:3px solid var(--stage);border-radius:7px}
@@ -70,6 +70,9 @@
 .card-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:#63748b}
 .wait-pill{flex:none;font-size:11px;padding:1px 7px;border-radius:10px;background:#f0f3f7;color:#53657b;white-space:nowrap;font-variant-numeric:tabular-nums}
 .wait-pill.long{background:#fdecec;color:#9e3939;font-weight:600}
+.card-earlier{align-self:flex-start;max-width:100%;padding:0;border:0;background:none;font-size:11px;line-height:1.4;color:#6c7c91;text-align:left;overflow-wrap:anywhere}
+.card-earlier::before{content:"↳ ";color:#a3afbe}
+.card-earlier:hover{color:#214f9d;text-decoration:underline}
 .card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:3px}
 .card-actions .assign-button{min-width:118px}
 .assigned-name{flex:1;font-size:12px;font-weight:600;color:#394e69}

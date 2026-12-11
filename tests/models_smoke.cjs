@@ -193,7 +193,7 @@ scenario('view only: the pending list comes from the calendar, longest wait firs
   assert.deepEqual(await page.$$eval('[data-list="needs"] .wait-pill', nodes => nodes.map(node => node.textContent)), ['54 days', '40 days', '33 days', '33 days', '20 days']);
   assert.deepEqual(await page.$$eval('[data-list="needs"] .card-quarter', nodes => nodes.map(node => node.textContent.trim())), ['Q3 FY2026', 'Q1 FY2027', 'Q2 FY2027', 'Q4 FY2026', 'Q3 FY2027']);
   assert.match(await ui.text('[data-key="NVDA:FY2027-Q3"] .card-meta'), /^Reported 18 Nov\s*20 days$/, 'a U.S. after-close call shows its Hong Kong date');
-  assert.match(await ui.text('#results-count'), /^5 need update · 0 in progress · 0 to publish · longest wait TSM 54 days$/);
+  assert.match(await ui.text('#results-count'), /^5 models need update · 0 in progress · 0 to publish · longest wait TSM 54 days$/);
   // Names are shown as text, never as markup.
   assert.equal(await ui.text('[data-key="QCOM:FY2026-Q4"] .card-name'), 'Qualcomm <b>Inc</b>');
   assert.equal(await page.locator('.card-name b').count(), 0);
@@ -830,7 +830,7 @@ scenario('lag: each model shows the quarter clients can download and how long it
   await page.keyboard.press('Escape');
   await page.click('[data-key="NVDA"] .lag-seg >> nth=0');
   await page.waitForSelector('#item-dialog[open]');
-  assert.match(await ui.text('#item-detail'), /Covered by\s*The Q3 FY2027 update, which includes these results/);
+  assert.match(await ui.text('#item-detail'), /Rolled into\s*The Q3 FY2027 update, which includes these results/);
   await page.click('#item-dialog .close-dialog'); // by mouse: the focus handed back to the bar shows no tooltip
   await page.mouse.move(5, 5);
   await page.waitForSelector('#chart-tip', { state: 'hidden' });
@@ -854,7 +854,7 @@ scenario('lag: each model shows the quarter clients can download and how long it
   assert.equal(await page.evaluate(() => document.activeElement.dataset.openItem), 'NVDA:FY2027-Q3');
 
   await page.click('#view-history');
-  assert.equal(await ui.text('[data-list="history"] [data-key="NVDA:FY2027-Q2"] .stage-tag'), 'In Q3 FY2027 update');
+  assert.equal(await ui.text('[data-list="history"] [data-key="NVDA:FY2027-Q2"] .stage-tag'), 'Rolled into Q3 FY2027');
   assert.equal(await ui.text('[data-list="history"] [data-key="TSM:FY2026-Q2"] td:nth-child(3)'), '—', 'an analyst that was not recorded stays blank');
 
   // Filters apply: Others only leaves the models being built.
@@ -1015,6 +1015,55 @@ scenario('the real calendar and settings load cleanly, and the calendar links to
   await page.click('.side-nav a[href="models.html"]');
   await page.waitForSelector('.board-column');
   assert.equal(await page.getAttribute('#view-board', 'aria-pressed'), 'true');
+  assert.deepEqual(ui.problems, []);
+  await ui.context.close();
+});
+
+scenario('one card per model: a model done but not published goes back to Needs update when newer results come out', async () => {
+  const manual = (model, period, fields) => ({ model, modelName: model, period, manual: true, eventId: null, earningsDate: null, analyst: null, assignedAt: null, doneAt: null, publishedAt: null, skippedAt: null, note: '', log: [], ...fields });
+  const state = { schemaVersion: 1, rev: 3, updatedAt: '2026-12-08T03:00:00Z', updatedBy: 'Shaun Sarker', records: {
+    'ADBE:FY2026-Q3': manual('ADBE', 'FY2026-Q3', { earningsDate: '2026-09-11', analyst: 'Shaun Sarker', assignedAt: '2026-12-08', doneAt: '2026-12-08' }),
+    'MSFT:FY2026-Q4': manual('MSFT', 'FY2026-Q4', { earningsDate: '2026-07-29', analyst: 'Hitanshu Saini', assignedAt: '2026-10-20' }),
+  } };
+  const cards = page => page.$$eval('.board [data-key]', nodes => nodes.map(node => node.dataset.key));
+  const github = new FakeGitHub().addToken(KEY);
+  github.seed(BRANCH, FILE, JSON.stringify(state, null, 1) + '\n');
+
+  // 8 Dec: Adobe's Q3 update is done and ready to publish.
+  let ui = await open({ github });
+  assert.deepEqual(await ui.keys('done'), ['ADBE:FY2026-Q3']);
+  await ui.context.close();
+
+  // 10 Dec: Adobe reported Q4 overnight. The model no longer has the latest results.
+  ui = await open({ github, now: '2026-12-10T04:00:00Z' });
+  const { page } = ui;
+  const all = await cards(page);
+  assert.deepEqual(all.map(key => key.split(':')[0]).sort(), ['ADBE', 'ARM', 'MSFT', 'NVDA', 'QCOM', 'TSM'], 'one card per model with reported results');
+  assert.deepEqual(await ui.keys('done'), []);
+  assert.ok((await ui.keys('needs')).includes('ADBE:FY2026-Q4'));
+  assert.equal(await ui.text('[data-key="ADBE:FY2026-Q4"] .card-earlier'), 'Q3 FY2026 done 8 Dec · Shaun Sarker, not published');
+  // Work still in progress stays in progress, with the same analyst, now for the latest quarter.
+  assert.deepEqual(await ui.keys('progress'), ['MSFT:FY2027-Q1']);
+  assert.equal(await ui.text('[data-key="MSFT:FY2027-Q1"] .assigned-name'), 'Hitanshu Saini');
+  assert.equal(await ui.text('[data-key="MSFT:FY2027-Q1"] .card-earlier'), 'Carried over from Q4 FY2026');
+  assert.match(await ui.text('#results-count'), /^5 models need update · 1 in progress · 0 to publish/);
+
+  // The earlier quarter opens from the card and says where its results go.
+  await page.click('[data-key="ADBE:FY2026-Q4"] .card-earlier');
+  assert.match(await ui.text('#item-detail'), /Rolled into\s*The Q4 FY2026 update, which will include these results\. This update was not published before the newer results came out/);
+  await page.click('#item-dialog .close-dialog');
+
+  // The first click on the carried-over model saves the analyst with it; Undo puts the card back.
+  await ui.unlocked('Hitanshu Saini');
+  await page.click('[data-key="MSFT:FY2027-Q1"] [data-done]');
+  await ui.saved();
+  const record = ui.record('MSFT:FY2027-Q1');
+  assert.deepEqual([record.analyst, record.assignedAt, record.doneAt, record.log.map(entry => [entry.action, entry.carriedFrom])], ['Hitanshu Saini', '2026-10-20', '2026-12-10', [['done', 'MSFT:FY2026-Q4']]]);
+  assert.deepEqual(await ui.keys('done'), ['MSFT:FY2027-Q1']);
+  await page.click('.toast-undo');
+  await ui.saved();
+  assert.deepEqual(await ui.keys('progress'), ['MSFT:FY2027-Q1']);
+  assert.deepEqual([ui.record('MSFT:FY2027-Q1').analyst, ui.record('MSFT:FY2027-Q1').doneAt], ['Hitanshu Saini', null]);
   assert.deepEqual(ui.problems, []);
   await ui.context.close();
 });

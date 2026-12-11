@@ -2,9 +2,10 @@
 'use strict';
 /* Daily check for the Model updates page (models.html).
 
-   Prints the pending list exactly as the page works it out: which earnings of tracked
-   models have been reported and still need a model update, with the fiscal quarter and
-   the days waited; what is in progress; what is done but not yet published; who
+   Prints the pending list exactly as the page works it out, one line per model for its
+   latest reported quarter: which models still need an update, with the fiscal quarter and
+   the days waited; what is in progress; what is done but not yet published (a model is
+   ready to publish only once it has the latest results); who
    reports next; and, for each model, the latest published quarter (what clients can
    download) and how far it trails the results. It reads the same calendar with the same rules (js/model-tracker.js),
    so the page and this list cannot disagree.
@@ -103,6 +104,7 @@ function checkCalendar(dataset, config, now) {
 function pendingList(dataset, config, state, now) {
   const built = Tracker.buildItems({ events: dataset.events, companies: dataset.companies, config, state, now });
   const tracked = built.items.filter(item => item.tracked);
+  const current = Tracker.currentItems(tracked); // one per model
   const yesterday = Tracker.addDays(built.today, -1);
   const horizon = Tracker.addDays(built.today, UPCOMING_DAYS);
   const row = item => ({
@@ -119,6 +121,9 @@ function pendingList(dataset, config, state, now) {
     analyst: item.analyst,
     assignedAt: item.assignedAt,
     doneAt: item.doneAt,
+    // Earlier work rolled into this quarter's update, e.g. a done update never published.
+    earlier: item.earlier ? { quarter: item.earlier.periodLabel, step: item.earlier.baseStage, analyst: item.earlier.analyst, doneAt: item.earlier.doneAt } : null,
+    carriedOver: Boolean(item.carriedFrom),
     // Reported since yesterday's run: new on the list.
     isNew: Boolean(item.reported && item.earningsDate && item.earningsDate >= yesterday && !item.manual),
   });
@@ -142,9 +147,9 @@ function pendingList(dataset, config, state, now) {
   return {
     today: built.today,
     lag,
-    needs: Tracker.itemsInStage(tracked, 'needs').map(row),
-    progress: Tracker.itemsInStage(tracked, 'progress').map(row),
-    done: Tracker.itemsInStage(tracked, 'done').map(row),
+    needs: Tracker.itemsInStage(current, 'needs').map(row),
+    progress: Tracker.itemsInStage(current, 'progress').map(row),
+    done: Tracker.itemsInStage(current, 'done').map(row),
     upcoming: Tracker.itemsInStage(tracked, 'upcoming').filter(item => item.earningsDate && item.earningsDate <= horizon).map(row),
   };
 }
@@ -221,14 +226,20 @@ function describe(result) {
   const lines = [];
   const pad = (text, width) => String(text).padEnd(width);
   const days = count => (count === null || count === undefined ? '' : count === 1 ? '1 day' : `${count} days`);
-  const line = (item, rest) => `  ${pad(item.ticker, 10)} ${pad(item.quarter, 10)} ${rest.filter(Boolean).join('  ')}${item.isNew ? '  NEW' : ''}`;
+  const earlier = item => {
+    if (!item.earlier) return '';
+    if (item.carriedOver) return `(carried over from ${item.earlier.quarter})`;
+    if (item.earlier.step === 'done') return `(${item.earlier.quarter} done ${item.earlier.doneAt}${item.earlier.analyst ? ` by ${item.earlier.analyst}` : ''}, not published)`;
+    return `(${item.earlier.quarter} was in progress${item.earlier.analyst ? ` with ${item.earlier.analyst}` : ''})`;
+  };
+  const line = (item, rest) => `  ${pad(item.ticker, 10)} ${pad(item.quarter, 10)} ${[...rest, earlier(item)].filter(Boolean).join('  ')}${item.isNew ? '  NEW' : ''}`;
   const { saved } = result;
   lines.push(`Model updates · ${result.today} (Hong Kong)`);
   lines.push(saved.rev
     ? `Saved updates: revision ${saved.rev}, last change ${saved.updatedAt ? Tracker.todayKey(new Date(saved.updatedAt)) : 'unknown'}${saved.updatedBy ? ` by ${saved.updatedBy}` : ''}${saved.note ? ` · ${saved.note}` : ''}`
     : `Saved updates: none yet${saved.note ? ` · ${saved.note}` : ''}`);
   lines.push('');
-  lines.push(`Needs update: ${result.needs.length}${result.needs.length ? ' (longest wait first)' : ''}`);
+  lines.push(`Needs update: ${result.needs.length}${result.needs.length ? ' (one line per model, longest wait first)' : ''}`);
   for (const item of result.needs) lines.push(line(item, [`reported ${item.earningsDate || 'date not recorded'}`, days(item.waitingDays)]));
   lines.push(`In progress: ${result.progress.length}`);
   for (const item of result.progress) lines.push(line(item, [`reported ${item.earningsDate || 'date not recorded'}`, days(item.waitingDays), item.analyst]));

@@ -102,7 +102,7 @@ test('the pending list names each reported quarter, longest wait first', t => {
   assert.ok(!JSON.stringify(result).includes('META'), 'companies that are not tracked are left out');
 
   const text = site.run().out;
-  assert.match(text, /^Model updates · 2026-12-08 \(Hong Kong\)\nSaved updates: none yet\n\nNeeds update: 3 \(longest wait first\)\n {2}TSM {8}Q3 FY2026 {2}reported 2026-10-15 {2}54 days\n/);
+  assert.match(text, /^Model updates · 2026-12-08 \(Hong Kong\)\nSaved updates: none yet\n\nNeeds update: 3 \(one line per model, longest wait first\)\n {2}TSM {8}Q3 FY2026 {2}reported 2026-10-15 {2}54 days\n/);
   assert.match(text, /Reporting in the next 14 days: 1\n {2}ADBE {7}Q4 FY2026 {2}2026-12-10 \(confirmed\) {2}not planned\nPublished models \(what clients can download\): 0 of 0 behind the results; 3 with no published model recorded\n {2}ADBE {7}no published model recorded\n {2}NVDA {7}no published model recorded\n {2}TSM {8}no published model recorded\n\nChecks: no problems\.\n$/);
 });
 
@@ -122,6 +122,20 @@ test('for each model: the quarter clients can download and how far it trails the
   assert.ok(!result.lag.some(model => model.model === 'ARM'), 'a model being built that was never published has no lag');
   const text = site.run().out;
   assert.match(text, /Published models \(what clients can download\): 2 of 3 behind the results, furthest behind first\n {2}TSM {8}Q2 FY2026 {2}published 2026-08-18 {2}1 quarter behind \(Q3 FY2026\) {2}54 days {2}Q3 FY2026 needs update\n {2}NVDA {7}Q2 FY2027 {2}published 2026-09-30 {2}1 quarter behind \(Q3 FY2027\) {2}19 days {2}Q3 FY2027 needs update\n {2}ADBE {7}Q3 FY2026 {2}published 2026-09-25 {2}up to date\n/);
+});
+
+test('a model done but not published goes back to Needs update once newer results are out', t => {
+  const state = savedState(4, {
+    'ADBE:FY2026-Q3': record('ADBE', 'FY2026-Q3', { manual: true, earningsDate: '2026-09-12', analyst: 'Shaun Sarker', assignedAt: '2026-12-08', doneAt: '2026-12-09' }),
+  });
+  const site = checkout(t, { git: false, snapshot: { snapshotAt: '2026-12-09T18:50:00Z', source: null, state } });
+  // 11 Dec: Adobe's Q4 came out on 10 Dec.
+  const result = JSON.parse(site.run('--json', '--now', '2026-12-11T04:00:00Z').out);
+  const adbe = result.needs.find(item => item.model === 'ADBE');
+  assert.deepEqual([adbe.quarter, adbe.isNew, adbe.earlier], ['Q4 FY2026', true, { quarter: 'Q3 FY2026', step: 'done', analyst: 'Shaun Sarker', doneAt: '2026-12-09' }]);
+  assert.deepEqual(result.done, [], 'Q3 alone is not ready to publish any more');
+  assert.equal(result.needs.filter(item => item.model === 'ADBE').length, 1, 'one line per model');
+  assert.match(site.run('--now', '2026-12-11T04:00:00Z').out, / {2}ADBE {7}Q4 FY2026 {2}reported 2026-12-10 {2}1 day {2}\(Q3 FY2026 done 2026-12-09 by Shaun Sarker, not published\) {2}NEW\n/);
 });
 
 test('a quarter reported since yesterday is marked as new', t => {

@@ -83,7 +83,7 @@ You are the Global Tech daily 3 a.m. (Hong Kong) research-and-brief routine. Thi
   node scripts/model_tracker.cjs --backup
   python3 scripts/build_site.py
 Fix data problems; never weaken tests to publish.
-- node scripts/model_tracker.cjs --backup prints the pending list of the Model updates page (reported quarters that need a model update, with fiscal quarter and days waited; NEW marks a quarter reported since yesterday), then "Published models": for each model the quarter clients can download and how far it trails the results, and refreshes data/model-tracker-backup.json, the daily snapshot of the team's saved updates. Keep its output for the final report.
+- node scripts/model_tracker.cjs --backup prints the pending list of the Model updates page (one line per model, for its latest reported quarter: models that need an update, with fiscal quarter and days waited; NEW marks a quarter reported since yesterday; a model done but not published goes back to needing an update when newer results come out, and its line names the earlier done quarter), then "Published models": for each model the quarter clients can download and how far it trails the results, and refreshes data/model-tracker-backup.json, the daily snapshot of the team's saved updates. Keep its output for the final report.
 - A line marked ERROR or CHECK about the calendar means an earnings event is keeping a quarter off the list or mislabelling it (for example a date that has passed but is still estimated: check whether the company reported). Fix data/events.json from the sources and run it again.
 - A line saying the saved updates are behind the snapshot or cannot be read means the team's data may have been damaged. Change nothing on the model-tracker-data branch, do not use --replace-snapshot, and report it in the email warnings and the final report.
 - Never edit, rebase, force-push or delete the model-tracker-data branch. The Model updates page is the only writer.
@@ -107,7 +107,7 @@ Fix data problems; never weaken tests to publish.
 - If neither works, say "email not sent" and why in the final report. Never claim an email was sent without a Gmail message id or Resend id, and never send to any other address.
 - Do not commit .daily-brief/.
 
-6. Finish with a short report: Hong Kong run time, result, email status (message id or error), changes with sources, the Model updates summary (how many quarters need an update, are in progress and are done but not published; name the NEW ones with their fiscal quarter; how many published models are behind the results, naming the one furthest behind), and open issues.
+6. Finish with a short report: Hong Kong run time, result, email status (message id or error), changes with sources, the Model updates summary (how many models need an update, are in progress and are done but not published; name the NEW ones with their fiscal quarter, and any that went back from done because of newer results; how many published models are behind the results, naming the one furthest behind), and open issues.
 ```
 
 ## Changing the routine

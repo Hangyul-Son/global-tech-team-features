@@ -72,8 +72,8 @@
   const star = '<span class="coverage-tag" role="img" aria-label="Coverage" title="Coverage">★</span>';
   const groupMark = item => (item.group === 'coverage' ? star : `<span class="group-tag">${escape(GROUP_LABELS[item.group] || '')}</span>`);
   const kindTag = group => (group === 'coverage' ? '<span class="group-tag coverage">★ Coverage</span>' : `<span class="group-tag">${escape(GROUP_LABELS[group] || '')}</span>`);
-  const stageName = item => (item.stage === 'upcoming' && item.analyst ? 'Planned' : item.stage === 'covered' ? `In ${item.coveredByLabel} update` : Tracker.STAGE_LABELS[item.stage]);
-  const stageTag = item => `<span class="stage-tag stage-${item.stage}"${item.stage === 'covered' ? ` title="${escape(`Its results are in the ${item.coveredByLabel} update`)}"` : ''}>${escape(stageName(item))}</span>`;
+  const stageName = item => (item.stage === 'upcoming' && item.analyst ? 'Planned' : item.stage === 'covered' ? `Rolled into ${item.coveredByLabel}` : Tracker.STAGE_LABELS[item.stage]);
+  const stageTag = item => `<span class="stage-tag stage-${item.stage}"${item.stage === 'covered' ? ` title="${escape(`Its results go out with the ${item.coveredByLabel} update`)}"` : ''}>${escape(stageName(item))}</span>`;
   const joined = (...parts) => parts.filter(Boolean).join(' · ');
 
   function timedFetch(url, init) {
@@ -238,7 +238,10 @@
     const action = { ...partial, id: newId(), by: me, at: new Date().toISOString(), today: Tracker.todayKey() };
     if (item && !action.seed) action.seed = Tracker.seedOf(item);
     const before = currentState();
-    const snapshot = before.records[action.key] ? { ...before.records[action.key] } : null;
+    // Undo puts back what was on screen; for work carried over from an earlier quarter,
+    // that is the analyst it came with.
+    const carried = action.seed && action.seed.carriedFrom ? { analyst: action.seed.analyst || null, assignedAt: action.seed.assignedAt || null } : null;
+    const snapshot = before.records[action.key] ? { ...before.records[action.key] } : carried;
     let after;
     try {
       after = Tracker.applyAction(before, action);
@@ -372,7 +375,7 @@
     $('download-csv').hidden = view !== 'history';
     $('filter-analyst').closest('label').hidden = view === 'lag'; // the lag is per model, not per analyst
     setText($('view-note'), {
-      board: 'Quarters appear here when the company has reported. Choose an analyst to start; each step records its date. Published means the updated model is published and converted to the final model. Dates are Hong Kong dates.',
+      board: 'One card per model, for its latest reported quarter. A model is ready to publish only once it has the latest results: when a company reports again, a model that was done but not published goes back to Needs update. Choose an analyst to start; each step records its date. Published means the updated model is published and converted to the final model. Dates are Hong Kong dates.',
       lag: 'Clients can only download published models. Each bar starts when results came out that the published model does not have yet and runs to today; a break in the bar is the next quarter reported. Publishing the newest quarter clears the bar. Dates are Hong Kong dates.',
       plan: 'Assign upcoming earnings ahead of time to see the workload. A planned quarter moves to In progress by itself once the company reports. Dotted rows have dates that are not company-confirmed.',
       history: 'Every quarter of every model stays here. Open a quarter to correct dates, change the analyst, add a note or see its change log.',
@@ -423,9 +426,9 @@
   function renderSidebar() {
     const summaries = Tracker.modelSummaries(derived.models, derived.items);
     const flag = model => {
-      if (model.needs) return `<span class="model-flag stage-needs" title="${escape(plural(model.needs, 'quarter needs', 'quarters need'))} an update">${model.needs}</span>`;
-      if (model.progress) return `<span class="model-flag stage-progress" title="Update in progress">${model.progress}</span>`;
-      if (model.done) return `<span class="model-flag stage-done" title="Done, waiting to be published">${model.done}</span>`;
+      // One status per model: a dot in the colour of its step.
+      const title = { needs: 'Needs update', progress: 'Update in progress', done: 'Done, ready to publish' }[model.stage];
+      if (title) return `<span class="model-flag stage-${model.stage}" role="img" title="${escape(`${title} · ${model.current.periodLabel}`)}" aria-label="${escape(title)}"></span>`;
       return '';
     };
     const row = model => `<button type="button" class="${model.group === 'coverage' ? 'coverage-company' : 'universe-company'} model-row" data-open-model="${escape(model.id)}"><span class="ticker">${escape(model.ticker)}</span><span class="company-name">${escape(model.name)}</span>${flag(model)}${model.group === 'coverage' ? '<span class="coverage-star" aria-label="Coverage">★</span>' : ''}</button>`;
@@ -509,17 +512,34 @@
       <div class="card-top"><button type="button" class="card-title" data-open-item="${escape(item.key)}" title="Open details and change log"><span class="card-ticker">${escape(item.ticker)}</span><span class="card-name">${escape(item.modelName)}</span></button><span class="card-marks">${groupMark(item)}${stepButtons(item)}</span></div>
       <div class="card-quarter">${escape(item.periodLabel)}${item.note ? `<span class="note-mark" title="${escape(item.note)}">note</span>` : ''}</div>
       <div class="card-meta">${meta}</div>
+      ${earlierLine(item)}
       ${actions ? `<div class="card-actions">${actions}</div>` : ''}
     </article>`;
   }
 
+  // The model's earlier unfinished work, rolled into this quarter's update.
+  function earlierText(item) {
+    const earlier = item.earlier;
+    if (!earlier) return '';
+    if (item.carriedFrom === earlier.key) return `Carried over from ${earlier.periodLabel}`;
+    if (earlier.baseStage === 'done') return `${earlier.periodLabel} ${joined(`done ${dayShort(earlier.doneAt)}`, earlier.analyst)}, not published`;
+    return `${earlier.periodLabel} was in progress${earlier.analyst ? ` with ${earlier.analyst}` : ''}`;
+  }
+  function earlierLine(item) {
+    const text = earlierText(item);
+    if (!text) return '';
+    const title = item.carriedFrom ? 'Newer results came out while this update was in progress: it now includes them' : `Newer results came out before it was published: the ${item.periodLabel} update includes them`;
+    return `<button type="button" class="card-earlier" data-open-item="${escape(item.earlier.key)}" title="${escape(title)}">${escape(text)}</button>`;
+  }
+
   function renderBoard(filter) {
-    const items = derived.items.filter(item => item.tracked && matches(item, filter));
+    // One card per model: its latest reported quarter.
+    const items = Tracker.currentItems(derived.items).filter(item => item.tracked && matches(item, filter));
     const columns = [
-      { stage: 'needs', title: 'Needs update', hint: 'Longest waiting first', empty: 'Nothing is waiting for an update.', items: Tracker.itemsInStage(items, 'needs') },
-      { stage: 'progress', title: 'In progress', hint: 'Assigned, being updated', empty: 'No update is in progress.', items: Tracker.itemsInStage(items, 'progress') },
-      { stage: 'done', title: 'Done · to publish', hint: 'Updated, not yet published', empty: 'Nothing is waiting to be published.', items: Tracker.itemsInStage(items, 'done') },
-      { stage: 'published', title: 'Published', hint: `Last ${Tracker.PUBLISHED_WINDOW_DAYS} days · older in History`, empty: `Nothing published in the last ${Tracker.PUBLISHED_WINDOW_DAYS} days.`, items: Tracker.recentlyPublished(items, derived.today) },
+      { stage: 'needs', title: 'Needs update', hint: 'Latest results not in the model yet · longest wait first', empty: 'No model is waiting for an update.', items: Tracker.itemsInStage(items, 'needs') },
+      { stage: 'progress', title: 'In progress', hint: 'Being updated with the latest results', empty: 'No update is in progress.', items: Tracker.itemsInStage(items, 'progress') },
+      { stage: 'done', title: 'Done · to publish', hint: 'Has the latest results, ready to publish', empty: 'No model is waiting to be published.', items: Tracker.itemsInStage(items, 'done') },
+      { stage: 'published', title: 'Published', hint: 'Clients have the latest results', empty: 'No model is published with the latest results.', items: Tracker.itemsInStage(items, 'published') },
     ];
     const waiting = !loaded && !loadError;
     paint($('board-panel'), columns.map(column => `<section class="board-column stage-${column.stage}" aria-labelledby="column-${column.stage}">
@@ -529,7 +549,7 @@
     </section>`).join(''));
     const [needs, progress, done] = columns.map(column => column.items.length);
     const oldest = columns[0].items[0];
-    setText($('results-count'), waiting ? '' : `${plural(needs, 'needs', 'need')} update · ${progress} in progress · ${done} to publish${oldest && oldest.waitingDays !== null ? ` · longest wait ${oldest.ticker} ${days(oldest.waitingDays)}` : ''}`);
+    setText($('results-count'), waiting ? '' : `${plural(needs, 'model needs', 'models need')} update · ${progress} in progress · ${done} to publish${oldest && oldest.waitingDays !== null ? ` · longest wait ${oldest.ticker} ${days(oldest.waitingDays)}` : ''}`);
   }
 
   // ---- lag: the quarter clients can download, and how long it has trailed the results ----
@@ -542,7 +562,13 @@
   function lagNote(entry) {
     const item = entry.item;
     if (!item) return 'Not on the tracker';
-    if (item.stage === 'covered') return `Its results are in the ${item.coveredByLabel} update`;
+    if (item.stage === 'covered') {
+      const rolled = `rolled into the ${item.coveredByLabel} update`;
+      if (item.baseStage === 'done') return `${joined(item.analyst ? `Done by ${item.analyst}` : 'Done', dayShort(item.doneAt))}, not published; ${rolled}`;
+      if (item.baseStage === 'progress') return `Was in progress${item.analyst ? ` with ${item.analyst}` : ''}; ${rolled}`;
+      const by = itemByKey(item.coveredBy);
+      return `Its results ${by && (by.stage === 'done' || by.stage === 'published') ? 'are in' : 'go into'} the ${item.coveredByLabel} update`;
+    }
     if (item.stage === 'done') return `${joined(item.analyst ? `Done by ${item.analyst}` : 'Done', dayShort(item.doneAt))}, not published yet`;
     if (item.stage === 'progress') return `In progress with ${item.analyst}`;
     return 'Needs update, nobody assigned';
@@ -855,6 +881,7 @@
       case 'edit': what = `edited ${Object.entries(entry.changes || {}).map(([field, pair]) => `${escape(names[field] || field)}: ${escape(show(pair[0]))} → ${escape(show(pair[1]))}`).join('; ') || 'details'}`; break;
       default: what = escape(entry.action || 'changed');
     }
+    if (entry.carriedFrom) what += ` <span class="blank">(work carried over from ${escape(Tracker.formatPeriod(String(entry.carriedFrom).split(':').pop()))})</span>`;
     return `<li><time datetime="${escape(entry.at || '')}">${escape(instant(entry.at))}</time><span><b>${who}</b> ${what}</span></li>`;
   }
 
@@ -870,7 +897,12 @@
     else facts.push(`<dt>Earnings date</dt><dd>Not announced${item.approxDate ? ` · around ${escape(monthYear(item.approxDate))}` : ''}</dd>`);
     if (item.eventTitle) facts.push(`<dt>Calendar event</dt><dd>${escape(item.eventTitle)}${source ? ` · <a href="${escape(source)}" target="_blank" rel="noopener noreferrer">source ↗</a>` : ''}</dd>`);
     if (item.manual) facts.push('<dt>Origin</dt><dd>Added by hand (not from the earnings calendar)</dd>');
-    if (item.stage === 'covered') facts.push(`<dt>Covered by</dt><dd>The ${escape(item.coveredByLabel)} update, which includes these results · <button type="button" class="row-link" data-open-item="${escape(item.coveredBy)}">open it</button></dd>`);
+    if (item.stage === 'covered') {
+      const by = itemByKey(item.coveredBy);
+      const finished = by && (by.stage === 'done' || by.stage === 'published');
+      facts.push(`<dt>Rolled into</dt><dd>The ${escape(item.coveredByLabel)} update, which ${finished ? 'includes' : 'will include'} these results${item.baseStage === 'done' ? '. This update was not published before the newer results came out' : ''} · <button type="button" class="row-link" data-open-item="${escape(item.coveredBy)}">open it</button></dd>`);
+    }
+    if (item.earlier) facts.push(`<dt>Earlier work</dt><dd>${escape(earlierText(item))}${item.carriedFrom ? ' (the analyst stays on the model)' : ''} · <button type="button" class="row-link" data-open-item="${escape(item.earlier.key)}">open it</button></dd>`);
     const moves = [];
     const stage = item.baseStage || item.stage; // a covered quarter keeps the steps it was at
     if (editable) {
@@ -926,7 +958,9 @@
     const reported = item => (item.reported ? cellDay(item.earningsDate) : item.earningsDate ? `<span class="blank">due ${escape(dayFull(item.earningsDate))}</span>` : '<span class="blank">not announced</span>');
     paint($('model-detail'), `<p class="dialog-tags">${kindTag(model ? model.group : 'former')}</p>
       <h2 id="model-title">${escape(name)} <span class="model-id">${escape(ticker)}</span></h2>
-      <p>${last ? `Last updated: ${escape(last.periodLabel)}${last.analyst ? ` by ${escape(last.analyst)}` : ''}, ${last.publishedAt ? `published ${escape(dayFull(last.publishedAt))}` : `done ${escape(dayFull(last.doneAt))}, not yet published`}.` : 'No update has been logged for this model yet.'}</p>${sees}
+      <p>${last ? `Last updated: ${escape(last.periodLabel)}${last.analyst ? ` by ${escape(last.analyst)}` : ''}, ${last.publishedAt ? `published ${escape(dayFull(last.publishedAt))}` : `done ${escape(dayFull(last.doneAt))}, not yet published`}.` : 'No update has been logged for this model yet.'}</p>
+${sees}
+      ${summary && summary.current ? `<p>Now: ${stageTag(summary.current)} for ${escape(summary.current.periodLabel)}${summary.current.analyst && summary.current.stage !== 'needs' ? ` · ${escape(summary.current.analyst)}` : ''}</p>` : ''}
       <div class="table-scroll"><table class="data-table model-table"><caption class="sr-only">All quarters of ${escape(name)}</caption>
       <thead><tr><th scope="col">Quarter</th><th scope="col">Status</th><th scope="col">Analyst</th><th scope="col">Reported</th><th scope="col">Done</th><th scope="col">Published</th></tr></thead>
       <tbody data-list="model">${items.map(item => `<tr data-key="${escape(item.key)}"><td><button type="button" class="row-link" data-open-item="${escape(item.key)}">${escape(item.periodLabel)}</button></td><td>${stageTag(item)}</td><td>${item.analyst ? escape(item.analyst) : '<span class="blank">—</span>'}</td><td>${reported(item)}</td><td>${cellDay(item.doneAt)}</td><td>${cellDay(item.publishedAt)}</td></tr>`).join('')}</tbody></table></div>

@@ -7,6 +7,10 @@
  * with an item (who took it, when it was done, when it was published) is a "record" in
  * the saved tracker state. Records are never deleted, and every change is appended to
  * the record's log.
+ *
+ * The board shows one entry per model: its current quarter (the newest one reported).
+ * A model is ready to publish only when that quarter is done; earlier unfinished work is
+ * rolled into it (see settleModels).
  */
 (function (root, factory) {
   const calendar = root.GlobalTechCalendar || (typeof require === 'function' ? require('./calendar-utils.js') : null);
@@ -24,7 +28,7 @@
     done: 'Done',
     published: 'Published',
     skipped: 'No update needed',
-    covered: 'In a later update',
+    covered: 'Rolled into a later update',
   };
   // A placeholder for the quarter after the last known one sits about a quarter later.
   const QUARTER_DAYS = 91;
@@ -285,42 +289,66 @@
       item.baseStage = item.stage;
       item.coveredBy = null;
       item.coveredByLabel = null;
-      item.waitingDays = null;
-      if ((item.stage === 'needs' || item.stage === 'progress') && item.earningsDate) item.waitingDays = Math.max(0, daysBetween(item.earningsDate, today));
-      if (item.stage === 'done') item.waitingDays = Math.max(0, daysBetween(item.doneAt, today));
+      item.current = false;
+      item.carriedFrom = null;
+      item.earlier = null;
       item.sortDate = item.earningsDate || item.approxDate || null;
     }
-    coverEarlierQuarters(items);
+    settleModels(items);
+    for (const item of items) setWaiting(item, today);
     return { models, items, problems, today };
   }
 
-  // A quarter whose results are already in a later update has no work of its own left: a
-  // later quarter went out published (so did these results), or nobody has taken it yet and
-  // a later quarter is done. It leaves the board; History says which update includes it.
-  function coverEarlierQuarters(items) {
+  function setWaiting(item, today) {
+    item.waitingDays = null;
+    if ((item.stage === 'needs' || item.stage === 'progress') && item.earningsDate) item.waitingDays = Math.max(0, daysBetween(item.earningsDate, today));
+    if (item.stage === 'done') item.waitingDays = Math.max(0, daysBetween(item.doneAt, today));
+  }
+
+  // One model, one status. A model is only ready to publish when it holds the latest
+  // results, so its status is that of its newest reported quarter (a quarter marked "no
+  // update needed" is passed over): the model's current quarter. Unfinished work on an
+  // earlier quarter is rolled into the current one: an earlier update that was done but
+  // never published is not ready to publish any more once newer results are out. History
+  // keeps each quarter and says which update it was rolled into.
+  function settleModels(items) {
     const byModel = new Map();
     for (const item of items) {
       if (!parsePeriod(item.period)) continue;
       if (!byModel.has(item.model)) byModel.set(item.model, []);
       byModel.get(item.model).push(item);
     }
-    const latest = (list, stages) => list.filter(item => stages.includes(item.stage))
-      .reduce((best, item) => (!best || comparePeriods(item.period, best.period) > 0 ? item : best), null);
+    const newest = list => list.reduce((best, item) => (!best || comparePeriods(item.period, best.period) > 0 ? item : best), null);
     for (const own of byModel.values()) {
-      const published = latest(own, ['published']);
-      const finished = latest(own, ['published', 'done']);
+      const current = newest(own.filter(item => item.reported && !item.placeholder && item.stage !== 'skipped'));
+      if (!current) continue;
+      current.current = true;
+      const rolled = [];
       for (const item of own) {
-        let by = null;
-        if (published && ['needs', 'progress', 'done'].includes(item.stage) && comparePeriods(item.period, published.period) < 0) by = published;
-        else if (finished && item.stage === 'needs' && comparePeriods(item.period, finished.period) < 0) by = finished;
-        if (!by) continue;
+        if (!['needs', 'progress', 'done'].includes(item.stage) || comparePeriods(item.period, current.period) >= 0) continue;
         item.stage = 'covered';
-        item.coveredBy = by.key;
-        item.coveredByLabel = by.periodLabel;
-        item.waitingDays = null;
+        item.coveredBy = current.key;
+        item.coveredByLabel = current.periodLabel;
+        rolled.push(item);
+      }
+      // The latest earlier work, for the card: "Q3 FY2026 done 9 Dec, not published".
+      current.earlier = newest(rolled.filter(item => item.baseStage === 'progress' || item.baseStage === 'done'));
+      // Someone still working on the model when newer results came out goes on working on
+      // it: the current quarter is theirs until anyone changes it. Nothing is saved for
+      // this until the next click on the model.
+      const working = newest(rolled.filter(item => item.baseStage === 'progress'));
+      if (working && !current.record && current.stage === 'needs') {
+        current.analyst = working.analyst;
+        current.assignedAt = working.assignedAt;
+        current.carriedFrom = working.key;
+        current.stage = 'progress';
+        current.baseStage = 'progress';
       }
     }
   }
+
+  // The one entry per model that the board shows: its current quarter.
+  function currentItems(items) { return items.filter(item => item.current); }
 
   function stageOf(item) {
     if (item.publishedAt) return 'published';
@@ -358,8 +386,9 @@
       period: seed.period,
       eventId: seed.eventId || null,
       earningsDate: isDay(seed.earningsDate) ? seed.earningsDate : null,
-      analyst: null,
-      assignedAt: null,
+      // Work carried over from an earlier quarter starts with that quarter's analyst.
+      analyst: seed.carriedFrom && typeof seed.analyst === 'string' ? seed.analyst : null,
+      assignedAt: seed.carriedFrom && isDay(seed.assignedAt) ? seed.assignedAt : null,
       doneAt: null,
       publishedAt: null,
       skippedAt: null,
@@ -368,7 +397,9 @@
     };
   }
   function seedOf(item) {
-    return { model: item.model, modelName: item.modelName, period: item.period, eventId: item.eventId || null, earningsDate: item.earningsDate || null };
+    const seed = { model: item.model, modelName: item.modelName, period: item.period, eventId: item.eventId || null, earningsDate: item.earningsDate || null };
+    if (item.carriedFrom && !item.record) Object.assign(seed, { carriedFrom: item.carriedFrom, analyst: item.analyst || null, assignedAt: item.assignedAt || null });
+    return seed;
   }
   function fail(message) {
     const error = new Error(message);
@@ -406,6 +437,7 @@
     const today = isDay(action.today) ? action.today : todayKey(action.at ? new Date(action.at) : new Date());
     const entry = { at: action.at || new Date().toISOString(), by: action.by || 'Unknown', action: action.type };
     if (action.id) entry.id = action.id;
+    if (!existing && record.analyst && action.seed.carriedFrom) entry.carriedFrom = action.seed.carriedFrom;
     const before = existing || blankRecord(action.seed);
 
     switch (action.type) {
@@ -586,14 +618,18 @@
   function modelSummaries(models, items) {
     return models.map(model => {
       const own = items.filter(item => item.model === model.id);
-      const open = own.filter(item => ['needs', 'progress', 'done'].includes(item.stage));
-      const finished = own.filter(item => item.stage === 'published' || item.stage === 'done')
+      const current = own.find(item => item.current) || null;
+      const stage = current ? current.stage : null;
+      // The newest quarter anyone finished, even one rolled into a later update since.
+      const finished = own.filter(item => item.baseStage === 'published' || item.baseStage === 'done')
         .sort((a, b) => comparePeriods(b.period, a.period))[0] || null;
       return {
         ...model,
-        needs: open.filter(item => item.stage === 'needs').length,
-        progress: open.filter(item => item.stage === 'progress').length,
-        done: open.filter(item => item.stage === 'done').length,
+        current,
+        stage,
+        needs: stage === 'needs' ? 1 : 0,
+        progress: stage === 'progress' ? 1 : 0,
+        done: stage === 'done' ? 1 : 0,
         lastUpdated: finished,
         hasEarnings: own.some(item => !item.placeholder),
       };
@@ -654,7 +690,7 @@
     const header = ['Ticker', 'Model', 'Group', 'Fiscal quarter', 'Earnings date (HKT)', 'Status', 'Analyst', 'Assigned', 'Done', 'Published', 'Note'];
     const groups = { coverage: 'Coverage', others: 'Others', former: 'No longer tracked' };
     const rows = items.filter(item => !item.placeholder).sort((a, b) => a.modelName.localeCompare(b.modelName) || comparePeriods(b.period, a.period)).map(item => [
-      item.ticker || item.model, item.modelName, groups[item.group] || item.group, item.periodLabel, item.earningsDate || '', item.stage === 'covered' ? `In the ${item.coveredByLabel} update` : STAGE_LABELS[item.stage] || item.stage,
+      item.ticker || item.model, item.modelName, groups[item.group] || item.group, item.periodLabel, item.earningsDate || '', item.stage === 'covered' ? `Rolled into the ${item.coveredByLabel} update` : STAGE_LABELS[item.stage] || item.stage,
       item.analyst || '', item.assignedAt || '', item.doneAt || '', item.publishedAt || '', item.note || '',
     ]);
     return [header, ...rows].map(row => row.map(csvCell).join(',')).join('\r\n') + '\r\n';
@@ -665,7 +701,7 @@
     isDay, todayKey, addDays, daysBetween,
     parsePeriod, formatPeriod, nextPeriod, comparePeriods, recordKey,
     isReported, earningsDay, listing, trackedModels,
-    emptyState, normalizeState, buildItems, stageOf, compareItems, itemsInStage, recentlyPublished,
+    emptyState, normalizeState, buildItems, stageOf, compareItems, itemsInStage, recentlyPublished, currentItems,
     seedOf, applyAction, applyActions, applyBatch, stampSave, describeAction,
     workload, modelSummaries, lagSummaries, compareLag, toCSV,
   };
