@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 49,
+ "rev": 50,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -1075,7 +1075,7 @@
    "period": "FY2027-Q1",
    "eventId": null,
    "earningsDate": "2026-09-11",
-   "analyst": "Kartikeye Nigam",
+   "analyst": "Hangyul Son",
    "assignedAt": "2026-12-12",
    "doneAt": null,
    "publishedAt": null,
@@ -1114,6 +1114,13 @@
      "action": "reopen",
      "id": "5c8407db9d9b",
      "to": "progress"
+    },
+    {
+     "at": "2026-12-12T00:16:36.684Z",
+     "by": "Kartikeye Nigam",
+     "action": "assign",
+     "id": "3da8d49a0e67",
+     "analyst": "Hangyul Son"
     }
    ],
    "manual": true
@@ -1314,6 +1321,6 @@
    ]
   }
  },
- "updatedAt": "2026-12-12T00:16:24.756Z",
+ "updatedAt": "2026-12-12T00:16:38.531Z",
  "updatedBy": "Kartikeye Nigam"
 }
