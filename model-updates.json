@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 52,
+ "rev": 53,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -1348,8 +1348,30 @@
      "analyst": "Hangyul Son"
     }
    ]
+  },
+  "TSM:FY2026-Q4": {
+   "model": "TSM",
+   "modelName": "TSMC",
+   "period": "FY2026-Q4",
+   "eventId": "TSM-2027-01-earnings",
+   "earningsDate": "2027-01-21",
+   "analyst": "Hangyul Son",
+   "assignedAt": "2026-12-12",
+   "doneAt": null,
+   "publishedAt": null,
+   "skippedAt": null,
+   "note": "",
+   "log": [
+    {
+     "at": "2026-12-12T00:16:55.915Z",
+     "by": "Kartikeye Nigam",
+     "action": "assign",
+     "id": "4d7e9b18e2eb",
+     "analyst": "Hangyul Son"
+    }
+   ]
   }
  },
- "updatedAt": "2026-12-12T00:16:52.579Z",
+ "updatedAt": "2026-12-12T00:16:57.072Z",
  "updatedBy": "Kartikeye Nigam"
 }
