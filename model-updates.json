@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 48,
+ "rev": 49,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -1076,8 +1076,8 @@
    "eventId": null,
    "earningsDate": "2026-09-11",
    "analyst": "Kartikeye Nigam",
-   "assignedAt": null,
-   "doneAt": "2026-12-09",
+   "assignedAt": "2026-12-12",
+   "doneAt": null,
    "publishedAt": null,
    "skippedAt": null,
    "note": "Done before 9 Dec 2026 (exact date not recorded); entered from the team's records.",
@@ -1107,6 +1107,13 @@
        "Done before 9 Dec 2026 (exact date not recorded); entered from the team's records."
       ]
      }
+    },
+    {
+     "at": "2026-12-12T00:16:23.575Z",
+     "by": "Kartikeye Nigam",
+     "action": "reopen",
+     "id": "5c8407db9d9b",
+     "to": "progress"
     }
    ],
    "manual": true
@@ -1307,6 +1314,6 @@
    ]
   }
  },
- "updatedAt": "2026-12-12T00:16:18.055Z",
+ "updatedAt": "2026-12-12T00:16:24.756Z",
  "updatedBy": "Kartikeye Nigam"
 }
