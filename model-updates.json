@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 47,
+ "rev": 48,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -10,7 +10,7 @@
    "earningsDate": "2026-10-15",
    "analyst": "Hangyul Son",
    "assignedAt": "2026-12-08",
-   "doneAt": "2026-12-08",
+   "doneAt": null,
    "publishedAt": null,
    "skippedAt": null,
    "note": "",
@@ -28,6 +28,13 @@
      "action": "done",
      "id": "ecd409488a95",
      "date": "2026-12-08"
+    },
+    {
+     "at": "2026-12-12T00:16:16.933Z",
+     "by": "Kartikeye Nigam",
+     "action": "reopen",
+     "id": "1274977f188a",
+     "to": "progress"
     }
    ]
   },
@@ -1300,6 +1307,6 @@
    ]
   }
  },
- "updatedAt": "2026-12-12T00:08:30.599Z",
+ "updatedAt": "2026-12-12T00:16:18.055Z",
  "updatedBy": "Kartikeye Nigam"
 }
