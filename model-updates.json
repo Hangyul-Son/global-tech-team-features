@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 51,
+ "rev": 52,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -1326,8 +1326,30 @@
      "date": "2026-12-12"
     }
    ]
+  },
+  "ORCL:FY2027-Q2": {
+   "model": "ORCL",
+   "modelName": "Oracle",
+   "period": "FY2027-Q2",
+   "eventId": "ORCL-2026-12-earnings",
+   "earningsDate": "2026-12-15",
+   "analyst": "Hangyul Son",
+   "assignedAt": "2026-12-12",
+   "doneAt": null,
+   "publishedAt": null,
+   "skippedAt": null,
+   "note": "",
+   "log": [
+    {
+     "at": "2026-12-12T00:16:51.651Z",
+     "by": "Kartikeye Nigam",
+     "action": "assign",
+     "id": "0811eb223984",
+     "analyst": "Hangyul Son"
+    }
+   ]
   }
  },
- "updatedAt": "2026-12-12T00:16:44.374Z",
+ "updatedAt": "2026-12-12T00:16:52.579Z",
  "updatedBy": "Kartikeye Nigam"
 }
