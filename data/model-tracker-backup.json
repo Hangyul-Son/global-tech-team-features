@@ -1,13 +1,13 @@
 {
- "snapshotAt": "2026-12-11T18:49:04.739Z",
+ "snapshotAt": "2026-12-12T18:47:55.911Z",
  "source": {
   "branch": "model-tracker-data",
   "path": "model-updates.json",
-  "commit": "a4325db80c698d6a0bc44c5d83d5198c2c5905bc"
+  "commit": "66462e069fcc9c2ae0529de45a14a75a3b8ec4a2"
  },
  "state": {
   "schemaVersion": 1,
-  "rev": 46,
+  "rev": 54,
   "records": {
    "TSM:FY2026-Q3": {
     "model": "TSM",
@@ -17,7 +17,7 @@
     "earningsDate": "2026-10-15",
     "analyst": "Hangyul Son",
     "assignedAt": "2026-12-08",
-    "doneAt": "2026-12-08",
+    "doneAt": "2026-12-12",
     "publishedAt": null,
     "skippedAt": null,
     "note": "",
@@ -35,6 +35,20 @@
       "action": "done",
       "id": "ecd409488a95",
       "date": "2026-12-08"
+     },
+     {
+      "at": "2026-12-12T00:16:16.933Z",
+      "by": "Kartikeye Nigam",
+      "action": "reopen",
+      "id": "1274977f188a",
+      "to": "progress"
+     },
+     {
+      "at": "2026-12-12T01:14:15.314Z",
+      "by": "Kartikeye Nigam",
+      "action": "done",
+      "id": "c91b723b03a4",
+      "date": "2026-12-12"
      }
     ]
    },
@@ -1076,8 +1090,8 @@
     "eventId": null,
     "earningsDate": "2026-09-11",
     "analyst": "Kartikeye Nigam",
-    "assignedAt": null,
-    "doneAt": "2026-12-09",
+    "assignedAt": "2026-12-12",
+    "doneAt": null,
     "publishedAt": null,
     "skippedAt": null,
     "note": "Done before 9 Dec 2026 (exact date not recorded); entered from the team's records.",
@@ -1107,6 +1121,27 @@
         "Done before 9 Dec 2026 (exact date not recorded); entered from the team's records."
        ]
       }
+     },
+     {
+      "at": "2026-12-12T00:16:23.575Z",
+      "by": "Kartikeye Nigam",
+      "action": "reopen",
+      "id": "5c8407db9d9b",
+      "to": "progress"
+     },
+     {
+      "at": "2026-12-12T00:16:36.684Z",
+      "by": "Kartikeye Nigam",
+      "action": "assign",
+      "id": "3da8d49a0e67",
+      "analyst": "Hangyul Son"
+     },
+     {
+      "at": "2026-12-12T00:16:39.404Z",
+      "by": "Kartikeye Nigam",
+      "action": "assign",
+      "id": "6419b2784ade",
+      "analyst": "Kartikeye Nigam"
      }
     ],
     "manual": true
@@ -1285,7 +1320,7 @@
     "earningsDate": "2026-12-10",
     "analyst": "Shaun Sarker",
     "assignedAt": "2026-12-11",
-    "doneAt": null,
+    "doneAt": "2026-12-12",
     "publishedAt": null,
     "skippedAt": null,
     "note": "",
@@ -1296,11 +1331,62 @@
       "action": "assign",
       "id": "d63f4d89bc24",
       "analyst": "Shaun Sarker"
+     },
+     {
+      "at": "2026-12-12T00:08:29.003Z",
+      "by": "Kartikeye Nigam",
+      "action": "done",
+      "id": "84eddbde9949",
+      "date": "2026-12-12"
+     }
+    ]
+   },
+   "ORCL:FY2027-Q2": {
+    "model": "ORCL",
+    "modelName": "Oracle",
+    "period": "FY2027-Q2",
+    "eventId": "ORCL-2026-12-earnings",
+    "earningsDate": "2026-12-15",
+    "analyst": "Hangyul Son",
+    "assignedAt": "2026-12-12",
+    "doneAt": null,
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-12T00:16:51.651Z",
+      "by": "Kartikeye Nigam",
+      "action": "assign",
+      "id": "0811eb223984",
+      "analyst": "Hangyul Son"
+     }
+    ]
+   },
+   "TSM:FY2026-Q4": {
+    "model": "TSM",
+    "modelName": "TSMC",
+    "period": "FY2026-Q4",
+    "eventId": "TSM-2027-01-earnings",
+    "earningsDate": "2027-01-21",
+    "analyst": "Hangyul Son",
+    "assignedAt": "2026-12-12",
+    "doneAt": null,
+    "publishedAt": null,
+    "skippedAt": null,
+    "note": "",
+    "log": [
+     {
+      "at": "2026-12-12T00:16:55.915Z",
+      "by": "Kartikeye Nigam",
+      "action": "assign",
+      "id": "4d7e9b18e2eb",
+      "analyst": "Hangyul Son"
      }
     ]
    }
   },
-  "updatedAt": "2026-12-11T04:21:55.141Z",
-  "updatedBy": "Hangyul Son"
+  "updatedAt": "2026-12-12T01:14:16.764Z",
+  "updatedBy": "Kartikeye Nigam"
  }
 }
