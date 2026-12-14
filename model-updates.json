@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 54,
+ "rev": 55,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -108,7 +108,7 @@
    "earningsDate": "2026-11-18",
    "analyst": "Hitanshu Saini",
    "assignedAt": "2026-12-11",
-   "doneAt": null,
+   "doneAt": "2026-12-15",
    "publishedAt": null,
    "skippedAt": null,
    "note": "",
@@ -161,6 +161,13 @@
      "action": "assign",
      "id": "91885d4f0a8e",
      "analyst": "Hitanshu Saini"
+    },
+    {
+     "at": "2026-12-14T16:17:28.603Z",
+     "by": "Kartikeye Nigam",
+     "action": "done",
+     "id": "f26ac9ed7053",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -1379,6 +1386,6 @@
    ]
   }
  },
- "updatedAt": "2026-12-12T01:14:16.764Z",
+ "updatedAt": "2026-12-14T16:17:29.786Z",
  "updatedBy": "Kartikeye Nigam"
 }
