@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-19",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-12-16T18:47:00Z",
+  "lastAttempt": "2026-12-18T18:43:00Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -1059,18 +1059,18 @@
       "companies": [
         "MU"
       ],
-      "title": "Micron Q1 FY2027 earnings webcast — December 17, 2:30 PM Mountain",
+      "title": "Micron Q1 FY2027 results · revenue $63.6bn; Q2 guide $68.0bn ± $1.5bn, ~87% gross margin",
       "type": "Earnings",
       "status": "confirmed",
       "date": "2026-12-17",
       "endDate": null,
       "window": null,
       "time": "2:30 p.m. MT call (December 18, 05:30 Hong Kong)",
-      "sourceUrl": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
-      "sourceLabel": "Micron official November 19, 2026 Q1 FY2027 earnings call notice",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
-      "verifiedAt": "2026-11-20T17:07:14.977Z",
-      "basis": "On November 19, Micron officially announced a fiscal FIRST QUARTER earnings conference call for THURSDAY December 17, 2026 at 2:30 p.m. US Mountain time (MST, 21:30 UTC, Friday December 18 05:30 Hong Kong). Supersedes the previously displayed provider ESTIMATE of December 23. No fiscal Q1 results, guidance, or earnings release time beyond the webcast has been announced in this source. Rechecked December 7 on Micron's IR press-release feed: \"will hold its fiscal first quarter earnings conference call on Thursday, Dec. 17, 2026, at 2:30 p.m. Mountain time.\" The call time is now normalized (21:30 UTC).",
+      "sourceUrl": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "sourceLabel": "Micron IR · Reports Record Results for the First Quarter of Fiscal 2027 (Dec 17)",
+      "sourceCheckedAt": "2026-12-18T18:43:00Z",
+      "verifiedAt": "2026-12-18T18:43:00Z",
+      "basis": "On November 19, Micron officially announced a fiscal FIRST QUARTER earnings conference call for THURSDAY December 17, 2026 at 2:30 p.m. US Mountain time (MST, 21:30 UTC, Friday December 18 05:30 Hong Kong). Supersedes the previously displayed provider ESTIMATE of December 23. No fiscal Q1 results, guidance, or earnings release time beyond the webcast has been announced in this source. Rechecked December 7 on Micron's IR press-release feed: \"will hold its fiscal first quarter earnings conference call on Thursday, Dec. 17, 2026, at 2:30 p.m. Mountain time.\" The call time is now normalized (21:30 UTC). Dec 18 update (read release): Micron's results release (IR feed 4:01 p.m. ET, matching the 8-K accepted 21:02 UTC) reports \"Revenue of $63.61 billion versus $54.23 billion for the prior quarter and $13.64 billion for the same period last year\", GAAP EPS of $41.19 and non-GAAP EPS of $39.93 per diluted share. Fiscal Q2 outlook: revenue \"$68.0 billion ± $1.5 billion\", gross margin \"Approximately 87%\", diluted EPS $43.15 ± $1.00 (GAAP) and $43.50 ± $1.00 (non-GAAP). The board \"authorized a $36.00 billion increase\" in the buyback and declared \"a quarterly dividend of $0.15 per share, payable in cash on January 13, 2027\". Stock Analysis showed MU at $809.87 (-5.81%) at 1:39 p.m. EST on December 18; the closing price was not checked.",
       "importance": "Official HBM/DRAM supply, AI memory pricing and FY27 guidance catalyst; previously inaccurate December 23 estimate replaced.",
       "sources": [
         {
@@ -1078,6 +1078,12 @@
           "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
           "kind": "official",
           "checkedAt": "2026-12-16T18:47:00Z"
+        },
+        {
+          "label": "Micron IR · Q1 FY2027 results (Dec 17)",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-18T18:43:00Z"
         }
       ],
       "dateConflict": "Micron's November 19 announcement (December 17) supersedes earlier provider estimates of December 16 (Stock Analysis) and December 23 (MarketBeat).",
@@ -6456,9 +6462,9 @@
       "time": null,
       "sourceUrl": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero",
       "sourceLabel": "CrowdStrike official transaction terms",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-18T18:43:00Z",
       "verifiedAt": null,
-      "basis": "CrowdStrike says the Zscaler acquisition is expected to close in the second half of CrowdStrike fiscal 2028, subject to Zscaler shareholder approval, regulatory approvals and customary closing conditions. No exact closing date is announced. Keep this as an undated transaction watchpoint; do not convert the fiscal-half target into an invented day or imply the deal has closed. A Zscaler employee FAQ filed under Rule 425 on December 15 adds: \"the pre-close period is expected to continue well into 2027\".",
+      "basis": "CrowdStrike says the Zscaler acquisition is expected to close in the second half of CrowdStrike fiscal 2028, subject to Zscaler shareholder approval, regulatory approvals and customary closing conditions. No exact closing date is announced. Keep this as an undated transaction watchpoint; do not convert the fiscal-half target into an invented day or imply the deal has closed. A Zscaler employee FAQ filed under Rule 425 on December 15 adds: \"the pre-close period is expected to continue well into 2027\". CrowdStrike's Rule 425 filing of December 17 (transcript of the December 16 Kurtz/Chaudhry briefing) repeats: \"The transaction is expected to close in the second half of CrowdStrike's fiscal year 2028.\"",
       "importance": "Track shareholder vote, antitrust/regulatory review, closing conditions, exchange ratio and integration milestones.",
       "sources": [
         {
@@ -6472,6 +6478,12 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000272/employeefaqupdate2121526.htm",
           "kind": "official",
           "checkedAt": "2026-12-16T18:47:00Z"
+        },
+        {
+          "label": "CrowdStrike Form 425 (SEC) · Kurtz/Chaudhry briefing transcript (Dec 17)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926138010/tm2630454d24_425.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-18T18:43:00Z"
         }
       ]
     },
@@ -8308,7 +8320,7 @@
       "endDate": null,
       "window": null,
       "time": null,
-      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "sourceCheckedAt": "2026-12-18T18:43:00Z",
       "id": "spacex-lockup-2027-06-12",
       "companies": [
         "SPACEX"
@@ -8319,7 +8331,7 @@
       "date": "2027-06-12",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
       "sourceLabel": "SpaceX IPO prospectus (SEC) · lock-up schedule",
-      "basis": "SpaceX's IPO prospectus lists June 12, 2027 (366th day after the date of the prospectus) for \"Up to 351.9 million shares of Class A common stock, representing 20% of the shares subject to the extended lock-up period (other than Mr. Musk)\" and \"Up to 6.4 billion shares of Class A common stock, representing all shares held by Mr. Musk\". Earliest date available for sale; actual selling is not implied.",
+      "basis": "SpaceX's IPO prospectus lists June 12, 2027 (366th day after the date of the prospectus) for \"Up to 351.9 million shares of Class A common stock, representing 20% of the shares subject to the extended lock-up period (other than Mr. Musk)\" and \"Up to 6.4 billion shares of Class A common stock, representing all shares held by Mr. Musk\". Earliest date available for sale; actual selling is not implied. Dec 18 check (media-reported): Stock Analysis (Dec 17, 12:44 a.m. ET) reports a lock-up waiver letting Elon Musk give SpaceX shares to children's Trump Accounts from December 18; it says the waiver \"covers only the shares Musk gives to the accounts and doesn't free him to sell\" and that his lock-up still ends in June 2027. No SpaceX filing or IR release was found, so the date and share counts above are unchanged.",
       "importance": "Share-supply overhang and float expansion for SPCX.",
       "sources": [
         {
@@ -8327,6 +8339,12 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
           "kind": "official",
           "checkedAt": "2026-12-01T18:46:19Z"
+        },
+        {
+          "label": "Stock Analysis · Musk gets waiver to gift SpaceX shares to Trump Accounts (Dec 17)",
+          "url": "https://stockanalysis.com/news/spacex-waives-musk-lockup-trump-accounts/",
+          "kind": "report",
+          "checkedAt": "2026-12-18T18:43:00Z"
         }
       ],
       "verifiedAt": "2026-12-01T18:46:19Z"
@@ -10134,7 +10152,7 @@
       "companies": [
         "NVDA"
       ],
-      "title": "Commerce Secretary Lutnick testifies at Senate Banking Committee hearing on U.S. export controls · media-reported",
+      "title": "Commerce Secretary Lutnick testifies at Senate Banking Committee hearing on U.S. export controls · took place (media-reported)",
       "type": "Governance",
       "status": "reported",
       "date": "2026-12-17",
@@ -10143,9 +10161,9 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/news/huang-clout-slowed-nvidia-export-probes/",
       "sourceLabel": "Stock Analysis (Dec 12, 5:34 p.m. ET), citing CBS News · Commerce went slow on Nvidia-linked export probes",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-18T18:43:00Z",
       "verifiedAt": null,
-      "basis": "Stock Analysis (Dec 12, 2026, 5:34 p.m. ET), summarising a CBS News report, says Commerce officials moved slowly on export-control probes that touched NVIDIA, leaving \"at least 40 cases unresolved,\" and that \"Lutnick is due at a public Senate Banking Committee hearing on Thursday, December 17.\" The committee's own hearing notice could not be read from this environment, so the time is not shown; media-reported. Stock Analysis (Dec 15, 4:45 a.m. ET) repeats that \"Commerce Secretary Howard Lutnick is due to testify on Thursday, Dec. 17, at a Senate Banking Committee hearing on US export controls\", citing the committee's hearings page; the page itself and its time could not be read from here.",
+      "basis": "Stock Analysis (Dec 12, 2026, 5:34 p.m. ET), summarising a CBS News report, says Commerce officials moved slowly on export-control probes that touched NVIDIA, leaving \"at least 40 cases unresolved,\" and that \"Lutnick is due at a public Senate Banking Committee hearing on Thursday, December 17.\" The committee's own hearing notice could not be read from this environment, so the time is not shown; media-reported. Stock Analysis (Dec 15, 4:45 a.m. ET) repeats that \"Commerce Secretary Howard Lutnick is due to testify on Thursday, Dec. 17, at a Senate Banking Committee hearing on US export controls\", citing the committee's hearings page; the page itself and its time could not be read from here. Dec 18 update (read page): Stock Analysis (Dec 18, 5:28 a.m. ET) reports the hearing took place on Thursday, December 17: \"Commerce Secretary Howard Lutnick blamed other Trump officials for the slow blacklisting of Nvidia (NVDA) customer Megaspeed at a Senate Banking Committee hearing on Thursday, drawing rebukes from senators of both parties\", and \"Yesterday's hearing ran for more than 3 hours, with Lutnick under oath.\" The start time is still unsourced, so no time is shown.",
       "importance": "Export-control oversight hearing that follows reports on stalled NVIDIA-linked chip-smuggling cases; watch for comments on China licences and enforcement.",
       "sources": [
         {
@@ -10159,6 +10177,12 @@
           "url": "https://stockanalysis.com/news/nvidia-closes-below-pre-huang-return-price/",
           "kind": "report",
           "checkedAt": "2026-12-16T18:47:00Z"
+        },
+        {
+          "label": "Stock Analysis · Lutnick blames trade team at Senate Nvidia hearing (Dec 18)",
+          "url": "https://stockanalysis.com/news/lutnick-blames-trade-team-senate-nvidia-hearing/",
+          "kind": "report",
+          "checkedAt": "2026-12-18T18:43:00Z"
         }
       ]
     },
@@ -10707,18 +10731,18 @@
       "companies": [
         "ANTHROPIC"
       ],
-      "title": "Anthropic to cover TeraWulf bond interest above ~8.6% on $5.25bn Kentucky data-center financing · media-reported",
+      "title": "Anthropic to bear 1.6875% of the 10.25% interest on TeraWulf's $5.25bn Kentucky data-center notes · closing expected Dec 28",
       "type": "Financing",
-      "status": "reported",
+      "status": "confirmed",
       "date": "2026-12-16",
       "endDate": null,
       "window": null,
       "time": null,
-      "sourceUrl": "https://stockanalysis.com/news/anthropic-terawulf-bond-interest-subsidy/",
-      "sourceLabel": "Stock Analysis (Dec 16, 7:29 a.m. ET) · Anthropic to cover interest above about 8.6% on TeraWulf bond",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
-      "verifiedAt": null,
-      "basis": "Stock Analysis (Dec 16, 7:29 a.m. ET), citing Bloomberg, reports that \"Anthropic (ANT) will pay part of the interest on a $5.25B bond from TeraWulf (WULF) that funds the Kentucky data center Anthropic is leasing\" and that \"TeraWulf has told investors the yield it pays will be capped at about 8.6%, with Anthropic covering anything higher\"; early price talk was about 11%. The bonds are due 2031, Morgan Stanley leads the sale, and the banks expected to finish it on Wednesday, December 16. TeraWulf's investor presentation models interest \"net of any Covered Interest Costs\" without naming who pays them, and Anthropic has not commented in a filing; media-reported.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm",
+      "sourceLabel": "TeraWulf Form 8-K (SEC) · Raylan notes priced; Anthropic interest-sharing letter (Dec 16)",
+      "sourceCheckedAt": "2026-12-18T18:43:00Z",
+      "verifiedAt": "2026-12-18T18:43:00Z",
+      "basis": "Stock Analysis (Dec 16, 7:29 a.m. ET), citing Bloomberg, reports that \"Anthropic (ANT) will pay part of the interest on a $5.25B bond from TeraWulf (WULF) that funds the Kentucky data center Anthropic is leasing\" and that \"TeraWulf has told investors the yield it pays will be capped at about 8.6%, with Anthropic covering anything higher\"; early price talk was about 11%. The bonds are due 2031, Morgan Stanley leads the sale, and the banks expected to finish it on Wednesday, December 16. TeraWulf's investor presentation models interest \"net of any Covered Interest Costs\" without naming who pays them, and Anthropic has not commented in a filing; media-reported. Dec 18 update (read filing): TeraWulf's Form 8-K (SEC acceptance December 16, 22:06 UTC) confirms that Raylan Finance LLC \"priced its offering of $5.25 billion aggregate principal amount of 10.250% senior secured notes due 2031 ... at an issue price of 97.500%\", and that \"Anthropic, PBC, the tenant of the Company's Justified Data Campus in Hawesville, Kentucky, entered into a letter agreement dated December 16, 2026, under which the Company and Anthropic will share the interest cost of the notes, with the Company bearing 8.5625% and Anthropic bearing 1.6875% of the 10.250% per annum total interest cost. The Offering is expected to close on December 28, 2026, subject to market and other conditions.\" Status upgraded to confirmed on this filing.",
       "importance": "Shows Anthropic taking on part of its data-center landlord's financing cost; relevant to its lease and compute commitments.",
       "sources": [
         {
@@ -10726,6 +10750,12 @@
           "url": "https://stockanalysis.com/news/anthropic-terawulf-bond-interest-subsidy/",
           "kind": "report",
           "checkedAt": "2026-12-16T18:47:00Z"
+        },
+        {
+          "label": "TeraWulf Form 8-K (SEC) · notes priced; Anthropic letter agreement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-18T18:43:00Z"
         }
       ]
     },
@@ -10830,20 +10860,84 @@
       "time": null,
       "sourceUrl": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
       "sourceLabel": "CNBC (Dec 16, 7:25 a.m. EST) · Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-18T18:43:00Z",
       "verifiedAt": null,
-      "basis": "CNBC (published Dec 16, 7:25 a.m. EST) reports: \"The AGs of Rhode Island, Kentucky, New Mexico and New Hampshire filed the suit in the U.S. District Court for the District of Rhode Island.\" The complaint names Anthropic, OpenAI, Meta and SpaceX, as well as Google and its parent Alphabet, plus Chinese labs Alibaba, DeepSeek, Moonshot AI and Z.ai. A motion for a preliminary injunction would block the U.S. companies from training or releasing cutting-edge models until they can \"establish that their systems are appropriately safe\"; the suit covers \"high-risk AI models\" and does not seek financial penalties. An Anthropic spokesperson said the company disagrees with the claims. No hearing date is given, and the complaint itself could not be read from this environment; media-reported.",
+      "basis": "CNBC (published Dec 16, 7:25 a.m. EST) reports: \"The AGs of Rhode Island, Kentucky, New Mexico and New Hampshire filed the suit in the U.S. District Court for the District of Rhode Island.\" The complaint names Anthropic, OpenAI, Meta and SpaceX, as well as Google and its parent Alphabet, plus Chinese labs Alibaba, DeepSeek, Moonshot AI and Z.ai. A motion for a preliminary injunction would block the U.S. companies from training or releasing cutting-edge models until they can \"establish that their systems are appropriately safe\"; the suit covers \"high-risk AI models\" and does not seek financial penalties. An Anthropic spokesperson said the company disagrees with the claims. No hearing date is given, and the complaint itself could not be read from this environment; media-reported. Dec 18 check: Stock Analysis (Dec 17, 5:19 a.m. ET) also reports the states want a \"fast-tracked court order\" to halt training of new frontier models; no hearing date, docket number or company response was found.",
       "importance": "State-level legal challenge to frontier-model training and release; outcome of the injunction motion matters for Anthropic and peers.",
       "sources": [
         {
           "label": "CNBC · Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns (Dec 16)",
           "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
           "kind": "report",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-18T18:43:00Z"
+        },
+        {
+          "label": "Stock Analysis · States sue to halt frontier AI training (Dec 17)",
+          "url": "https://stockanalysis.com/news/states-sue-halt-frontier-ai-training/",
+          "kind": "report",
+          "checkedAt": "2026-12-18T18:43:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tsm-texas-fab-2026-12-17",
+      "companies": [
+        "TSM"
+      ],
+      "title": "TSMC plans 2nm advanced fab in Brazos County, Texas · ~US$22.6bn capex, 2,000+ jobs",
+      "type": "Investment",
+      "status": "confirmed",
+      "date": "2026-12-17",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
+      "sourceLabel": "TSMC Form 6-K (SEC) · plan to build advanced fab in Brazos County, Texas (Dec 17)",
+      "sourceCheckedAt": "2026-12-18T18:43:00Z",
+      "verifiedAt": "2026-12-18T18:43:00Z",
+      "basis": "TSMC's Form 6-K (SEC acceptance December 16, 23:17 UTC; release dated Hsinchu, December 17, 2026) says TSMC \"today announced its investment plan to build and operate an advanced semiconductor fab in Brazos County, Texas with the mutual understanding and commitment to support from the U.S. federal government, the State of Texas and local stakeholders.\" The facility \"will utilize TSMC's 2-nanometer\" technology and is expected to create \"more than 2,000 high-tech professional jobs\"; TSMC \"has initiated land purchases in Brazos County\" and \"TSMC's total capital expenditure on this project is estimated to reach approximately US$22.6 billion.\" The release gives no announcement clock time, so the event is date-only (Taiwan date).",
+      "importance": "New U.S. 2nm site outside Arizona; adds to TSMC's U.S. capex commitments and tariff/Section 232 positioning.",
+      "sources": [
+        {
+          "label": "TSMC Form 6-K (SEC) · Brazos County, Texas fab plan",
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-18T18:43:00Z"
+        }
+      ]
+    },
+    {
+      "id": "mu-marcy-hbm-packaging-2026-12-17",
+      "companies": [
+        "MU"
+      ],
+      "title": "Micron to invest $25bn in Marcy, New York HBM advanced-packaging site · Wolfspeed cleanroom lease from 2028",
+      "type": "Investment",
+      "status": "confirmed",
+      "date": "2026-12-17",
+      "endDate": null,
+      "window": null,
+      "time": "Announced 9:20 a.m. ET (22:20 Hong Kong)",
+      "startAt": "2026-12-17T14:20:00Z",
+      "sourceTimeZone": "America/New_York",
+      "timeCertainty": "verified",
+      "timeCheckedAt": "2026-12-18T18:43:00Z",
+      "sourceUrl": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+      "sourceLabel": "Micron IR · $25 billion Marcy, New York advanced packaging site for HBM (Dec 17)",
+      "sourceCheckedAt": "2026-12-18T18:43:00Z",
+      "verifiedAt": "2026-12-18T18:43:00Z",
+      "basis": "Micron's December 17, 2026 release (Micron IR feed, 09:20 ET; the same feed lists the results release at 16:01 ET, matching its 8-K acceptance at 21:02 UTC) announces its first U.S. advanced packaging site for high-bandwidth memory: the \"$25 billion investment in Marcy will support Micron's high-bandwidth memory (HBM) production beginning in 2031\". An \"Agreement to lease a portion of the existing cleanroom at Wolfspeed's facility in Marcy will accelerate advanced packaging capability in the U.S., beginning in 2028\". The Wolfspeed agreements \"have an aggregate value of $600 million, including a $200 million equity investment by Micron in Wolfspeed common stock\". Micron says the site will create \"approximately 18,000 jobs, including 3,000 direct jobs\".",
+      "importance": "Brings HBM packaging onshore alongside the Clay, NY fabs; announced the day of Micron's Q1 FY2027 results.",
+      "sources": [
+        {
+          "label": "Micron IR · Marcy, New York HBM advanced packaging site (Dec 17)",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-18T18:43:00Z"
         }
       ]
     }
   ],
-  "verificationNote": "Dec 17 HKT 02:37 scheduled daily run (targeted, not a full universe review): Micron–Apple ~$8.5bn Manassas memory partnership added from Micron IR and Apple Newsroom (9:15 a.m. ET); Oracle Q2 FY2027 10-Q explanation of the RPO cut ($664bn to $638bn) added; media-reported Anthropic–TeraWulf bond interest support, four-state frontier-AI safety lawsuit (CNBC) and Google $1bn FTC COPPA settlement added; Alphabet and Amazon Q4 provider estimates added; Piper Sandler ANT initiation and Zscaler 425 closing-timing quote noted; Arm estimate gains a Stock Analysis source. Senate Banking hearing time still unread (committee site blocked). Dec 16 HKT 02:37 scheduled daily run (targeted, not a full universe review): Oracle Q2 FY2027 results recorded from the Dec 14 Form 8-K (revenue $22.1bn, RPO $638bn, Q3 guide); Cloudflare $8.6bn+ AI compute agreement and guidance raise (8-K); OpenAI Skydive launch; Qualcomm CEO CES Foundry keynote (Jan 6) and six TSMC 2027 monthly-sales dates from official calendars; media-reported NVIDIA China shipment pause and Anthropic Sydney data-center lease; Anthropic lock-up release noted as taken effect and Dec 15 Goldman/Argus initiations added; CoreWeave 8-K added to the DDTL entry. Senate Banking hearing time still unread (committee site blocked). Dec 15 HKT 02:37 scheduled daily run (targeted, not a full universe review): Anthropic underwriter initiations recorded as having taken place Dec 14 (16+ firms at Buy/Overweight, per Stock Analysis and its TipRanks ratings data); CoreWeave $4.3B DDTL 4.5 financing close (company release); media-reported Google Gemini agent relaunch; 60 Minutes interview noted as aired; AMD Q4 (Feb 2) and Qualcomm Q1 FY2027 (Feb 3) added as Stock Analysis estimates; Oracle Q2 (Dec 14 after close) and Micron Q1 (Dec 17) re-confirmed. No new SEC filings of note; Senate Banking hearing time, Intel/Qualcomm CES sessions, Snowflake Summit and Microsoft Build 2027 seen only in search results and not added. Dec 14 HKT 02:37 scheduled daily run (targeted, not a full universe review): quiet weekend with no new SEC filings across the tracked universe; added the media-reported Lutnick Senate Banking hearing on Dec 17 (export controls, after CBS reporting on stalled NVIDIA-linked probes) and the CrowdStrike–Zscaler Jan 6 repeat customer briefing from the Dec 11 Form 425; Anthropic underwriter initiations (Dec 14), Russell 1000 entry (effective Dec 14 open) and Dec 15 lock-up release re-checked; ORCL Dec 14 results/call re-confirmed. Dec 13 HKT 02:37 scheduled daily run (targeted, not a full universe review): Nasdaq-100 reconstitution results recorded from Nasdaq's Dec 11 release (Anthropic added, CoreWeave removed, effective Dec 21); OpenAI GPT-6.3 Astra launch; media-reported Waters letter to the SEC on Huang's reinstatement and Amodei 60 Minutes interview; TSMC Q4 estimate moved to Stock Analysis's Jan 14; Samsung Q4 guidance and Arm general-meeting watch items added. No company filings of note over the weekend. Dec 12 HKT 02:37 scheduled daily run (targeted, not a full universe review): Broadcom's Q1 FY2027 date (March 3, call 2:00 p.m. PT) added from its Q4 call, with the raised FY2027 AI revenue guide; Huang's classified House Intelligence hearing recorded as held (media-reported); Anthropic's Russell 1000 entry after the Dec 11 close (media-reported) and its Dec 10 risk-report update; Micron post-earnings analyst call, CrowdStrike–Zscaler customer briefing, CoreWeave lock-up end and MediaTek June 2027 sales date added; TSMC December sales time 13:30 Taipei. Nasdaq-100 reconstitution results were not yet out at the time of this run. Dec 11 HKT 02:37 scheduled daily run (targeted, not a full universe review): NVIDIA filed its delayed Q3 FY2027 10-Q and an 8-K on Huang's pay; Broadcom and Adobe Q4 results recorded from their 8-K exhibits; TSMC and MediaTek November sales actuals; Microsoft and Palo Alto Networks final annual-meeting 8-Ks; CoreWeave offering closed and Indiantown campus added; new ASML 2027 AGM; media-reported Nscale Monarch pause, SpaceX Colossus 3 zoning and Rivian–Claude items added. FTSE Russell notice still unreachable. Dec 10 HKT 02:37 scheduled daily run (targeted, not a full universe review). Corrected Microsoft's Wells Fargo TMT appearance to December 8 (3:45 p.m. PT; the calendar had December 9). Added Samsung's ~$14.5B agreement to acquire Modexus (Dec 9 Korea), AMD's December 8 leadership changes and Oracle AI World 2027 (Oct 18–21). Noted results of the Palo Alto Networks annual meeting, held sessions (SpaceX, CrowdStrike, Intel, Snowflake), NVIDIA's 10-Q still not on EDGAR at about 1:45 p.m. ET Dec 9, and CoreWeave's offering closing not yet confirmed. Dec 9 HKT 02:37 scheduled daily run (targeted, not a full universe review). Added provider-estimate January results dates for Microsoft, ServiceNow and Apple (Jan 27–28; not company-confirmed) and SK hynix (Jan 28, previously unannounced); Marvell's Dec 8 AEC product launch; SpaceX and CoreWeave CFO conference appearances (Dec 8); a media-reported Russell 1000 addition for Anthropic after the Dec 11 close; and Google Cloud Next 2027 (Apr 13–15). Noted the Microsoft AGM results, the Salesforce webinar, NVIDIA's still-unfiled 10-Q ahead of the Dec 9 deadline, and state officials' request to pause Anthropic's index entry. Dec 8 HKT (owner request): Anthropic (ANT) added to the starred coverage list; its lock-up releases now carry the prospectus's 6:00 a.m. ET effective time, and the main lock-up deadline (May 17, 2027), expected Dec 14 underwriter initiations (media), the Dec 8 London event and an undated first-results watch item were added. Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
-  "lastPartialReview": "2026-12-16T18:47:00Z"
+  "verificationNote": "Dec 19 HKT 02:37 scheduled daily run (covers Dec 18; the Dec 18 run did not complete): TSMC Brazos County, Texas 2nm fab plan (~US$22.6bn, Form 6-K) and Micron $25bn Marcy, NY HBM packaging site (Micron IR, 9:20 a.m. ET) added; Micron Q1 FY2027 results and Q2 guide added to the earnings entry; Anthropic–TeraWulf interest sharing upgraded to confirmed on TeraWulf's 8-K; Lutnick Senate Banking hearing noted as held (media-reported); media-reported SpaceX Trump Accounts lock-up waiver, a second source for the four-state AI suit and CrowdStrike's Dec 17 Form 425 noted. EDGAR shows no 8-K, 10-Q or proxy from the G2 software names in the window. Dec 17 HKT 02:37 scheduled daily run (targeted, not a full universe review): Micron–Apple ~$8.5bn Manassas memory partnership added from Micron IR and Apple Newsroom (9:15 a.m. ET); Oracle Q2 FY2027 10-Q explanation of the RPO cut ($664bn to $638bn) added; media-reported Anthropic–TeraWulf bond interest support, four-state frontier-AI safety lawsuit (CNBC) and Google $1bn FTC COPPA settlement added; Alphabet and Amazon Q4 provider estimates added; Piper Sandler ANT initiation and Zscaler 425 closing-timing quote noted; Arm estimate gains a Stock Analysis source. Senate Banking hearing time still unread (committee site blocked). Dec 16 HKT 02:37 scheduled daily run (targeted, not a full universe review): Oracle Q2 FY2027 results recorded from the Dec 14 Form 8-K (revenue $22.1bn, RPO $638bn, Q3 guide); Cloudflare $8.6bn+ AI compute agreement and guidance raise (8-K); OpenAI Skydive launch; Qualcomm CEO CES Foundry keynote (Jan 6) and six TSMC 2027 monthly-sales dates from official calendars; media-reported NVIDIA China shipment pause and Anthropic Sydney data-center lease; Anthropic lock-up release noted as taken effect and Dec 15 Goldman/Argus initiations added; CoreWeave 8-K added to the DDTL entry. Senate Banking hearing time still unread (committee site blocked). Dec 15 HKT 02:37 scheduled daily run (targeted, not a full universe review): Anthropic underwriter initiations recorded as having taken place Dec 14 (16+ firms at Buy/Overweight, per Stock Analysis and its TipRanks ratings data); CoreWeave $4.3B DDTL 4.5 financing close (company release); media-reported Google Gemini agent relaunch; 60 Minutes interview noted as aired; AMD Q4 (Feb 2) and Qualcomm Q1 FY2027 (Feb 3) added as Stock Analysis estimates; Oracle Q2 (Dec 14 after close) and Micron Q1 (Dec 17) re-confirmed. No new SEC filings of note; Senate Banking hearing time, Intel/Qualcomm CES sessions, Snowflake Summit and Microsoft Build 2027 seen only in search results and not added. Dec 14 HKT 02:37 scheduled daily run (targeted, not a full universe review): quiet weekend with no new SEC filings across the tracked universe; added the media-reported Lutnick Senate Banking hearing on Dec 17 (export controls, after CBS reporting on stalled NVIDIA-linked probes) and the CrowdStrike–Zscaler Jan 6 repeat customer briefing from the Dec 11 Form 425; Anthropic underwriter initiations (Dec 14), Russell 1000 entry (effective Dec 14 open) and Dec 15 lock-up release re-checked; ORCL Dec 14 results/call re-confirmed. Dec 13 HKT 02:37 scheduled daily run (targeted, not a full universe review): Nasdaq-100 reconstitution results recorded from Nasdaq's Dec 11 release (Anthropic added, CoreWeave removed, effective Dec 21); OpenAI GPT-6.3 Astra launch; media-reported Waters letter to the SEC on Huang's reinstatement and Amodei 60 Minutes interview; TSMC Q4 estimate moved to Stock Analysis's Jan 14; Samsung Q4 guidance and Arm general-meeting watch items added. No company filings of note over the weekend. Dec 12 HKT 02:37 scheduled daily run (targeted, not a full universe review): Broadcom's Q1 FY2027 date (March 3, call 2:00 p.m. PT) added from its Q4 call, with the raised FY2027 AI revenue guide; Huang's classified House Intelligence hearing recorded as held (media-reported); Anthropic's Russell 1000 entry after the Dec 11 close (media-reported) and its Dec 10 risk-report update; Micron post-earnings analyst call, CrowdStrike–Zscaler customer briefing, CoreWeave lock-up end and MediaTek June 2027 sales date added; TSMC December sales time 13:30 Taipei. Nasdaq-100 reconstitution results were not yet out at the time of this run. Dec 11 HKT 02:37 scheduled daily run (targeted, not a full universe review): NVIDIA filed its delayed Q3 FY2027 10-Q and an 8-K on Huang's pay; Broadcom and Adobe Q4 results recorded from their 8-K exhibits; TSMC and MediaTek November sales actuals; Microsoft and Palo Alto Networks final annual-meeting 8-Ks; CoreWeave offering closed and Indiantown campus added; new ASML 2027 AGM; media-reported Nscale Monarch pause, SpaceX Colossus 3 zoning and Rivian–Claude items added. FTSE Russell notice still unreachable. Dec 10 HKT 02:37 scheduled daily run (targeted, not a full universe review). Corrected Microsoft's Wells Fargo TMT appearance to December 8 (3:45 p.m. PT; the calendar had December 9). Added Samsung's ~$14.5B agreement to acquire Modexus (Dec 9 Korea), AMD's December 8 leadership changes and Oracle AI World 2027 (Oct 18–21). Noted results of the Palo Alto Networks annual meeting, held sessions (SpaceX, CrowdStrike, Intel, Snowflake), NVIDIA's 10-Q still not on EDGAR at about 1:45 p.m. ET Dec 9, and CoreWeave's offering closing not yet confirmed. Dec 9 HKT 02:37 scheduled daily run (targeted, not a full universe review). Added provider-estimate January results dates for Microsoft, ServiceNow and Apple (Jan 27–28; not company-confirmed) and SK hynix (Jan 28, previously unannounced); Marvell's Dec 8 AEC product launch; SpaceX and CoreWeave CFO conference appearances (Dec 8); a media-reported Russell 1000 addition for Anthropic after the Dec 11 close; and Google Cloud Next 2027 (Apr 13–15). Noted the Microsoft AGM results, the Salesforce webinar, NVIDIA's still-unfiled 10-Q ahead of the Dec 9 deadline, and state officials' request to pause Anthropic's index entry. Dec 8 HKT (owner request): Anthropic (ANT) added to the starred coverage list; its lock-up releases now carry the prospectus's 6:00 a.m. ET effective time, and the main lock-up deadline (May 17, 2027), expected Dec 14 underwriter initiations (media), the Dec 8 London event and an undated first-results watch item were added. Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-12-18T18:43:00Z"
 }
