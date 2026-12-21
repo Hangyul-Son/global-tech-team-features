@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "rev": 58,
+ "rev": 59,
  "records": {
   "TSM:FY2026-Q3": {
    "model": "TSM",
@@ -1024,7 +1024,7 @@
    "earningsDate": null,
    "analyst": "Hangyul Son",
    "assignedAt": "2026-11-01",
-   "doneAt": "2026-11-30",
+   "doneAt": null,
    "publishedAt": null,
    "skippedAt": null,
    "note": "https://www.clsa.com/member/reports/608007738.pdf?source=search_result",
@@ -1093,6 +1093,13 @@
      "action": "reopen",
      "id": "cdd4ef70c8f6",
      "to": "done"
+    },
+    {
+     "at": "2026-12-21T01:08:15.540Z",
+     "by": "Kartikeye Nigam",
+     "action": "reopen",
+     "id": "5417b0cde8ff",
+     "to": "progress"
     }
    ],
    "manual": true
@@ -1414,6 +1421,6 @@
    ]
   }
  },
- "updatedAt": "2026-12-21T01:08:14.690Z",
+ "updatedAt": "2026-12-21T01:08:18.523Z",
  "updatedBy": "Kartikeye Nigam"
 }
