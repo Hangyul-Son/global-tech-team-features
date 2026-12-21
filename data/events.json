@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-12-20T18:39:00Z",
+  "lastAttempt": "2026-12-21T18:40:00Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -7791,7 +7791,7 @@
       "companies": [
         "ANTHROPIC"
       ],
-      "title": "Anthropic (ANT) joins the Nasdaq-100 before the open · annual December reconstitution (Fast Entry)",
+      "title": "Anthropic (ANT) joins the Nasdaq-100 before the open · annual December reconstitution (Fast Entry) · took effect",
       "type": "Operating update",
       "status": "confirmed",
       "date": "2026-12-21",
@@ -7800,9 +7800,9 @@
       "time": "Effective prior to U.S. market open (no exact time given)",
       "sourceUrl": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
       "sourceLabel": "Nasdaq official Dec 3 index announcement",
-      "sourceCheckedAt": "2026-12-19T18:40:00Z",
+      "sourceCheckedAt": "2026-12-21T18:40:00Z",
       "verifiedAt": "2026-12-04T18:44:00Z",
-      "basis": "Nasdaq's December 3, 2026 announcement (8:00 p.m. EST, GlobeNewswire) says \"Anthropic, PBC (Nasdaq: ANT) will become a component of the Nasdaq-100 Index® as part of the regularly scheduled annual December reconstitution, effective prior to market open on Monday, December 21, 2026,\" implemented \"pursuant to the Fast Entry provisions\" of the index methodology. This index-provider notice confirms the date previously carried as media-reported (Stock Analysis citing Bloomberg, Nov 17). No clock time is given beyond \"prior to market open\". Index inclusion is not a company event. On December 7, financial officers from five U.S. states (Massachusetts, New Mexico, Maryland, Illinois and Washington) sent letters asking Nasdaq and FTSE Russell to hold off adding Anthropic to their indexes this month and to review the fast-entry rules (Reuters, via Stock Analysis, December 8). The same report still gives the December 21 Nasdaq-100 date; no change has been announced as of this check. No response from Nasdaq or FTSE Russell to the request had been found as of December 9. Dec 11 results release confirms Anthropic among the five additions, effective \"prior to market open on Monday, December 21, 2026.\" Dec 19 check: Stock Analysis (Dec 18, 5:01 p.m. ET) reports ANT closed at a record $155.07 (+12.8%) on Friday and repeats that \"Anthropic joins the Nasdaq 100 before the market opens on Monday, December 21\"; it cites a J.P. Morgan estimate of about $12.7bn of index-fund buying.",
+      "basis": "Nasdaq's December 3, 2026 announcement (8:00 p.m. EST, GlobeNewswire) says \"Anthropic, PBC (Nasdaq: ANT) will become a component of the Nasdaq-100 Index® as part of the regularly scheduled annual December reconstitution, effective prior to market open on Monday, December 21, 2026,\" implemented \"pursuant to the Fast Entry provisions\" of the index methodology. This index-provider notice confirms the date previously carried as media-reported (Stock Analysis citing Bloomberg, Nov 17). No clock time is given beyond \"prior to market open\". Index inclusion is not a company event. On December 7, financial officers from five U.S. states (Massachusetts, New Mexico, Maryland, Illinois and Washington) sent letters asking Nasdaq and FTSE Russell to hold off adding Anthropic to their indexes this month and to review the fast-entry rules (Reuters, via Stock Analysis, December 8). The same report still gives the December 21 Nasdaq-100 date; no change has been announced as of this check. No response from Nasdaq or FTSE Russell to the request had been found as of December 9. Dec 11 results release confirms Anthropic among the five additions, effective \"prior to market open on Monday, December 21, 2026.\" Dec 19 check: Stock Analysis (Dec 18, 5:01 p.m. ET) reports ANT closed at a record $155.07 (+12.8%) on Friday and repeats that \"Anthropic joins the Nasdaq 100 before the market opens on Monday, December 21\"; it cites a J.P. Morgan estimate of about $12.7bn of index-fund buying. Dec 21 update: Stock Analysis (Dec 21, 11:00 a.m. ET) reports: \"Anthropic (ANT) shares fell 10.1% on Monday morning… The stock was at $139.35 as of 10:49 a.m. ET, on its first day as a member of the Nasdaq 100.\"; the close was not checked.",
       "importance": "Index-fund demand for ANT shares and weight shifts across Nasdaq-100 constituents.",
       "sources": [
         {
@@ -7834,6 +7834,12 @@
           "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/",
           "kind": "report",
           "checkedAt": "2026-12-19T18:40:00Z"
+        },
+        {
+          "label": "Stock Analysis · Anthropic falls on first day in Nasdaq 100 (Dec 21)",
+          "url": "https://stockanalysis.com/news/anthropic-worst-day-since-ipo-below-2-trillion/",
+          "kind": "report",
+          "checkedAt": "2026-12-21T18:40:00Z"
         }
       ]
     },
@@ -8578,9 +8584,9 @@
       "date": "2027-01-04",
       "sourceUrl": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
       "sourceLabel": "Samsung Newsroom Dec 3 invitation",
-      "sourceCheckedAt": "2026-12-15T18:48:00Z",
+      "sourceCheckedAt": "2026-12-21T18:40:00Z",
       "verifiedAt": "2026-12-03T18:42:00Z",
-      "basis": "Samsung's December 3, 2026 newsroom invitation says \"The event will begin with a press conference at Wynn and Encore Las Vegas on Jan. 4, 2027, at 7 p.m. PST (Jan. 5 at noon KST), two days ahead of the official opening of CES 2027\", with exhibitions running through January 7. TM Roh, CEO and Head of the DX Division, gives the keynote; livestreamed.",
+      "basis": "Samsung's December 3, 2026 newsroom invitation says \"The event will begin with a press conference at Wynn and Encore Las Vegas on Jan. 4, 2027, at 7 p.m. PST (Jan. 5 at noon KST), two days ahead of the official opening of CES 2027\", with exhibitions running through January 7. TM Roh, CEO and Head of the DX Division, gives the keynote; livestreamed. Rechecked December 21: Samsung's teaser release repeats \"The First Look will open with a press conference at 7 p.m. PST on Jan. 4, with Samsung's Exhibition Zone being open Jan. 5–7 at Wynn Las Vegas.\"",
       "importance": "Samsung device/TV/appliance AI roadmap for 2027 and on-device AI read-across for memory and mobile SoCs.",
       "sources": [
         {
@@ -8588,6 +8594,12 @@
           "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
           "kind": "official",
           "checkedAt": "2026-12-15T18:48:00Z"
+        },
+        {
+          "label": "Samsung Newsroom · Samsung Unveils 'The First Look 2027' Teaser (Dec 21)",
+          "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
+          "kind": "official",
+          "checkedAt": "2026-12-21T18:40:00Z"
         }
       ],
       "startAt": "2027-01-05T03:00:00Z",
@@ -11004,20 +11016,92 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/news/house-votes-five-chip-export-bills/",
       "sourceLabel": "Stock Analysis · House lines up fast-track votes on five chip export control bills (Dec 20)",
-      "sourceCheckedAt": "2026-12-20T18:39:00Z",
+      "sourceCheckedAt": "2026-12-21T18:40:00Z",
       "verifiedAt": null,
-      "basis": "Stock Analysis (Dec 20, 3:32 a.m. ET), citing Semafor, reports that \"The House listed five bills that would tighten US controls on advanced chip exports for votes this week\" and that House Foreign Affairs Committee Chair Brian Mast \"plans to bring them up on Monday\" (December 21) under suspension of the rules, which bars amendments and needs a two-thirds majority. The bills: the Chip Security Act (exported data-center chips must carry a location-verification mechanism within a year), the AI OVERWATCH Act (licences for advanced AI chip exports to China and other countries of concern, with 15 days' notice to Congress), the MATCH Act (push allies to match U.S. controls on chipmaking tools, including DUV immersion lithography), higher export-violation fines, and the Deterring American AI Model Theft Act. Senators are trying to pass three of them by unanimous consent. The House floor schedule could not be read from this environment, so no time is shown; media-reported and subject to change.",
+      "basis": "Stock Analysis (Dec 20, 3:32 a.m. ET), citing Semafor, reports that \"The House listed five bills that would tighten US controls on advanced chip exports for votes this week\" and that House Foreign Affairs Committee Chair Brian Mast \"plans to bring them up on Monday\" (December 21) under suspension of the rules, which bars amendments and needs a two-thirds majority. The bills: the Chip Security Act (exported data-center chips must carry a location-verification mechanism within a year), the AI OVERWATCH Act (licences for advanced AI chip exports to China and other countries of concern, with 15 days' notice to Congress), the MATCH Act (push allies to match U.S. controls on chipmaking tools, including DUV immersion lithography), higher export-violation fines, and the Deterring American AI Model Theft Act. Senators are trying to pass three of them by unanimous consent. The House floor schedule could not be read from this environment, so no time is shown; media-reported and subject to change. Dec 21 check: headlines from Barron's, Schwab Network, The Guardian and MarketWatch (seen as headlines only; articles not read) say the Senate passed chip export-control legislation early on Sunday, December 20, and that the House is voting on an export-controls package on Monday; which bills the Senate passed, and the House vote time and result, were not verified.",
       "importance": "Legislative follow-through on the NVIDIA/Megaspeed export-control scandal; the MATCH Act would also reach chip-tool makers such as ASML and Lam Research.",
       "sources": [
         {
           "label": "Stock Analysis · House lines up fast-track votes on five chip export control bills",
           "url": "https://stockanalysis.com/news/house-votes-five-chip-export-bills/",
           "kind": "report",
-          "checkedAt": "2026-12-20T18:39:00Z"
+          "checkedAt": "2026-12-21T18:40:00Z"
+        }
+      ]
+    },
+    {
+      "id": "nvda-hugging-face-transaction-close-watch",
+      "companies": [
+        "NVDA"
+      ],
+      "title": "NVIDIA–Hugging Face acquisition closing · first-half 2027 target; EU merger review pending, exact date unannounced",
+      "type": "M&A",
+      "status": "unannounced",
+      "date": null,
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+      "sourceLabel": "NVIDIA Form 8-K (SEC) · agreement to acquire Hugging Face (Sep 3)",
+      "sourceCheckedAt": "2026-12-21T18:40:00Z",
+      "verifiedAt": null,
+      "basis": "NVIDIA's Form 8-K (filed September 3, 2026) describes an \"approximately $11.9 billion purchase price payable to Hugging Face stockholders, subject to certain adjustments, and an equity-based retention program of up to approximately $1.0 billion\" and says \"The transaction is expected to close in the first half of 2027, subject to the satisfaction or waiver of customary closing conditions, including receipt of required regulatory approvals.\" The Q3 FY2027 10-Q (December 9) lists it as a pending business combination. Stock Analysis (Dec 21, 9:10 a.m. ET), citing a European Commission notice of the same day, reports the Commission will review the deal under EU merger rules after no member state objected to NVIDIA's referral request; NVIDIA must now notify the Commission and cannot close before its decision, and a first-phase review normally lasts 25 working days from notification (notification date not yet known). Keep undated; do not convert the half-year target into a day.",
+      "importance": "Regulatory path (EU review; U.S. DOJ questions reported in October) and timing for NVIDIA's largest software/platform acquisition.",
+      "sources": [
+        {
+          "label": "NVIDIA Form 8-K (SEC) · Hugging Face agreement, first-half 2027 close",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-21T18:40:00Z"
+        },
+        {
+          "label": "Stock Analysis · EU to review Nvidia's $12.9B Hugging Face deal (Dec 21)",
+          "url": "https://stockanalysis.com/news/eu-to-review-nvidia-hugging-face-deal/",
+          "kind": "report",
+          "checkedAt": "2026-12-21T18:40:00Z"
+        }
+      ]
+    },
+    {
+      "id": "amzn-vistra-beaver-valley-nuclear-2026-12-21",
+      "companies": [
+        "AMZN"
+      ],
+      "title": "Amazon signs 20-year deal for 1,872 MW from Vistra's Beaver Valley nuclear plant; funds study of 960 MW X-energy SMR project",
+      "type": "AI infrastructure",
+      "status": "confirmed",
+      "date": "2026-12-21",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+      "sourceLabel": "Vistra Form 8-K (SEC) · 20-year Beaver Valley agreement with Amazon (Dec 21)",
+      "sourceCheckedAt": "2026-12-21T18:40:00Z",
+      "verifiedAt": "2026-12-21T18:40:00Z",
+      "basis": "Vistra's Form 8-K (SEC acceptance December 21, 2026, 11:01 UTC) says it \"has entered into a 20-year agreement (“Agreement”) with Amazon, pursuant to which the Company has agreed to supply Amazon with a total of 1,872 MW of carbon-free energy, capacity, and attributes from the Company’s Beaver Valley nuclear power plant. The Agreement begins January 1, 2027 and ramps fully by January 1, 2029.\" Vistra also entered a Funding Development Agreement with Amazon to evaluate a 960-MW X-energy small modular reactor project at the site. The attached release (Irving, Texas, Dec. 21, 2026) is headed \"Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM\". Price not disclosed; no release clock time is given, so the event is date-only.",
+      "importance": "Long-dated nuclear power supply for AWS data centers in PJM; adds to hyperscaler power procurement.",
+      "sources": [
+        {
+          "label": "Vistra Form 8-K (SEC) · Beaver Valley agreement with Amazon",
+          "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-21T18:40:00Z"
+        },
+        {
+          "label": "Vistra release (Exhibit 99.1) · Vistra, Amazon and X-energy advanced nuclear project",
+          "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-21T18:40:00Z"
+        },
+        {
+          "label": "Stock Analysis · Amazon signs 20-year deal for Vistra's Beaver Valley nuclear power (Dec 21)",
+          "url": "https://stockanalysis.com/news/amazon-vistra-beaver-valley-nuclear-x-energy/",
+          "kind": "report",
+          "checkedAt": "2026-12-21T18:40:00Z"
         }
       ]
     }
   ],
-  "verificationNote": "Dec 21 HKT 02:37 scheduled daily run (weekend window, targeted review by two research agents covering all four groups): media-reported House fast-track votes on five chip export-control bills planned for Monday Dec 21 added (Stock Analysis citing Semafor); Entity List additions noted as effective Dec 18; former-staff exhibits in the four-state AI suit noted. No new SEC filings from tracked companies; TSMC financial calendar re-read (monthly sales unchanged, no Q4 conference date yet); no company-confirmed January earnings dates. Dec 20 HKT 02:37 scheduled daily run (quiet weekend window, targeted review): media-reported Commerce Entity List additions (47 entities incl. Megaspeed Indonesia, CNBC) added for NVDA; Micron Dec 18 close (-6.2%) noted; Anthropic Nasdaq-100 entry on Dec 21 re-confirmed in a Dec 18 report. EDGAR shows no new 8-K, 6-K, 10-Q, proxy or 425 filings from tracked companies after Dec 18 18:30 UTC; no new company-confirmed January dates (TSMC Q4, MSFT, NOW, INTC, QCOM, ARM, AMZN, META, GOOGL remain estimates). Dec 19 HKT 02:37 scheduled daily run (covers Dec 18; the Dec 18 run did not complete): TSMC Brazos County, Texas 2nm fab plan (~US$22.6bn, Form 6-K) and Micron $25bn Marcy, NY HBM packaging site (Micron IR, 9:20 a.m. ET) added; Micron Q1 FY2027 results and Q2 guide added to the earnings entry; Anthropic–TeraWulf interest sharing upgraded to confirmed on TeraWulf's 8-K; Lutnick Senate Banking hearing noted as held (media-reported); media-reported SpaceX Trump Accounts lock-up waiver, a second source for the four-state AI suit and CrowdStrike's Dec 17 Form 425 noted. EDGAR shows no 8-K, 10-Q or proxy from the G2 software names in the window. Dec 17 HKT 02:37 scheduled daily run (targeted, not a full universe review): Micron–Apple ~$8.5bn Manassas memory partnership added from Micron IR and Apple Newsroom (9:15 a.m. ET); Oracle Q2 FY2027 10-Q explanation of the RPO cut ($664bn to $638bn) added; media-reported Anthropic–TeraWulf bond interest support, four-state frontier-AI safety lawsuit (CNBC) and Google $1bn FTC COPPA settlement added; Alphabet and Amazon Q4 provider estimates added; Piper Sandler ANT initiation and Zscaler 425 closing-timing quote noted; Arm estimate gains a Stock Analysis source. Senate Banking hearing time still unread (committee site blocked). Dec 16 HKT 02:37 scheduled daily run (targeted, not a full universe review): Oracle Q2 FY2027 results recorded from the Dec 14 Form 8-K (revenue $22.1bn, RPO $638bn, Q3 guide); Cloudflare $8.6bn+ AI compute agreement and guidance raise (8-K); OpenAI Skydive launch; Qualcomm CEO CES Foundry keynote (Jan 6) and six TSMC 2027 monthly-sales dates from official calendars; media-reported NVIDIA China shipment pause and Anthropic Sydney data-center lease; Anthropic lock-up release noted as taken effect and Dec 15 Goldman/Argus initiations added; CoreWeave 8-K added to the DDTL entry. Senate Banking hearing time still unread (committee site blocked). Dec 15 HKT 02:37 scheduled daily run (targeted, not a full universe review): Anthropic underwriter initiations recorded as having taken place Dec 14 (16+ firms at Buy/Overweight, per Stock Analysis and its TipRanks ratings data); CoreWeave $4.3B DDTL 4.5 financing close (company release); media-reported Google Gemini agent relaunch; 60 Minutes interview noted as aired; AMD Q4 (Feb 2) and Qualcomm Q1 FY2027 (Feb 3) added as Stock Analysis estimates; Oracle Q2 (Dec 14 after close) and Micron Q1 (Dec 17) re-confirmed. No new SEC filings of note; Senate Banking hearing time, Intel/Qualcomm CES sessions, Snowflake Summit and Microsoft Build 2027 seen only in search results and not added. Dec 14 HKT 02:37 scheduled daily run (targeted, not a full universe review): quiet weekend with no new SEC filings across the tracked universe; added the media-reported Lutnick Senate Banking hearing on Dec 17 (export controls, after CBS reporting on stalled NVIDIA-linked probes) and the CrowdStrike–Zscaler Jan 6 repeat customer briefing from the Dec 11 Form 425; Anthropic underwriter initiations (Dec 14), Russell 1000 entry (effective Dec 14 open) and Dec 15 lock-up release re-checked; ORCL Dec 14 results/call re-confirmed. Dec 13 HKT 02:37 scheduled daily run (targeted, not a full universe review): Nasdaq-100 reconstitution results recorded from Nasdaq's Dec 11 release (Anthropic added, CoreWeave removed, effective Dec 21); OpenAI GPT-6.3 Astra launch; media-reported Waters letter to the SEC on Huang's reinstatement and Amodei 60 Minutes interview; TSMC Q4 estimate moved to Stock Analysis's Jan 14; Samsung Q4 guidance and Arm general-meeting watch items added. No company filings of note over the weekend. Dec 12 HKT 02:37 scheduled daily run (targeted, not a full universe review): Broadcom's Q1 FY2027 date (March 3, call 2:00 p.m. PT) added from its Q4 call, with the raised FY2027 AI revenue guide; Huang's classified House Intelligence hearing recorded as held (media-reported); Anthropic's Russell 1000 entry after the Dec 11 close (media-reported) and its Dec 10 risk-report update; Micron post-earnings analyst call, CrowdStrike–Zscaler customer briefing, CoreWeave lock-up end and MediaTek June 2027 sales date added; TSMC December sales time 13:30 Taipei. Nasdaq-100 reconstitution results were not yet out at the time of this run. Dec 11 HKT 02:37 scheduled daily run (targeted, not a full universe review): NVIDIA filed its delayed Q3 FY2027 10-Q and an 8-K on Huang's pay; Broadcom and Adobe Q4 results recorded from their 8-K exhibits; TSMC and MediaTek November sales actuals; Microsoft and Palo Alto Networks final annual-meeting 8-Ks; CoreWeave offering closed and Indiantown campus added; new ASML 2027 AGM; media-reported Nscale Monarch pause, SpaceX Colossus 3 zoning and Rivian–Claude items added. FTSE Russell notice still unreachable. Dec 10 HKT 02:37 scheduled daily run (targeted, not a full universe review). Corrected Microsoft's Wells Fargo TMT appearance to December 8 (3:45 p.m. PT; the calendar had December 9). Added Samsung's ~$14.5B agreement to acquire Modexus (Dec 9 Korea), AMD's December 8 leadership changes and Oracle AI World 2027 (Oct 18–21). Noted results of the Palo Alto Networks annual meeting, held sessions (SpaceX, CrowdStrike, Intel, Snowflake), NVIDIA's 10-Q still not on EDGAR at about 1:45 p.m. ET Dec 9, and CoreWeave's offering closing not yet confirmed. Dec 9 HKT 02:37 scheduled daily run (targeted, not a full universe review). Added provider-estimate January results dates for Microsoft, ServiceNow and Apple (Jan 27–28; not company-confirmed) and SK hynix (Jan 28, previously unannounced); Marvell's Dec 8 AEC product launch; SpaceX and CoreWeave CFO conference appearances (Dec 8); a media-reported Russell 1000 addition for Anthropic after the Dec 11 close; and Google Cloud Next 2027 (Apr 13–15). Noted the Microsoft AGM results, the Salesforce webinar, NVIDIA's still-unfiled 10-Q ahead of the Dec 9 deadline, and state officials' request to pause Anthropic's index entry. Dec 8 HKT (owner request): Anthropic (ANT) added to the starred coverage list; its lock-up releases now carry the prospectus's 6:00 a.m. ET effective time, and the main lock-up deadline (May 17, 2027), expected Dec 14 underwriter initiations (media), the Dec 8 London event and an undated first-results watch item were added. Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
-  "lastPartialReview": "2026-12-20T18:39:00Z"
+  "verificationNote": "Dec 22 HKT 02:37 scheduled daily run (targeted review): Amazon–Vistra 20-year Beaver Valley nuclear agreement added from Vistra's 8-K; NVIDIA–Hugging Face closing watch added (8-K: first-half 2027 target; EU review accepted Dec 21 per Stock Analysis); Anthropic Nasdaq-100 entry marked as taken effect; Senate passage of chip export-control legislation noted on the House-vote entry (headlines only); Samsung First Look time rechecked. No new 8-K, 6-K or 10-Q from tracked companies after Dec 20 18:30 UTC except routine items; no company-confirmed January earnings dates. Dec 21 HKT 02:37 scheduled daily run (weekend window, targeted review by two research agents covering all four groups): media-reported House fast-track votes on five chip export-control bills planned for Monday Dec 21 added (Stock Analysis citing Semafor); Entity List additions noted as effective Dec 18; former-staff exhibits in the four-state AI suit noted. No new SEC filings from tracked companies; TSMC financial calendar re-read (monthly sales unchanged, no Q4 conference date yet); no company-confirmed January earnings dates. Dec 20 HKT 02:37 scheduled daily run (quiet weekend window, targeted review): media-reported Commerce Entity List additions (47 entities incl. Megaspeed Indonesia, CNBC) added for NVDA; Micron Dec 18 close (-6.2%) noted; Anthropic Nasdaq-100 entry on Dec 21 re-confirmed in a Dec 18 report. EDGAR shows no new 8-K, 6-K, 10-Q, proxy or 425 filings from tracked companies after Dec 18 18:30 UTC; no new company-confirmed January dates (TSMC Q4, MSFT, NOW, INTC, QCOM, ARM, AMZN, META, GOOGL remain estimates). Dec 19 HKT 02:37 scheduled daily run (covers Dec 18; the Dec 18 run did not complete): TSMC Brazos County, Texas 2nm fab plan (~US$22.6bn, Form 6-K) and Micron $25bn Marcy, NY HBM packaging site (Micron IR, 9:20 a.m. ET) added; Micron Q1 FY2027 results and Q2 guide added to the earnings entry; Anthropic–TeraWulf interest sharing upgraded to confirmed on TeraWulf's 8-K; Lutnick Senate Banking hearing noted as held (media-reported); media-reported SpaceX Trump Accounts lock-up waiver, a second source for the four-state AI suit and CrowdStrike's Dec 17 Form 425 noted. EDGAR shows no 8-K, 10-Q or proxy from the G2 software names in the window. Dec 17 HKT 02:37 scheduled daily run (targeted, not a full universe review): Micron–Apple ~$8.5bn Manassas memory partnership added from Micron IR and Apple Newsroom (9:15 a.m. ET); Oracle Q2 FY2027 10-Q explanation of the RPO cut ($664bn to $638bn) added; media-reported Anthropic–TeraWulf bond interest support, four-state frontier-AI safety lawsuit (CNBC) and Google $1bn FTC COPPA settlement added; Alphabet and Amazon Q4 provider estimates added; Piper Sandler ANT initiation and Zscaler 425 closing-timing quote noted; Arm estimate gains a Stock Analysis source. Senate Banking hearing time still unread (committee site blocked). Dec 16 HKT 02:37 scheduled daily run (targeted, not a full universe review): Oracle Q2 FY2027 results recorded from the Dec 14 Form 8-K (revenue $22.1bn, RPO $638bn, Q3 guide); Cloudflare $8.6bn+ AI compute agreement and guidance raise (8-K); OpenAI Skydive launch; Qualcomm CEO CES Foundry keynote (Jan 6) and six TSMC 2027 monthly-sales dates from official calendars; media-reported NVIDIA China shipment pause and Anthropic Sydney data-center lease; Anthropic lock-up release noted as taken effect and Dec 15 Goldman/Argus initiations added; CoreWeave 8-K added to the DDTL entry. Senate Banking hearing time still unread (committee site blocked). Dec 15 HKT 02:37 scheduled daily run (targeted, not a full universe review): Anthropic underwriter initiations recorded as having taken place Dec 14 (16+ firms at Buy/Overweight, per Stock Analysis and its TipRanks ratings data); CoreWeave $4.3B DDTL 4.5 financing close (company release); media-reported Google Gemini agent relaunch; 60 Minutes interview noted as aired; AMD Q4 (Feb 2) and Qualcomm Q1 FY2027 (Feb 3) added as Stock Analysis estimates; Oracle Q2 (Dec 14 after close) and Micron Q1 (Dec 17) re-confirmed. No new SEC filings of note; Senate Banking hearing time, Intel/Qualcomm CES sessions, Snowflake Summit and Microsoft Build 2027 seen only in search results and not added. Dec 14 HKT 02:37 scheduled daily run (targeted, not a full universe review): quiet weekend with no new SEC filings across the tracked universe; added the media-reported Lutnick Senate Banking hearing on Dec 17 (export controls, after CBS reporting on stalled NVIDIA-linked probes) and the CrowdStrike–Zscaler Jan 6 repeat customer briefing from the Dec 11 Form 425; Anthropic underwriter initiations (Dec 14), Russell 1000 entry (effective Dec 14 open) and Dec 15 lock-up release re-checked; ORCL Dec 14 results/call re-confirmed. Dec 13 HKT 02:37 scheduled daily run (targeted, not a full universe review): Nasdaq-100 reconstitution results recorded from Nasdaq's Dec 11 release (Anthropic added, CoreWeave removed, effective Dec 21); OpenAI GPT-6.3 Astra launch; media-reported Waters letter to the SEC on Huang's reinstatement and Amodei 60 Minutes interview; TSMC Q4 estimate moved to Stock Analysis's Jan 14; Samsung Q4 guidance and Arm general-meeting watch items added. No company filings of note over the weekend. Dec 12 HKT 02:37 scheduled daily run (targeted, not a full universe review): Broadcom's Q1 FY2027 date (March 3, call 2:00 p.m. PT) added from its Q4 call, with the raised FY2027 AI revenue guide; Huang's classified House Intelligence hearing recorded as held (media-reported); Anthropic's Russell 1000 entry after the Dec 11 close (media-reported) and its Dec 10 risk-report update; Micron post-earnings analyst call, CrowdStrike–Zscaler customer briefing, CoreWeave lock-up end and MediaTek June 2027 sales date added; TSMC December sales time 13:30 Taipei. Nasdaq-100 reconstitution results were not yet out at the time of this run. Dec 11 HKT 02:37 scheduled daily run (targeted, not a full universe review): NVIDIA filed its delayed Q3 FY2027 10-Q and an 8-K on Huang's pay; Broadcom and Adobe Q4 results recorded from their 8-K exhibits; TSMC and MediaTek November sales actuals; Microsoft and Palo Alto Networks final annual-meeting 8-Ks; CoreWeave offering closed and Indiantown campus added; new ASML 2027 AGM; media-reported Nscale Monarch pause, SpaceX Colossus 3 zoning and Rivian–Claude items added. FTSE Russell notice still unreachable. Dec 10 HKT 02:37 scheduled daily run (targeted, not a full universe review). Corrected Microsoft's Wells Fargo TMT appearance to December 8 (3:45 p.m. PT; the calendar had December 9). Added Samsung's ~$14.5B agreement to acquire Modexus (Dec 9 Korea), AMD's December 8 leadership changes and Oracle AI World 2027 (Oct 18–21). Noted results of the Palo Alto Networks annual meeting, held sessions (SpaceX, CrowdStrike, Intel, Snowflake), NVIDIA's 10-Q still not on EDGAR at about 1:45 p.m. ET Dec 9, and CoreWeave's offering closing not yet confirmed. Dec 9 HKT 02:37 scheduled daily run (targeted, not a full universe review). Added provider-estimate January results dates for Microsoft, ServiceNow and Apple (Jan 27–28; not company-confirmed) and SK hynix (Jan 28, previously unannounced); Marvell's Dec 8 AEC product launch; SpaceX and CoreWeave CFO conference appearances (Dec 8); a media-reported Russell 1000 addition for Anthropic after the Dec 11 close; and Google Cloud Next 2027 (Apr 13–15). Noted the Microsoft AGM results, the Salesforce webinar, NVIDIA's still-unfiled 10-Q ahead of the Dec 9 deadline, and state officials' request to pause Anthropic's index entry. Dec 8 HKT (owner request): Anthropic (ANT) added to the starred coverage list; its lock-up releases now carry the prospectus's 6:00 a.m. ET effective time, and the main lock-up deadline (May 17, 2027), expected Dec 14 underwriter initiations (media), the Dec 8 London event and an undated first-results watch item were added. Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-12-21T18:40:00Z"
 }
