@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-27",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-12-25T18:42:00Z",
+  "lastAttempt": "2026-12-26T18:41:00Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -2082,7 +2082,7 @@
       "window": null,
       "sourceUrl": "https://investors.arm.com/news-events/investor-events-presentations",
       "sourceLabel": "Arm IR tentative FY27 earnings calendar",
-      "sourceCheckedAt": "2026-12-25T18:42:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": null,
       "basis": "Arm's official IR page explicitly calls FY27 earnings dates 'Tentatively proposed earnings dates'. 2027-02-03 is not a confirmed earnings announcement and no webcast time is established. Stock Analysis also lists \"Earnings Date Feb 3, 2027\" (checked December 16). Dec 25 check: Stock Analysis now says \"The next confirmed earnings date is Wednesday, February 3, 2027, after market close.\" No Arm announcement could be read (investors.arm.com returned 403), so the status stays estimated.",
       "importance": "CPU royalties, licensing, data-center adoption and edge AI.",
@@ -2103,7 +2103,7 @@
           "label": "Stock Analysis statistics · next confirmed earnings Feb 3, 2027 (after market close)",
           "url": "https://stockanalysis.com/stocks/arm/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-25T18:42:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ],
       "dateConflict": "Tentatively proposed company date; awaiting formal earnings announcement.",
@@ -3818,7 +3818,7 @@
       "time": "2:00–3:30 p.m. Taipei (14:00–15:30 Hong Kong)",
       "sourceUrl": "https://investor.tsmc.com/english/financial-calendar",
       "sourceLabel": "TSMC financial calendar · 4Q'26 Results earnings conference and call",
-      "sourceCheckedAt": "2026-12-24T18:43:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": "2026-12-24T18:43:00Z",
       "basis": "TSMC's financial calendar (read December 24) lists \"TSMC 4Q'26 Results - Earnings Conference and Conference Call\" on January 14, 2027 (Thu), 14:00–15:30 Asia/Taipei, at Mandarin Oriental, Taipei (B2 The Mandarin Ballroom). The page notes the calendar \"is subject to change during the year as dates are adjusted.\" This confirms the January 14 date Stock Analysis had estimated; Zacks' earlier January 21 estimate is superseded.",
       "importance": "Next-quarter results, guidance, capital spending and technology demand.",
@@ -3827,7 +3827,7 @@
           "label": "TSMC financial calendar · 4Q'26 Results, Jan 14, 2027 14:00–15:30 Asia/Taipei",
           "url": "https://investor.tsmc.com/english/financial-calendar",
           "kind": "official",
-          "checkedAt": "2026-12-24T18:43:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         },
         {
           "label": "Stock Analysis statistics · next estimated earnings Jan 14, 2027",
@@ -3862,7 +3862,7 @@
       "time": null,
       "sourceUrl": "https://www.zacks.com/stock/research/LRCX/earnings-calendar",
       "sourceLabel": "Zacks explicitly published next-earnings estimate",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": null,
       "basis": "Zacks' current earnings calendar explicitly says the next LRCX earnings release is expected on 2027-01-27. Its estimate disclaimer applies; this is not first-party confirmation. Other reviewed public calendars still show the completed October quarter. No release or call time is inferred. Stock Analysis (checked December 9) agrees: \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\"",
       "importance": "Next-quarter results, guidance, capital spending and technology demand.",
@@ -3877,7 +3877,7 @@
           "label": "Stock Analysis · next estimated earnings Jan 27, 2027 (after market close)",
           "url": "https://stockanalysis.com/stocks/lrcx/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ],
       "dateConflict": "Provider estimate only. Generic FAQ wording about an announced date is not treated as company confirmation."
@@ -3897,7 +3897,7 @@
       "time": null,
       "sourceUrl": "https://www.zacks.com/stock/research/META/earnings-calendar",
       "sourceLabel": "Zacks explicitly published next-earnings estimate",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": null,
       "basis": "Zacks' current earnings calendar explicitly says the next META earnings release is expected on 2027-01-27. Its estimate disclaimer applies; this is not first-party confirmation. Other reviewed public calendars still show the completed October quarter. No release or call time is inferred. Stock Analysis (checked December 8) also says \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\"",
       "importance": "Next-quarter results, guidance, capital spending and technology demand.",
@@ -3912,7 +3912,7 @@
           "label": "Stock Analysis · next estimated earnings Jan 27, 2027 (after market close)",
           "url": "https://stockanalysis.com/stocks/meta/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ],
       "dateConflict": "Provider estimate only. Generic FAQ wording about an announced date is not treated as company confirmation."
@@ -8731,7 +8731,7 @@
       "date": "2027-01-05",
       "sourceUrl": "https://www.ces.tech/press-releases/waymo-co-ceo-tekedra-mawakana-to-keynote-at-ces-2027",
       "sourceLabel": "CES (CTA) official keynote announcement",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": "2026-12-03T18:50:00Z",
       "basis": "The CES organizer's press release says \"Mawakana speaks at 6:30 p.m. PST on Tuesday, Jan. 5, 2027, in the Palazzo Ballroom at the Venetian.\" Waymo is an Alphabet subsidiary; Waymo also exhibits at LVCC West Hall January 6–9. The CES schedule lists the keynote as \"Tuesday, January 5 6:30 PM - 7:45 PM Venetian, Level 5, Palazzo Ballroom.\"",
       "importance": "Robotaxi scale-up, new-market timing and Alphabet Other Bets monetization.",
@@ -8740,13 +8740,13 @@
           "label": "CES official · Waymo co-CEO keynote, Jan 5 6:30 p.m. PST",
           "url": "https://www.ces.tech/press-releases/waymo-co-ceo-tekedra-mawakana-to-keynote-at-ces-2027",
           "kind": "official",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         },
         {
           "label": "CES schedule · Waymo keynote, Jan 5 6:30–7:45 p.m.",
           "url": "https://www.ces.tech/schedule/waymo-keynote/",
           "kind": "official",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ],
       "startAt": "2027-01-06T02:30:00Z",
@@ -8769,16 +8769,16 @@
       "date": "2027-01-05",
       "sourceUrl": "https://www.nvidia.com/en-us/events/ces/",
       "sourceLabel": "NVIDIA official CES 2027 event page",
-      "sourceCheckedAt": "2026-12-23T18:43:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": "2026-12-23T18:43:00Z",
-      "basis": "NVIDIA's CES event page read on December 3 as \"NVIDIA at CES 2027 | January 6–9 | Las Vegas, NV\", with a showcase at the Fontainebleau Hotel and NVIDIA as a strategic partner of CES Foundry on January 6 (Fontainebleau, 4th Floor, Azure Ballroom). No NVIDIA keynote or press-conference time is listed, and NVIDIA is not on the CES 2027 keynote list as of December 3. Rechecked December 23: the page now reads \"NVIDIA at CES 2027 January 5–9 | Las Vegas, NV\", so the start date moves to January 5; it lists the CES Foundry panel \"Physical AI From Concept To Production\" on Wednesday, January 6, 11:10 a.m. (Fontainebleau, Azure Ballroom). Still no NVIDIA keynote time.",
+      "basis": "NVIDIA's CES event page read on December 3 as \"NVIDIA at CES 2027 | January 6–9 | Las Vegas, NV\", with a showcase at the Fontainebleau Hotel and NVIDIA as a strategic partner of CES Foundry on January 6 (Fontainebleau, 4th Floor, Azure Ballroom). No NVIDIA keynote or press-conference time is listed, and NVIDIA is not on the CES 2027 keynote list as of December 3. Rechecked December 23: the page now reads \"NVIDIA at CES 2027 January 5–9 | Las Vegas, NV\", so the start date moves to January 5; it lists the CES Foundry panel \"Physical AI From Concept To Production\" on Wednesday, January 6, 11:10 a.m. (Fontainebleau, Azure Ballroom). Still no NVIDIA keynote time. Dec 26 check: the page also lists a CES Great Minds fireside chat, \"Could 2027 Be the Turning Point for Orbital Compute?\", on \"Wednesday, January 6, 3:40 p.m.\" (LVCC West Hall, W232) with SpaceX's Mike Nicolls, SVP of Starlink, and NVIDIA's Ian Buck. Times are Las Vegas local as listed; still no NVIDIA keynote time.",
       "importance": "Possible RTX/AI PC, robotics, automotive and physical-AI announcements; watch for a keynote addition.",
       "sources": [
         {
           "label": "NVIDIA official CES 2027 event page",
           "url": "https://www.nvidia.com/en-us/events/ces/",
           "kind": "official",
-          "checkedAt": "2026-12-23T18:43:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ]
     },
@@ -9306,7 +9306,7 @@
       "date": "2027-01-27",
       "sourceUrl": "https://stockanalysis.com/stocks/msft/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 27, 2027",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\" Microsoft has not announced its Q2 FY2027 results date (not on its investor events page as of December 8). Provider estimate only; no release or call time is inferred.",
       "importance": "Azure growth, AI capacity and capex, Copilot monetization and OpenAI economics.",
@@ -9315,7 +9315,7 @@
           "label": "Stock Analysis · next estimated earnings Jan 27, 2027",
           "url": "https://stockanalysis.com/stocks/msft/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ],
       "timingWindow": null,
@@ -9337,7 +9337,7 @@
       "date": "2027-01-27",
       "sourceUrl": "https://stockanalysis.com/stocks/now/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 27, 2027",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\" ServiceNow has not announced its Q4 2026 results date (not on its investor events page as of December 8). Provider estimate only; no release or call time is inferred.",
       "importance": "Subscription growth, AI (Now Assist) monetization, federal demand and 2027 guidance.",
@@ -9346,7 +9346,7 @@
           "label": "Stock Analysis · next estimated earnings Jan 27, 2027",
           "url": "https://stockanalysis.com/stocks/now/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ],
       "timingWindow": null,
@@ -9368,7 +9368,7 @@
       "date": "2027-01-28",
       "sourceUrl": "https://stockanalysis.com/stocks/aapl/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 28, 2027",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Thursday, January 28, 2027, after market close.\" Apple has not announced its fiscal Q1 2027 results date (no date on its investor earnings-call page as of December 8). Provider estimate only; no release or call time is inferred.",
       "importance": "Holiday-quarter iPhone demand, services growth, China and gross-margin guidance.",
@@ -9377,7 +9377,7 @@
           "label": "Stock Analysis · next estimated earnings Jan 28, 2027",
           "url": "https://stockanalysis.com/stocks/aapl/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ],
       "timingWindow": null,
@@ -9545,7 +9545,7 @@
       "time": null,
       "sourceUrl": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open",
       "sourceLabel": "Google Cloud blog · December 2 registration announcement",
-      "sourceCheckedAt": "2026-12-08T18:50:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": "2026-12-08T18:50:00Z",
       "basis": "Google Cloud's December 2, 2026 blog post says \"Google Cloud Next is heading back to Mandalay Bay Convention Center on April 13–15, 2027.\" Keynote times are not yet published.",
       "importance": "Google Cloud AI, TPU and Gemini enterprise announcements; read-across to cloud and AI-infrastructure peers.",
@@ -9554,7 +9554,7 @@
           "label": "Google Cloud blog · Next 2027 registration is open",
           "url": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open",
           "kind": "official",
-          "checkedAt": "2026-12-08T18:50:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ],
       "estimateKind": null,
@@ -10300,7 +10300,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/stocks/amd/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Feb 2, 2027",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Tuesday, February 2, 2027, after market close.\" AMD has not announced its Q4 2026 results date; its IR calendar says \"There are no upcoming events scheduled at this time.\" Provider estimate only; no release or call time is inferred.",
       "importance": "Data-center GPU (MI-series) ramp, EPYC share, client and gaming trends, and 2027 AI revenue outlook.",
@@ -10309,7 +10309,7 @@
           "label": "Stock Analysis · next estimated earnings Feb 2, 2027",
           "url": "https://stockanalysis.com/stocks/amd/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ],
       "timingWindow": null,
@@ -11392,7 +11392,7 @@
       "timeCheckedAt": "2026-12-24T18:43:00Z",
       "sourceUrl": "https://investor.marvell.com/news-events/ir-calendar/detail/20270106-jp-morgan-investor-virtual-fireside-chat-with-marvell",
       "sourceLabel": "Marvell IR calendar · JP Morgan Investor Virtual Fireside Chat",
-      "sourceCheckedAt": "2026-12-24T18:43:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": "2026-12-24T18:43:00Z",
       "basis": "Marvell's investor-relations calendar (read December 24) lists \"JP Morgan Investor Virtual Fireside Chat with Marvell\", \"Jan 6, 2027 9:00 am PST\", as a webcast. No speakers or end time are listed.",
       "importance": "Marvell management commentary early in January, ahead of the February 9 Lumentum merger votes.",
@@ -11401,7 +11401,7 @@
           "label": "Marvell IR calendar · JP Morgan fireside chat, Jan 6, 2027 9:00 am PST",
           "url": "https://investor.marvell.com/news-events/ir-calendar/detail/20270106-jp-morgan-investor-virtual-fireside-chat-with-marvell",
           "kind": "official",
-          "checkedAt": "2026-12-24T18:43:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ]
     },
@@ -11450,7 +11450,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/news/former-staff-openai-anthropic-safety-filings/",
       "sourceLabel": "Stock Analysis · former staff filings in states' AI lawsuit (responses due Dec 30)",
-      "sourceCheckedAt": "2026-12-24T18:43:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis (December 20) reports, in State of Rhode Island v. OpenAI Foundation, No. 1:26-cv-00944 (D.R.I.), that \"The companies' responses to the states' motion are due by December 30.\" The motion is the states' December 16 request for a preliminary injunction and expedited hearing. The docket could not be read from this environment, so the deadline is media-reported; no hearing date has been found.",
       "importance": "Defendants' first substantive answer to the four-state bid to halt frontier-model training; may lead to a hearing date.",
@@ -11459,7 +11459,7 @@
           "label": "Stock Analysis · former Anthropic and OpenAI staff filings in states' AI lawsuit (Dec 20)",
           "url": "https://stockanalysis.com/news/former-staff-openai-anthropic-safety-filings/",
           "kind": "report",
-          "checkedAt": "2026-12-24T18:43:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ]
     },
@@ -11477,7 +11477,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/news/singapore-to-charge-megaspeed-criminal-proceeds/",
       "sourceLabel": "Stock Analysis · Singapore to charge Megaspeed (citing CNA court records, Dec 24)",
-      "sourceCheckedAt": "2026-12-24T18:43:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis (December 24, 12:43 a.m. ET) reports that \"Singapore is set to charge cloud company Megaspeed on Monday with two offenses linked to handling criminal proceeds, according to court records seen by CNA.\" Megaspeed, an NVIDIA customer, is at the center of allegations that NVIDIA AI chips were diverted to China; it has denied wrongdoing. Monday is December 28. Media-reported; the court record was not read.",
       "importance": "Next step in the chip-diversion cases tied to NVIDIA customers, as export-control legislation awaits the President.",
@@ -11486,7 +11486,7 @@
           "label": "Stock Analysis · Singapore to charge Megaspeed with handling criminal proceeds (Dec 24)",
           "url": "https://stockanalysis.com/news/singapore-to-charge-megaspeed-criminal-proceeds/",
           "kind": "report",
-          "checkedAt": "2026-12-24T18:43:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ]
     },
@@ -11505,7 +11505,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/stocks/net/statistics/",
       "sourceLabel": "Stock Analysis statistics · next estimated earnings Feb 9, 2027",
-      "sourceCheckedAt": "2026-12-25T18:42:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": null,
       "basis": "Provider estimate only: Stock Analysis says \"The next estimated earnings date is Tuesday, February 9, 2027, after market close.\" Cloudflare has not announced the date; no release or call time is inferred.",
       "importance": "Q4 and full-year results and 2027 guidance.",
@@ -11514,7 +11514,7 @@
           "label": "Stock Analysis statistics · next estimated earnings Feb 9, 2027 (after market close)",
           "url": "https://stockanalysis.com/stocks/net/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-25T18:42:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ]
     },
@@ -11533,7 +11533,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/stocks/nbis/statistics/",
       "sourceLabel": "Stock Analysis statistics · next estimated earnings Feb 11, 2027",
-      "sourceCheckedAt": "2026-12-25T18:42:00Z",
+      "sourceCheckedAt": "2026-12-26T18:41:00Z",
       "verifiedAt": null,
       "basis": "Provider estimate only: Stock Analysis says \"The next estimated earnings date is Thursday, February 11, 2027, before market open.\" Nebius has not announced the date; no release or call time is inferred.",
       "importance": "Q4 results, capacity build-out and 2027 capex outlook.",
@@ -11542,7 +11542,7 @@
           "label": "Stock Analysis statistics · next estimated earnings Feb 11, 2027 (before market open)",
           "url": "https://stockanalysis.com/stocks/nbis/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-25T18:42:00Z"
+          "checkedAt": "2026-12-26T18:41:00Z"
         }
       ]
     },
@@ -11574,6 +11574,6 @@
       ]
     }
   ],
-  "verificationNote": "Dec 26 HKT 02:37 scheduled daily run (targeted review, holiday window): S.6088 watch updated (Trump says he will sign; no signing date; media-reported); provider estimates added for Cloudflare (Feb 9) and Nebius (Feb 11) Q4 results; media-reported entry added for the January 18 start of penalties under the Amsterdam court ban on Meta camera-glasses sales; Arm Q3 FY27 note (Stock Analysis now labels Feb 3 confirmed; kept estimated). No new SEC filings from tracked companies after Dec 24 18:30 UTC. Dec 25 HKT 02:37 scheduled daily run (targeted review): TSMC Q4 2026 results confirmed for Jan 14, 14:00–15:30 Taipei, from its financial calendar; Arm general meeting on the Haas retention package confirmed for Jan 14, 3:00 p.m. GMT (Dec 23 Form 6-K); Marvell JP Morgan fireside chat (Jan 6, 9:00 a.m. PT) and the Palo Alto Networks–Terra Security acquisition (Dec 23 release) added; media-reported entries added for the Megaspeed charges in Singapore (Dec 28) and the Dec 30 response deadline in the states' AI-safety suit. No signing or veto of S.6088 found in a readable source. Dec 24 HKT 02:37 scheduled daily run (targeted review): S.6088 watch dated to the media-reported January 1 sign-or-veto deadline (Trump undecided, calls it a trade-war risk); NVIDIA Investor and Financial Analyst Q&A (Jan 6, 8:30 a.m. PT) added from NVIDIA IR; Marvell/Lumentum special meetings (Feb 9, 10:00 a.m. PT) added from the 424B3; NVIDIA CES start moved to Jan 5 per its event page; Starship Flight 16 full recovery noted (media-reported). No 8-K from tracked companies after Dec 22 18:30 UTC; no company-confirmed January earnings dates. The Dec 23 commit was not deployed (Pages artifact error); this push republishes both days. Dec 23 HKT 02:37 scheduled daily run (targeted review): House passage (331–0) of the S.6088 chip export-control package noted and a presidential-action watch added (media-reported via Stock Analysis); Anthropic Claude Opus 5.6/Sonnet 5.6 release added from Anthropic's announcement; ANT Dec 21 close added to the Nasdaq-100 entry; Starship Flight 16 and Intel's reported China Crescent Island commitments added as media-reported. No 8-K, 6-K or 10-Q from tracked companies after Dec 21 18:30 UTC (only Forms 4/144 and a routine SK hynix 6-K); no company-confirmed January earnings dates. Dec 22 HKT 02:37 scheduled daily run (targeted review): Amazon–Vistra 20-year Beaver Valley nuclear agreement added from Vistra's 8-K; NVIDIA–Hugging Face closing watch added (8-K: first-half 2027 target; EU review accepted Dec 21 per Stock Analysis); Anthropic Nasdaq-100 entry marked as taken effect; Senate passage of chip export-control legislation noted on the House-vote entry (headlines only); Samsung First Look time rechecked. No new 8-K, 6-K or 10-Q from tracked companies after Dec 20 18:30 UTC except routine items; no company-confirmed January earnings dates. Dec 21 HKT 02:37 scheduled daily run (weekend window, targeted review by two research agents covering all four groups): media-reported House fast-track votes on five chip export-control bills planned for Monday Dec 21 added (Stock Analysis citing Semafor); Entity List additions noted as effective Dec 18; former-staff exhibits in the four-state AI suit noted. No new SEC filings from tracked companies; TSMC financial calendar re-read (monthly sales unchanged, no Q4 conference date yet); no company-confirmed January earnings dates. Dec 20 HKT 02:37 scheduled daily run (quiet weekend window, targeted review): media-reported Commerce Entity List additions (47 entities incl. Megaspeed Indonesia, CNBC) added for NVDA; Micron Dec 18 close (-6.2%) noted; Anthropic Nasdaq-100 entry on Dec 21 re-confirmed in a Dec 18 report. EDGAR shows no new 8-K, 6-K, 10-Q, proxy or 425 filings from tracked companies after Dec 18 18:30 UTC; no new company-confirmed January dates (TSMC Q4, MSFT, NOW, INTC, QCOM, ARM, AMZN, META, GOOGL remain estimates). Dec 19 HKT 02:37 scheduled daily run (covers Dec 18; the Dec 18 run did not complete): TSMC Brazos County, Texas 2nm fab plan (~US$22.6bn, Form 6-K) and Micron $25bn Marcy, NY HBM packaging site (Micron IR, 9:20 a.m. ET) added; Micron Q1 FY2027 results and Q2 guide added to the earnings entry; Anthropic–TeraWulf interest sharing upgraded to confirmed on TeraWulf's 8-K; Lutnick Senate Banking hearing noted as held (media-reported); media-reported SpaceX Trump Accounts lock-up waiver, a second source for the four-state AI suit and CrowdStrike's Dec 17 Form 425 noted. EDGAR shows no 8-K, 10-Q or proxy from the G2 software names in the window. Dec 17 HKT 02:37 scheduled daily run (targeted, not a full universe review): Micron–Apple ~$8.5bn Manassas memory partnership added from Micron IR and Apple Newsroom (9:15 a.m. ET); Oracle Q2 FY2027 10-Q explanation of the RPO cut ($664bn to $638bn) added; media-reported Anthropic–TeraWulf bond interest support, four-state frontier-AI safety lawsuit (CNBC) and Google $1bn FTC COPPA settlement added; Alphabet and Amazon Q4 provider estimates added; Piper Sandler ANT initiation and Zscaler 425 closing-timing quote noted; Arm estimate gains a Stock Analysis source. Senate Banking hearing time still unread (committee site blocked). Dec 16 HKT 02:37 scheduled daily run (targeted, not a full universe review): Oracle Q2 FY2027 results recorded from the Dec 14 Form 8-K (revenue $22.1bn, RPO $638bn, Q3 guide); Cloudflare $8.6bn+ AI compute agreement and guidance raise (8-K); OpenAI Skydive launch; Qualcomm CEO CES Foundry keynote (Jan 6) and six TSMC 2027 monthly-sales dates from official calendars; media-reported NVIDIA China shipment pause and Anthropic Sydney data-center lease; Anthropic lock-up release noted as taken effect and Dec 15 Goldman/Argus initiations added; CoreWeave 8-K added to the DDTL entry. Senate Banking hearing time still unread (committee site blocked). Dec 15 HKT 02:37 scheduled daily run (targeted, not a full universe review): Anthropic underwriter initiations recorded as having taken place Dec 14 (16+ firms at Buy/Overweight, per Stock Analysis and its TipRanks ratings data); CoreWeave $4.3B DDTL 4.5 financing close (company release); media-reported Google Gemini agent relaunch; 60 Minutes interview noted as aired; AMD Q4 (Feb 2) and Qualcomm Q1 FY2027 (Feb 3) added as Stock Analysis estimates; Oracle Q2 (Dec 14 after close) and Micron Q1 (Dec 17) re-confirmed. No new SEC filings of note; Senate Banking hearing time, Intel/Qualcomm CES sessions, Snowflake Summit and Microsoft Build 2027 seen only in search results and not added. Dec 14 HKT 02:37 scheduled daily run (targeted, not a full universe review): quiet weekend with no new SEC filings across the tracked universe; added the media-reported Lutnick Senate Banking hearing on Dec 17 (export controls, after CBS reporting on stalled NVIDIA-linked probes) and the CrowdStrike–Zscaler Jan 6 repeat customer briefing from the Dec 11 Form 425; Anthropic underwriter initiations (Dec 14), Russell 1000 entry (effective Dec 14 open) and Dec 15 lock-up release re-checked; ORCL Dec 14 results/call re-confirmed. Dec 13 HKT 02:37 scheduled daily run (targeted, not a full universe review): Nasdaq-100 reconstitution results recorded from Nasdaq's Dec 11 release (Anthropic added, CoreWeave removed, effective Dec 21); OpenAI GPT-6.3 Astra launch; media-reported Waters letter to the SEC on Huang's reinstatement and Amodei 60 Minutes interview; TSMC Q4 estimate moved to Stock Analysis's Jan 14; Samsung Q4 guidance and Arm general-meeting watch items added. No company filings of note over the weekend. Dec 12 HKT 02:37 scheduled daily run (targeted, not a full universe review): Broadcom's Q1 FY2027 date (March 3, call 2:00 p.m. PT) added from its Q4 call, with the raised FY2027 AI revenue guide; Huang's classified House Intelligence hearing recorded as held (media-reported); Anthropic's Russell 1000 entry after the Dec 11 close (media-reported) and its Dec 10 risk-report update; Micron post-earnings analyst call, CrowdStrike–Zscaler customer briefing, CoreWeave lock-up end and MediaTek June 2027 sales date added; TSMC December sales time 13:30 Taipei. Nasdaq-100 reconstitution results were not yet out at the time of this run. Dec 11 HKT 02:37 scheduled daily run (targeted, not a full universe review): NVIDIA filed its delayed Q3 FY2027 10-Q and an 8-K on Huang's pay; Broadcom and Adobe Q4 results recorded from their 8-K exhibits; TSMC and MediaTek November sales actuals; Microsoft and Palo Alto Networks final annual-meeting 8-Ks; CoreWeave offering closed and Indiantown campus added; new ASML 2027 AGM; media-reported Nscale Monarch pause, SpaceX Colossus 3 zoning and Rivian–Claude items added. FTSE Russell notice still unreachable. Dec 10 HKT 02:37 scheduled daily run (targeted, not a full universe review). Corrected Microsoft's Wells Fargo TMT appearance to December 8 (3:45 p.m. PT; the calendar had December 9). Added Samsung's ~$14.5B agreement to acquire Modexus (Dec 9 Korea), AMD's December 8 leadership changes and Oracle AI World 2027 (Oct 18–21). Noted results of the Palo Alto Networks annual meeting, held sessions (SpaceX, CrowdStrike, Intel, Snowflake), NVIDIA's 10-Q still not on EDGAR at about 1:45 p.m. ET Dec 9, and CoreWeave's offering closing not yet confirmed. Dec 9 HKT 02:37 scheduled daily run (targeted, not a full universe review). Added provider-estimate January results dates for Microsoft, ServiceNow and Apple (Jan 27–28; not company-confirmed) and SK hynix (Jan 28, previously unannounced); Marvell's Dec 8 AEC product launch; SpaceX and CoreWeave CFO conference appearances (Dec 8); a media-reported Russell 1000 addition for Anthropic after the Dec 11 close; and Google Cloud Next 2027 (Apr 13–15). Noted the Microsoft AGM results, the Salesforce webinar, NVIDIA's still-unfiled 10-Q ahead of the Dec 9 deadline, and state officials' request to pause Anthropic's index entry. Dec 8 HKT (owner request): Anthropic (ANT) added to the starred coverage list; its lock-up releases now carry the prospectus's 6:00 a.m. ET effective time, and the main lock-up deadline (May 17, 2027), expected Dec 14 underwriter initiations (media), the Dec 8 London event and an undated first-results watch item were added. Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
-  "lastPartialReview": "2026-12-25T18:42:00Z"
+  "verificationNote": "Dec 27 HKT 02:37 scheduled daily run (targeted review, holiday weekend): no new SEC filings, earnings-date announcements or dated events found for tracked companies after Dec 25 18:30 UTC; S.6088 still unsigned in readable sources; NVIDIA CES entry notes a Jan 6 orbital-compute fireside chat; check times refreshed on entries whose sources were re-read. Dec 26 HKT 02:37 scheduled daily run (targeted review, holiday window): S.6088 watch updated (Trump says he will sign; no signing date; media-reported); provider estimates added for Cloudflare (Feb 9) and Nebius (Feb 11) Q4 results; media-reported entry added for the January 18 start of penalties under the Amsterdam court ban on Meta camera-glasses sales; Arm Q3 FY27 note (Stock Analysis now labels Feb 3 confirmed; kept estimated). No new SEC filings from tracked companies after Dec 24 18:30 UTC. Dec 25 HKT 02:37 scheduled daily run (targeted review): TSMC Q4 2026 results confirmed for Jan 14, 14:00–15:30 Taipei, from its financial calendar; Arm general meeting on the Haas retention package confirmed for Jan 14, 3:00 p.m. GMT (Dec 23 Form 6-K); Marvell JP Morgan fireside chat (Jan 6, 9:00 a.m. PT) and the Palo Alto Networks–Terra Security acquisition (Dec 23 release) added; media-reported entries added for the Megaspeed charges in Singapore (Dec 28) and the Dec 30 response deadline in the states' AI-safety suit. No signing or veto of S.6088 found in a readable source. Dec 24 HKT 02:37 scheduled daily run (targeted review): S.6088 watch dated to the media-reported January 1 sign-or-veto deadline (Trump undecided, calls it a trade-war risk); NVIDIA Investor and Financial Analyst Q&A (Jan 6, 8:30 a.m. PT) added from NVIDIA IR; Marvell/Lumentum special meetings (Feb 9, 10:00 a.m. PT) added from the 424B3; NVIDIA CES start moved to Jan 5 per its event page; Starship Flight 16 full recovery noted (media-reported). No 8-K from tracked companies after Dec 22 18:30 UTC; no company-confirmed January earnings dates. The Dec 23 commit was not deployed (Pages artifact error); this push republishes both days. Dec 23 HKT 02:37 scheduled daily run (targeted review): House passage (331–0) of the S.6088 chip export-control package noted and a presidential-action watch added (media-reported via Stock Analysis); Anthropic Claude Opus 5.6/Sonnet 5.6 release added from Anthropic's announcement; ANT Dec 21 close added to the Nasdaq-100 entry; Starship Flight 16 and Intel's reported China Crescent Island commitments added as media-reported. No 8-K, 6-K or 10-Q from tracked companies after Dec 21 18:30 UTC (only Forms 4/144 and a routine SK hynix 6-K); no company-confirmed January earnings dates. Dec 22 HKT 02:37 scheduled daily run (targeted review): Amazon–Vistra 20-year Beaver Valley nuclear agreement added from Vistra's 8-K; NVIDIA–Hugging Face closing watch added (8-K: first-half 2027 target; EU review accepted Dec 21 per Stock Analysis); Anthropic Nasdaq-100 entry marked as taken effect; Senate passage of chip export-control legislation noted on the House-vote entry (headlines only); Samsung First Look time rechecked. No new 8-K, 6-K or 10-Q from tracked companies after Dec 20 18:30 UTC except routine items; no company-confirmed January earnings dates. Dec 21 HKT 02:37 scheduled daily run (weekend window, targeted review by two research agents covering all four groups): media-reported House fast-track votes on five chip export-control bills planned for Monday Dec 21 added (Stock Analysis citing Semafor); Entity List additions noted as effective Dec 18; former-staff exhibits in the four-state AI suit noted. No new SEC filings from tracked companies; TSMC financial calendar re-read (monthly sales unchanged, no Q4 conference date yet); no company-confirmed January earnings dates. Dec 20 HKT 02:37 scheduled daily run (quiet weekend window, targeted review): media-reported Commerce Entity List additions (47 entities incl. Megaspeed Indonesia, CNBC) added for NVDA; Micron Dec 18 close (-6.2%) noted; Anthropic Nasdaq-100 entry on Dec 21 re-confirmed in a Dec 18 report. EDGAR shows no new 8-K, 6-K, 10-Q, proxy or 425 filings from tracked companies after Dec 18 18:30 UTC; no new company-confirmed January dates (TSMC Q4, MSFT, NOW, INTC, QCOM, ARM, AMZN, META, GOOGL remain estimates). Dec 19 HKT 02:37 scheduled daily run (covers Dec 18; the Dec 18 run did not complete): TSMC Brazos County, Texas 2nm fab plan (~US$22.6bn, Form 6-K) and Micron $25bn Marcy, NY HBM packaging site (Micron IR, 9:20 a.m. ET) added; Micron Q1 FY2027 results and Q2 guide added to the earnings entry; Anthropic–TeraWulf interest sharing upgraded to confirmed on TeraWulf's 8-K; Lutnick Senate Banking hearing noted as held (media-reported); media-reported SpaceX Trump Accounts lock-up waiver, a second source for the four-state AI suit and CrowdStrike's Dec 17 Form 425 noted. EDGAR shows no 8-K, 10-Q or proxy from the G2 software names in the window. Dec 17 HKT 02:37 scheduled daily run (targeted, not a full universe review): Micron–Apple ~$8.5bn Manassas memory partnership added from Micron IR and Apple Newsroom (9:15 a.m. ET); Oracle Q2 FY2027 10-Q explanation of the RPO cut ($664bn to $638bn) added; media-reported Anthropic–TeraWulf bond interest support, four-state frontier-AI safety lawsuit (CNBC) and Google $1bn FTC COPPA settlement added; Alphabet and Amazon Q4 provider estimates added; Piper Sandler ANT initiation and Zscaler 425 closing-timing quote noted; Arm estimate gains a Stock Analysis source. Senate Banking hearing time still unread (committee site blocked). Dec 16 HKT 02:37 scheduled daily run (targeted, not a full universe review): Oracle Q2 FY2027 results recorded from the Dec 14 Form 8-K (revenue $22.1bn, RPO $638bn, Q3 guide); Cloudflare $8.6bn+ AI compute agreement and guidance raise (8-K); OpenAI Skydive launch; Qualcomm CEO CES Foundry keynote (Jan 6) and six TSMC 2027 monthly-sales dates from official calendars; media-reported NVIDIA China shipment pause and Anthropic Sydney data-center lease; Anthropic lock-up release noted as taken effect and Dec 15 Goldman/Argus initiations added; CoreWeave 8-K added to the DDTL entry. Senate Banking hearing time still unread (committee site blocked). Dec 15 HKT 02:37 scheduled daily run (targeted, not a full universe review): Anthropic underwriter initiations recorded as having taken place Dec 14 (16+ firms at Buy/Overweight, per Stock Analysis and its TipRanks ratings data); CoreWeave $4.3B DDTL 4.5 financing close (company release); media-reported Google Gemini agent relaunch; 60 Minutes interview noted as aired; AMD Q4 (Feb 2) and Qualcomm Q1 FY2027 (Feb 3) added as Stock Analysis estimates; Oracle Q2 (Dec 14 after close) and Micron Q1 (Dec 17) re-confirmed. No new SEC filings of note; Senate Banking hearing time, Intel/Qualcomm CES sessions, Snowflake Summit and Microsoft Build 2027 seen only in search results and not added. Dec 14 HKT 02:37 scheduled daily run (targeted, not a full universe review): quiet weekend with no new SEC filings across the tracked universe; added the media-reported Lutnick Senate Banking hearing on Dec 17 (export controls, after CBS reporting on stalled NVIDIA-linked probes) and the CrowdStrike–Zscaler Jan 6 repeat customer briefing from the Dec 11 Form 425; Anthropic underwriter initiations (Dec 14), Russell 1000 entry (effective Dec 14 open) and Dec 15 lock-up release re-checked; ORCL Dec 14 results/call re-confirmed. Dec 13 HKT 02:37 scheduled daily run (targeted, not a full universe review): Nasdaq-100 reconstitution results recorded from Nasdaq's Dec 11 release (Anthropic added, CoreWeave removed, effective Dec 21); OpenAI GPT-6.3 Astra launch; media-reported Waters letter to the SEC on Huang's reinstatement and Amodei 60 Minutes interview; TSMC Q4 estimate moved to Stock Analysis's Jan 14; Samsung Q4 guidance and Arm general-meeting watch items added. No company filings of note over the weekend. Dec 12 HKT 02:37 scheduled daily run (targeted, not a full universe review): Broadcom's Q1 FY2027 date (March 3, call 2:00 p.m. PT) added from its Q4 call, with the raised FY2027 AI revenue guide; Huang's classified House Intelligence hearing recorded as held (media-reported); Anthropic's Russell 1000 entry after the Dec 11 close (media-reported) and its Dec 10 risk-report update; Micron post-earnings analyst call, CrowdStrike–Zscaler customer briefing, CoreWeave lock-up end and MediaTek June 2027 sales date added; TSMC December sales time 13:30 Taipei. Nasdaq-100 reconstitution results were not yet out at the time of this run. Dec 11 HKT 02:37 scheduled daily run (targeted, not a full universe review): NVIDIA filed its delayed Q3 FY2027 10-Q and an 8-K on Huang's pay; Broadcom and Adobe Q4 results recorded from their 8-K exhibits; TSMC and MediaTek November sales actuals; Microsoft and Palo Alto Networks final annual-meeting 8-Ks; CoreWeave offering closed and Indiantown campus added; new ASML 2027 AGM; media-reported Nscale Monarch pause, SpaceX Colossus 3 zoning and Rivian–Claude items added. FTSE Russell notice still unreachable. Dec 10 HKT 02:37 scheduled daily run (targeted, not a full universe review). Corrected Microsoft's Wells Fargo TMT appearance to December 8 (3:45 p.m. PT; the calendar had December 9). Added Samsung's ~$14.5B agreement to acquire Modexus (Dec 9 Korea), AMD's December 8 leadership changes and Oracle AI World 2027 (Oct 18–21). Noted results of the Palo Alto Networks annual meeting, held sessions (SpaceX, CrowdStrike, Intel, Snowflake), NVIDIA's 10-Q still not on EDGAR at about 1:45 p.m. ET Dec 9, and CoreWeave's offering closing not yet confirmed. Dec 9 HKT 02:37 scheduled daily run (targeted, not a full universe review). Added provider-estimate January results dates for Microsoft, ServiceNow and Apple (Jan 27–28; not company-confirmed) and SK hynix (Jan 28, previously unannounced); Marvell's Dec 8 AEC product launch; SpaceX and CoreWeave CFO conference appearances (Dec 8); a media-reported Russell 1000 addition for Anthropic after the Dec 11 close; and Google Cloud Next 2027 (Apr 13–15). Noted the Microsoft AGM results, the Salesforce webinar, NVIDIA's still-unfiled 10-Q ahead of the Dec 9 deadline, and state officials' request to pause Anthropic's index entry. Dec 8 HKT (owner request): Anthropic (ANT) added to the starred coverage list; its lock-up releases now carry the prospectus's 6:00 a.m. ET effective time, and the main lock-up deadline (May 17, 2027), expected Dec 14 underwriter initiations (media), the Dec 8 London event and an undated first-results watch item were added. Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-12-26T18:41:00Z"
 }
