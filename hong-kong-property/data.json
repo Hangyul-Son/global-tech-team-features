@@ -1095,7 +1095,7 @@
   ],
   "indices": {
     "provider": "Rating and Valuation Department, HKSAR Government",
-    "retrievedAt": "2026-12-28T01:49:09+00:00",
+    "retrievedAt": "2026-12-28T06:37:36+00:00",
     "sourceUpdatedAt": "2026-10-28",
     "indexBase": "1999 = 100",
     "latestIndexPeriod": "2026-10",
@@ -4161,12 +4161,12 @@
     },
     "retrievalBySource": {
       "priceMonthly": {
-        "retrievedAt": "2026-12-28T01:49:09+00:00",
+        "retrievedAt": "2026-12-28T06:37:36+00:00",
         "source": "https://www.rvd.gov.hk/datagovhk/1.4M.csv",
         "latestPeriod": "2026-10"
       },
       "rentMonthly": {
-        "retrievedAt": "2026-12-28T01:49:09+00:00",
+        "retrievedAt": "2026-12-28T06:37:36+00:00",
         "source": "https://www.rvd.gov.hk/datagovhk/1.3M.csv",
         "latestPeriod": "2026-10"
       }
@@ -4280,7 +4280,7 @@
     "quote": "KRW",
     "hkdToKrw": 170.29764390098418,
     "date": "2026-12-24",
-    "retrievedAt": "2026-12-28T01:49:09+00:00",
+    "retrievedAt": "2026-12-28T06:37:36+00:00",
     "sourceName": "ECB reference rate",
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
     "referencePage": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
@@ -4301,7 +4301,7 @@
     "tseung-kwan-o"
   ],
   "refreshMetadata": {
-    "attemptedAt": "2026-12-28T01:49:09+00:00",
+    "attemptedAt": "2026-12-28T06:37:36+00:00",
     "statusFile": "refresh-status.json",
     "runStatus": "partial",
     "note": "Read per-component and per-region dates; an attempted run is not proof every dataset refreshed."
