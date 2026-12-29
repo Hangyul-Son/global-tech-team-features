@@ -87,10 +87,6 @@
   }
   const isCovered = (data, ticker) => (data.coverage || []).map(companyKey).includes(companyKey(ticker));
 
-  // Whose call a stock is when the report names nobody for it: the author of a one-analyst sector list.
-  // A house list or a strategist's screen carries many analysts' stocks, so no one is credited there.
-  const author = list => (list && list.kind !== 'house' && list.analysts?.length === 1 ? list.analysts[0] : null);
-
   function pickMatches(pick, list, broker, filters, covered) {
     if (filters.coverage && !covered.has(companyKey(pick.ticker))) return false;
     const query = normal(filters.query).trim();
@@ -174,7 +170,7 @@
         const found = row(pick.ticker, pick.company);
         found.sectors.add(list.sector);
         found.picks.push({ broker, list, pick });
-        noteTarget(found, { broker, target: pick.target, currency: pick.currency, previous: pick.previousTarget ?? null, date: pick.targetDate || list.date, about: Boolean(pick.targetAbout), rating: pick.rating, analyst: pick.analyst || author(list), sources: pick.sources?.length ? pick.sources : list.sources });
+        noteTarget(found, { broker, target: pick.target, currency: pick.currency, previous: pick.previousTarget ?? null, date: pick.targetDate || list.date, about: Boolean(pick.targetAbout), rating: pick.rating, analyst: pick.analyst || null, sources: pick.sources?.length ? pick.sources : list.sources });
       }
     }
     for (const t of data.targets || []) {
@@ -236,6 +232,6 @@
 
   return {
     SECTORS, SECTOR_LABEL, ORDER_NOTE, firsts, orderNote, STRENGTH_LABEL, CHANGE_LABEL, SAME_COMPANY,
-    companyKey, money, day, daysBetween, author, isCovered, isTech, isFirst, orderedPicks, byBroker, byStock, targetRange, changeLog, lastChange,
+    companyKey, money, day, daysBetween, isCovered, isTech, isFirst, orderedPicks, byBroker, byStock, targetRange, changeLog, lastChange,
   };
 });

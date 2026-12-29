@@ -50,17 +50,13 @@ test('a filtered list stays whole, because an order with holes would mislead', (
   assert.equal(Core.byBroker(DATA, { sector: 'chips' })[0].lists[0].hits, null);
 });
 
-test('a list lends its analyst to a stock only when it is one analyst\'s sector list', () => {
-  const sector = { kind: 'sector', analysts: ['Ann Lee'] };
-  assert.equal(Core.author(sector), 'Ann Lee');
-  assert.equal(Core.author({ ...sector, analysts: ['Ann Lee', 'Bo Chen'] }), null);
-  assert.equal(Core.author({ ...sector, kind: 'house' }), null);
-  assert.equal(Core.author({ ...sector, analysts: [] }), null);
-  assert.equal(Core.author(undefined), null);
-  const house = structuredClone(DATA);
-  house.lists = [list('a-house', 'AAA', 'all', '2026-12-20', [pick('AVGO', 'Broadcom', null, 500)], { kind: 'house', analysts: ['Ann Lee'] })];
-  house.targets = [];
-  assert.equal(Core.byStock(house, {}).find(r => r.key === 'AVGO').targets[0].analyst, null);
+test('a target names an analyst only when a report ties that person to the stock', () => {
+  const own = structuredClone(DATA);
+  own.lists = [list('a-soft', 'AAA', 'software', '2026-12-20', [pick('MSFT', 'Microsoft', null, 600), pick('NOW', 'ServiceNow', null, 150, { analyst: 'Bo Chen' })], { analysts: ['Ann Lee'] })];
+  own.targets = [];
+  const rows = new Map(Core.byStock(own, {}).map(r => [r.key, r]));
+  assert.equal(rows.get('MSFT').targets[0].analyst, null);
+  assert.equal(rows.get('NOW').targets[0].analyst, 'Bo Chen');
 });
 
 test('search finds stocks, brokers, aliases and analysts, whatever the accents', () => {

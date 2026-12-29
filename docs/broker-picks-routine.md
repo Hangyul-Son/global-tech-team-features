@@ -24,7 +24,7 @@ The rule the owner set: **the lists stay as they are until a broker changes some
 
 **Optional fields.** On a list: `minor` (true: shown closed, under "smaller lists"; use it for European, older, one-stock and thinly sourced lists), `about`, `analysts`, `view`, `conflict`, `leftOut` (names a reader would expect, with the reason they are missing). On a pick: `firstIn`, `since` (the day it was named, when that differs from the list's), `targetAbout`, `previousTarget`, `analyst`, `sources`. On a log entry: `sector`, which is required when the entry belongs to no list.
 
-**Analysts.** Put the person who set the target in the pick's `analyst`. When it is empty, the page names the list's analyst, but only for a sector list with a single one. On a house list or a strategist's screen it names nobody.
+**Analysts.** A list's `analysts` are the people who wrote the list. A pick's `analyst` is filled only when a report ties that person to the stock, often because the target came from a separate note. The page never lends one to the other.
 
 **Further targets** (`targets`) hold a broker's newest target on a stock that is not on one of its lists, for the starred coverage companies and for stocks another broker has on a list.
 

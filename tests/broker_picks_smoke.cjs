@@ -153,7 +153,8 @@ const noSidewaysScroll = page => page.evaluate(() => document.documentElement.sc
     await page.locator('#list-aaa-chips .pick', { hasText: 'NVDA' }).click();
     const dialog = page.locator('#stock-dialog');
     assert.match(await dialog.textContent(), /Preferred by 2 brokers\. Targets: \$280 to \$300, average \$290\./);
-    assert.deepEqual(await texts(page, '.stock-table tbody th'), ['Alpha SecuritiesAnn Lee', 'Gamma Research']);
+    assert.deepEqual(await texts(page, '.stock-table tbody th'), ['Alpha Securities', 'Gamma Research']);
+    assert.match((await texts(page, '.stock-table tbody td'))[0], /by Ann Lee/); // a list's author goes with the list, not with the target
     await page.keyboard.press('Escape');
     assert.equal(await dialog.isVisible(), false);
   });
@@ -164,6 +165,7 @@ const noSidewaysScroll = page => page.evaluate(() => document.documentElement.sc
     assert.ok(rows.some(r => /^Anthropic ★ANT0 No tracked broker lists it\$1401 broker$/.test(r)), rows.join('\n'));
     assert.ok(rows.some(r => /^TSMC ★/.test(r)));
     await page.locator('.stocks-table .row-title', { hasText: 'Anthropic' }).click();
+    assert.deepEqual(await texts(page, '.stock-table tbody th'), ['Gamma ResearchCal Roe']);
     assert.deepEqual((await texts(page, '.stock-table tbody td')).slice(0, 3), ['Not on a list', '$140Buy · 15 Dec', '']); // a target alone needs no reason
     await page.keyboard.press('Escape');
     await page.locator('#filter-stocks').selectOption('coverage');

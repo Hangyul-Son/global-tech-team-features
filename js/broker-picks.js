@@ -158,6 +158,11 @@
       return `<tr><th scope="row"><button type="button" class="row-title" data-stock="${escape(row.key)}"><b>${escape(row.company)}</b>${row.covered ? `&nbsp;${star}` : ''}</button><small>${escape(local)}</small></th><td><span class="cell-count${row.brokerCount ? '' : ' zero'}">${row.brokerCount}</span> <span class="chip-row">${chips || '<span class="blank">No tracked broker lists it</span>'}</span></td><td class="cell-range">${Core.targetRange(row.targets).map(rangeText).join('') || '<span class="blank">None found</span>'}</td></tr>`;
     }).join('')}</tbody></table></div>${showAllButton(rows, 'stocks')}` : '<p class="empty">No stocks match these filters. Try another search or reset the filters.</p>';
   }
+  // Whoever wrote a list goes with the list. Beside the broker's name stands only the analyst a report ties to the stock.
+  function listAuthor(list, pick) {
+    const names = list.analysts || [];
+    return pick.analyst || !names.length || names.length > 2 ? '' : `<small>by ${escape(names.join(' and '))}</small>`;
+  }
   function showStock(key) {
     const row = Core.byStock(data, {}).find(r => r.key === key);
     if (!row) return;
@@ -171,7 +176,7 @@
     const table = [...lines.values()].map(({ broker, pick, list, targets }) => {
       const newest = targets?.[0];
       const sources = [...(pick ? (pick.sources?.length ? pick.sources : list.sources) : []), ...(targets || []).flatMap(t => t.sources || [])];
-      return `<tr><th scope="row">${escape(broker.name)}<small>${escape(newest?.analyst || pick?.analyst || Core.author(list) || '')}</small></th><td>${pick ? `${pick.rank ? `${rankMark(pick)} ` : ''}<span class="where">${escape(list.title)}</span>${pick.firstIn ? `<small class="role">First choice in ${escape(pick.firstIn)}</small>` : ''}${pick.since ? `<small>Named ${escape(day(pick.since))}</small>` : ''}` : '<span class="blank">Not on a list</span>'}</td><td class="cell-target">${(targets || []).map(t => `<div>${targetText(t.target, t.currency, t.previous)}<small>${escape([t.rating, t.date ? day(t.date, t.about) : null].filter(Boolean).join(' · '))}</small></div>`).join('') || (pick?.rating ? `<small>${escape(pick.rating)}</small>` : '<span class="blank">Not reported</span>')}</td><td class="cell-reason">${pick?.reason ? escape(pick.reason) : pick ? '<span class="blank">No reason reported</span>' : ''}</td><td class="cell-source">${sourceLinks(sources)}</td></tr>`;
+      return `<tr><th scope="row">${escape(broker.name)}<small>${escape(newest?.analyst || pick?.analyst || '')}</small></th><td>${pick ? `${pick.rank ? `${rankMark(pick)} ` : ''}<span class="where">${escape(list.title)}</span>${listAuthor(list, pick)}${pick.firstIn ? `<small class="role">First choice in ${escape(pick.firstIn)}</small>` : ''}${pick.since ? `<small>Named ${escape(day(pick.since))}</small>` : ''}` : '<span class="blank">Not on a list</span>'}</td><td class="cell-target">${(targets || []).map(t => `<div>${targetText(t.target, t.currency, t.previous)}<small>${escape([t.rating, t.date ? day(t.date, t.about) : null].filter(Boolean).join(' · '))}</small></div>`).join('') || (pick?.rating ? `<small>${escape(pick.rating)}</small>` : '<span class="blank">Not reported</span>')}</td><td class="cell-reason">${pick?.reason ? escape(pick.reason) : pick ? '<span class="blank">No reason reported</span>' : ''}</td><td class="cell-source">${sourceLinks(sources)}</td></tr>`;
     }).join('');
     const changes = Core.changeLog(data, {}).filter(c => c.ticker && Core.companyKey(c.ticker) === key);
     const ranges = Core.targetRange(row.targets).map(r => (r.count === 1 ? Core.money(r.low, r.currency) : `${Core.money(r.low, r.currency)} to ${Core.money(r.high, r.currency)}, average ${Core.money(r.average, r.currency)}`)).join('; ');
