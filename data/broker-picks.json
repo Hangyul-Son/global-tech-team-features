@@ -548,8 +548,15 @@
      "previousTarget": 90,
      "targetDate": "2026-12-14",
      "analyst": "Eric Sheridan",
-     "reason": null,
+     "reason": "Growth in sales and in free cash flow per share, helped by more members, higher prices, advertising and share buybacks. After the fall in October Goldman saw the odds as increasingly favorable.",
      "sources": [
+      {
+       "label": "CNBC",
+       "title": "Netflix is sliding after earnings. Analysts say buy the dip",
+       "url": "https://www.cnbc.com/2026/10/21/netflix-is-sliding-after-earnings-analysts-say-buy-the-dip.html",
+       "date": "2026-10-21",
+       "type": "press"
+      },
       {
        "label": "CNBC",
        "title": "",
@@ -561,13 +568,6 @@
        "label": "FX168",
        "title": "高盛公布2027年八大首选互联网股，Uber、SpaceX及亚马逊位列前三",
        "url": "https://www.fx168news.com/article/1127404",
-       "date": null,
-       "type": "press"
-      },
-      {
-       "label": "Investing.com",
-       "title": "Uber, Netflix, Alphabet: Goldman wettet gegen den Markt",
-       "url": "https://de.investing.com/news/stock-market-news/uber-netflix-alphabet-goldman-wettet-gegen-den-markt--zwei-bestehen-den-check-3821691",
        "date": null,
        "type": "press"
       }
@@ -613,12 +613,12 @@
      "ticker": "SPOT",
      "company": "Spotify",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 645,
+     "currency": "USD",
+     "previousTarget": 655,
+     "targetDate": "2026-10-15",
      "analyst": "Eric Sheridan",
-     "reason": null,
+     "reason": "Growth is moving from plain price rises to fuller subscription tiers with audiobooks, AI mixes and podcasts. Goldman sees revenue per paying user rising about 6.6% a year from 2025 to 2030.",
      "sources": [
       {
        "label": "FX168",
@@ -628,16 +628,16 @@
        "type": "press"
       },
       {
-       "label": "Investing.com",
-       "title": "Uber, Netflix, Alphabet: Goldman wettet gegen den Markt",
-       "url": "https://de.investing.com/news/stock-market-news/uber-netflix-alphabet-goldman-wettet-gegen-den-markt--zwei-bestehen-den-check-3821691",
+       "label": "TechFlow",
+       "title": "Goldman Sachs: Spotify Target Price $645 as AI Premium Subscription Drives ARPU",
+       "url": "https://www.techflowpost.com/en-US/newsletter/140227",
        "date": null,
-       "type": "press"
+       "type": "aggregator"
       },
       {
-       "label": "Futu News",
-       "title": "Goldman Sachs unveiled its top eight preferred internet stocks for 2027, with Uber, SpaceX, and Amazon taking the top three spots.",
-       "url": "https://news.futunn.com/en/post/1007638246/goldman-sachs-unveiled-its-top-eight-preferred-internet-stocks-for",
+       "label": "TechFlow",
+       "title": "",
+       "url": "https://www.techflowpost.com/en-US/article/34655",
        "date": null,
        "type": "aggregator"
       }
@@ -2111,7 +2111,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": null,
+     "reason": "It owns a growing network of venues, and tickets for shows in 2027 are selling early.",
      "sources": [
       {
        "label": "CNBC",
@@ -2121,18 +2121,18 @@
        "type": "press"
       },
       {
-       "label": "StreetInsider",
-       "title": "Goldman Sachs Monthly Adjustment of US Directors' Cut Conviction List, 'inclusion on this list is not a stock rating'",
-       "url": "https://www.streetinsider.com/Analyst+Comments/Goldman+Sachs+Monthly+Adjustment+of+US+Directors+Cut+Conviction+List%2C+inclusion+on+this+list+is+not+a+stock+rating/27416708.html",
-       "date": "2026-12-01",
-       "type": "press"
+       "label": "aktiencheck.de",
+       "title": "Streaming and Media Stock Tips 2027: Spotify Leads",
+       "url": "https://aktiencheck.de/en/artikel/beste-streaming-medien-aktientipps-2027",
+       "date": null,
+       "type": "aggregator"
       },
       {
-       "label": "Invezz",
-       "title": "Goldman Sachs drops 3 stocks, bets on these 5 heading into 2027",
-       "url": "https://invezz.com/news/2026/12/02/goldman-sachs-top-5-stock-picks-2027/",
-       "date": "2026-12-02",
-       "type": "press"
+       "label": "aktiencheck.de",
+       "title": "Die besten Konsumaktien laut Goldman Sachs: Celsius, Vita Coco, Ollie's und Kroger",
+       "url": "https://aktiencheck.de/artikel/beste-konsumaktien-goldman-sachs-2027",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -2387,10 +2387,10 @@
      "ticker": "VIK",
      "company": "Viking Holdings",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 120,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-08-03",
      "analyst": null,
      "reason": null,
      "sources": [
@@ -2407,6 +2407,13 @@
        "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-adds-applied-materials-stock-to-conviction-list-93CH-4830411",
        "date": "2026-08-03",
        "type": "press"
+      },
+      {
+       "label": "GuruFocus",
+       "title": "Goldman Sachs Adds Viking Holdings (VIK) to US Conviction List with $120 Price Target",
+       "url": "https://www.gurufocus.com/news/8997800/goldman-sachs-adds-viking-holdings-vik-to-us-conviction-list-with-120-price-target",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -2420,8 +2427,15 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Handing back Amazon volume is done, and so are the cost cuts that went with it. Goldman expects a leaner, more automated US network to bring steadier profit growth, which the market does not yet price in.",
      "sources": [
+      {
+       "label": "CNBC",
+       "title": "Goldman Sachs says buy these stocks now, ahead of their earnings",
+       "url": "https://www.cnbc.com/2026/10/03/stocks-to-buy-now-ahead-of-their-earnings-according-to-goldman-sachs.html",
+       "date": "2026-10-03",
+       "type": "press"
+      },
       {
        "label": "Investing.com",
        "title": "Goldmans Topliste im Check: Nur 12 von 20 Werten schlagen den S&P 500",
@@ -2478,10 +2492,10 @@
      "ticker": "WFC",
      "company": "Wells Fargo",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 96,
+     "currency": "USD",
+     "previousTarget": 107,
+     "targetDate": "2026-10-02",
      "analyst": null,
      "reason": null,
      "sources": [
@@ -2498,6 +2512,13 @@
        "url": "https://ca.investing.com/news/stock-market-news/goldman-sachs-adds-estee-lauder-stock-to-us-conviction-list-93CH-4715550",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "GuruFocus",
+       "title": "WFC Maintains Buy Rating -- Price Target Lowered to $96.00 by Goldman Sachs",
+       "url": "https://www.gurufocus.com/news/9109965/wfc-maintains-buy-rating-price-target-lowered-to-9600-by-goldman-sachs",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -2888,13 +2909,20 @@
      "ticker": "2899.HK",
      "company": "Zijin Mining",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 51,
+     "currency": "HKD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-10-05",
      "analyst": null,
      "reason": "Goldman expects recurring profit to grow about 24% a year from 2026 to 2028 on higher copper and gold prices and output.",
      "sources": [
+      {
+       "label": "Zhitong via Stockstar",
+       "title": "",
+       "url": "https://wap.stockstar.com/detail/IG2026100500001085",
+       "date": "2026-10-05",
+       "type": "press"
+      },
       {
        "label": "AASTOCKS",
        "title": "<Research>G Sachs Adds PHARMARON to APAC Conviction List, Removes GUMING/ Hon Hai/ NTES",
@@ -2945,12 +2973,12 @@
      "ticker": "1211.HK",
      "company": "BYD",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 91,
+     "currency": "HKD",
+     "previousTarget": 124,
+     "targetDate": "2026-12-16",
      "analyst": null,
-     "reason": null,
+     "reason": "Goldman expects profits in China's electric-car industry to fall another 9% in 2027 and prefers makers, such as BYD, that earn money and are widening their margins.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -2958,8 +2986,16 @@
        "url": "https://www.aastocks.com/en/stocks/news/aafn-con/now.1557682/latest-news",
        "date": "2026-12-02",
        "type": "press"
+      },
+      {
+       "label": "Longbridge",
+       "title": "《外资精点》高盛料内地电动车行业利润明年跌 9%,看好供应商多于车企",
+       "url": "https://longbridge.com/zh-CN/news/308879972",
+       "date": "2026-12-16",
+       "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -2987,12 +3023,12 @@
      "ticker": "6981.T",
      "company": "Murata Manufacturing",
      "rating": "Buy",
-     "target": 12900,
+     "target": 13200,
      "currency": "JPY",
-     "previousTarget": 12600,
-     "targetDate": "2026-08-03",
+     "previousTarget": null,
+     "targetDate": "2026-12-25",
      "analyst": null,
-     "reason": null,
+     "reason": "The average export price of Japanese ceramic capacitors rose 35% in November from a year earlier, mainly because more of them are high-end parts for AI servers.",
      "sources": [
       {
        "label": "Kabutan",
@@ -3007,6 +3043,13 @@
        "url": "https://www.aastocks.com/en/stocks/news/aafn-con/now.1557682/latest-news",
        "date": "2026-12-02",
        "type": "press"
+      },
+      {
+       "label": "moomoo",
+       "title": "Global Research Highlights",
+       "url": "https://www.moomoo.com/news/post/1008649660/global-research-highlights-average-export-price-of-japanese-mlccs-surges",
+       "date": "2026-12-25",
+       "type": "aggregator"
       }
      ]
     },
@@ -3200,11 +3243,11 @@
      "ticker": "ASML.AS",
      "company": "ASML",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
+     "target": 2000,
+     "currency": "EUR",
+     "previousTarget": 1770,
+     "targetDate": "2026-10-15",
+     "analyst": "Alexander Duval",
      "reason": null,
      "sources": [
       {
@@ -3213,6 +3256,20 @@
        "url": "https://www.cnbc.com/2026/12/01/goldman-sachs-key-stock-picks-december.html",
        "date": "2026-12-01",
        "type": "press"
+      },
+      {
+       "label": "Trivano (broker advice log)",
+       "title": "",
+       "url": "https://www.trivano.com/aandeel/advies-goldman-sachs-asml.344-103400.advies",
+       "date": null,
+       "type": "aggregator"
+      },
+      {
+       "label": "Trivano (broker advice log)",
+       "title": "",
+       "url": "https://www.trivano.com/aandeel/advies-goldman-sachs-asml.344-101502.advies",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -3326,10 +3383,10 @@
      "ticker": "FTK.DE",
      "company": "flatexDEGIRO",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 50,
+     "currency": "EUR",
+     "previousTarget": 48,
+     "targetDate": "2026-11-10",
      "analyst": null,
      "reason": null,
      "sources": [
@@ -3346,20 +3403,28 @@
        "url": "https://www.cnbc.com/2026/11/03/goldman-sachs-favorite-stocks-bank-beer.html",
        "date": "2026-11-03",
        "type": "press"
+      },
+      {
+       "label": "Goldesel",
+       "title": "flatexDEGIRO Aktie: Goldman hebt Kursziel auf 50 Euro an, Barclays bleibt vorsichtiger",
+       "url": "https://goldesel.de/aktien/news/flatexdegiro-aktie-goldman-hebt-kursziel-auf-50-euro-an-barclays-bleibt-vorsichtiger",
+       "date": null,
+       "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
      "ticker": "RHM.DE",
      "company": "Rheinmetall",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "target": 1350,
+     "currency": "EUR",
+     "previousTarget": 2100,
+     "targetDate": "2026-11-16",
+     "analyst": "Sam Burgess",
+     "reason": "Goldman cut its sales forecast for 2030 to about €35bn to leave room for delays at suppliers and in large orders. It still sees enough upside to keep the stock on the list.",
      "sources": [
       {
        "label": "CNBC",
@@ -3369,18 +3434,18 @@
        "type": "press"
       },
       {
-       "label": "CNBC",
-       "title": "Goldman adds 4 new names to its favorite stocks list — including a 143% upside defense call",
-       "url": "https://www.cnbc.com/2026/10/02/goldman-sachs-conviction-list.html",
-       "date": "2026-10-02",
+       "label": "onvista (dpa-AFX)",
+       "title": "ANALYSE-FLASH: Goldman senkt Ziel für Rheinmetall auf 1350 Euro - 'Buy' • onvista",
+       "url": "https://www.onvista.de/news/2026/11-16-analyse-flash-goldman-senkt-ziel-fuer-rheinmetall-auf-1350-euro-buy-0-10-26576837",
+       "date": "2026-11-16",
        "type": "press"
       },
       {
-       "label": "aktiencheck.de",
-       "title": "Rheinmetall-Aktie: Goldman kappt das Kursziel von 2.100 auf 1.350 Euro",
-       "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-goldman-kappt-das-kursziel-von-2100-auf-1350-euro-ausverkauf",
-       "date": null,
-       "type": "aggregator"
+       "label": "MarketScreener",
+       "title": "Goldman cuts Rheinmetall target to €1,350 - \"Buy\"",
+       "url": "https://www.marketscreener.com/news/goldman-cuts-rheinmetall-target-to-128-1-350-buy-ce785edfd981ff23",
+       "date": "2026-11-16",
+       "type": "press"
       }
      ]
     },
@@ -3389,10 +3454,10 @@
      "ticker": "ADYEN.AS",
      "company": "Adyen",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 1450,
+     "currency": "EUR",
+     "previousTarget": 1600,
+     "targetDate": "2026-12-10",
      "analyst": null,
      "reason": null,
      "sources": [
@@ -3411,11 +3476,11 @@
        "type": "press"
       },
       {
-       "label": "Seeking Alpha",
-       "title": "Vertex, RWE, Adyen added to Goldman Sachs' conviction lists for September",
-       "url": "https://seekingalpha.com/news/4639287-vertex-rwe-adyen-added-to-goldman-sachs-conviction-lists-for-september",
+       "label": "Trivano (broker advice log)",
+       "title": "Adyen ADYEN",
+       "url": "https://www.trivano.com/aandeel/advies-goldman-sachs-adyen.20424-102304.advies",
        "date": null,
-       "type": "press"
+       "type": "aggregator"
       }
      ]
     },
@@ -3508,12 +3573,12 @@
      "ticker": "RWE.DE",
      "company": "RWE",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "target": 74,
+     "currency": "EUR",
+     "previousTarget": 75,
+     "targetDate": "2026-11-13",
+     "analyst": "Alberto Gandolfi",
+     "reason": "Goldman sees the company's own plan for profit growth to 2030 as cautious.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -3523,9 +3588,16 @@
        "type": "press"
       },
       {
-       "label": "Futu News",
-       "title": "Goldman Sachs updates September Conviction Buy List: Vertex Pharmaceuticals added to US equities; Rhein, Adyen, and Talanx highlighted in European equities",
-       "url": "https://news.futunn.com/en/post/78678983/goldman-sachs-updates-september-conviction-buy-list-vertex-pharmaceuticals-added",
+       "label": "aktiencheck.de",
+       "title": "RWE Aktie: Goldman Sachs reagiert auf Quartalszahlen und überarbeitet seine Gewinnerwartungen",
+       "url": "https://aktiencheck.de/artikel/rwe-aktie-goldman-sachs-reagiert-auf-quartalszahlen-und-ueberarbeitet-seine",
+       "date": null,
+       "type": "aggregator"
+      },
+      {
+       "label": "aktiencheck.de",
+       "title": "Goldman hebt Ziel für RWE auf 63 Euro - 'Buy' ()",
+       "url": "https://www.aktiencheck.de/analysen/Artikel-Goldman_hebt_Ziel_fuer_RWE_auf_63_Euro_Buy-19558253",
        "date": null,
        "type": "aggregator"
       }
@@ -3536,13 +3608,20 @@
      "ticker": "TLX.DE",
      "company": "Talanx",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "target": 158,
+     "currency": "EUR",
+     "previousTarget": 144,
+     "targetDate": "2026-12-01",
+     "analyst": "Andrew Baker",
+     "reason": "Record nine-month profit and a higher forecast. Goldman prefers it in an insurance market where prices are softening.",
      "sources": [
+      {
+       "label": "boerse-global",
+       "title": "Talanx Aktie: Goldman schraubt das Kursziel auf 158 Euro",
+       "url": "https://www.boerse-global.de/talanx-aktie-goldman-schraubt-das-kursziel-auf-158-euro/848326",
+       "date": "2026-12-02",
+       "type": "aggregator"
+      },
       {
        "label": "Futu News",
        "title": "Goldman Sachs updates September Conviction Buy List: Vertex Pharmaceuticals added to US equities; Rhein, Adyen, and Talanx highlighted in European equities",
@@ -3751,14 +3830,22 @@
      "rank": null,
      "ticker": "HOOD",
      "company": "Robinhood",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Buy",
+     "target": 115,
+     "currency": "USD",
+     "previousTarget": 128,
+     "targetDate": "2026-11-13",
      "analyst": null,
      "reason": "From the screen for growth at a reasonable price.",
-     "sources": []
+     "sources": [
+      {
+       "label": "GuruFocus",
+       "title": "HOOD Maintained by Goldman Sachs -- Price Target Lowered to $115",
+       "url": "https://www.gurufocus.com/news/9198328/hood-maintained-by-goldman-sachs-price-target-lowered-to-115",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
     },
     {
      "rank": null,
@@ -3791,13 +3878,21 @@
      "ticker": "IBP",
      "company": "Installed Building Products",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 257,
+     "currency": "USD",
+     "previousTarget": 297,
+     "targetDate": "2026-10-10",
      "analyst": null,
      "reason": "Goldman rates it Buy while most other brokers are less positive.",
-     "sources": []
+     "sources": [
+      {
+       "label": "GuruFocus",
+       "title": "IBP Maintained by Goldman Sachs -- Price Target Lowered to $257",
+       "url": "https://www.gurufocus.com/news/9119677/ibp-maintained-by-goldman-sachs-price-target-lowered-to-257",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
     },
     {
      "rank": null,
@@ -3918,14 +4013,22 @@
      "rank": null,
      "ticker": "WERN",
      "company": "Werner Enterprises",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Buy",
+     "target": 48,
+     "currency": "USD",
+     "previousTarget": 43,
+     "targetDate": "2026-06-23",
      "analyst": null,
      "reason": "From the value screen.",
-     "sources": []
+     "sources": [
+      {
+       "label": "GuruFocus",
+       "title": "WERN Maintained by Goldman Sachs -- Price Target Raised to $48",
+       "url": "https://www.gurufocus.com/news/8927956/wern-maintained-by-goldman-sachs-price-target-raised-to-48?mobile=true",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
     },
     {
      "rank": null,
@@ -4020,14 +4123,22 @@
      "rank": null,
      "ticker": "LHX",
      "company": "L3Harris Technologies",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Buy",
+     "target": 361,
+     "currency": "USD",
+     "previousTarget": 405,
+     "targetDate": "2026-10-12",
      "analyst": null,
      "reason": "From the screen for returns above the cost of capital.",
-     "sources": []
+     "sources": [
+      {
+       "label": "GuruFocus",
+       "title": "LHX Maintained by Goldman Sachs -- Price Target Lowered to $361",
+       "url": "https://www.gurufocus.com/news/9119682/lhx-maintained-by-goldman-sachs-price-target-lowered-to-361",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
     }
    ],
    "leftOut": [],
@@ -12075,7 +12186,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Upgraded in November: profit should improve quarter by quarter from the end of 2026, the newer businesses should weigh less in 2027, and the shares look close to a floor.",
      "sources": [
       {
        "label": "CNBC",
@@ -14903,13 +15014,20 @@
      "ticker": "NXPI",
      "company": "NXP",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 313,
+     "currency": "USD",
+     "previousTarget": 338,
+     "targetDate": "2026-10-28",
      "analyst": null,
      "reason": "Preferred in analog alongside Analog Devices.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Morgan Stanley lowers NXP Semiconductors price target to $313",
+       "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-lowers-nxp-semiconductors-price-target-to-313-93CH-4978635",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "BigGo Finance",
        "title": "Morgan Stanley Goes Against the Grain, Urges Buying Semiconductor Stocks; Sees Nvidia, Broadcom at Just 9x 2028 P/E",
@@ -16699,11 +16817,11 @@
      "ticker": "GEV",
      "company": "GE Vernova",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
+     "target": 1250,
+     "currency": "USD",
+     "previousTarget": 1350,
+     "targetDate": "2026-12-17",
+     "analyst": "Andrew Percoco",
      "reason": null,
      "sources": [
       {
@@ -16721,10 +16839,10 @@
        "type": "press"
       },
       {
-       "label": "ROIC.ai",
-       "title": "Morgan Stanley's Wilson Says Correction Is Over, Unveils 10 Fresh Money Buys",
-       "url": "https://www.roic.ai/news/morgan-stanleys-wilson-says-correction-is-over-unveils-10-fresh-money-buys-11-30-2026",
-       "date": "2026-11-30",
+       "label": "GuruFocus",
+       "title": "GEV Maintained Overweight by Morgan Stanley, Price Target Cut to $1,250",
+       "url": "https://www.gurufocus.com/news/9261672/gev-maintained-overweight-by-morgan-stanley-price-target-cut-to-1250",
+       "date": null,
        "type": "aggregator"
       }
      ]
@@ -16759,12 +16877,19 @@
    "order": "none",
    "orderNote": "First choice in each region, named on different days. ASML was already the European top pick in January.",
    "analysts": [],
-   "dateBasis": "article",
+   "dateBasis": "note",
    "view": "Expects equipment spending of $149bn in 2026 and $191bn in 2027, with memory plants growing fastest.",
    "partial": false,
    "size": null,
-   "conflict": "The September and August dates are estimates and may be off by a day or two.",
+   "conflict": "The dates for ASML and for Japan are estimates and may be off by a day or two.",
    "sources": [
+    {
+     "label": "cnyes",
+     "title": "",
+     "url": "https://hao.cnyes.com/post/268832",
+     "date": "2026-09-17",
+     "type": "press"
+    },
     {
      "label": "Investing.com",
      "title": "Morgan Stanley course-corrects their semiconductor equipment outlook on demand",
@@ -16783,13 +16908,6 @@
      "label": "Futu News",
      "title": "ASML Holding (ASML.US) earnings may once again exceed expectations; Morgan Stanley raises profit forecasts for this year and next, maintaining an \"Overweight\" rating.",
      "url": "https://news.futunn.com/en/post/79489006/asml-holding-asmlus-earnings-may-once-again-exceed-expectations-morgan",
-     "date": null,
-     "type": "aggregator"
-    },
-    {
-     "label": "Longbridge",
-     "title": "The investment boom in China's semiconductor equipment is expected to continue! Morgan Stanley: Wafer manufacturing equi…",
-     "url": "https://longbridge.com/en/news/299470404",
      "date": null,
      "type": "aggregator"
     }
@@ -16832,10 +16950,17 @@
      "target": 788,
      "currency": "CNY",
      "previousTarget": 818,
-     "targetDate": "2026-09-19",
+     "targetDate": "2026-09-17",
      "analyst": null,
      "reason": "Gains as China replaces imported equipment, where local suppliers held only about 25% in 2026. The target cut reflected higher research spending, not weaker demand.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "中國半導體設備投資熱潮有望延續！大摩：2027、2028年晶圓製造設備支出料持續增長 國產化進程或進一步提速 作者 智通財經",
+       "url": "https://hk.investing.com/news/stock-market-news/article-1664631",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Longbridge",
        "title": "The investment boom in China's semiconductor equipment is expected to continue! Morgan Stanley: Wafer manufacturing equi…",
@@ -16852,7 +16977,7 @@
       }
      ],
      "firstIn": "China",
-     "since": "2026-09-19"
+     "since": "2026-09-17"
     },
     {
      "rank": null,
@@ -16933,10 +17058,9 @@
    "broker": "MS",
    "title": "Chip equipment, by region",
    "sector": "equipment",
-   "date": "2026-09-19",
+   "date": "2026-09-17",
    "strength": "single",
-   "minor": true,
-   "about": true
+   "minor": true
   },
   {
    "id": "ms-quantum",
@@ -17871,10 +17995,10 @@
      "ticker": "KO",
      "company": "Coca-Cola",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 108,
+     "currency": "USD",
+     "previousTarget": 103,
+     "targetDate": "2026-12-07",
      "analyst": "Dara Mohsenian",
      "reason": "Fits the bank's quality screen of steady earnings, strong finances and high margins. It is also the analyst's top pick in beverages.",
      "sources": [
@@ -17893,11 +18017,11 @@
        "type": "press"
       },
       {
-       "label": "Stocktwits",
-       "title": "Here Are Morgan Stanley's New Top Stock Picks For The Next 12-Months",
-       "url": "https://stocktwits.com/news-articles/markets/equity/here-are-morgan-stanley-s-new-top-stock-picks-for-the-next-12-months/cZMRDYdRBIV",
+       "label": "Yahoo Finance",
+       "title": "Could Coca-Cola Actually Climb to $108? Or Is Morgan Stanley Totally Wrong?",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/could-coca-cola-actually-climb-115351079.html",
        "date": null,
-       "type": "social"
+       "type": "press"
       }
      ]
     },
@@ -17905,19 +18029,26 @@
      "rank": null,
      "ticker": "DT",
      "company": "Dynatrace",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Overweight",
+     "target": 65,
+     "currency": "USD",
+     "previousTarget": 58,
+     "targetDate": "2026-08-25",
      "analyst": null,
-     "reason": null,
+     "reason": "Upgraded in August. Morgan Stanley expects new recurring revenue to grow by more than 20% again in fiscal 2027.",
      "sources": [
       {
        "label": "CNBC",
        "title": "Morgan Stanley's top picks list trounced the S&P 500 the last 12 months. Here are the new members",
        "url": "https://www.cnbc.com/2026/09/21/morgan-stanleys-top-picks-list-beat-the-sp-500-the-last-12-months.html",
        "date": "2026-09-21",
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "Morgan Stanley upgrades Dynatrace stock rating on demand outlook",
+       "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-upgrades-dynatrace-stock-rating-on-demand-outlook-93CH-4874540",
+       "date": null,
        "type": "press"
       },
       {
@@ -17933,14 +18064,21 @@
      "rank": null,
      "ticker": "LLY",
      "company": "Eli Lilly",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "rating": "Overweight",
+     "target": 1795,
+     "currency": "USD",
+     "previousTarget": 1596,
+     "targetDate": "2026-12-14",
+     "analyst": "Terence Flynn",
+     "reason": "Morgan Stanley sees the strongest run of new drugs, and so the best growth, among large drugmakers.",
      "sources": [
+      {
+       "label": "CNBC",
+       "title": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
+       "url": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
+       "date": "2026-12-15",
+       "type": "press"
+      },
       {
        "label": "CNBC",
        "title": "Morgan Stanley's top picks list trounced the S&P 500 the last 12 months. Here are the new members",
@@ -17996,34 +18134,34 @@
      "rank": null,
      "ticker": "HONA",
      "company": "Honeywell Aerospace",
-     "rating": null,
-     "target": null,
-     "currency": null,
+     "rating": "Overweight",
+     "target": 205,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "targetDate": "2026-08-19",
+     "analyst": "Kristine Liwag",
+     "reason": "It has the lowest valuation among the large aerospace companies covered. Morgan Stanley thinks it deserves a discount, but not the 35% it trades at.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Honeywell Aerospace analysis: what does Morgan Stanley’s upgrade tell investors?",
+       "url": "https://www.investing.com/news/stock-market-news/honeywell-aerospace-analysis-what-does-morgan-stanleys-upgrade-tell-investors-93CH-4868024",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "Morgan Stanley upgrades Honeywell Aerospace stock rating on valuation",
+       "url": "https://uk.investing.com/news/stock-market-news/morgan-stanley-upgrades-honeywell-aerospace-stock-rating-on-valuation-93CH-4838251",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Yahoo Finance",
        "title": "Here Are Morgan Stanley's New Top Stock Picks For The Next 12-Months",
        "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanleys-top-stock-picks-231838142.html",
        "date": null,
        "type": "press"
-      },
-      {
-       "label": "Stocktwits",
-       "title": "Here Are Morgan Stanley's New Top Stock Picks For The Next 12-Months",
-       "url": "https://stocktwits.com/news-articles/markets/equity/here-are-morgan-stanley-s-new-top-stock-picks-for-the-next-12-months/cZMRDYdRBIV",
-       "date": null,
-       "type": "social"
-      },
-      {
-       "label": "X post summary",
-       "title": "Review Burak Finance / Morgan Stanley (Dec 2026, X post): Morgan Stanley's 2027 Stock List",
-       "url": "https://github.com/8W9aG/open-familyoffice/issues/4675",
-       "date": null,
-       "type": "social"
       }
      ]
     },
@@ -18031,14 +18169,21 @@
      "rank": null,
      "ticker": "KEYS",
      "company": "Keysight Technologies",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Overweight",
+     "target": 400,
+     "currency": "USD",
+     "previousTarget": 425,
+     "targetDate": "2026-11-20",
      "analyst": null,
-     "reason": null,
+     "reason": "Its forecasts went up after the November results; the target fell only because AI-related shares are valued lower.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Morgan Stanley lowers Keysight stock price target on AI valuation pullback",
+       "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-lowers-keysight-stock-price-target-on-ai-valuation-pullback-93CH-5041216",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Yahoo Finance",
        "title": "Here Are Morgan Stanley's New Top Stock Picks For The Next 12-Months",
@@ -18047,11 +18192,11 @@
        "type": "press"
       },
       {
-       "label": "Stocktwits",
-       "title": "Here Are Morgan Stanley's New Top Stock Picks For The Next 12-Months",
-       "url": "https://stocktwits.com/news-articles/markets/equity/here-are-morgan-stanley-s-new-top-stock-picks-for-the-next-12-months/cZMRDYdRBIV",
+       "label": "TipRanks",
+       "title": "Keysight Technologies price target lowered to $400 from $425 at Morgan Stanley - TipRanks.com",
+       "url": "https://www.tipranks.com/news/the-fly/keysight-technologies-price-target-lowered-to-400-from-425-at-morgan-stanley-thefly-news",
        "date": null,
-       "type": "social"
+       "type": "aggregator"
       }
      ]
     },
@@ -18059,14 +18204,21 @@
      "rank": null,
      "ticker": "FWONK",
      "company": "Liberty Formula One",
-     "rating": null,
-     "target": null,
-     "currency": null,
+     "rating": "Overweight",
+     "target": 120,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "targetDate": "2026-07-08",
+     "analyst": "Sean Diffley",
+     "reason": "Its analyst called it the top pick across media and entertainment in the summer.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Morgan Stanley highlights its top media & entertainment pick",
+       "url": "https://www.investing.com/news/stock-market-news/morgan-stanley-highlights-its-top-media--entertainment-pick-93CH-4779881",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Yahoo Finance",
        "title": "Here Are Morgan Stanley's New Top Stock Picks For The Next 12-Months",
@@ -18081,18 +18233,19 @@
        "date": null,
        "type": "social"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
      "ticker": "LPLA",
      "company": "LPL Financial",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
+     "rating": "Overweight",
+     "target": 399,
+     "currency": "USD",
+     "previousTarget": 393,
+     "targetDate": "2026-11-10",
+     "analyst": "Michael Cyprys",
      "reason": null,
      "sources": [
       {
@@ -18101,6 +18254,13 @@
        "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanleys-top-stock-picks-231838142.html",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "GuruFocus",
+       "title": "LPLA Maintains Overweight by Morgan Stanley -- Price Target Raised to $399",
+       "url": "https://www.gurufocus.com/news/9189353/lpla-maintains-overweight-by-morgan-stanley-price-target-raised-to-399",
+       "date": null,
+       "type": "aggregator"
       },
       {
        "label": "Stocktwits",
@@ -18143,12 +18303,12 @@
      "rank": null,
      "ticker": "TRU",
      "company": "TransUnion",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
+     "rating": "Overweight",
+     "target": 97,
+     "currency": "USD",
+     "previousTarget": 106,
+     "targetDate": "2026-10-02",
+     "analyst": "Toni Kaplan",
      "reason": null,
      "sources": [
       {
@@ -18157,6 +18317,13 @@
        "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanleys-top-stock-picks-231838142.html",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "GuruFocus",
+       "title": "TRU Maintained by Morgan Stanley -- Price Target Lowered to $97",
+       "url": "https://www.gurufocus.com/news/9121447/tru-maintained-by-morgan-stanley-price-target-lowered-to-97",
+       "date": null,
+       "type": "aggregator"
       },
       {
        "label": "Stocktwits",
@@ -18171,19 +18338,26 @@
      "rank": null,
      "ticker": "V",
      "company": "Visa",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "rating": "Overweight",
+     "target": 471,
+     "currency": "USD",
+     "previousTarget": 416,
+     "targetDate": "2026-10-28",
+     "analyst": "James Faucette",
+     "reason": "Steady earnings growth. The target is 27 times what Morgan Stanley expects it to earn in 2028.",
      "sources": [
       {
        "label": "CNBC",
        "title": "Morgan Stanley's top picks list trounced the S&P 500 the last 12 months. Here are the new members",
        "url": "https://www.cnbc.com/2026/09/21/morgan-stanleys-top-picks-list-beat-the-sp-500-the-last-12-months.html",
        "date": "2026-09-21",
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "Morgan Stanley raises Visa stock price target on stable earnings growth",
+       "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-raises-visa-stock-price-target-on-stable-earnings-growth-93CH-4978693",
+       "date": null,
        "type": "press"
       },
       {
@@ -18200,10 +18374,10 @@
      "ticker": "WMB",
      "company": "Williams",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 104,
+     "currency": "USD",
+     "previousTarget": 103,
+     "targetDate": "2026-12-03",
      "analyst": "Robert Kad",
      "reason": "AI power demand. The analyst sees about 16% yearly growth in core profit to 2030, above company guidance of more than 11%.",
      "sources": [
@@ -18222,11 +18396,11 @@
        "type": "press"
       },
       {
-       "label": "Stocktwits",
-       "title": "Here Are Morgan Stanley's New Top Stock Picks For The Next 12-Months",
-       "url": "https://stocktwits.com/news-articles/markets/equity/here-are-morgan-stanley-s-new-top-stock-picks-for-the-next-12-months/cZMRDYdRBIV",
+       "label": "GuruFocus",
+       "title": "WMB Price Target Raised to $104 by Morgan Stanley",
+       "url": "https://www.gurufocus.com/news/9238303/wmb-price-target-raised-to-104-by-morgan-stanley",
        "date": null,
-       "type": "social"
+       "type": "aggregator"
       }
      ]
     }
@@ -18252,7 +18426,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "Delta and Wiwynn come from the report's Asian AI supply-chain list. 'Jardine' is also reported as a member, without saying which Jardine company, so it is not shown. NAURA's target dates from about 19 September.",
+   "conflict": "Delta and Wiwynn come from the report's Asian AI supply-chain list. 'Jardine' is also reported as a member, without saying which Jardine company, so it is not shown. NAURA's target dates from 17 September.",
    "sources": [
     {
      "label": "Segye Ilbo",
@@ -18467,10 +18641,17 @@
      "target": 788,
      "currency": "CNY",
      "previousTarget": 818,
-     "targetDate": "2026-09-19",
+     "targetDate": "2026-09-17",
      "analyst": null,
      "reason": "Gains as China replaces imported chip equipment. Local suppliers held only about 25% of the market in 2026.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "中國半導體設備投資熱潮有望延續！大摩：2027、2028年晶圓製造設備支出料持續增長 國產化進程或進一步提速 作者 智通財經",
+       "url": "https://hk.investing.com/news/stock-market-news/article-1664631",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Zhitong via Investing.com",
        "title": "亞洲股市遭重創，但AI基建超級週期未完! 大摩2027亞洲展望首選日本、超配韓國，中國掘金“國產替代”",
@@ -18482,13 +18663,6 @@
        "label": "Futu News",
        "title": "[Major Banks] Morgan Stanley: 2027 Strategy Outlook for Asian Emerging Markets",
        "url": "https://news.futunn.com/en/post/1004600800/major-banks-morgan-stanley-2027-strategy-outlook-for-asian-emerging",
-       "date": null,
-       "type": "aggregator"
-      },
-      {
-       "label": "Longbridge",
-       "title": "The investment boom in China's semiconductor equipment is expected to continue! Morgan Stanley: Wafer manufacturing equi…",
-       "url": "https://longbridge.com/en/news/299470404",
        "date": null,
        "type": "aggregator"
       }
@@ -18562,13 +18736,27 @@
      "ticker": "2899.HK",
      "company": "Zijin Mining",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 52,
+     "currency": "HKD",
+     "previousTarget": 60,
+     "targetDate": "2026-12-14",
      "analyst": null,
-     "reason": null,
+     "reason": "Among materials stocks Morgan Stanley prefers gold, copper, coal and high-dividend aluminum for 2027, with Zijin named first.",
      "sources": [
+      {
+       "label": "moomoo",
+       "title": "",
+       "url": "https://www.moomoo.com/hant/news/post/1007502657",
+       "date": "2026-12-14",
+       "type": "aggregator"
+      },
+      {
+       "label": "moomoo",
+       "title": "",
+       "url": "https://www.moomoo.com/hans/news/post/1007501784",
+       "date": "2026-12-14",
+       "type": "aggregator"
+      },
       {
        "label": "Futu News",
        "title": "[Major Banks] Morgan Stanley: 2027 Strategy Outlook for Asian Emerging Markets",
@@ -18576,7 +18764,8 @@
        "date": null,
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     }
    ],
    "leftOut": [],
@@ -18598,7 +18787,7 @@
    "partial": true,
    "size": 14,
    "strength": "single",
-   "conflict": "Reports do not say which share class applies for Bank of China, Sinopec and China Shenhua, so Hong Kong codes are shown. Zijin could belong to the bank's separate A-share list. Cambricon's target rests on one report from about 6 December.",
+   "conflict": "Reports do not say which share class applies for Bank of China, Sinopec and China Shenhua, so Hong Kong codes are shown. Zijin could belong to the bank's separate A-share list. Cambricon's target rests on one report; the note is dated 3 December.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -18638,7 +18827,7 @@
      "target": 1500,
      "currency": "CNY",
      "previousTarget": 1700,
-     "targetDate": "2026-12-06",
+     "targetDate": "2026-12-03",
      "analyst": null,
      "reason": "Gains as China builds its own AI chips, with better products and clearer 2027 shipments.",
      "sources": [
@@ -18656,21 +18845,27 @@
        "date": null,
        "type": "aggregator"
       }
-     ],
-     "targetAbout": true
+     ]
     },
     {
      "rank": null,
      "ticker": "3988.HK",
      "company": "Bank of China",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
+     "target": 7.7,
+     "currency": "HKD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-10-09",
      "analyst": null,
-     "reason": null,
+     "reason": "Lending margins recover earlier than expected and bad-loan costs should fall, which supports dividend growth of about 8% a year.",
      "sources": [
+      {
+       "label": "Ming Pao",
+       "title": "大摩看好大型國有內銀 三大行獲上調目標價約15% (16:49) - 20261009 - 即時財經新聞 - 明報財經網",
+       "url": "https://finance.mingpao.com/fin/instantf/20261009/1791536091078/%E5%A4%A7%E6%91%A9%E7%9C%8B%E5%A5%BD%E5%A4%A7%E5%9E%8B%E5%9C%8B%E6%9C%89%E5%85%A7%E9%8A%80-%E4%B8%89%E5%A4%A7%E8%A1%8C%E7%8D%B2%E4%B8%8A%E8%AA%BF%E7%9B%AE%E6%A8%99%E5%83%B9%E7%B4%8415",
+       "date": "2026-10-09",
+       "type": "press"
+      },
       {
        "label": "AASTOCKS",
        "title": "《大行》大摩：維持內地科技自主「增持」看法 中港焦點股名單加入寒武紀(688256.SH)剔出阿里(BABA.US)",
@@ -18720,13 +18915,20 @@
      "ticker": "1088.HK",
      "company": "China Shenhua Energy",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
+     "target": 48.3,
+     "currency": "HKD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-10-30",
      "analyst": null,
-     "reason": null,
+     "reason": "Third-quarter profit rose 3%, and Morgan Stanley expects the fourth quarter to hold up.",
      "sources": [
+      {
+       "label": "Sohu",
+       "title": "大摩：中国神华维持“增持”评级 目标价48.3港元_影响_产量_管理层",
+       "url": "https://www.sohu.com/a/1078693439_122014422",
+       "date": null,
+       "type": "aggregator"
+      },
       {
        "label": "Futu News",
        "title": "China Equity Strategy 2027 Outlook: Rebalancing",
@@ -18734,19 +18936,20 @@
        "date": null,
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
      "ticker": "0388.HK",
      "company": "Hong Kong Exchanges and Clearing",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
+     "target": 495,
+     "currency": "HKD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-12-04",
      "analyst": null,
-     "reason": null,
+     "reason": "Longer trading hours, now under consultation, would help it defend its share of trading.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -18756,13 +18959,21 @@
        "type": "press"
       },
       {
+       "label": "Investing.com",
+       "title": "大摩：維持港交所(00388)“增持”評級 目標價495港元 作者 智通財經",
+       "url": "https://hk.investing.com/news/stock-market-news/article-1790388",
+       "date": null,
+       "type": "press"
+      },
+      {
        "label": "Futu News",
        "title": "China Equity Strategy 2027 Outlook: Rebalancing",
        "url": "https://news.futunn.com/en/post/1005103688/china-equity-strategy-2027-outlook-rebalancing",
        "date": null,
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -18825,13 +19036,20 @@
      "ticker": "600522.SS",
      "company": "Zhongtian Technology",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 53.23,
+     "currency": "CNY",
+     "previousTarget": 55.46,
+     "targetDate": "2026-06-03",
      "analyst": null,
-     "reason": null,
+     "reason": "Demand for its optical fiber is surging.",
      "sources": [
+      {
+       "label": "Sina Finance",
+       "title": "",
+       "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-06-03/doc-iniachnq2427247.shtml",
+       "date": "2026-06-03",
+       "type": "press"
+      },
       {
        "label": "AASTOCKS",
        "title": "《大行》大摩：維持內地科技自主「增持」看法 中港焦點股名單加入寒武紀(688256.SH)剔出阿里(BABA.US)",
@@ -18846,20 +19064,35 @@
        "date": null,
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
      "ticker": "600406.SS",
      "company": "NARI Technology",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 28.1,
+     "currency": "CNY",
+     "previousTarget": 32.25,
+     "targetDate": "2026-12-02",
      "analyst": null,
-     "reason": null,
+     "reason": "A defensive way to gain from faster spending on China's power grid.",
      "sources": [
+      {
+       "label": "Sohu",
+       "title": "",
+       "url": "https://www.sohu.com/a/1110478837_313170",
+       "date": "2026-12-02",
+       "type": "aggregator"
+      },
+      {
+       "label": "iFeng",
+       "title": "",
+       "url": "https://feng.ifeng.com/c/8yaTA7eChdg",
+       "date": null,
+       "type": "aggregator"
+      },
       {
        "label": "Futu News",
        "title": "China Equity Strategy 2027 Outlook: Rebalancing",
@@ -18874,13 +19107,20 @@
      "ticker": "2318.HK",
      "company": "Ping An Insurance",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
+     "target": 85,
+     "currency": "HKD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-10-29",
      "analyst": null,
-     "reason": null,
+     "reason": "Operating profit is steady and the yearly dividend should grow by a mid-single-digit rate, although sales of new policies are weak.",
      "sources": [
+      {
+       "label": "Tencent News",
+       "title": "",
+       "url": "https://news.qq.com/rain/a/20261029A07RLC00",
+       "date": "2026-10-29",
+       "type": "press"
+      },
       {
        "label": "Futu News",
        "title": "China Equity Strategy 2027 Outlook: Rebalancing",
@@ -18937,13 +19177,27 @@
      "ticker": "2899.HK",
      "company": "Zijin Mining",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 52,
+     "currency": "HKD",
+     "previousTarget": 60,
+     "targetDate": "2026-12-14",
      "analyst": null,
-     "reason": null,
+     "reason": "Among materials stocks Morgan Stanley prefers gold, copper, coal and high-dividend aluminum for 2027, with Zijin named first.",
      "sources": [
+      {
+       "label": "moomoo",
+       "title": "",
+       "url": "https://www.moomoo.com/hant/news/post/1007502657",
+       "date": "2026-12-14",
+       "type": "aggregator"
+      },
+      {
+       "label": "moomoo",
+       "title": "",
+       "url": "https://www.moomoo.com/hans/news/post/1007501784",
+       "date": "2026-12-14",
+       "type": "aggregator"
+      },
       {
        "label": "Futu News",
        "title": "China Equity Strategy 2027 Outlook: Rebalancing",
@@ -18951,7 +19205,8 @@
        "date": null,
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     }
    ],
    "leftOut": [
@@ -20535,10 +20790,10 @@
      "ticker": "URI",
      "company": "United Rentals",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 1450,
+     "currency": "USD",
+     "previousTarget": 1350,
+     "targetDate": "2026-10-22",
      "analyst": null,
      "reason": "Big projects and commercial building should bring double-digit growth in rental revenue.",
      "sources": [
@@ -20547,6 +20802,13 @@
        "title": "UBS loves SpaceX and these other top picks for 2027",
        "url": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
        "date": "2026-12-16",
+       "type": "press"
+      },
+      {
+       "label": "MarketScreener",
+       "title": "UBS Adjusts Price Target on United Rentals to $1,450 From $1,350, Maintains Buy Rating",
+       "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-united-rentals-to-1-450-from-1-350-maintains-buy-rating-ce785cdedd89f326",
+       "date": "2026-10-22",
        "type": "press"
       },
       {
@@ -20563,12 +20825,12 @@
      "ticker": "UNP",
      "company": "Union Pacific",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "target": 339,
+     "currency": "USD",
+     "previousTarget": 310,
+     "targetDate": "2026-09-16",
+     "analyst": "Tom Wadewitz",
+     "reason": "UBS expects container traffic to grow 6% to 7% in 2027, and its earnings forecast for the year is 5% above what others expect.",
      "sources": [
       {
        "label": "CNBC",
@@ -20578,9 +20840,16 @@
        "type": "press"
       },
       {
-       "label": "Longbridge",
-       "title": "UBS has picked its top 14 US stock picks for 2027. NVIDIA's Jensen Huang isn't on the list",
-       "url": "https://longbridge.com/en/topics/45892631",
+       "label": "Proactive Investors",
+       "title": "Union Pacific upgraded to buy by UBS on stronger 2027 growth outlook",
+       "url": "https://www.proactiveinvestors.com/companies/news/1098658/union-pacific-upgraded-to-buy-by-ubs-on-stronger-2027-growth-outlook-1098658.html",
+       "date": "2026-09-16",
+       "type": "press"
+      },
+      {
+       "label": "TIKR",
+       "title": "Union Pacific Stock Rallies Following UBS Upgrade to Buy Rating",
+       "url": "https://www.tikr.com/blog/union-pacific-stock-ubs-upgrade-buy-rating",
        "date": null,
        "type": "aggregator"
       }
@@ -20619,10 +20888,10 @@
      "ticker": "DHR",
      "company": "Danaher",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 260,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-10-22",
      "analyst": null,
      "reason": "Bioprocessing orders are up by a mid-teens percentage and biotech funding rose 55% in 2026.",
      "sources": [
@@ -20631,6 +20900,13 @@
        "title": "UBS loves SpaceX and these other top picks for 2027",
        "url": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
        "date": "2026-12-16",
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "UBS reiterates Danaher stock Buy rating on Q3 results and outlook",
+       "url": "https://www.investing.com/news/analyst-ratings/ubs-reiterates-danaher-stock-buy-rating-on-q3-results-and-outlook-93CH-4966753",
+       "date": null,
        "type": "press"
       },
       {
@@ -20647,10 +20923,10 @@
      "ticker": "BIIB",
      "company": "Biogen",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 375,
+     "currency": "USD",
+     "previousTarget": 300,
+     "targetDate": "2026-12-15",
      "analyst": null,
      "reason": "Its lupus drug could reach peak sales above $2bn, against total revenue of $9bn to $10bn today.",
      "sources": [
@@ -20659,6 +20935,13 @@
        "title": "UBS loves SpaceX and these other top picks for 2027",
        "url": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
        "date": "2026-12-16",
+       "type": "press"
+      },
+      {
+       "label": "MarketScreener",
+       "title": "Biogen Inc.: Target Price Consensus and Analysts Recommendations",
+       "url": "https://www.marketscreener.com/quote/stock/BIOGEN-INC-4853/consensus/",
+       "date": null,
        "type": "press"
       },
       {
@@ -20675,12 +20958,12 @@
      "ticker": "UNH",
      "company": "UnitedHealth",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 500,
+     "currency": "USD",
+     "previousTarget": 490,
+     "targetDate": "2026-12-17",
      "analyst": null,
-     "reason": null,
+     "reason": "The first outlook for 2027 looks like a cautious starting point.",
      "sources": [
       {
        "label": "CNBC",
@@ -20688,19 +20971,27 @@
        "url": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
        "date": "2026-12-16",
        "type": "press"
+      },
+      {
+       "label": "aktiencheck.de",
+       "title": "UnitedHealth Aktie: Warum bleibt UBS bei Buy?",
+       "url": "https://aktiencheck.de/artikel/unitedhealth-aktie-ubs-kursziel-500-dollar-investor-day",
+       "date": null,
+       "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
      "ticker": "GS",
      "company": "Goldman Sachs",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
+     "target": 1010,
+     "currency": "USD",
+     "previousTarget": 1000,
+     "targetDate": "2026-11-30",
+     "analyst": "Erika Najarian",
      "reason": "AI is feeding deals and listings, while the shares trade below their usual multiple.",
      "sources": [
       {
@@ -20711,16 +21002,16 @@
        "type": "press"
       },
       {
-       "label": "CNBC",
-       "title": "Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Goldman Sachs",
-       "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
-       "date": "2026-11-30",
-       "type": "press"
+       "label": "GuruFocus",
+       "title": "UBS Upgrades Goldman Sachs (GS) to Buy and Raises Price Target to $1,010",
+       "url": "https://www.gurufocus.com/news/9229773/ubs-upgrades-goldman-sachs-gs-to-buy-and-raises-price-target-to-1010",
+       "date": null,
+       "type": "aggregator"
       },
       {
-       "label": "Longbridge",
-       "title": "UBS has picked its top 14 US stock picks for 2027. NVIDIA's Jensen Huang isn't on the list",
-       "url": "https://longbridge.com/en/topics/45892631",
+       "label": "TIKR",
+       "title": "22% Upside for Goldman Sachs? UBS Thinks So, and Here’s How",
+       "url": "https://www.tikr.com/blog/22-upside-for-goldman-sachs-ubs-thinks-so-and-heres-how",
        "date": null,
        "type": "aggregator"
       }
@@ -20731,10 +21022,10 @@
      "ticker": "APO",
      "company": "Apollo Global Management",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 160,
+     "currency": "USD",
+     "previousTarget": 163,
+     "targetDate": "2026-11-05",
      "analyst": null,
      "reason": "Lending to digital infrastructure is speeding up, while the shares trade below their usual multiple.",
      "sources": [
@@ -20743,6 +21034,13 @@
        "title": "UBS loves SpaceX and these other top picks for 2027",
        "url": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
        "date": "2026-12-16",
+       "type": "press"
+      },
+      {
+       "label": "MarketScreener",
+       "title": "UBS Adjusts Apollo Global Management Price Target to $160 From $163, Maintains Buy Rating",
+       "url": "https://www.marketscreener.com/news/ubs-adjusts-apollo-global-management-price-target-to-160-from-163-maintains-buy-rating-ce785fddd98bff27",
+       "date": "2026-11-05",
        "type": "press"
       },
       {
@@ -20842,7 +21140,7 @@
    "partial": true,
    "size": 16,
    "strength": "single",
-   "conflict": "Only 12 of the 16 names were reported. Tencent's HK$740 is UBS's target after third-quarter results; other summaries show HK$659.75 or HK$742.60, which look like averages. CATL's target appears as RMB 520 and RMB 400. The Shengyi target is from a mid-November report.",
+   "conflict": "Only 12 of the 16 names were reported. A mid-November table still showed CATL at RMB 520 and Tencent at HK$742.60; tables from late November show RMB 400 and about HK$660. The Shengyi target is from a mid-November report.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -20879,18 +21177,53 @@
      "ticker": "0700.HK",
      "company": "Tencent",
      "rating": "Buy",
-     "target": 740,
+     "target": 660,
      "currency": "HKD",
-     "previousTarget": null,
+     "previousTarget": 740,
      "targetDate": "2026-11-19",
      "analyst": null,
-     "reason": "Steady earnings and room to earn more from AI applications.",
+     "reason": "UBS finds the shares attractive at this price, although nothing should lift the valuation soon: AI spending weighs on profits, and advertising and payments grow more slowly.",
+     "sources": [
+      {
+       "label": "Gelonghui",
+       "title": "",
+       "url": "https://m.gelonghui.com/live/2769210",
+       "date": "2026-11-19",
+       "type": "press"
+      },
+      {
+       "label": "Gelonghui",
+       "title": "瑞银:预计2027年腾讯AI投入翻倍至1100亿元,盈利下修仍给买入",
+       "url": "https://m.gelonghui.com/p/7484837",
+       "date": "2026-11-18",
+       "type": "press"
+      },
+      {
+       "label": "Futu News",
+       "title": "2027 Outlook: Improved Risk-Reward Profile Following Share Price Reset",
+       "url": "https://news.futunn.com/en/post/1005582909/2027-outlook-improved-risk-reward-profile-following-share-price-reset",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "9988.HK",
+     "company": "Alibaba",
+     "rating": "Buy",
+     "target": 180,
+     "currency": "HKD",
+     "previousTarget": null,
+     "targetDate": "2026-12-22",
+     "analyst": null,
+     "reason": "Profits should improve in e-commerce and cloud.",
      "sources": [
       {
        "label": "Longbridge",
-       "title": "UBS: Tencent's Q3 Results Miss Expectations; Negative Market Reaction Expected; Price Target HK$740",
-       "url": "https://longbridge.com/en/news/306066966",
-       "date": null,
+       "title": "",
+       "url": "https://longbridge.com/zh-HK/news/309441990",
+       "date": "2026-12-22",
        "type": "aggregator"
       },
       {
@@ -20905,36 +21238,15 @@
     },
     {
      "rank": null,
-     "ticker": "9988.HK",
-     "company": "Alibaba",
-     "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": "Profits should improve in e-commerce and cloud.",
-     "sources": [
-      {
-       "label": "Futu News",
-       "title": "2027 Outlook: Improved Risk-Reward Profile Following Share Price Reset",
-       "url": "https://news.futunn.com/en/post/1005582909/2027-outlook-improved-risk-reward-profile-following-share-price-reset",
-       "date": null,
-       "type": "aggregator"
-      }
-     ]
-    },
-    {
-     "rank": null,
      "ticker": "0981.HK",
      "company": "SMIC",
-     "rating": null,
-     "target": null,
-     "currency": null,
+     "rating": "Buy",
+     "target": 102.37,
+     "currency": "HKD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-11-23",
      "analyst": null,
-     "reason": null,
+     "reason": "The leading chip foundry in China.",
      "sources": [
       {
        "label": "Futu News",
@@ -20943,7 +21255,8 @@
        "date": null,
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -20955,7 +21268,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-23",
      "analyst": null,
-     "reason": null,
+     "reason": "A main winner as China builds more of its own chip-making tools.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -20978,13 +21291,20 @@
      "ticker": "300750.SZ",
      "company": "CATL",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 400,
+     "currency": "CNY",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-11-23",
      "analyst": null,
-     "reason": null,
+     "reason": "The world leader in car batteries, with clear advantages in its expansion abroad.",
      "sources": [
+      {
+       "label": "moomoo",
+       "title": "《大行》瑞銀：國務院強化國家隊穩定市場角色 偏好A股、國產算力及科創50",
+       "url": "https://www.moomoo.com/hant/news/post/1006125262",
+       "date": "2026-11-30",
+       "type": "aggregator"
+      },
       {
        "label": "Futu News",
        "title": "2027 Outlook: Improved Risk-Reward Profile Following Share Price Reset",
@@ -20999,7 +21319,8 @@
        "date": null,
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -21011,19 +21332,19 @@
      "previousTarget": null,
      "targetDate": "2026-11-17",
      "analyst": null,
-     "reason": null,
+     "reason": "Demand for the materials used in AI hardware is growing fast.",
      "sources": [
       {
        "label": "Futu News",
-       "title": "",
-       "url": "https://news.futunn.com/en/post/1004710323/major-brokerage-ubs-group-risk-reward-profile-of-chinese-equities",
+       "title": "2027 Outlook: Improved Risk-Reward Profile Following Share Price Reset",
+       "url": "https://news.futunn.com/en/post/1005582909/2027-outlook-improved-risk-reward-profile-following-share-price-reset",
        "date": null,
        "type": "aggregator"
       },
       {
        "label": "Futu News",
-       "title": "2027 Outlook: Improved Risk-Reward Profile Following Share Price Reset",
-       "url": "https://news.futunn.com/en/post/1005582909/2027-outlook-improved-risk-reward-profile-following-share-price-reset",
+       "title": "",
+       "url": "https://news.futunn.com/en/post/1004710323/major-brokerage-ubs-group-risk-reward-profile-of-chinese-equities",
        "date": null,
        "type": "aggregator"
       }
@@ -21040,7 +21361,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-23",
      "analyst": null,
-     "reason": null,
+     "reason": "The world leader in car glass, and one of the companies that gain from expanding abroad.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -21048,6 +21369,13 @@
        "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1554996/latest-news",
        "date": "2026-11-23",
        "type": "press"
+      },
+      {
+       "label": "Futu News",
+       "title": "2027 Outlook: Improved Risk-Reward Profile Following Share Price Reset",
+       "url": "https://news.futunn.com/en/post/1005582909/2027-outlook-improved-risk-reward-profile-following-share-price-reset",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -21061,7 +21389,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-23",
      "analyst": null,
-     "reason": null,
+     "reason": "Higher copper and gold prices.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -21069,21 +21397,7 @@
        "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1554996/latest-news",
        "date": "2026-11-23",
        "type": "press"
-      }
-     ]
-    },
-    {
-     "rank": null,
-     "ticker": "0939.HK",
-     "company": "China Construction Bank",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": "Banks are the defensive half of UBS's strategy.",
-     "sources": [
+      },
       {
        "label": "Futu News",
        "title": "2027 Outlook: Improved Risk-Reward Profile Following Share Price Reset",
@@ -21092,6 +21406,35 @@
        "type": "aggregator"
       }
      ]
+    },
+    {
+     "rank": null,
+     "ticker": "0939.HK",
+     "company": "China Construction Bank",
+     "rating": "Buy",
+     "target": 12.01,
+     "currency": "HKD",
+     "previousTarget": null,
+     "targetDate": "2026-11-30",
+     "analyst": null,
+     "reason": "Banks are the defensive half of UBS's strategy.",
+     "sources": [
+      {
+       "label": "moomoo",
+       "title": "《大行》瑞銀：國務院強化國家隊穩定市場角色 偏好A股、國產算力及科創50",
+       "url": "https://www.moomoo.com/hant/news/post/1006125262",
+       "date": "2026-11-30",
+       "type": "aggregator"
+      },
+      {
+       "label": "Futu News",
+       "title": "2027 Outlook: Improved Risk-Reward Profile Following Share Price Reset",
+       "url": "https://news.futunn.com/en/post/1005582909/2027-outlook-improved-risk-reward-profile-following-share-price-reset",
+       "date": null,
+       "type": "aggregator"
+      }
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -21124,7 +21467,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Its innovative drugs are winning markets abroad.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -21132,6 +21475,13 @@
        "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1554996/latest-news",
        "date": "2026-11-23",
        "type": "press"
+      },
+      {
+       "label": "Futu News",
+       "title": "2027 Outlook: Improved Risk-Reward Profile Following Share Price Reset",
+       "url": "https://news.futunn.com/en/post/1005582909/2027-outlook-improved-risk-reward-profile-following-share-price-reset",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -23805,41 +24155,68 @@
      "rank": null,
      "ticker": "0700.HK",
      "company": "Tencent",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Buy",
+     "target": 630,
+     "currency": "HKD",
+     "previousTarget": 760,
+     "targetDate": "2026-11-12",
      "analyst": null,
      "reason": "Its AI helpers WorkBuddy and Xiaowei could start to earn money.",
-     "sources": [],
-     "firstIn": "AI"
+     "sources": [
+      {
+       "label": "Longbridge",
+       "title": "[What Are Major Banks Trading?] Tencent's Quarterly Results Miss Expectations, Leading to Widespread Target Price Cuts; …",
+       "url": "https://longbridge.com/en/news/306037862",
+       "date": null,
+       "type": "aggregator"
+      }
+     ],
+     "firstIn": "AI",
+     "targetAbout": true
     },
     {
      "rank": null,
      "ticker": "9999.HK",
      "company": "NetEase",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Buy",
+     "target": 250,
+     "currency": "HKD",
+     "previousTarget": 272,
+     "targetDate": "2026-11-19",
      "analyst": null,
      "reason": "Preferred in games for its pipeline.",
-     "sources": []
+     "sources": [
+      {
+       "label": "Longbridge",
+       "title": "[What Major Banks Are Trading] Alibaba Faces Target Price Cuts from Multiple Banks Post-Earnings; HSBC Slashes Kuaishou …",
+       "url": "https://longbridge.com/en/news/306194578",
+       "date": null,
+       "type": "aggregator"
+      }
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
      "ticker": "9626.HK",
      "company": "Bilibili",
      "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 160,
+     "currency": "HKD",
+     "previousTarget": 250,
+     "targetDate": "2026-11-26",
      "analyst": null,
      "reason": "Preferred in games for its pipeline.",
-     "sources": []
+     "sources": [
+      {
+       "label": "moomoo",
+       "title": "Bilibili H Share Target Price Cut to HK$160.00 From HK$250.00 by Deutsche Bank >BILI",
+       "url": "https://www.moomoo.com/news/post/1005838571/bilibili-h-share-target-price-cut-to-hk-160-00",
+       "date": null,
+       "type": "aggregator"
+      }
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -24577,10 +24954,18 @@
      "target": 1031.9,
      "currency": "CNY",
      "previousTarget": null,
-     "targetDate": "2026-11-30",
+     "targetDate": "2026-12-10",
      "analyst": null,
      "reason": "Domestic expansion of computing and memory capacity should help Chinese chip-equipment makers.",
-     "sources": [],
+     "sources": [
+      {
+       "label": "Futu News",
+       "title": "HSBC: Expansion of the MATCH Act scope and acceleration of localization; execution remains a key variable. Maintain a positive outlook on NAURA Technology Group and AMEC.",
+       "url": "https://news.futunn.com/en/post/1007263215/hsbc-expansion-of-the-match-act-scope-and-acceleration-of",
+       "date": "2026-12-10",
+       "type": "aggregator"
+      }
+     ],
      "targetAbout": true
     },
     {
@@ -25361,10 +25746,10 @@
      "ticker": "AHR",
      "company": "American Healthcare REIT",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 63,
+     "currency": "USD",
+     "previousTarget": 65,
+     "targetDate": "2026-10-12",
      "analyst": null,
      "reason": null,
      "sources": [
@@ -25374,6 +25759,13 @@
        "url": "https://www.tradingview.com/news/seekingalpha:45565208e094b:0-avgo-dash-and-hood-are-among-jefferies-s-franchise-picks/",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "Rallies",
+       "title": "American Healthcare REIT target price cut to $63 from $65 - AHR News",
+       "url": "https://rallies.ai/news/american-healthcare-reit-target-price-cut-to-63-from-65-c1e5ec1ea3cc9c83",
+       "date": "2026-10-12",
+       "type": "aggregator"
       },
       {
        "label": "Zhitong via Futu",
@@ -25394,7 +25786,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Data-center building brings work for its fire-safety, cooling and utility units. Growth without acquisitions could be about 9% in 2027 and 6% in 2028.",
      "sources": [
       {
        "label": "Seeking Alpha via TradingView",
@@ -25404,8 +25796,8 @@
        "type": "press"
       },
       {
-       "label": "Zhitong via Futu",
-       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon, Anthropic, and Broadcom Among Selections",
+       "label": "Futu News",
+       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon (AMZN.US), Anthropic (ANT), and Broadcom (AVGO.US) Among Selections",
        "url": "https://news.futunn.com/en/post/1007482125/jefferies-updates-its-2027-franchise-picks-list-amazon-amznus-anthropic",
        "date": null,
        "type": "aggregator"
@@ -25417,12 +25809,12 @@
      "ticker": "BWXT",
      "company": "BWX Technologies",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 181,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-09-03",
      "analyst": null,
-     "reason": null,
+     "reason": "It makes parts and fuel for nuclear reactors. Better margins and news on projects could lift the shares.",
      "sources": [
       {
        "label": "Seeking Alpha via TradingView",
@@ -25432,8 +25824,15 @@
        "type": "press"
       },
       {
-       "label": "Zhitong via Futu",
-       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon, Anthropic, and Broadcom Among Selections",
+       "label": "Rallies",
+       "title": "BWX Technologies Inc <BWXT.N>: Jefferies initiates coverage with buy rating; target price $181 - BWXT News",
+       "url": "https://rallies.ai/news/bwx-technologies-inc-bwxtn-jefferies-initiates-coverage-with-buy-rating-target-price-181-b60e12b11cdeb5fe",
+       "date": "2026-09-03",
+       "type": "aggregator"
+      },
+      {
+       "label": "Futu News",
+       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon (AMZN.US), Anthropic (ANT), and Broadcom (AVGO.US) Among Selections",
        "url": "https://news.futunn.com/en/post/1007482125/jefferies-updates-its-2027-franchise-picks-list-amazon-amznus-anthropic",
        "date": null,
        "type": "aggregator"
@@ -25445,13 +25844,20 @@
      "ticker": "CAT",
      "company": "Caterpillar",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 785,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "targetDate": "2026-12-04",
+     "analyst": "Stephen Volkmann",
+     "reason": "Its top machinery pick for 2027. The shares had lost 55% since July while orders and backlog held up, and generators for data centers should drive the next stage of growth.",
      "sources": [
+      {
+       "label": "CNBC",
+       "title": "Caterpillar shares have been cut in half. Jefferies says buy the dip",
+       "url": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
+       "date": "2026-12-04",
+       "type": "press"
+      },
       {
        "label": "Seeking Alpha via TradingView",
        "title": "AVGO, DASH, and HOOD are among Jefferies's 'Franchise Picks'",
@@ -25478,7 +25884,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Its pending merger would create the largest US seller of annuities and add about 13% to earnings per share by 2030.",
      "sources": [
       {
        "label": "Seeking Alpha via TradingView",
@@ -25488,8 +25894,8 @@
        "type": "press"
       },
       {
-       "label": "Zhitong via Futu",
-       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon, Anthropic, and Broadcom Among Selections",
+       "label": "Futu News",
+       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon (AMZN.US), Anthropic (ANT), and Broadcom (AVGO.US) Among Selections",
        "url": "https://news.futunn.com/en/post/1007482125/jefferies-updates-its-2027-franchise-picks-list-amazon-amznus-anthropic",
        "date": null,
        "type": "aggregator"
@@ -25501,12 +25907,12 @@
      "ticker": "EWBC",
      "company": "East West Bancorp",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "target": 160,
+     "currency": "USD",
+     "previousTarget": 155,
+     "targetDate": "2026-12-01",
+     "analyst": "David Chiaverini",
+     "reason": "Loans and deposits grow faster than at rivals. More growth and more capital handed back should lift both earnings and the valuation.",
      "sources": [
       {
        "label": "Seeking Alpha via TradingView",
@@ -25516,8 +25922,15 @@
        "type": "press"
       },
       {
-       "label": "Zhitong via Futu",
-       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon, Anthropic, and Broadcom Among Selections",
+       "label": "GuruFocus",
+       "title": "EWBC Buy Rating Reiterated by Jefferies, Price Target Raised to $160",
+       "url": "https://www.gurufocus.com/news/9233305/ewbc-buy-rating-reiterated-by-jefferies-price-target-raised-to-160",
+       "date": null,
+       "type": "aggregator"
+      },
+      {
+       "label": "Futu News",
+       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon (AMZN.US), Anthropic (ANT), and Broadcom (AVGO.US) Among Selections",
        "url": "https://news.futunn.com/en/post/1007482125/jefferies-updates-its-2027-franchise-picks-list-amazon-amznus-anthropic",
        "date": null,
        "type": "aggregator"
@@ -25562,7 +25975,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "It has a believable plan to cut costs by more than three percentage points of revenue by 2029, and trades below other trucking companies.",
      "sources": [
       {
        "label": "Seeking Alpha via TradingView",
@@ -25572,8 +25985,8 @@
        "type": "press"
       },
       {
-       "label": "Zhitong via Futu",
-       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon, Anthropic, and Broadcom Among Selections",
+       "label": "Futu News",
+       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon (AMZN.US), Anthropic (ANT), and Broadcom (AVGO.US) Among Selections",
        "url": "https://news.futunn.com/en/post/1007482125/jefferies-updates-its-2027-franchise-picks-list-amazon-amznus-anthropic",
        "date": null,
        "type": "aggregator"
@@ -25590,7 +26003,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Its share of the market for engine repairs could reach 25% in two to three years, and its investment vehicle could manage $20bn by the end of 2028.",
      "sources": [
       {
        "label": "Seeking Alpha via TradingView",
@@ -25600,8 +26013,8 @@
        "type": "press"
       },
       {
-       "label": "Zhitong via Futu",
-       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon, Anthropic, and Broadcom Among Selections",
+       "label": "Futu News",
+       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon (AMZN.US), Anthropic (ANT), and Broadcom (AVGO.US) Among Selections",
        "url": "https://news.futunn.com/en/post/1007482125/jefferies-updates-its-2027-franchise-picks-list-amazon-amznus-anthropic",
        "date": null,
        "type": "aggregator"
@@ -25613,12 +26026,12 @@
      "ticker": "IDXX",
      "company": "IDEXX Laboratories",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 770,
+     "currency": "USD",
+     "previousTarget": 705,
+     "targetDate": "2026-11-04",
      "analyst": null,
-     "reason": null,
+     "reason": "Jefferies raised its target after another quarter of double-digit growth.",
      "sources": [
       {
        "label": "Seeking Alpha via TradingView",
@@ -25626,6 +26039,13 @@
        "url": "https://www.tradingview.com/news/seekingalpha:45565208e094b:0-avgo-dash-and-hood-are-among-jefferies-s-franchise-picks/",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "TipRanks",
+       "title": "Idexx Laboratories price target raised to $770 from $705 at Jefferies - TipRanks.com",
+       "url": "https://www.tipranks.com/news/the-fly/idexx-laboratories-price-target-raised-to-770-from-705-at-jefferies-thefly-news",
+       "date": null,
+       "type": "aggregator"
       },
       {
        "label": "Zhitong via Futu",
@@ -25634,20 +26054,28 @@
        "date": null,
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
      "ticker": "MRK",
      "company": "Merck",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 181,
+     "currency": "USD",
+     "previousTarget": 178,
+     "targetDate": "2026-12-18",
      "analyst": null,
-     "reason": null,
+     "reason": "Worries about its cancer drug Keytruda are settled in Jefferies' view, and it sees sales of Winrevair near $12bn against about $8bn expected by others.",
      "sources": [
+      {
+       "label": "MarketScreener",
+       "title": "Jefferies Adjusts Price Target on Merck to $181 From $178",
+       "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-merck-to-181-from-178-ce7850d2db8df323",
+       "date": "2026-12-18",
+       "type": "press"
+      },
       {
        "label": "Seeking Alpha via TradingView",
        "title": "AVGO, DASH, and HOOD are among Jefferies's 'Franchise Picks'",
@@ -25656,8 +26084,8 @@
        "type": "press"
       },
       {
-       "label": "Zhitong via Futu",
-       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon, Anthropic, and Broadcom Among Selections",
+       "label": "Futu News",
+       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon (AMZN.US), Anthropic (ANT), and Broadcom (AVGO.US) Among Selections",
        "url": "https://news.futunn.com/en/post/1007482125/jefferies-updates-its-2027-franchise-picks-list-amazon-amznus-anthropic",
        "date": null,
        "type": "aggregator"
@@ -25730,7 +26158,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "A broad medical-device maker that may be close to a big round of product launches, for less than 18 times 2027 earnings.",
      "sources": [
       {
        "label": "Seeking Alpha via TradingView",
@@ -25740,8 +26168,8 @@
        "type": "press"
       },
       {
-       "label": "Zhitong via Futu",
-       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon, Anthropic, and Broadcom Among Selections",
+       "label": "Futu News",
+       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon (AMZN.US), Anthropic (ANT), and Broadcom (AVGO.US) Among Selections",
        "url": "https://news.futunn.com/en/post/1007482125/jefferies-updates-its-2027-franchise-picks-list-amazon-amznus-anthropic",
        "date": null,
        "type": "aggregator"
@@ -25758,7 +26186,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Mines closing elsewhere should support iron ore prices. The shares cost about three times expected 2028 core profit.",
      "sources": [
       {
        "label": "Seeking Alpha via TradingView",
@@ -25768,8 +26196,8 @@
        "type": "press"
       },
       {
-       "label": "Zhitong via Futu",
-       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon, Anthropic, and Broadcom Among Selections",
+       "label": "Futu News",
+       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon (AMZN.US), Anthropic (ANT), and Broadcom (AVGO.US) Among Selections",
        "url": "https://news.futunn.com/en/post/1007482125/jefferies-updates-its-2027-franchise-picks-list-amazon-amznus-anthropic",
        "date": null,
        "type": "aggregator"
@@ -25781,13 +26209,20 @@
      "ticker": "VRTX",
      "company": "Vertex Pharmaceuticals",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 640,
+     "currency": "USD",
+     "previousTarget": 633,
+     "targetDate": "2026-09-23",
      "analyst": null,
      "reason": "Jefferies expects 2027 to bring a full run of catalysts.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Jefferies raises Vertex stock price target on kidney drug data",
+       "url": "https://www.investing.com/news/analyst-ratings/jefferies-raises-vertex-stock-price-target-on-kidney-drug-data-93CH-4912489",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Seeking Alpha",
        "title": "AVGO, DASH, and HOOD are among Jefferies's 'Franchise Picks'",
@@ -25809,23 +26244,30 @@
      "ticker": "WSM",
      "company": "Williams-Sonoma",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 261,
+     "currency": "USD",
+     "previousTarget": 275,
+     "targetDate": "2026-11-20",
      "analyst": null,
-     "reason": null,
+     "reason": "It keeps outgrowing the furniture market. Jefferies expects double-digit growth in earnings per share in 2027, and the shares cost about 18 times those earnings.",
      "sources": [
       {
-       "label": "Seeking Alpha via TradingView",
-       "title": "AVGO, DASH, and HOOD are among Jefferies's 'Franchise Picks'",
-       "url": "https://www.tradingview.com/news/seekingalpha:45565208e094b:0-avgo-dash-and-hood-are-among-jefferies-s-franchise-picks/",
+       "label": "Investing.com",
+       "title": "Williams-Sonoma stock rating reaffirmed by Jefferies amid pricing shifts",
+       "url": "https://www.investing.com/news/analyst-ratings/williamssonoma-stock-rating-reaffirmed-by-jefferies-amid-pricing-shifts-93CH-5080315",
        "date": null,
        "type": "press"
       },
       {
-       "label": "Zhitong via Futu",
-       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon, Anthropic, and Broadcom Among Selections",
+       "label": "Rallies",
+       "title": "Williams-Sonoma: Jefferies cuts target price to $261 from $275 - WSM News",
+       "url": "https://rallies.ai/news/williams-sonoma-jefferies-cuts-target-price-to-261-from-275-814f0bbb55d388a3",
+       "date": "2026-11-20",
+       "type": "aggregator"
+      },
+      {
+       "label": "Futu News",
+       "title": "Jefferies Updates Its 2027 \"Franchise Picks\" List; Amazon (AMZN.US), Anthropic (ANT), and Broadcom (AVGO.US) Among Selections",
        "url": "https://news.futunn.com/en/post/1007482125/jefferies-updates-its-2027-franchise-picks-list-amazon-amznus-anthropic",
        "date": null,
        "type": "aggregator"
@@ -30095,13 +30537,20 @@
      "ticker": "7741.T",
      "company": "Hoya",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 30600,
+     "currency": "JPY",
+     "previousTarget": 29800,
+     "targetDate": "2026-11-30",
      "analyst": null,
      "reason": null,
      "sources": [
+      {
+       "label": "Kabutan",
+       "title": "前日に動いた銘柄 part1 レーザーテック、東京エレクトロン、アドバンテストなど",
+       "url": "https://kabutan.jp/stock/news?code=7741&b=n202611300971",
+       "date": "2026-11-30",
+       "type": "press"
+      },
       {
        "label": "Sina Finance",
        "title": "野村：2027财年亚洲AI供应链维持中性立场，波动加剧下主张更均衡配置",
@@ -30110,16 +30559,9 @@
        "type": "press"
       },
       {
-       "label": "Futu News",
-       "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
-       "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
-       "date": "2026-12-04",
-       "type": "aggregator"
-      },
-      {
-       "label": "AIbase",
-       "title": "Nomura Stays Neutral on Asia's 2027 AI Supply Chain, Favors a More Balanced Book",
-       "url": "https://news.aibase.com/flash/397599494375043286",
+       "label": "Kabuka (rating table)",
+       "title": "HOYA (7741)",
+       "url": "https://www.kabuka.jp.net/rating/7741.html",
        "date": null,
        "type": "aggregator"
       }
@@ -30130,13 +30572,20 @@
      "ticker": "6361.T",
      "company": "Ebara",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 5700,
+     "currency": "JPY",
+     "previousTarget": 6300,
+     "targetDate": "2026-11-19",
      "analyst": null,
      "reason": null,
      "sources": [
+      {
+       "label": "Kabutan",
+       "title": "前日に動いた銘柄 part1 レーザーテック、東京エレクトロン、アドバンテストなど",
+       "url": "https://kabutan.jp/stock/news?code=6361&b=n202611191138",
+       "date": "2026-11-19",
+       "type": "press"
+      },
       {
        "label": "Sina Finance",
        "title": "野村：2027财年亚洲AI供应链维持中性立场，波动加剧下主张更均衡配置",
@@ -30149,13 +30598,6 @@
        "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
        "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
        "date": "2026-12-04",
-       "type": "aggregator"
-      },
-      {
-       "label": "AIbase",
-       "title": "Nomura Stays Neutral on Asia's 2027 AI Supply Chain, Favors a More Balanced Book",
-       "url": "https://news.aibase.com/flash/397599494375043286",
-       "date": null,
        "type": "aggregator"
       }
      ]
@@ -30694,16 +31136,16 @@
      "rating": "Buy",
      "target": 2720,
      "currency": "INR",
-     "previousTarget": null,
+     "previousTarget": 2300,
      "targetDate": "2026-12-01",
      "analyst": null,
      "reason": null,
      "sources": [
       {
-       "label": "Sina Finance",
-       "title": "野村：2027财年亚洲AI供应链维持中性立场，波动加剧下主张更均衡配置",
-       "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-04/doc-inkayizm5725449.shtml",
-       "date": "2026-12-04",
+       "label": "Business Upturn",
+       "title": "Coforge shares: Nomura keeps Buy with ₹2,720 target, the highest of three · Business Upturn",
+       "url": "https://businessupturn.com/finance/stock-market/brokerages/coforge-shares-nomura-buy-rs-2720-target-five-demand-areas-agentic/",
+       "date": null,
        "type": "press"
       },
       {
@@ -30714,10 +31156,10 @@
        "type": "press"
       },
       {
-       "label": "Futu News",
-       "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
-       "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
-       "date": "2026-12-04",
+       "label": "CNBC-TV18 via TradingView",
+       "title": "",
+       "url": "https://www.tradingview.com/news/cnbctv:1e256221d094b:0/",
+       "date": "2026-10-26",
        "type": "aggregator"
       }
      ],
@@ -31000,11 +31442,26 @@
      "rating": "Buy",
      "target": 2720,
      "currency": "INR",
-     "previousTarget": null,
+     "previousTarget": 2300,
      "targetDate": "2026-12-01",
      "analyst": null,
      "reason": null,
-     "sources": [],
+     "sources": [
+      {
+       "label": "Business Upturn",
+       "title": "Coforge shares: Nomura keeps Buy with ₹2,720 target, the highest of three · Business Upturn",
+       "url": "https://businessupturn.com/finance/stock-market/brokerages/coforge-shares-nomura-buy-rs-2720-target-five-demand-areas-agentic/",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "CNBC-TV18 via TradingView",
+       "title": "",
+       "url": "https://www.tradingview.com/news/cnbctv:1e256221d094b:0/",
+       "date": "2026-10-26",
+       "type": "aggregator"
+      }
+     ],
      "firstIn": "mid caps",
      "targetAbout": true
     },
@@ -31240,7 +31697,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-02",
      "analyst": null,
-     "reason": null,
+     "reason": "Data centers need more batteries to store power.",
      "sources": [
       {
        "label": "Digital Daily",
@@ -31250,16 +31707,16 @@
        "type": "press"
       },
       {
-       "label": "Hans Economy",
-       "title": "맥쿼리 \"내년 코스피 1만…삼전 44만원·닉스 360만원\"",
-       "url": "https://hansbiz.co.kr/news/articleView.html?idxno=894532",
+       "label": "Seoul Economic Daily",
+       "title": "Macquarie Names Nine Korean Stocks to Outperform in 2027",
+       "url": "https://en.sedaily.com/signal/article/macquarie-names-nine-korean-stocks-to-outperform-in-2027",
        "date": null,
        "type": "press"
       },
       {
-       "label": "SBS Biz",
-       "title": "맥쿼리, 내년 저점 '5천피' 전망…\"매력적 진입 시점\"",
-       "url": "https://biz.sbs.co.kr/article/20000352890",
+       "label": "Hans Economy",
+       "title": "맥쿼리 \"내년 코스피 1만…삼전 44만원·닉스 360만원\"",
+       "url": "https://hansbiz.co.kr/news/articleView.html?idxno=894532",
        "date": null,
        "type": "press"
       }
@@ -31310,7 +31767,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-02",
      "analyst": null,
-     "reason": null,
+     "reason": "Its contract factories can make the drug candidates that AI designs.",
      "sources": [
       {
        "label": "Digital Daily",
@@ -31320,16 +31777,16 @@
        "type": "press"
       },
       {
-       "label": "Hans Economy",
-       "title": "맥쿼리 \"내년 코스피 1만…삼전 44만원·닉스 360만원\"",
-       "url": "https://hansbiz.co.kr/news/articleView.html?idxno=894532",
+       "label": "Seoul Economic Daily",
+       "title": "Macquarie Names Nine Korean Stocks to Outperform in 2027",
+       "url": "https://en.sedaily.com/signal/article/macquarie-names-nine-korean-stocks-to-outperform-in-2027",
        "date": null,
        "type": "press"
       },
       {
-       "label": "SBS Biz",
-       "title": "맥쿼리, 내년 저점 '5천피' 전망…\"매력적 진입 시점\"",
-       "url": "https://biz.sbs.co.kr/article/20000352890",
+       "label": "Hans Economy",
+       "title": "맥쿼리 \"내년 코스피 1만…삼전 44만원·닉스 360만원\"",
+       "url": "https://hansbiz.co.kr/news/articleView.html?idxno=894532",
        "date": null,
        "type": "press"
       }
@@ -31380,7 +31837,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-02",
      "analyst": null,
-     "reason": null,
+     "reason": "US utilities will need more high-voltage transformers as AI data centers spread.",
      "sources": [
       {
        "label": "Digital Daily",
@@ -31390,16 +31847,16 @@
        "type": "press"
       },
       {
-       "label": "Hans Economy",
-       "title": "맥쿼리 \"내년 코스피 1만…삼전 44만원·닉스 360만원\"",
-       "url": "https://hansbiz.co.kr/news/articleView.html?idxno=894532",
+       "label": "Seoul Economic Daily",
+       "title": "Macquarie Names Nine Korean Stocks to Outperform in 2027",
+       "url": "https://en.sedaily.com/signal/article/macquarie-names-nine-korean-stocks-to-outperform-in-2027",
        "date": null,
        "type": "press"
       },
       {
-       "label": "SBS Biz",
-       "title": "맥쿼리, 내년 저점 '5천피' 전망…\"매력적 진입 시점\"",
-       "url": "https://biz.sbs.co.kr/article/20000352890",
+       "label": "Hans Economy",
+       "title": "맥쿼리 \"내년 코스피 1만…삼전 44만원·닉스 360만원\"",
+       "url": "https://hansbiz.co.kr/news/articleView.html?idxno=894532",
        "date": null,
        "type": "press"
       }
@@ -33170,13 +33627,20 @@
      "previousTarget": 104,
      "targetDate": "2026-11-17",
      "analyst": "Robert Moskow",
-     "reason": null,
+     "reason": "Its reach abroad and its franchised bottlers should support growth of about 5% a year without acquisitions.",
      "sources": [
       {
        "label": "CNBC",
        "title": "Stocks making the biggest moves Tuesday: Nvidia, CoreWeave, Nebius & more",
        "url": "https://www.cnbc.com/2026/11/17/stocks-moving-the-most-today-live-updates.html",
        "date": "2026-11-17",
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "TD Cowen names Coca-Cola its top pick for 2027, lifts target to Street-high",
+       "url": "https://www.investing.com/news/stock-market-news/td-cowen-names-cocacola-its-top-pick-for-2027-lifts-target-to-streethigh-5033092",
+       "date": null,
        "type": "press"
       }
      ],
@@ -33214,8 +33678,15 @@
      "previousTarget": 410,
      "targetDate": "2026-12-21",
      "analyst": null,
-     "reason": null,
+     "reason": "It is winning market share while home sales are weak, and should grow faster than rivals once they recover.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Home Depot stock price target raised to $420 by TD Cowen on share gains",
+       "url": "https://www.investing.com/news/analyst-ratings/home-depot-stock-price-target-raised-to-420-by-td-cowen-on-share-gains-93CH-5066704",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Investing.com via Yahoo Finance",
        "title": "TD Cowen's best ideas 2027",
@@ -33230,10 +33701,10 @@
      "ticker": "ITT",
      "company": "ITT",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 260,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-11-30",
      "analyst": null,
      "reason": "Seen as a steady compounder whose growth does not depend on AI spending.",
      "sources": [
@@ -33243,8 +33714,16 @@
        "url": "https://www.investing.com/news/stock-market-news/td-cowen-names-industrial-stock-as-a-top-pick-beyond-the-ai-trade-for-2027-5057385",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "ITT stock reaffirmed as Buy by TD Cowen on industrial compounding outlook",
+       "url": "https://www.investing.com/news/analyst-ratings/itt-stock-reaffirmed-as-buy-by-td-cowen-on-industrial-compounding-outlook-93CH-5055626",
+       "date": null,
+       "type": "press"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -33280,13 +33759,20 @@
      "ticker": "DOL.TO",
      "company": "Dollarama",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 250,
+     "currency": "CAD",
+     "previousTarget": 217,
+     "targetDate": "2026-11-20",
      "analyst": null,
-     "reason": null,
+     "reason": "Its stores in Mexico and Australia should help profit growth return to the mid-teens in fiscal 2028.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "This discount retailer is among TD Cowen’s ‘best ideas’ for 2027",
+       "url": "https://www.investing.com/news/stock-market-news/this-discount-retailer-is-among-td-cowens-best-ideas-for-2027-5040777",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Investing.com",
        "title": "This discount retailer is among TD Cowen's 'best ideas' for 2027",
@@ -33294,7 +33780,8 @@
        "date": null,
        "type": "press"
       }
-     ]
+     ],
+     "targetAbout": true
     }
    ],
    "leftOut": []
@@ -33709,7 +34196,7 @@
      "previousTarget": null,
      "targetDate": "2026-10-28",
      "analyst": "C.J. Muse",
-     "reason": null,
+     "reason": "Average selling prices were up 33% on the year, and 87 to 89 cents of each extra dollar of sales in the last two quarters became gross profit.",
      "sources": [
       {
        "label": "Investing.com",
@@ -33765,8 +34252,15 @@
      "previousTarget": 900,
      "targetDate": "2026-10-23",
      "analyst": "C.J. Muse",
-     "reason": null,
+     "reason": "Cantor calls the worries about data-center spending overdone. The target fell because the whole market is valued lower; its own profit forecasts went up.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Cantor Fitzgerald cuts Western Digital stock price target on lower multiples",
+       "url": "https://za.investing.com/news/stock-market-news/cantor-fitzgerald-cuts-western-digital-stock-price-target-on-lower-multiples-93CH-4522391",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Investing.com",
        "title": "Cantor Fitzgerald cuts Western Digital stock price target on lower multiples",
@@ -33778,13 +34272,6 @@
        "label": "StreetInsider",
        "title": "Western Digital Corp. (WDC) PT Lowered to $625 at Cantor Fitzgerald Amid Capex Concerns",
        "url": "https://www.streetinsider.com/Analyst+Comments/Western+Digital+Corp.+(WDC)+PT+Lowered+to+$625+at+Cantor+Fitzgerald+Amid+Capex+Concerns/27225001.html",
-       "date": null,
-       "type": "press"
-      },
-      {
-       "label": "Seeking Alpha via TradingView",
-       "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
-       "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
        "date": null,
        "type": "press"
       }
@@ -35036,7 +35523,7 @@
      "previousTarget": 415,
      "targetDate": "2026-12-16",
      "analyst": "Adam Borg",
-     "reason": null,
+     "reason": "Spending on security should speed up into 2027 as attackers use AI models and agents to automate their work.",
      "sources": [
       {
        "label": "TipRanks",
@@ -35467,11 +35954,11 @@
      "ticker": "NFLX",
      "company": "Netflix",
      "rating": "Outperform",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
+     "target": 90,
+     "currency": "USD",
+     "previousTarget": 120,
+     "targetDate": "2026-07-22",
+     "analyst": "Vikram Kesavabhotla",
      "reason": null,
      "sources": [
       {
@@ -35480,6 +35967,13 @@
        "url": "https://finance.yahoo.com/markets/stocks/articles/baird-leaves-nvda-mu-off-074200484.html",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "GuruFocus",
+       "title": "NFLX Maintains Outperform Rating -- Price Target Lowered to $90",
+       "url": "https://www.gurufocus.com/news/8972373/nflx-maintains-outperform-rating-price-target-lowered-to-90",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     }
@@ -36086,7 +36580,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Placed to gain from a recovery in natural gas prices after buying Range Resources.",
      "sources": [
       {
        "label": "Investing.com",
@@ -36101,6 +36595,13 @@
        "url": "https://finance.yahoo.com/markets/stocks/articles/william-blair-reveals-top-12-144933514.html",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "GuruFocus",
+       "title": "William Blair Adds EQT Corporation (EQT) to Analyst Conviction List Amid Natural Gas Recovery",
+       "url": "https://www.gurufocus.com/news/9162387/william-blair-adds-eqt-corporation-eqt-to-analyst-conviction-list-amid-natural-gas-recovery",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -36247,7 +36748,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "It has 14.7 million members, and its analyst sees a market of more than 50 million.",
      "sources": [
       {
        "label": "Investing.com",
@@ -36262,6 +36763,13 @@
        "url": "https://finance.yahoo.com/markets/stocks/articles/william-blair-reveals-top-12-144933514.html",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "TipRanks",
+       "title": "Why a Top Analyst Still Believes in SoFi Stock Despite Near-Term Concerns - TipRanks.com",
+       "url": "https://www.tipranks.com/news/why-a-top-analyst-still-believes-in-sofi-stock-despite-near-term-concerns",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -36338,8 +36846,15 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Top pick among companies that serve drugmakers, where conditions should stay supportive in 2027.",
      "sources": [
+      {
+       "label": "Benzinga",
+       "title": "",
+       "url": "https://www.benzinga.com/node/64435634",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Investing.com",
        "title": "William Blair reveals its top 12 large-cap stock picks for 2027",
@@ -38504,6 +39019,46 @@
    ]
   },
   {
+   "ticker": "688012.SS",
+   "company": "AMEC",
+   "broker": "MS",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 428,
+   "currency": "CNY",
+   "previousTarget": 488,
+   "date": "2026-09-17",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "中國半導體設備投資熱潮有望延續！大摩：2027、2028年晶圓製造設備支出料持續增長 國產化進程或進一步提速 作者 智通財經",
+     "url": "https://hk.investing.com/news/stock-market-news/article-1664631",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "688012.SS",
+   "company": "AMEC",
+   "broker": "HSBC",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 344.5,
+   "currency": "CNY",
+   "previousTarget": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Futu News",
+     "title": "HSBC: Expansion of the MATCH Act scope and acceleration of localization; execution remains a key variable. Maintain a positive outlook on NAURA Technology Group and AMEC.",
+     "url": "https://news.futunn.com/en/post/1007263215/hsbc-expansion-of-the-match-act-scope-and-acceleration-of",
+     "date": "2026-12-10",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "ticker": "ASM.AS",
    "company": "ASM International",
    "broker": "UBS",
@@ -39823,6 +40378,26 @@
   {
    "ticker": "AMAT",
    "company": "Applied Materials",
+   "broker": "EVR",
+   "analyst": "Mark Lipacis",
+   "rating": "Outperform",
+   "target": 430,
+   "currency": "USD",
+   "previousTarget": 590,
+   "date": "2026-11-13",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Applied Materials (AMAT) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/AMAT/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "AMAT",
+   "company": "Applied Materials",
    "broker": "CANT",
    "analyst": null,
    "rating": "Overweight",
@@ -39837,6 +40412,26 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/cantor-fitzgerald-cut-applied-materials-141253758.html",
      "date": null,
      "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ALAB",
+   "company": "Astera Labs",
+   "broker": "EVR",
+   "analyst": "Mark Lipacis",
+   "rating": "Outperform",
+   "target": 311,
+   "currency": "USD",
+   "previousTarget": 452,
+   "date": "2026-11-04",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "ALAB Maintained by Evercore ISI Group -- Price Target Lowered to $311",
+     "url": "https://www.gurufocus.com/news/9169882/alab-maintained-by-evercore-isi-group-price-target-lowered-to-311",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -39904,6 +40499,26 @@
      "url": "https://www.tipranks.com/stocks/avgo/forecast",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "broker": "EVR",
+   "analyst": "Mark Lipacis",
+   "rating": "Outperform",
+   "target": 578,
+   "currency": "USD",
+   "previousTarget": 582,
+   "date": "2026-09-03",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Broadcom (AVGO) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/AVGO/price-targets",
+     "date": null,
+     "type": "press"
     }
    ]
   },
@@ -40619,6 +41234,26 @@
   {
    "ticker": "INTC",
    "company": "Intel",
+   "broker": "EVR",
+   "analyst": "Mark Lipacis",
+   "rating": "Outperform",
+   "target": 131,
+   "currency": "USD",
+   "previousTarget": 133,
+   "date": "2026-10-30",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Intel (INTC) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/INTC/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "INTC",
+   "company": "Intel",
    "broker": "WFC",
    "analyst": "Joe Quatrochi",
    "rating": null,
@@ -40866,6 +41501,26 @@
   {
    "ticker": "MRVL",
    "company": "Marvell",
+   "broker": "EVR",
+   "analyst": "Mark Lipacis",
+   "rating": "Outperform",
+   "target": 433,
+   "currency": "USD",
+   "previousTarget": 275,
+   "date": "2026-10-07",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Technology (MRVL) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/MRVL/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell",
    "broker": "WFC",
    "analyst": "Joe Quatrochi",
    "rating": "Overweight",
@@ -41028,6 +41683,26 @@
   {
    "ticker": "MRVL",
    "company": "Marvell",
+   "broker": "WOLF",
+   "analyst": null,
+   "rating": "Outperform",
+   "target": 375,
+   "currency": "USD",
+   "previousTarget": 280,
+   "date": "2026-10-07",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Technology (MRVL) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/MRVL/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell",
    "broker": "STIF",
    "analyst": null,
    "rating": "Buy",
@@ -41135,6 +41810,26 @@
      "title": "Meta Platforms beat the Street. Here's why analysts are bullish on the stock",
      "url": "https://www.cnbc.com/2026/10/22/meta-platforms-beat-the-street-heres-why-analysts-are-bullish-on-the-stock.html",
      "date": "2026-10-22",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "META",
+   "company": "Meta",
+   "broker": "JEF",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 875,
+   "currency": "USD",
+   "previousTarget": 710,
+   "date": "2026-09-22",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/09/22/big-wall-street-analyst-calls-tuesday.html",
+     "date": "2026-09-22",
      "type": "press"
     }
    ]
@@ -43478,6 +44173,26 @@
    ]
   },
   {
+   "ticker": "S",
+   "company": "SentinelOne",
+   "broker": "JEF",
+   "analyst": "Joseph Gallo",
+   "rating": "Buy",
+   "target": 35,
+   "currency": "USD",
+   "previousTarget": 30,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "S Price Target Raised to $35 by Jefferies",
+     "url": "https://www.gurufocus.com/news/9240298/s-price-target-raised-to-35-by-jefferies",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "ticker": "NOW",
    "company": "ServiceNow",
    "broker": "CITI",
@@ -44402,6 +45117,27 @@
   {
    "ticker": "8035.T",
    "company": "Tokyo Electron",
+   "broker": "GS",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 18000,
+   "currency": "JPY",
+   "previousTarget": null,
+   "date": "2026-10-19",
+   "sources": [
+    {
+     "label": "Futu News",
+     "title": "Japan Technology: Updated Views on the Semiconductor Sector",
+     "url": "https://news.futunn.com/en/post/1001490094/japan-technology-updated-views-on-the-semiconductor-sector-demand-remains",
+     "date": null,
+     "type": "aggregator"
+    }
+   ],
+   "about": true
+  },
+  {
+   "ticker": "8035.T",
+   "company": "Tokyo Electron",
    "broker": "BERN",
    "analyst": null,
    "rating": "Outperform",
@@ -44483,6 +45219,26 @@
      "url": "https://www.cnbc.com/2026/12/23/wednesdays-biggest-street-analyst-calls.html",
      "date": "2026-12-23",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "DIS",
+   "company": "Walt Disney",
+   "broker": "JEF",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 155,
+   "currency": "USD",
+   "previousTarget": 140,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "DIS Buy Rating Reiterated by Jefferies, Price Target Raised to $155",
+     "url": "https://www.gurufocus.com/news/9255495/dis-buy-rating-reiterated-by-jefferies-price-target-raised-to-155",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -46008,6 +46764,27 @@
    ]
   },
   {
+   "date": "2026-12-18",
+   "broker": "JEF",
+   "list": null,
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "MRK",
+   "company": "Merck",
+   "from": "$178",
+   "to": "$181",
+   "detail": "Jefferies raised its Merck target to $181 from $178.",
+   "sources": [
+    {
+     "label": "MarketScreener",
+     "title": "Jefferies Adjusts Price Target on Merck to $181 From $178",
+     "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-merck-to-181-from-178-ce7850d2db8df323",
+     "date": "2026-12-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "broker": "MS",
    "list": "ms-us-software",
@@ -46191,6 +46968,27 @@
   },
   {
    "date": "2026-12-17",
+   "broker": "UBS",
+   "list": "ubs-us-house",
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "UNH",
+   "company": "UnitedHealth",
+   "from": "$490",
+   "to": "$500",
+   "detail": "UBS raised its UnitedHealth target to $500 from $490 around 17 December, after the company's investor day.",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "UnitedHealth Aktie: Warum bleibt UBS bei Buy?",
+     "url": "https://aktiencheck.de/artikel/unitedhealth-aktie-ubs-kursziel-500-dollar-investor-day",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
    "broker": "CITI",
    "list": null,
    "type": "target-cut",
@@ -46359,6 +47157,27 @@
      "label": "Nexural",
      "title": "NXT (Nextpower Inc.) Stock Price, News, SEC Filings & Nexural Desk Take",
      "url": "https://www.nexural.io/ticker/NXT",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "broker": "MS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "GEV",
+   "company": "GE Vernova",
+   "from": "$1,350",
+   "to": "$1,250",
+   "detail": "Morgan Stanley cut its GE Vernova target to $1,250 from $1,350.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "GEV Maintained Overweight by Morgan Stanley, Price Target Cut to $1,250",
+     "url": "https://www.gurufocus.com/news/9261672/gev-maintained-overweight-by-morgan-stanley-price-target-cut-to-1250",
      "date": null,
      "type": "aggregator"
     }
@@ -46662,6 +47481,27 @@
      "url": "https://www.investing.com/news/analyst-ratings/adobe-stock-price-target-cut-to-180-by-keybanc-on-weakening-fundamentals-93CH-5079670",
      "date": "2026-12-10",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "broker": "GS",
+   "list": "gs-asia-conviction",
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "1211.HK",
+   "company": "BYD",
+   "from": "HK$124",
+   "to": "HK$91",
+   "detail": "Goldman Sachs cut its BYD target to HK$91 from HK$124 in mid-December and kept Buy.",
+   "sources": [
+    {
+     "label": "Longbridge",
+     "title": "《外资精点》高盛料内地电动车行业利润明年跌 9%,看好供应商多于车企",
+     "url": "https://longbridge.com/zh-CN/news/308879972",
+     "date": "2026-12-16",
+     "type": "aggregator"
     }
    ]
   },
@@ -47227,6 +48067,48 @@
   },
   {
    "date": "2026-12-15",
+   "broker": "JPM",
+   "list": null,
+   "sector": "internet",
+   "type": "upgrade",
+   "ticker": "CMCSA",
+   "company": "Comcast",
+   "from": "Neutral",
+   "to": "Overweight",
+   "detail": "JPMorgan upgraded Comcast to Overweight from Neutral ahead of the split planned for mid-2027.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/15/big-tuesday-wall-street-calls-like-nvidia.html",
+     "date": "2026-12-15",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "broker": "WOLF",
+   "list": null,
+   "sector": "internet",
+   "type": "downgrade",
+   "ticker": "SPOT",
+   "company": "Spotify",
+   "from": "Outperform",
+   "to": "Peer Perform",
+   "detail": "Wolfe Research cut Spotify to Peer Perform from Outperform: after a rise of 18% in three months the shares look less attractive.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "SPOT Downgraded by Wolfe Research to Peer Perform",
+     "url": "https://www.gurufocus.com/news/9257151/spot-downgraded-by-wolfe-research-to-peer-perform",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
    "broker": "BAC",
    "list": null,
    "type": "target-cut",
@@ -47572,6 +48454,27 @@
      "url": "https://www.tipranks.com/news/the-fly/oracle-price-target-lowered-to-135-from-195-at-bmo-capital-thefly-news",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "broker": "UBS",
+   "list": null,
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "BIIB",
+   "company": "Biogen",
+   "from": "$300",
+   "to": "$375",
+   "detail": "UBS raised its Biogen target to $375 from $300.",
+   "sources": [
+    {
+     "label": "MarketScreener",
+     "title": "Biogen Inc.: Target Price Consensus and Analysts Recommendations",
+     "url": "https://www.marketscreener.com/quote/stock/BIOGEN-INC-4853/consensus/",
+     "date": null,
+     "type": "press"
     }
    ]
   },
@@ -48081,6 +48984,55 @@
   },
   {
    "date": "2026-12-14",
+   "broker": "MS",
+   "list": "ms-china-focus",
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "2899.HK",
+   "company": "Zijin Mining",
+   "from": "HK$60",
+   "to": "HK$52",
+   "detail": "Morgan Stanley cut its Zijin Mining target to HK$52 from HK$60 in mid-December to match its newest metal-price forecasts, and kept Overweight.",
+   "sources": [
+    {
+     "label": "moomoo",
+     "title": "",
+     "url": "https://www.moomoo.com/hant/news/post/1007502657",
+     "date": "2026-12-14",
+     "type": "aggregator"
+    },
+    {
+     "label": "moomoo",
+     "title": "",
+     "url": "https://www.moomoo.com/hans/news/post/1007501784",
+     "date": "2026-12-14",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "broker": "MS",
+   "list": null,
+   "sector": "hardware",
+   "type": "target-cut",
+   "ticker": "5801.T",
+   "company": "Furukawa Electric",
+   "from": "¥6,100",
+   "to": "¥4,100",
+   "detail": "Morgan Stanley cut its Furukawa Electric target to ¥4,100 from ¥6,100 in mid-December, but still expects operating profit to grow about 30% in each of the next two fiscal years.",
+   "sources": [
+    {
+     "label": "Futu News",
+     "title": "Morgan Stanley: The growth rate of data center capital expenditure is expected to slow in 2028, while Furukawa Electric is projected to deliver 30% operating profit growth for two consecutive years in fiscal 2028 and 2029.",
+     "url": "https://news.futunn.com/en/post/1007349244/morgan-stanley-the-growth-rate-of-data-center-capital-expenditure?level=0&global_content=%7B%22promote_content%22%3A%22nn%3A1007349244%22%7D",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
    "broker": "CITI",
    "list": null,
    "type": "target-raised",
@@ -48376,6 +49328,48 @@
      "title": "UBS Raises Its Mastercard Target to $800. Is It Still Too Low?",
      "url": "https://www.tikr.com/blog/ubs-raises-its-mastercard-target-to-800-is-it-still-too-low",
      "date": "2026-12-15",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "broker": "MS",
+   "list": null,
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "LLY",
+   "company": "Eli Lilly",
+   "from": "$1,596",
+   "to": "$1,795",
+   "detail": "Morgan Stanley raised its Eli Lilly target to $1,795 from $1,596.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
+     "url": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
+     "date": "2026-12-15",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "broker": "JEF",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "DIS",
+   "company": "Walt Disney",
+   "from": "$140",
+   "to": "$155",
+   "detail": "Jefferies raised its Walt Disney target to $155 from $140.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "DIS Buy Rating Reiterated by Jefferies, Price Target Raised to $155",
+     "url": "https://www.gurufocus.com/news/9255495/dis-buy-rating-reiterated-by-jefferies-price-target-raised-to-155",
+     "date": null,
      "type": "aggregator"
     }
    ]
@@ -48720,6 +49714,27 @@
    "from": "Sector Perform",
    "to": "Outperform",
    "detail": "RBC upgraded Affirm to Outperform from Sector Perform.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/11/fridays-biggest-analyst-calls.html",
+     "date": "2026-12-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "broker": "BMO",
+   "list": null,
+   "sector": "tech",
+   "type": "started",
+   "ticker": "CPAY",
+   "company": "Corpay",
+   "from": null,
+   "to": "Outperform",
+   "detail": "BMO started Corpay at Outperform, expecting strong growth in payments for companies.",
    "sources": [
     {
      "label": "CNBC",
@@ -49196,6 +50211,27 @@
      "url": "https://www.investing.com/news/analyst-ratings/broadcom-stock-price-target-raised-to-420-by-melius-on-ai-demand-93CH-5078869",
      "date": null,
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "BAC",
+   "list": null,
+   "sector": "tech",
+   "type": "upgrade",
+   "ticker": "SOFI",
+   "company": "SoFi",
+   "from": null,
+   "to": "Neutral",
+   "detail": "BofA upgraded SoFi to Neutral in its look ahead at payments in 2027.",
+   "sources": [
+    {
+     "label": "Finimize",
+     "title": "BofA Likes Payments Winners, Even After Cutting Targets - Finimize",
+     "url": "https://finimize.com/content/bofa-likes-payments-winners-even-after-cutting-targets",
+     "date": "2026-12-10",
+     "type": "aggregator"
     }
    ]
   },
@@ -50166,6 +51202,34 @@
    ]
   },
   {
+   "date": "2026-12-10",
+   "broker": "GS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "ADYEN.AS",
+   "company": "Adyen",
+   "from": "€1,600",
+   "to": "€1,450",
+   "detail": "Goldman Sachs cut its Adyen target to €1,450 from €1,600.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Goldman adds bank bet to its key global stock picks, as analysts see 272% upside for an alt-energy name",
+     "url": "https://www.cnbc.com/2026/12/01/goldman-sachs-key-stock-picks-december.html",
+     "date": "2026-12-01",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "Goldman adds 4 new names to its favorite stocks list — including a 143% upside defense call",
+     "url": "https://www.cnbc.com/2026/10/02/goldman-sachs-conviction-list.html",
+     "date": "2026-10-02",
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "broker": "BNP",
    "list": null,
@@ -50519,6 +51583,48 @@
      "url": "https://www.cnbc.com/2026/12/08/big-tuesday-analyst-calls-on-wall-street.html",
      "date": "2026-12-08",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "broker": "WOLF",
+   "list": null,
+   "sector": "internet",
+   "type": "upgrade",
+   "ticker": "CMCSA",
+   "company": "Comcast",
+   "from": "Peer Perform",
+   "to": "Outperform",
+   "detail": "Wolfe Research upgraded Comcast to Outperform from Peer Perform with a $34 target, expecting the split-off of NBCUniversal in mid-2027 to show what it is worth.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/08/big-tuesday-analyst-calls-on-wall-street.html",
+     "date": "2026-12-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "broker": "CITI",
+   "list": null,
+   "sector": "tech",
+   "type": "upgrade",
+   "ticker": "688686.SS",
+   "company": "Opt Machine Vision",
+   "from": null,
+   "to": "Buy",
+   "detail": "Citi upgraded Opt Machine Vision to Buy with a RMB 177 target, as sales tied to robots could double in 2027. In the same report it cut Envicool to Sell.",
+   "sources": [
+    {
+     "label": "Futu News",
+     "title": "Citi: Diverging trends in the AI supply chain; upgrades Opt Machine Vision Tech to \"Buy\" and downgrades Envicool to \"Sell\"",
+     "url": "https://news.futunn.com/en/post/1007023342/citi-diverging-trends-in-the-ai-supply-chain-upgrades-opt",
+     "date": "2026-12-08",
+     "type": "aggregator"
     }
    ]
   },
@@ -51307,23 +52413,23 @@
    ]
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "broker": "MS",
-   "list": "ms-china-focus",
-   "sector": "chips",
-   "type": "target-cut",
-   "ticker": "688256.SS",
-   "company": "Cambricon",
-   "from": "RMB 1,700",
-   "to": "RMB 1,500",
-   "detail": "Morgan Stanley cut its Cambricon target to RMB 1,500 from RMB 1,700 in early December.",
+   "list": null,
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "KO",
+   "company": "Coca-Cola",
+   "from": "$103",
+   "to": "$108",
+   "detail": "Morgan Stanley raised its Coca-Cola target to $108 from $103.",
    "sources": [
     {
-     "label": "AIbase",
-     "title": "Morgan Stanley Bets on SMIC and CXMT: China's AI Chip Race Hinges on Upstream Capacity and HBM",
-     "url": "https://news.aibase.com/flash/334541811199552853",
+     "label": "Yahoo Finance",
+     "title": "Could Coca-Cola Actually Climb to $108? Or Is Morgan Stanley Totally Wrong?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/could-coca-cola-actually-climb-115351079.html",
      "date": null,
-     "type": "aggregator"
+     "type": "press"
     }
    ]
   },
@@ -51664,6 +52770,27 @@
    ]
   },
   {
+   "date": "2026-12-04",
+   "broker": "JEF",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "S",
+   "company": "SentinelOne",
+   "from": "$30",
+   "to": "$35",
+   "detail": "Jefferies raised its SentinelOne target to $35 from $30.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "S Price Target Raised to $35 by Jefferies",
+     "url": "https://www.gurufocus.com/news/9240298/s-price-target-raised-to-35-by-jefferies",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "broker": "GS",
    "list": "gs-memory",
@@ -51833,6 +52960,27 @@
   },
   {
    "date": "2026-12-03",
+   "broker": "MS",
+   "list": "ms-china-focus",
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "688256.SS",
+   "company": "Cambricon",
+   "from": "RMB 1,700",
+   "to": "RMB 1,500",
+   "detail": "Morgan Stanley cut its Cambricon target to RMB 1,500 from RMB 1,700 after new US export rules tightened supply, and kept Overweight.",
+   "sources": [
+    {
+     "label": "AIbase",
+     "title": "Morgan Stanley Bets on SMIC and CXMT: China's AI Chip Race Hinges on Upstream Capacity and HBM",
+     "url": "https://news.aibase.com/flash/334541811199552853",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
    "broker": "OPCO",
    "list": null,
    "sector": "tech",
@@ -51849,6 +52997,90 @@
      "url": "https://www.cnbc.com/2026/12/03/big-wall-street-calls-with-stocks-like-nvidia.html",
      "date": "2026-12-03",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "JEF",
+   "list": null,
+   "sector": "tech",
+   "type": "started",
+   "ticker": "CHYM",
+   "company": "Chime",
+   "from": null,
+   "to": "$45",
+   "detail": "Jefferies started Chime at Buy with a $45 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/03/big-wall-street-calls-with-stocks-like-nvidia.html",
+     "date": "2026-12-03",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "JEF",
+   "list": null,
+   "sector": "tech",
+   "type": "started",
+   "ticker": "KLAR",
+   "company": "Klarna",
+   "from": null,
+   "to": "$20",
+   "detail": "Jefferies started Klarna at Buy with a $20 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/03/big-wall-street-calls-with-stocks-like-nvidia.html",
+     "date": "2026-12-03",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "MS",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "688041.SS",
+   "company": "Hygon",
+   "from": "RMB 380",
+   "to": "RMB 300",
+   "detail": "Morgan Stanley cut its Hygon target to RMB 300 from RMB 380 after the new US export rules and kept Overweight.",
+   "sources": [
+    {
+     "label": "AIbase",
+     "title": "Morgan Stanley Bets on SMIC and CXMT: China's AI Chip Race Hinges on Upstream Capacity and HBM",
+     "url": "https://news.aibase.com/flash/334541811199552853",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "HSBC",
+   "list": null,
+   "sector": "memory",
+   "type": "started",
+   "ticker": "688825.SS",
+   "company": "Changxin Memory (CXMT)",
+   "from": null,
+   "to": "RMB 48.10",
+   "detail": "HSBC started Changxin Memory (CXMT) at Buy with a RMB 48.10 target, expecting sales to grow about 46% a year from 2026 to 2028.",
+   "sources": [
+    {
+     "label": "Futu News",
+     "title": "HSBC initiates coverage on Changxin Technology with a Buy rating; target price of RMB 48.1 implies 22% upside potential",
+     "url": "https://news.futunn.com/en/post/1006473970/hsbc-initiates-coverage-on-changxin-technology-with-a-buy-rating",
+     "date": "2026-12-03",
+     "type": "aggregator"
     }
    ]
   },
@@ -52861,6 +54093,34 @@
    ]
   },
   {
+   "date": "2026-12-02",
+   "broker": "MS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "600406.SS",
+   "company": "NARI Technology",
+   "from": "RMB 32.25",
+   "to": "RMB 28.10",
+   "detail": "Morgan Stanley cut its NARI Technology target to RMB 28.10 from RMB 32.25.",
+   "sources": [
+    {
+     "label": "Sohu",
+     "title": "",
+     "url": "https://www.sohu.com/a/1110478837_313170",
+     "date": "2026-12-02",
+     "type": "aggregator"
+    },
+    {
+     "label": "iFeng",
+     "title": "",
+     "url": "https://feng.ifeng.com/c/8yaTA7eChdg",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "broker": "NOM",
    "list": "nom-india-it",
@@ -53204,6 +54464,48 @@
    ]
   },
   {
+   "date": "2026-12-01",
+   "broker": "GS",
+   "list": null,
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "TLX.DE",
+   "company": "Talanx",
+   "from": "€144",
+   "to": "€158",
+   "detail": "Goldman Sachs raised its Talanx target to €158 from €144.",
+   "sources": [
+    {
+     "label": "boerse-global",
+     "title": "Talanx Aktie: Goldman schraubt das Kursziel auf 158 Euro",
+     "url": "https://www.boerse-global.de/talanx-aktie-goldman-schraubt-das-kursziel-auf-158-euro/848326",
+     "date": "2026-12-02",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "broker": "JEF",
+   "list": null,
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "EWBC",
+   "company": "East West Bancorp",
+   "from": "$155",
+   "to": "$160",
+   "detail": "Jefferies raised its East West Bancorp target to $160 from $155.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "EWBC Buy Rating Reiterated by Jefferies, Price Target Raised to $160",
+     "url": "https://www.gurufocus.com/news/9233305/ewbc-buy-rating-reiterated-by-jefferies-price-target-raised-to-160",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "broker": "CITI",
    "list": "citi-china-internet",
@@ -53339,8 +54641,15 @@
    "company": "Affirm",
    "from": "Neutral",
    "to": "Buy",
-   "detail": "UBS upgraded Affirm to Buy from Neutral after the share price fell.",
+   "detail": "UBS upgraded Affirm to Buy from Neutral with a $90 target after the share price fell.",
    "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/30/affirm-ubs-upgrade-buy.html",
+     "date": "2026-11-30",
+     "type": "press"
+    },
     {
      "label": "CNBC",
      "title": "",
@@ -53368,6 +54677,34 @@
      "url": "https://hk.investing.com/news/stock-market-news/article-1781394",
      "date": "2026-11-30",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "broker": "UBS",
+   "list": "ubs-us-house",
+   "sector": "all",
+   "type": "upgrade",
+   "ticker": "GS",
+   "company": "Goldman Sachs",
+   "from": "Neutral",
+   "to": "Buy",
+   "detail": "UBS upgraded Goldman Sachs to Buy from Neutral and raised its target to $1,010 from $1,000, calling a price below 11 times earnings a good entry point.",
+   "sources": [
+    {
+     "label": "TIKR",
+     "title": "22% Upside for Goldman Sachs? UBS Thinks So, and Here’s How",
+     "url": "https://www.tikr.com/blog/22-upside-for-goldman-sachs-ubs-thinks-so-and-heres-how",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "UBS Upgrades Goldman Sachs (GS) to Buy and Raises Price Target to $1,010",
+     "url": "https://www.gurufocus.com/news/9229773/ubs-upgrades-goldman-sachs-gs-to-buy-and-raises-price-target-to-1010",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -53419,6 +54756,27 @@
     }
    ],
    "sector": "chips"
+  },
+  {
+   "date": "2026-11-26",
+   "broker": "DB",
+   "list": "db-china-internet",
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "9626.HK",
+   "company": "Bilibili",
+   "from": "HK$250",
+   "to": "HK$160",
+   "detail": "Deutsche Bank cut its Bilibili target to HK$160 from HK$250 in late November.",
+   "sources": [
+    {
+     "label": "moomoo",
+     "title": "Bilibili H Share Target Price Cut to HK$160.00 From HK$250.00 by Deutsche Bank >BILI",
+     "url": "https://www.moomoo.com/news/post/1005838571/bilibili-h-share-target-price-cut-to-hk-160-00",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
   },
   {
    "date": "2026-11-25",
@@ -53975,6 +55333,27 @@
      "label": "TipRanks",
      "title": "Navan price target raised to $38, named a ‘Top Pick’ at Morgan Stanley - TipRanks.com",
      "url": "https://www.tipranks.com/news/the-fly/navan-price-target-raised-to-38-named-a-top-pick-at-morgan-stanley-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "broker": "NOM",
+   "list": null,
+   "sector": "hardware",
+   "type": "downgrade",
+   "ticker": "5803.T",
+   "company": "Fujikura",
+   "from": "Buy",
+   "to": "Neutral",
+   "detail": "Nomura cut Fujikura to Neutral from Buy and its target to ¥2,520 from ¥6,700, doubting that its high cable profits can last.",
+   "sources": [
+    {
+     "label": "ad hoc news",
+     "title": "Fujikura stock faces Nomura downgrade and sharp target cut",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/fujikura-stock-faces-nomura-downgrade-and-sharp-target-cut/70556928",
      "date": null,
      "type": "aggregator"
     }
@@ -54779,6 +56158,62 @@
    ]
   },
   {
+   "date": "2026-11-20",
+   "broker": "JEF",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "WSM",
+   "company": "Williams-Sonoma",
+   "from": "$275",
+   "to": "$261",
+   "detail": "Jefferies cut its Williams-Sonoma target to $261 from $275.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Williams-Sonoma stock rating reaffirmed by Jefferies amid pricing shifts",
+     "url": "https://www.investing.com/news/analyst-ratings/williamssonoma-stock-rating-reaffirmed-by-jefferies-amid-pricing-shifts-93CH-5080315",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Rallies",
+     "title": "Williams-Sonoma: Jefferies cuts target price to $261 from $275 - WSM News",
+     "url": "https://rallies.ai/news/williams-sonoma-jefferies-cuts-target-price-to-261-from-275-814f0bbb55d388a3",
+     "date": "2026-11-20",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "broker": "MS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "KEYS",
+   "company": "Keysight Technologies",
+   "from": "$425",
+   "to": "$400",
+   "detail": "Morgan Stanley cut its Keysight Technologies target to $400 from $425.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Morgan Stanley lowers Keysight stock price target on AI valuation pullback",
+     "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-lowers-keysight-stock-price-target-on-ai-valuation-pullback-93CH-5041216",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Keysight Technologies price target lowered to $400 from $425 at Morgan Stanley - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/keysight-technologies-price-target-lowered-to-400-from-425-at-morgan-stanley-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-11-19",
    "broker": "GS",
    "list": null,
@@ -54934,6 +56369,27 @@
   },
   {
    "date": "2026-11-19",
+   "broker": "DB",
+   "list": "db-china-internet",
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "9999.HK",
+   "company": "NetEase",
+   "from": "HK$272",
+   "to": "HK$250",
+   "detail": "Deutsche Bank cut its NetEase target to HK$250 from HK$272 after the third-quarter results and kept Buy.",
+   "sources": [
+    {
+     "label": "Longbridge",
+     "title": "[What Major Banks Are Trading] Alibaba Faces Target Price Cuts from Multiple Banks Post-Earnings; HSBC Slashes Kuaishou …",
+     "url": "https://longbridge.com/en/news/306194578",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
    "broker": "CITI",
    "list": null,
    "type": "target-cut",
@@ -55048,6 +56504,55 @@
      "url": "https://www.tipranks.com/news/the-fly/mongodb-price-target-lowered-to-450-from-540-at-bofa-thefly-news",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "broker": "UBS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "0700.HK",
+   "company": "Tencent",
+   "from": "HK$740",
+   "to": "HK$660",
+   "detail": "UBS cut its Tencent target to HK$660 from HK$740.",
+   "sources": [
+    {
+     "label": "Gelonghui",
+     "title": "",
+     "url": "https://m.gelonghui.com/live/2769210",
+     "date": "2026-11-19",
+     "type": "press"
+    },
+    {
+     "label": "Gelonghui",
+     "title": "瑞银:预计2027年腾讯AI投入翻倍至1100亿元,盈利下修仍给买入",
+     "url": "https://m.gelonghui.com/p/7484837",
+     "date": "2026-11-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "broker": "NOM",
+   "list": null,
+   "sector": "tech",
+   "type": "target-cut",
+   "ticker": "6361.T",
+   "company": "Ebara",
+   "from": "¥6,300",
+   "to": "¥5,700",
+   "detail": "Nomura cut its Ebara target to ¥5,700 from ¥6,300.",
+   "sources": [
+    {
+     "label": "Kabutan",
+     "title": "前日に動いた銘柄 part1 レーザーテック、東京エレクトロン、アドバンテストなど",
+     "url": "https://kabutan.jp/stock/news?code=6361&b=n202611191138",
+     "date": "2026-11-19",
+     "type": "press"
     }
    ]
   },
@@ -55710,6 +57215,34 @@
    ]
   },
   {
+   "date": "2026-11-16",
+   "broker": "GS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "RHM.DE",
+   "company": "Rheinmetall",
+   "from": "€2,100",
+   "to": "€1,350",
+   "detail": "Goldman Sachs cut its Rheinmetall target to €1,350 from €2,100.",
+   "sources": [
+    {
+     "label": "onvista (dpa-AFX)",
+     "title": "ANALYSE-FLASH: Goldman senkt Ziel für Rheinmetall auf 1350 Euro - 'Buy' • onvista",
+     "url": "https://www.onvista.de/news/2026/11-16-analyse-flash-goldman-senkt-ziel-fuer-rheinmetall-auf-1350-euro-buy-0-10-26576837",
+     "date": "2026-11-16",
+     "type": "press"
+    },
+    {
+     "label": "MarketScreener",
+     "title": "Goldman cuts Rheinmetall target to €1,350 - \"Buy\"",
+     "url": "https://www.marketscreener.com/news/goldman-cuts-rheinmetall-target-to-128-1-350-buy-ce785edfd981ff23",
+     "date": "2026-11-16",
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-11-13",
    "broker": "HSBC",
    "list": null,
@@ -55955,6 +57488,76 @@
    ]
   },
   {
+   "date": "2026-11-13",
+   "broker": "GS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "HOOD",
+   "company": "Robinhood",
+   "from": "$128",
+   "to": "$115",
+   "detail": "Goldman Sachs cut its Robinhood target to $115 from $128.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "HOOD Maintained by Goldman Sachs -- Price Target Lowered to $115",
+     "url": "https://www.gurufocus.com/news/9198328/hood-maintained-by-goldman-sachs-price-target-lowered-to-115",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "broker": "GS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "RWE.DE",
+   "company": "RWE",
+   "from": "€75",
+   "to": "€74",
+   "detail": "Goldman Sachs cut its RWE target to €74 from €75.",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "RWE Aktie: Goldman Sachs reagiert auf Quartalszahlen und überarbeitet seine Gewinnerwartungen",
+     "url": "https://aktiencheck.de/artikel/rwe-aktie-goldman-sachs-reagiert-auf-quartalszahlen-und-ueberarbeitet-seine",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "aktiencheck.de",
+     "title": "Goldman hebt Ziel für RWE auf 63 Euro - 'Buy' ()",
+     "url": "https://www.aktiencheck.de/analysen/Artikel-Goldman_hebt_Ziel_fuer_RWE_auf_63_Euro_Buy-19558253",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "broker": "EVR",
+   "list": null,
+   "sector": "equipment",
+   "type": "target-cut",
+   "ticker": "AMAT",
+   "company": "Applied Materials",
+   "from": "$590",
+   "to": "$430",
+   "detail": "Evercore ISI cut its Applied Materials target to $430 from $590.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Applied Materials (AMAT) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/AMAT/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-11-12",
    "broker": "HSBC",
    "list": "hsbc-us-buys",
@@ -56189,6 +57792,27 @@
      "url": "https://www.cnbc.com/2026/11/12/big-wall-street-analyst-calls-thursday-like-nvidia.html",
      "date": "2026-11-12",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "broker": "DB",
+   "list": "db-china-internet",
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "0700.HK",
+   "company": "Tencent",
+   "from": "HK$760",
+   "to": "HK$630",
+   "detail": "Deutsche Bank cut its Tencent target to HK$630 from HK$760 in the days after the third-quarter results and kept Buy.",
+   "sources": [
+    {
+     "label": "Longbridge",
+     "title": "[What Are Major Banks Trading?] Tencent's Quarterly Results Miss Expectations, Leading to Widespread Target Price Cuts; …",
+     "url": "https://longbridge.com/en/news/306037862",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -56489,7 +58113,7 @@
    "company": "Riot Platforms",
    "from": "Hold",
    "to": "Buy",
-   "detail": "Jefferies upgraded Riot Platforms to Buy from Hold.",
+   "detail": "Jefferies upgraded Riot Platforms to Buy from Hold and raised its target to $28 from $13.",
    "sources": [
     {
      "label": "CNBC",
@@ -56541,6 +58165,27 @@
     }
    ],
    "sector": "internet"
+  },
+  {
+   "date": "2026-11-10",
+   "broker": "MS",
+   "list": null,
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "LPLA",
+   "company": "LPL Financial",
+   "from": "$393",
+   "to": "$399",
+   "detail": "Morgan Stanley raised its LPL Financial target to $399 from $393.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "LPLA Maintains Overweight by Morgan Stanley -- Price Target Raised to $399",
+     "url": "https://www.gurufocus.com/news/9189353/lpla-maintains-overweight-by-morgan-stanley-price-target-raised-to-399",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
   },
   {
    "date": "2026-11-09",
@@ -56658,6 +58303,55 @@
      "url": "https://www.cnbc.com/2026/11/09/big-monday-wall-street-calls-like-nvidia.html",
      "date": "2026-11-09",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-09",
+   "broker": "MS",
+   "list": null,
+   "sector": "internet",
+   "type": "downgrade",
+   "ticker": "PDD",
+   "company": "PDD Holdings",
+   "from": "Overweight",
+   "to": "Equal-weight",
+   "detail": "Morgan Stanley cut PDD to Equal-weight and its target to $90 from $129, because investors cannot see how much of its large cash pile will be paid out.",
+   "sources": [
+    {
+     "label": "Yahoo Finance",
+     "title": "Why Morgan Stanley Downgraded PDD Holdings (PDD)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-morgan-stanley-downgraded-pdd-223358866.html",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Futu News",
+     "title": "[Major Banks] Morgan Stanley: China's e-commerce growth slows but competition persists; downgrades PDD Holdings (PDD.US) and Meituan (03690.HK) to \"Market Perform\"; lists Alibaba (BABA.US) as top pick",
+     "url": "https://news.futunn.com/en/post/1003854920/major-banks-morgan-stanley-china-s-e-commerce-growth-slows",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-09",
+   "broker": "MS",
+   "list": null,
+   "sector": "internet",
+   "type": "downgrade",
+   "ticker": "3690.HK",
+   "company": "Meituan",
+   "from": "Overweight",
+   "to": "Equal-weight",
+   "detail": "Morgan Stanley cut Meituan to Equal-weight and its target to HK$90 from HK$110 in the same note as PDD.",
+   "sources": [
+    {
+     "label": "Futu News",
+     "title": "大摩降美團、拼多多評級及目標價 - 富途牛牛",
+     "url": "https://news.futunn.com/hk/flash/1003842407/morgan-stanley-lowered-its-ratings-and-target-prices-for-meituan",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -56831,6 +58525,27 @@
   },
   {
    "date": "2026-11-05",
+   "broker": "HSBC",
+   "list": null,
+   "sector": "hardware",
+   "type": "started",
+   "ticker": "300308.SZ",
+   "company": "Zhongji Innolight",
+   "from": null,
+   "to": "RMB 727",
+   "detail": "HSBC started Zhongji Innolight at Buy in early November, with targets of HK$865 in Hong Kong and RMB 727 in Shenzhen.",
+   "sources": [
+    {
+     "label": "AASTOCKS",
+     "title": "《大行》滙研首予中際旭創(03308.HK)「買入」評級 目標價865元 料可延續AI光模組領先地位",
+     "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1553116/latest-news",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
    "broker": "UBS",
    "list": null,
    "type": "target-raised",
@@ -56903,6 +58618,27 @@
      "url": "https://rallies.ai/news/datadog-inc-morgan-stanley-cuts-target-price-to-270-from-300-7a580bc43a7f1202",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "broker": "UBS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "APO",
+   "company": "Apollo Global Management",
+   "from": "$163",
+   "to": "$160",
+   "detail": "UBS cut its Apollo Global Management target to $160 from $163.",
+   "sources": [
+    {
+     "label": "MarketScreener",
+     "title": "UBS Adjusts Apollo Global Management Price Target to $160 From $163, Maintains Buy Rating",
+     "url": "https://www.marketscreener.com/news/ubs-adjusts-apollo-global-management-price-target-to-160-from-163-maintains-buy-rating-ce785fddd98bff27",
+     "date": "2026-11-05",
+     "type": "press"
     }
    ]
   },
@@ -57008,6 +58744,48 @@
      "url": "https://www.cnbc.com/2026/11/04/wednesday-biggest-wall-street-analyst-calls-of-the-day.html",
      "date": "2026-11-04",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "broker": "JEF",
+   "list": "jef-franchise",
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "IDXX",
+   "company": "IDEXX Laboratories",
+   "from": "$705",
+   "to": "$770",
+   "detail": "Jefferies raised its IDEXX target to $770 from $705 in early November after its results.",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Idexx Laboratories price target raised to $770 from $705 at Jefferies - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/idexx-laboratories-price-target-raised-to-770-from-705-at-jefferies-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "broker": "EVR",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "ALAB",
+   "company": "Astera Labs",
+   "from": "$452",
+   "to": "$311",
+   "detail": "Evercore ISI cut its Astera Labs target to $311 from $452 in early November after the third-quarter results.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "ALAB Maintained by Evercore ISI Group -- Price Target Lowered to $311",
+     "url": "https://www.gurufocus.com/news/9169882/alab-maintained-by-evercore-isi-group-price-target-lowered-to-311",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -57706,6 +59484,55 @@
   },
   {
    "date": "2026-11-02",
+   "broker": "GS",
+   "list": "gs-europe-conviction",
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "ADYEN.AS",
+   "company": "Adyen",
+   "from": "€1,750",
+   "to": "€1,600",
+   "detail": "Goldman Sachs cut its Adyen target to €1,600 from €1,750.",
+   "sources": [
+    {
+     "label": "Trivano (broker advice log)",
+     "title": "Adyen ADYEN",
+     "url": "https://www.trivano.com/aandeel/advies-goldman-sachs-adyen.20424-95804.advies",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Trivano (broker advice log)",
+     "title": "Adyen ADYEN",
+     "url": "https://www.trivano.com/aandeel/advies-goldman-sachs-adyen.20424-102304.advies",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "broker": "MS",
+   "list": null,
+   "sector": "tech",
+   "type": "downgrade",
+   "ticker": "COIN",
+   "company": "Coinbase",
+   "from": "Equal-weight",
+   "to": "Underweight",
+   "detail": "Morgan Stanley cut Coinbase to Underweight from Equal-weight and its target to $120 from $258.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/02/biggest-stocks-by-analyst-calls-on-wall-street.html",
+     "date": "2026-11-02",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
    "broker": "DB",
    "list": null,
    "type": "target-cut",
@@ -58160,6 +59987,27 @@
    ]
   },
   {
+   "date": "2026-10-30",
+   "broker": "EVR",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "INTC",
+   "company": "Intel",
+   "from": "$133",
+   "to": "$131",
+   "detail": "Evercore ISI cut its Intel target to $131 from $133.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Intel (INTC) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/INTC/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-10-29",
    "broker": "JPM",
    "list": "jpm-focus",
@@ -58351,6 +60199,27 @@
      "title": "Alphabet Inc.: Target Price Consensus and Analysts Recommendations",
      "url": "https://www.marketscreener.com/quote/stock/ALPHABET-INC-27547965/consensus/",
      "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "UBS",
+   "list": "ubs-us-house",
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "BIIB",
+   "company": "Biogen",
+   "from": "$270",
+   "to": "$300",
+   "detail": "UBS raised its Biogen target to $300 from $270.",
+   "sources": [
+    {
+     "label": "MarketScreener",
+     "title": "UBS Adjusts Price Target on Biogen to $300 From $270, Keeps Buy Rating",
+     "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-biogen-to-300-from-270-keeps-buy-rating-ce785fdad881fe25",
+     "date": "2026-10-29",
      "type": "press"
     }
    ]
@@ -58937,6 +60806,48 @@
    ]
   },
   {
+   "date": "2026-10-28",
+   "broker": "MS",
+   "list": null,
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "V",
+   "company": "Visa",
+   "from": "$416",
+   "to": "$471",
+   "detail": "Morgan Stanley raised its Visa target to $471 from $416.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Morgan Stanley raises Visa stock price target on stable earnings growth",
+     "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-raises-visa-stock-price-target-on-stable-earnings-growth-93CH-4978693",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "broker": "MS",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "NXPI",
+   "company": "NXP",
+   "from": "$338",
+   "to": "$313",
+   "detail": "Morgan Stanley cut its NXP target to $313 from $338.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Morgan Stanley lowers NXP Semiconductors price target to $313",
+     "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-lowers-nxp-semiconductors-price-target-to-313-93CH-4978635",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-10-27",
    "broker": "BAC",
    "list": "bac-us1",
@@ -59085,6 +60996,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/10/26/spacexs-ai-infrastructure-plans-are-not-fully-priced-in-analysts-say.html",
+     "date": "2026-10-26",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "broker": "MS",
+   "list": null,
+   "sector": "tech",
+   "type": "downgrade",
+   "ticker": "XYZ",
+   "company": "Block",
+   "from": "Overweight",
+   "to": "Equal-weight",
+   "detail": "Morgan Stanley cut Block to Equal-weight from Overweight because it sees more competition.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/26/monday-biggest-wall-street-analyst-calls-like-tesla.html",
      "date": "2026-10-26",
      "type": "press"
     }
@@ -59294,14 +61226,14 @@
     {
      "label": "Investing.com",
      "title": "Cantor Fitzgerald cuts Western Digital stock price target on lower multiples",
-     "url": "https://www.investing.com/news/analyst-ratings/cantor-fitzgerald-cuts-western-digital-stock-price-target-on-lower-multiples-93CH-4969180",
+     "url": "https://za.investing.com/news/stock-market-news/cantor-fitzgerald-cuts-western-digital-stock-price-target-on-lower-multiples-93CH-4522391",
      "date": null,
      "type": "press"
     },
     {
-     "label": "StreetInsider",
-     "title": "Western Digital Corp. (WDC) PT Lowered to $625 at Cantor Fitzgerald Amid Capex Concerns",
-     "url": "https://www.streetinsider.com/Analyst+Comments/Western+Digital+Corp.+(WDC)+PT+Lowered+to+$625+at+Cantor+Fitzgerald+Amid+Capex+Concerns/27225001.html",
+     "label": "Investing.com",
+     "title": "Cantor Fitzgerald cuts Western Digital stock price target on lower multiples",
+     "url": "https://www.investing.com/news/analyst-ratings/cantor-fitzgerald-cuts-western-digital-stock-price-target-on-lower-multiples-93CH-4969180",
      "date": null,
      "type": "press"
     }
@@ -59367,6 +61299,27 @@
      "url": "https://rallies.ai/news/texas-instruments-target-price-cut-to-360-from-380-by-ubs-49e44d981ef4b04e",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "broker": "BMO",
+   "list": null,
+   "sector": "tech",
+   "type": "upgrade",
+   "ticker": "XYZ",
+   "company": "Block",
+   "from": "Market Perform",
+   "to": "Outperform",
+   "detail": "BMO upgraded Block to Outperform from Market Perform, pointing to clearer growth and better margins.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/22/wall-street-analyst-calls-nvidia-tesla-meta-spacex.html",
+     "date": "2026-10-22",
+     "type": "press"
     }
    ]
   },
@@ -59539,6 +61492,27 @@
    ]
   },
   {
+   "date": "2026-10-22",
+   "broker": "UBS",
+   "list": null,
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "URI",
+   "company": "United Rentals",
+   "from": "$1,350",
+   "to": "$1,450",
+   "detail": "UBS raised its United Rentals target to $1,450 from $1,350.",
+   "sources": [
+    {
+     "label": "MarketScreener",
+     "title": "UBS Adjusts Price Target on United Rentals to $1,450 From $1,350, Maintains Buy Rating",
+     "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-united-rentals-to-1-450-from-1-350-maintains-buy-rating-ce785cdedd89f326",
+     "date": "2026-10-22",
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-10-21",
    "broker": "UBS",
    "list": null,
@@ -59583,6 +61557,27 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/10/06/tuesday-biggest-analyst-calls-like-nvidia.html",
      "date": "2026-10-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "broker": "UBS",
+   "list": "ubs-china-portfolio",
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "3750.HK",
+   "company": "CATL",
+   "from": "HK$820",
+   "to": "HK$730",
+   "detail": "UBS cut its target for CATL's Hong Kong shares to HK$730 from HK$820 after the third-quarter results and kept Buy.",
+   "sources": [
+    {
+     "label": "Cailian Press",
+     "title": "",
+     "url": "https://www.cls.cn/detail/2510685",
+     "date": "2026-10-21",
      "type": "press"
     }
    ]
@@ -59820,6 +61815,48 @@
   },
   {
    "date": "2026-10-19",
+   "broker": "KEY",
+   "list": null,
+   "sector": "tech",
+   "type": "upgrade",
+   "ticker": "GPN",
+   "company": "Global Payments",
+   "from": "Sector Weight",
+   "to": "Overweight",
+   "detail": "KeyBanc upgraded Global Payments to Overweight from Sector Weight as growth steadies.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/19/mondays-biggest-analyst-calls-include-coreweave.html",
+     "date": "2026-10-19",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-19",
+   "broker": "GS",
+   "list": null,
+   "sector": "equipment",
+   "type": "target-raised",
+   "ticker": "6857.T",
+   "company": "Advantest",
+   "from": "¥43,000",
+   "to": "¥44,000",
+   "detail": "Goldman Sachs raised its Advantest target to ¥44,000 from ¥43,000 in mid-October.",
+   "sources": [
+    {
+     "label": "Futu News",
+     "title": "Japan Technology: Updated Views on the Semiconductor Sector",
+     "url": "https://news.futunn.com/en/post/1001490094/japan-technology-updated-views-on-the-semiconductor-sector-demand-remains",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-19",
    "broker": "DB",
    "list": null,
    "sector": "equipment",
@@ -59973,6 +62010,55 @@
    ]
   },
   {
+   "date": "2026-10-15",
+   "broker": "EVR",
+   "list": null,
+   "sector": "equipment",
+   "type": "target-cut",
+   "ticker": "AMAT",
+   "company": "Applied Materials",
+   "from": "$700",
+   "to": "$590",
+   "detail": "Evercore ISI cut its Applied Materials target to $590 from $700.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Applied Materials (AMAT) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/AMAT/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-15",
+   "broker": "GS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "SPOT",
+   "company": "Spotify",
+   "from": "$655",
+   "to": "$645",
+   "detail": "Goldman Sachs cut its Spotify target to $645 from $655.",
+   "sources": [
+    {
+     "label": "TechFlow",
+     "title": "Goldman Sachs: Spotify Target Price $645 as AI Premium Subscription Drives ARPU",
+     "url": "https://www.techflowpost.com/en-US/newsletter/140227",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "TechFlow",
+     "title": "",
+     "url": "https://www.techflowpost.com/en-US/article/34655",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-10-14",
    "broker": "BARC",
    "list": null,
@@ -60106,6 +62192,27 @@
    ]
   },
   {
+   "date": "2026-10-13",
+   "broker": "CITI",
+   "list": null,
+   "sector": "tech",
+   "type": "upgrade",
+   "ticker": "GLXY",
+   "company": "Galaxy Digital",
+   "from": "Neutral",
+   "to": "Buy",
+   "detail": "Citi upgraded Galaxy Digital to Buy from Neutral and raised its target to $28 from $26, partly for its AI data-center business.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/13/galaxy-digital-citi-upgrade-buy.html",
+     "date": "2026-10-13",
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-10-12",
    "broker": "BAC",
    "list": null,
@@ -60233,6 +62340,48 @@
   },
   {
    "date": "2026-10-12",
+   "broker": "COWN",
+   "list": null,
+   "sector": "tech",
+   "type": "started",
+   "ticker": "WULF",
+   "company": "TeraWulf",
+   "from": null,
+   "to": "$21",
+   "detail": "TD Cowen started TeraWulf at Buy with a $21 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/12/big-wall-street-analyst-calls-like-spacex.html",
+     "date": "2026-10-12",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "broker": "JEF",
+   "list": null,
+   "sector": "tech",
+   "type": "target-cut",
+   "ticker": "EQIX",
+   "company": "Equinix",
+   "from": "$1,340",
+   "to": "$1,300",
+   "detail": "Jefferies cut its Equinix target to $1,300 from $1,340. By December it was $1,330.",
+   "sources": [
+    {
+     "label": "MarketScreener",
+     "title": "Jefferies & Co Adjusts Equinix Price Target to $1,300 From $1,340",
+     "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-equinix-price-target-to-1-300-from-1-340-ce785ddcd08ff123",
+     "date": "2026-10-12",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-12",
    "broker": "EVR",
    "list": null,
    "sector": "hardware",
@@ -60275,6 +62424,69 @@
      "label": "Futu News",
      "title": "",
      "url": "https://news.futunn.com/post/1004251416/bank-of-america-securities-maintains-target-price-of-hkd-175",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "broker": "GS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "LHX",
+   "company": "L3Harris Technologies",
+   "from": "$405",
+   "to": "$361",
+   "detail": "Goldman Sachs cut its L3Harris Technologies target to $361 from $405.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "LHX Maintained by Goldman Sachs -- Price Target Lowered to $361",
+     "url": "https://www.gurufocus.com/news/9119682/lhx-maintained-by-goldman-sachs-price-target-lowered-to-361",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "broker": "JEF",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "AHR",
+   "company": "American Healthcare REIT",
+   "from": "$65",
+   "to": "$63",
+   "detail": "Jefferies cut its American Healthcare REIT target to $63 from $65.",
+   "sources": [
+    {
+     "label": "Rallies",
+     "title": "American Healthcare REIT target price cut to $63 from $65 - AHR News",
+     "url": "https://rallies.ai/news/american-healthcare-reit-target-price-cut-to-63-from-65-c1e5ec1ea3cc9c83",
+     "date": "2026-10-12",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-10",
+   "broker": "GS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "IBP",
+   "company": "Installed Building Products",
+   "from": "$297",
+   "to": "$257",
+   "detail": "Goldman Sachs cut its Installed Building Products target to $257 from $297.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "IBP Maintained by Goldman Sachs -- Price Target Lowered to $257",
+     "url": "https://www.gurufocus.com/news/9119677/ibp-maintained-by-goldman-sachs-price-target-lowered-to-257",
      "date": null,
      "type": "aggregator"
     }
@@ -60415,6 +62627,48 @@
   },
   {
    "date": "2026-10-08",
+   "broker": "OPCO",
+   "list": null,
+   "sector": "tech",
+   "type": "upgrade",
+   "ticker": "GPN",
+   "company": "Global Payments",
+   "from": "Perform",
+   "to": "Outperform",
+   "detail": "Oppenheimer upgraded Global Payments to Outperform from Perform with a $115 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/08/thursday-top-wall-street-analyst-calls.html",
+     "date": "2026-10-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "broker": "DB",
+   "list": null,
+   "sector": "tech",
+   "type": "upgrade",
+   "ticker": "CHYM",
+   "company": "Chime",
+   "from": "Hold",
+   "to": "Buy",
+   "detail": "Deutsche Bank upgraded Chime to Buy from Hold on steady demand for its newer products.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/08/thursday-top-wall-street-analyst-calls.html",
+     "date": "2026-10-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
    "broker": "CITI",
    "list": null,
    "sector": "hardware",
@@ -60520,6 +62774,34 @@
   },
   {
    "date": "2026-10-07",
+   "broker": "GS",
+   "list": "gs-europe-conviction",
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "ADYEN.AS",
+   "company": "Adyen",
+   "from": "€1,850",
+   "to": "€1,750",
+   "detail": "Goldman Sachs cut its Adyen target to €1,750 from €1,850 and kept Buy.",
+   "sources": [
+    {
+     "label": "Goldesel",
+     "title": "Adyen Aktie: Goldman senkt Kursziel auf 1.750 Euro, bestätigt Kaufempfehlung",
+     "url": "https://goldesel.de/aktien/news/adyen-aktie-goldman-senkt-kursziel-auf-1750-euro-bestatigt-kaufempfehlung",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Trivano (broker advice log)",
+     "title": "Adyen ADYEN",
+     "url": "https://www.trivano.com/aandeel/advies-goldman-sachs-adyen.20424-94336.advies",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-07",
    "broker": "DB",
    "list": null,
    "sector": "software",
@@ -60590,6 +62872,48 @@
      "label": "EBC Finance",
      "title": "大立光法說前夕！ 野村先喊買：目標上看8300",
      "url": "https://fnc.ebc.net.tw/fncnews/stock/220221",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "broker": "EVR",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "from": "$275",
+   "to": "$433",
+   "detail": "Evercore ISI raised its Marvell target to $433 from $275.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Technology (MRVL) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/MRVL/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "broker": "WOLF",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "from": "$280",
+   "to": "$375",
+   "detail": "Wolfe Research raised its Marvell target to $375 from $280.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Technology (MRVL) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/MRVL/price-targets",
      "date": null,
      "type": "press"
     }
@@ -60928,6 +63252,48 @@
      "url": "https://www.cnbc.com/2026/10/02/biggest-wall-street-calls-on-friday-include-nvidia-spacex.html",
      "date": "2026-10-02",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "broker": "GS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "WFC",
+   "company": "Wells Fargo",
+   "from": "$107",
+   "to": "$96",
+   "detail": "Goldman Sachs cut its Wells Fargo target to $96 from $107.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "WFC Maintains Buy Rating -- Price Target Lowered to $96.00 by Goldman Sachs",
+     "url": "https://www.gurufocus.com/news/9109965/wfc-maintains-buy-rating-price-target-lowered-to-9600-by-goldman-sachs",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "broker": "MS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "TRU",
+   "company": "TransUnion",
+   "from": "$106",
+   "to": "$97",
+   "detail": "Morgan Stanley cut its TransUnion target to $97 from $106.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "TRU Maintained by Morgan Stanley -- Price Target Lowered to $97",
+     "url": "https://www.gurufocus.com/news/9121447/tru-maintained-by-morgan-stanley-price-target-lowered-to-97",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
