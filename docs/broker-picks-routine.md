@@ -45,7 +45,7 @@ Good search terms for Asian names: 首選 目標價 (Taiwan and Hong Kong), 首�
 | `data/broker-picks.json` | The dataset: brokers, lists, further targets, dated changes |
 | `scripts/broker_picks.py check` | Tests the dataset against the rules above |
 | `scripts/broker_picks.py log` | Compares the dataset with the last commit and writes what the brokers changed into the change log |
-| `scripts/broker_picks.py standalone --out FILE` | The page as one HTML file, for the private copy on claude.ai |
+| `scripts/broker_picks.py private-copy --out DIR` | The page and its dataset as a folder, for the private copy on claude.ai |
 | `tests/test_broker_picks.py`, `tests/broker-picks.test.cjs` | Run before every deployment |
 | `tests/broker_picks_smoke.cjs` | Browser check, desktop and phone; add `--shots DIR` for screenshots |
 
@@ -88,7 +88,7 @@ Fix the data, never the tests, to get them to pass.
 
 5. Publish (see "Where it is published")
 - Commit "Broker picks · YYYY-MM-DD HKT" and push. If only the checked dates moved, use "Broker picks checked · YYYY-MM-DD HKT".
-- Build the standalone file and republish the private copy at its existing address.
+- Republish the private copy at its existing address: build it with `python3 scripts/broker_picks.py private-copy --out DIR`, then publish the files that changed (usually only data/broker-picks.json).
 
 6. Report
 - If a broker changed something: at most six lines, one per change, most important first, each with the broker, the stock, old and new, and why. Then the link.

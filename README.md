@@ -194,7 +194,7 @@ After putting back an earlier version, teammates reload the page (a page that ha
 
 A number appears next to a stock only when the broker itself stated an order or named a first choice. A plain Buy rating is not a pick. Each target carries its date, each list its public sources, and a list known only from blogs or social posts has a dotted border. Missing details say "Not reported". The information comes from public reports of the brokers' notes; there is no terminal feed and no broker PDF behind it, so a list can be incomplete or late. CLSA's own picks are left out.
 
-Lists stay as they are until a broker changes them. `python3 scripts/broker_picks.py check` tests the dataset against these rules, `… log` compares it with the last commit and writes the changes into the change log, and `… standalone --out FILE` builds the page as a single file. The full rules and the scheduled check are in [docs/broker-picks-routine.md](docs/broker-picks-routine.md).
+Lists stay as they are until a broker changes them. `python3 scripts/broker_picks.py check` tests the dataset against these rules, `… log` compares it with the last commit and writes the changes into the change log, and `… private-copy --out DIR` builds a copy that can be published on its own. The full rules and the scheduled check are in [docs/broker-picks-routine.md](docs/broker-picks-routine.md).
 
 ## Daily 3 a.m. routine and email brief
 

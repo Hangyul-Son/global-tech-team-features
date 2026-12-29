@@ -1,6 +1,6 @@
 'use strict';
 /*
- * Broker picks: pure logic shared by the page (broker-picks.html), its standalone copy and the Node tests.
+ * Broker picks: pure logic shared by the page (broker-picks.html), its private copy and the Node tests.
  *
  * The dataset (data/broker-picks.json) holds what each broker itself published: lists of preferred stocks,
  * the order it stated (if any), its own target prices and its reasons. Nothing here ranks or scores a stock.

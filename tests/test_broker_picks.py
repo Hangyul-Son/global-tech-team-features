@@ -10,6 +10,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -253,16 +254,16 @@ class PageTests(unittest.TestCase):
         block = re.search(r'const SAME_COMPANY = \{(.*?)\};', core).group(1)
         self.assertEqual(dict(re.findall(r"'([^']+)': '([^']+)'", block)), broker_picks.SAME_COMPANY)
 
-    def test_the_standalone_copy_needs_nothing_else(self):
-        data = example()
-        data['lists'][0]['picks'][0]['reason'] = 'A tricky </script><script>alert(1)</script> reason'
-        page = broker_picks.standalone(self.html, 'body{color:red}', ['/*core*/', '/*page*/'], data)
+    def test_the_private_copy_needs_only_the_dataset(self):
+        page = broker_picks.private_page(self.html, 'body{color:red}', ['/*core*/', '/*page*/'])
         self.assertNotRegex(page, r'<link|<script src|Content-Security-Policy|<noscript')
         self.assertNotRegex(page, r'(?:href|src)="(?!https://|#)')
-        self.assertEqual(page.count('</script>'), 3)
-        embedded = re.search(r'<script type="application/json" id="broker-picks-data">(.*?)</script>', page, re.S).group(1)
-        self.assertEqual(json.loads(embedded), data)
+        self.assertEqual(page.count('</script>'), 2)
         self.assertLess(page.index('</title>'), page.index('claude:search'))
+        with tempfile.TemporaryDirectory() as folder:
+            written = broker_picks.write_private_copy(Path(folder))
+            self.assertEqual([str(p.relative_to(folder)) for p in written], ['index.html', 'data/broker-picks.json'])
+            self.assertEqual(json.loads(written[1].read_text(encoding='utf-8')), json.loads(broker_picks.DATA.read_text(encoding='utf-8')))
 
     def test_page_data_is_tracked_by_git_not_ignored(self):
         ignored = subprocess.run(['git', 'check-ignore', 'data/broker-picks.json', 'broker-picks.html'], cwd=ROOT, capture_output=True, text=True)

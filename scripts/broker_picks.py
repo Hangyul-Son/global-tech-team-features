@@ -3,7 +3,7 @@
 
   check        test the dataset against the page's evidence rules
   log          compare with an earlier version and write what the brokers changed into the change log
-  standalone   write the page as one self-contained HTML file
+  private-copy build the page and its dataset as a folder, for the private copy on claude.ai
 
 No dependencies and no network access: the research itself is done by a person or by Claude.
 """
@@ -320,9 +320,9 @@ def save(data, path=DATA):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 
 
-# ---- standalone ----
-def standalone(html, css, js, data, site=SITE):
-    """The page as one file: styles, scripts and data inside, links to the rest of the site made absolute."""
+# ---- private copy ----
+def private_page(html, css, js, site=SITE):
+    """The page with its styles and scripts inside and links to the rest of the site made absolute. The dataset stays a file beside it."""
     page = re.sub(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n?', '', html)
     page = re.sub(r'<link rel="stylesheet"[^>]*>\n?', '', page)
     page = re.sub(r'<script src="[^"]*" defer></script>\n?', '', page)
@@ -333,18 +333,17 @@ def standalone(html, css, js, data, site=SITE):
     page = page.replace('href="broker-picks.html"', 'href="#brokers"')
     page = re.sub(r'<a href="data/broker-picks\.json">Public dataset ↗</a>', '', page)
     page = re.sub(r'<noscript>.*?</noscript>', '', page, flags=re.S)
-    payload = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('\u2028', '\\u2028').replace('\u2029', '\\u2029')
-    scripts = f'<script type="application/json" id="broker-picks-data">{payload}</script>\n' + ''.join(f'<script>\n{part}\n</script>\n' for part in js)
-    return page.replace('</body>', scripts + '</body>', 1)
+    return page.replace('</body>', ''.join(f'<script>\n{part}\n</script>\n' for part in js) + '</body>', 1)
 
 
-def write_standalone(out):
+def write_private_copy(folder):
+    """index.html and data/broker-picks.json, ready to be published together."""
     read = lambda name: (ROOT / name).read_text(encoding='utf-8')
-    text = standalone(read('broker-picks.html'), read('css/events.css') + read('css/broker-picks.css'),
-                      [read('js/broker-picks-core.js'), read('js/broker-picks.js')], json.loads(read('data/broker-picks.json')))
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(text, encoding='utf-8')
-    return len(text.encode('utf-8'))
+    page = private_page(read('broker-picks.html'), read('css/events.css') + read('css/broker-picks.css'), [read('js/broker-picks-core.js'), read('js/broker-picks.js')])
+    (folder / 'data').mkdir(parents=True, exist_ok=True)
+    (folder / 'index.html').write_text(page, encoding='utf-8')
+    (folder / 'data/broker-picks.json').write_text(read('data/broker-picks.json'), encoding='utf-8')
+    return [folder / 'index.html', folder / 'data/broker-picks.json']
 
 
 def main(argv=None):
@@ -354,12 +353,13 @@ def main(argv=None):
     log = commands.add_parser('log', help='write what changed since a committed version into the change log')
     log.add_argument('--since', default='HEAD', help='git revision to compare with (default: HEAD)')
     log.add_argument('--dry-run', action='store_true', help='print the entries without saving them')
-    single = commands.add_parser('standalone', help='write the page as one HTML file')
-    single.add_argument('--out', type=Path, required=True)
+    copy = commands.add_parser('private-copy', help='build the page and its dataset as a folder')
+    copy.add_argument('--out', type=Path, required=True, help='folder to write')
     args = parser.parse_args(argv)
 
-    if args.command == 'standalone':
-        print(f'Wrote {args.out} ({write_standalone(args.out):,} bytes).')
+    if args.command == 'private-copy':
+        for path in write_private_copy(args.out):
+            print(f'Wrote {path} ({path.stat().st_size:,} bytes).')
         return 0
     data = json.loads(DATA.read_text(encoding='utf-8'))
     if args.command == 'log':

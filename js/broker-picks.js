@@ -143,7 +143,7 @@
     const table = [...lines.values()].map(({ broker, pick, list, targets }) => {
       const newest = targets?.[0];
       const sources = [...(pick ? (pick.sources?.length ? pick.sources : list.sources) : []), ...(targets || []).flatMap(t => t.sources || [])];
-      return `<tr><th scope="row">${escape(broker.name)}<small>${escape(newest?.analyst || pick?.analyst || list?.analysts?.[0] || '')}</small></th><td>${pick ? `${pick.rank ? `${rankMark(pick)} ` : ''}<span class="where">${escape(list.title)}</span>${pick.firstIn ? `<small class="role">First choice in ${escape(pick.firstIn)}</small>` : ''}${pick.since ? `<small>Named ${escape(day(pick.since))}</small>` : ''}` : '<span class="blank">Not on a list</span>'}</td><td class="cell-target">${(targets || []).map(t => `<div>${targetText(t.target, t.currency, t.previous)}<small>${escape([t.rating, t.date ? day(t.date, t.about) : null].filter(Boolean).join(' · '))}</small></div>`).join('') || (pick?.rating ? `<small>${escape(pick.rating)}</small>` : '<span class="blank">Not reported</span>')}</td><td class="cell-reason">${pick?.reason ? escape(pick.reason) : '<span class="blank">No reason reported</span>'}</td><td class="cell-source">${sourceLinks(sources)}</td></tr>`;
+      return `<tr><th scope="row">${escape(broker.name)}<small>${escape(newest?.analyst || pick?.analyst || list?.analysts?.[0] || '')}</small></th><td>${pick ? `${pick.rank ? `${rankMark(pick)} ` : ''}<span class="where">${escape(list.title)}</span>${pick.firstIn ? `<small class="role">First choice in ${escape(pick.firstIn)}</small>` : ''}${pick.since ? `<small>Named ${escape(day(pick.since))}</small>` : ''}` : '<span class="blank">Not on a list</span>'}</td><td class="cell-target">${(targets || []).map(t => `<div>${targetText(t.target, t.currency, t.previous)}<small>${escape([t.rating, t.date ? day(t.date, t.about) : null].filter(Boolean).join(' · '))}</small></div>`).join('') || (pick?.rating ? `<small>${escape(pick.rating)}</small>` : '<span class="blank">Not reported</span>')}</td><td class="cell-reason">${pick?.reason ? escape(pick.reason) : pick ? '<span class="blank">No reason reported</span>' : ''}</td><td class="cell-source">${sourceLinks(sources)}</td></tr>`;
     }).join('');
     const changes = Core.changeLog(data, {}).filter(c => c.ticker && Core.companyKey(c.ticker) === key);
     const ranges = Core.targetRange(row.targets).map(r => (r.count === 1 ? Core.money(r.low, r.currency) : `${Core.money(r.low, r.currency)} to ${Core.money(r.high, r.currency)}, average ${Core.money(r.average, r.currency)}`)).join('; ');
@@ -252,13 +252,9 @@
   }
   async function init() {
     try {
-      const embedded = $('broker-picks-data'); // the standalone copy carries its data inside the page
-      if (embedded) data = JSON.parse(embedded.textContent);
-      else {
-        const response = await fetch('data/broker-picks.json', { cache: 'no-cache' });
-        if (!response.ok) throw new Error('Dataset could not be loaded.');
-        data = await response.json();
-      }
+      const response = await fetch('data/broker-picks.json', { cache: 'no-cache' });
+      if (!response.ok) throw new Error('Dataset could not be loaded.');
+      data = await response.json();
       fillControls();
       render();
     } catch (error) {

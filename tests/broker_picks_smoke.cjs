@@ -157,6 +157,9 @@ const noSidewaysScroll = page => page.evaluate(() => document.documentElement.sc
     assert.match(rows[0], /^Nvidia ★NVDA.*2.*\$280 – \$300average \$290, 2 brokers$/);
     assert.ok(rows.some(r => /^Anthropic ★ANT0 No tracked broker lists it\$1401 broker$/.test(r)), rows.join('\n'));
     assert.ok(rows.some(r => /^TSMC ★/.test(r)));
+    await page.locator('.stocks-table .row-title', { hasText: 'Anthropic' }).click();
+    assert.deepEqual((await texts(page, '.stock-table tbody td')).slice(0, 3), ['Not on a list', '$140Buy · 15 Dec', '']); // a target alone needs no reason
+    await page.keyboard.press('Escape');
     await page.locator('#filter-stocks').selectOption('coverage');
     assert.ok((await texts(page, '.stocks-table tbody th')).every(t => t.includes('★')));
   });
@@ -203,18 +206,26 @@ const noSidewaysScroll = page => page.evaluate(() => document.documentElement.sc
     assert.equal(await noSidewaysScroll(phone), true);
     await phone.context().close();
   });
-  await check('the standalone copy works from a single file, with nothing to load', async () => {
-    const file = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'broker-picks-')), 'standalone.html');
-    execFileSync('python3', [path.join(ROOT, 'scripts/broker_picks.py'), 'standalone', '--out', file]);
-    const copy = await open({}, `file://${file}`);
+  await check('the private copy loads its dataset and nothing else', async () => {
+    const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'broker-picks-'));
+    execFileSync('python3', [path.join(ROOT, 'scripts/broker_picks.py'), 'private-copy', '--out', folder]);
     const requests = [];
-    copy.on('request', r => requests.push(r.url()));
+    const host = http.createServer((request, response) => {
+      requests.push(request.url);
+      const file = path.join(folder, request.url === '/' ? 'index.html' : request.url);
+      if (!fs.existsSync(file)) { response.writeHead(404).end(); return; }
+      response.writeHead(200, { 'content-type': TYPES[path.extname(file)] });
+      fs.createReadStream(file).pipe(response);
+    });
+    await new Promise(resolve => host.listen(0, '127.0.0.1', resolve));
+    const copy = await open({}, `http://127.0.0.1:${host.address().port}/`);
     assert.ok(await copy.locator('.broker').count() > 0);
     await copy.locator('#view-stocks').click();
     assert.ok(await copy.locator('.stocks-table tbody tr').count() > 0);
-    assert.deepEqual(requests, []);
+    assert.deepEqual(requests.filter(url => url !== '/favicon.ico'), ['/', '/data/broker-picks.json']);
     await copy.context().close();
-    fs.rmSync(path.dirname(file), { recursive: true });
+    host.close();
+    fs.rmSync(folder, { recursive: true });
   });
   assert.deepEqual(errors, [], 'the page logged errors');
   await check('a failed download says so', async () => {
