@@ -119,14 +119,20 @@
     }).join('') : '<p class="empty">No lists match these filters. Try another search or reset the filters.</p>';
   }
   function renderLatest() {
-    // House lists span every sector, so technology goes first here; "All changes" has the rest.
-    // Target moves count here only for our coverage.
-    const matters = c => !c.type.startsWith('target-') || (c.ticker && Core.isCovered(data, c.ticker));
-    const recent = sector => Core.changeLog(data, { sector }).filter(c => matters(c) && Core.daysBetween(c.date, data.checkedAt) <= RECENT_DAYS);
-    const tech = recent('technology');
-    const latest = (tech.length ? tech : recent('any')).slice(0, 3);
-    $('latest').hidden = view !== 'brokers' || !latest.length;
-    $('latest').innerHTML = latest.length ? `<h3>Latest changes${tech.length ? ' in tech' : ''}</h3><ul>${latest.map(c => `<li><time datetime="${escape(c.date)}">${escape(day(c.date))}</time><span>${escape(c.detail)}</span></li>`).join('')}</ul><button type="button" class="text-button" data-view="changes">All changes</button>` : '';
+    const chosen = filters();
+    let rows = [];
+    let title = 'Latest changes';
+    if (chosen.broker !== 'all' || chosen.sector !== 'any' || chosen.coverage || chosen.query.trim()) rows = Core.changeLog(data, chosen);
+    else {
+      // House lists span every sector, so technology goes first here; "All changes" has the rest.
+      // Target moves count here only for our coverage.
+      const matters = c => !c.type.startsWith('target-') || (c.ticker && Core.isCovered(data, c.ticker));
+      const recent = sector => Core.changeLog(data, { sector }).filter(c => matters(c) && Core.daysBetween(c.date, data.checkedAt) <= RECENT_DAYS);
+      rows = recent('technology');
+      if (rows.length) title += ' in tech'; else rows = recent('any');
+    }
+    $('latest').hidden = view !== 'brokers' || !rows.length;
+    $('latest').innerHTML = rows.length ? `<h3>${title}</h3><ul>${rows.slice(0, 3).map(c => `<li><time datetime="${escape(c.date)}">${escape(day(c.date))}</time><span>${escape(c.detail)}</span></li>`).join('')}</ul><button type="button" class="text-button" data-view="changes">All changes</button>` : '';
   }
 
   // ---- by stock ----

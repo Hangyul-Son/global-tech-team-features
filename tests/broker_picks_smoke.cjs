@@ -122,6 +122,11 @@ const noSidewaysScroll = page => page.evaluate(() => document.documentElement.sc
     assert.deepEqual(await texts(page, '.changes-table .cell-date'), ['28 Dec', '22 Dec', '17 Dec', '2 Nov']);
     assert.equal(await page.locator('#latest').isVisible(), false);
     await page.locator('#view-brokers').click();
+    await page.locator('#filter-broker').selectOption('BBB'); // one broker chosen: its own changes, however old
+    assert.deepEqual(await texts(page, '#latest time'), ['2 Nov']);
+    assert.equal(await page.locator('#latest h3').textContent(), 'Latest changes');
+    await page.locator('#clear-filters').click();
+    assert.equal(await page.locator('#latest h3').textContent(), 'Latest changes in tech');
   });
   await check('reasons open one by one or all together, and the choice is remembered', async () => {
     assert.equal(await page.locator('#list-aaa-chips .reasons-table').isVisible(), false);

@@ -47,7 +47,7 @@ node tests/models_smoke.cjs
 
 It drives the page against an in-memory stand-in for GitHub (`tests/fake-github.cjs`): view-only mode, unlocking, assign → done → published with undo, planning, keyboard use, two people saving at once, a lost connection, a key that stops working, earlier quarters added by hand, the Lag view (order, bars, tooltips, quarters covered by a later update), the daily snapshot fallback and the phone layout. Nothing is sent to the real GitHub.
 
-The Broker picks page has one as well (`node tests/broker_picks_smoke.cjs`, 12 checks on a desktop and a phone screen); add `--shots DIR` to save screenshots.
+The Broker picks page has one as well (`node tests/broker_picks_smoke.cjs`, 14 checks on a desktop and a phone screen); add `--shots DIR` to save screenshots.
 
 ## Coverage
 

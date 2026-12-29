@@ -19,7 +19,7 @@ The rule the owner set: **the lists stay as they are until a broker changes some
 5. **Strength.** `strong`: the broker itself, a major outlet, or two separate press reports. `single`: one credible report. `weak`: only blogs or social posts; the page draws a dotted border. The check command refuses a label the sources do not support.
 6. **Disagreements** go in `conflict`, in one sentence. Prefer the newer report, then the one closest to the broker's note.
 7. **What is missing stays missing.** An empty field is shown as "Not reported". Nothing is guessed, and a list known only in part is marked `partial`, with `size` when the broker gave the full number.
-8. **Days.** Use the day the broker acted, not the day an article appeared. If no report shows the exact day, give the best estimate and mark it: `"about": true` on a list or a further target, `"targetAbout": true` on a pick. The page then prints "about 20 Oct".
+8. **Days.** Use the day the broker acted, not the day an article appeared (see the note on CNBC dates below). If no report shows the exact day, give the best estimate and mark it: `"about": true` on a list or a further target, `"targetAbout": true` on a pick. The page then prints "about 20 Oct".
 9. **A repeat is not a change.** Round-ups restate old calls. Log a change only when a report says the rating, target or list moved, and on the day it moved.
 
 **Optional fields.** On a list: `minor` (true: shown closed, under "smaller lists"; use it for European, older, one-stock and thinly sourced lists), `about`, `analysts`, `view`, `conflict`, `leftOut` (names a reader would expect, with the reason they are missing). On a pick: `firstIn`, `since` (the day it was named, when that differs from the list's), `targetAbout`, `previousTarget`, `sources`.
@@ -34,9 +34,29 @@ Search results lead to most changes. These pages gather many of them in one plac
 - CNBC on analysts' stock picks: https://www.cnbc.com/pro/analyst-stock-picks/ (`?page=2` to `6`)
 - CNBC Pro news, for the monthly conviction-list updates: https://www.cnbc.com/pro/news/ (`?page=2` to `7`)
 - Jim Cramer's morning list of price-target moves: https://www.cnbc.com/investingclub/cramers-morning-thoughts/
-- Aistockwire's summary of software picks for 2027: https://aistockwire.com/blog/software-stock-picks-2027-banks-crowdstrike-crwd-snowflake-snow
 
-Good search terms for Asian names: 首選 目標價 (Taiwan and Hong Kong), 首选 目标价 (mainland), 톱픽 or 최선호주 목표주가 (Korea), 目標株価 推奨 (Japan), each with the broker's local name (高盛, 小摩 or 摩通, 大摩, 美銀, 花旗, 瑞銀, 滙豐, 麥格理, 伯恩斯坦).
+**CNBC dates.** A page named `stock-market-today-live-updates` carries the evening before the trading day it covers: the one filed under 13 December is about Monday 14 December. The daily analyst-call pages and `stocks-moving-the-most-today` carry the day itself.
+
+The sources below gave the most this year. Most of them refuse automated reads, so reach them through search results (`site:` or the name in the query) unless the page opens normally.
+
+| Market | Source | Good for |
+| --- | --- | --- |
+| US | Investing.com stock news and its "analyst AI moves" round-up | New lists, target changes, the names in a list |
+| US | Benzinga, Seeking Alpha news, TipRanks news (The Fly), GuruFocus | One call at a time, with old and new target |
+| US | TIKR blog, Stocktwits news | Newer targets on single stocks |
+| US and Europe | aktiencheck.de year-ahead round-ups, finanzen.net, Boursorama | A bank's lists side by side, European picks |
+| Hong Kong and China | AASTOCKS 大行報告, etnet, Futu and moomoo "major bank ratings", Longbridge, Zhitong | Every large bank's Hong Kong and mainland calls, by day |
+| Taiwan | Commercial Times (工商時報), Economic Daily News (經濟日報), Anue (鉅亨網), TechNews, China Times | Foreign brokers on TSMC, MediaTek and the AI supply chain |
+| Korea | Seoul Economic Daily, Hankyung, Herald Business, eToday | Samsung, SK hynix and foreign brokers' Korea picks |
+| Japan | Kabutan's daily rating table | Rating and target changes on Japanese chip equipment |
+| All | BigGo Finance | Broker notes on Asian chips, summarized in English |
+| X, by hand | @marketsday, @ACInvestorBlog, @TipRanks | Fast lists of the morning's calls |
+
+Telegram channels that repeat Korean broker notes exist (KISemicon, HanaResearch, KiwoomResearch), but nothing from them was dated or clear enough to use. A channel that hands out broker PDFs is not a source.
+
+Sites that generate articles from a ratings feed (MarketBeat and the many local papers that carry it) often have wrong dates or old targets. Never use one as the only source.
+
+Good search terms for Asian names: 首選 目標價 (Taiwan and Hong Kong), 首选 目标价 (mainland), 톱픽 or 최선호주 목표주가 (Korea), 目標株価 推奨 (Japan), each with the broker's local name (高盛, 小摩 or 摩通, 大摩, 美銀, 花旗, 瑞銀, 滙豐, 麥格理, 伯恩斯坦, 野村, 大和).
 
 ## Files
 
@@ -88,7 +108,7 @@ Fix the data, never the tests, to get them to pass.
 
 5. Publish (see "Where it is published")
 - Commit "Broker picks · YYYY-MM-DD HKT" and push. If only the checked dates moved, use "Broker picks checked · YYYY-MM-DD HKT".
-- Republish the private copy at its existing address: build it with `python3 scripts/broker_picks.py private-copy --out DIR`, then publish the files that changed (usually only data/broker-picks.json).
+- Update the private copy at its existing address (the task gives it): build it with `python3 scripts/broker_picks.py private-copy --out DIR`, list the files the page has now, then send only the ones that changed (usually data/broker-picks.json).
 
 6. Report
 - If a broker changed something: at most six lines, one per change, most important first, each with the broker, the stock, old and new, and why. Then the link.
@@ -100,4 +120,4 @@ Fix the data, never the tests, to get them to pass.
 
 - **Branch:** `claude/bold-ride-8tzaoe`.
 - **Live site:** not yet. The site deploys from the default branch, and the owner has to approve putting this page there. Once approved, change this section: the check then works on the default branch and the page goes live with each push.
-- **Private copy:** see the link recorded below once it is published.
+- **Private copy:** a page on the owner's claude.ai account that only the owner can open. This repository is public, so its address is not written here; the scheduled task carries it.
