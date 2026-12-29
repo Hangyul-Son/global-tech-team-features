@@ -314,7 +314,7 @@
    "region": "US",
    "kind": "sector",
    "order": "stated",
-   "orderNote": "Goldman ranks eight Buy-rated companies worth more than $50 billion by upside against downside. Several press reports give the same order.",
+   "orderNote": "Goldman ranks eight Buy-rated companies worth more than $50bn by upside against downside. Several press reports give the same order.",
    "analysts": [
     "Eric Sheridan"
    ],
@@ -506,7 +506,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-14",
      "analyst": "Eric Sheridan",
-     "reason": "Goldman sizes the reachable market at about $17 trillion of IT budgets and corporate spending, but sees better risk/reward in Uber, SpaceX and Amazon.",
+     "reason": "Goldman sizes the reachable market at about $17tn of IT budgets and corporate spending, but sees better risk/reward in Uber, SpaceX and Amazon.",
      "sources": [
       {
        "label": "FX168",
@@ -1147,7 +1147,7 @@
    "region": "US",
    "kind": "sector",
    "order": "first",
-   "orderNote": "In October Gabriela Borges called Microsoft the best placed name in Goldman's software coverage. The other four come from a November report that gives no order and no exact day.",
+   "orderNote": "In October Gabriela Borges called Microsoft the best-placed name in Goldman's software coverage. The other four come from a November report that gives no order and no exact day.",
    "analysts": [
     "Gabriela Borges"
    ],
@@ -1255,7 +1255,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Goldman turned more positive ahead of its results and points to AI-defense deals of $0.5 million to $6 million.",
+     "reason": "Goldman turned more positive ahead of its results and points to AI-defense deals of $0.5m to $6m.",
      "sources": [
       {
        "label": "Yahoo Finance",
@@ -1857,7 +1857,7 @@
      "previousTarget": 640,
      "targetDate": "2026-10-29",
      "analyst": "Gabriela Borges",
-     "reason": "Goldman thinks the risks are more than priced in, and calls Microsoft the best placed name in its software coverage.",
+     "reason": "Goldman thinks the risks are more than priced in, and calls Microsoft the best-placed name in its software coverage.",
      "sources": [
       {
        "label": "CNBC",
@@ -3858,14 +3858,23 @@
      "rank": null,
      "ticker": "CRM",
      "company": "Salesforce",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Buy",
+     "target": 233,
+     "currency": "USD",
+     "previousTarget": 271,
+     "targetDate": "2026-12-03",
      "analyst": null,
      "reason": "From the free cash flow screen.",
-     "sources": []
+     "sources": [
+      {
+       "label": "TipRanks",
+       "title": "Salesforce price target lowered to $233 from $271 at Goldman Sachs - TipRanks.com",
+       "url": "https://www.tipranks.com/news/the-fly/salesforce-price-target-lowered-to-233-from-271-at-goldman-sachs-thefly-news",
+       "date": null,
+       "type": "aggregator"
+      }
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -4012,7 +4021,7 @@
      "previousTarget": 580,
      "targetDate": "2026-12-17",
      "analyst": "Harlan Sur",
-     "reason": "Expected to stay Google's lead custom-chip supplier while adding customers; Broadcom lifted its fiscal 2027 AI revenue outlook to $125 billion and demand exceeds supply.",
+     "reason": "Expected to stay Google's lead custom-chip supplier while adding customers; Broadcom lifted its fiscal 2027 AI revenue outlook to $125bn and demand exceeds supply.",
      "sources": [
       {
        "label": "CNBC",
@@ -4153,7 +4162,7 @@
      "previousTarget": 650,
      "targetDate": "2026-12-17",
      "analyst": "Harlan Sur",
-     "reason": "Record backlog of about $14 billion, up $3.1 billion in a quarter, with organic design-software growth of 14%.",
+     "reason": "Record backlog of about $14bn, up $3.1bn in a quarter, with organic design-software growth of 14%.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -4188,7 +4197,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-04",
      "analyst": "Harlan Sur",
-     "reason": "Favored small/mid-cap AI connectivity name; its Scorpio switches are running above $1 billion of annualized revenue.",
+     "reason": "Favored small/mid-cap AI connectivity name; its Scorpio switches are running above $1bn of annualized revenue.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -4362,7 +4371,7 @@
      "previousTarget": 400000,
      "targetDate": "2026-12-12",
      "analyst": "Jay Kwon",
-     "reason": "A buyback of about ₩25 trillion could come in January 2027; returns that beat expectations could move it up the order.",
+     "reason": "A buyback of about ₩25tn could come in January 2027; returns that beat expectations could move it up the order.",
      "sources": [
       {
        "label": "Zhitong via Investing.com",
@@ -4397,7 +4406,7 @@
      "previousTarget": 43334,
      "targetDate": "2026-12-12",
      "analyst": null,
-     "reason": "Strong capital-return story after a buyback program of up to ¥2.2 trillion, though NAND prices are expected to soften first.",
+     "reason": "Strong capital-return story after a buyback program of up to ¥2.2tn, though NAND prices are expected to soften first.",
      "sources": [
       {
        "label": "Zhitong via Investing.com",
@@ -4749,7 +4758,7 @@
      "previousTarget": 940,
      "targetDate": "2026-12-17",
      "analyst": "Doug Anmuth",
-     "reason": "Revenue forecast to grow 23% in 2027 to about $315 billion, while doubts over AI spending have compressed the valuation.",
+     "reason": "Revenue forecast to grow 23% in 2027 to about $315bn, while doubts over AI spending have compressed the valuation.",
      "sources": [
       {
        "label": "CNBC",
@@ -4882,7 +4891,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": "Bryan Smilek",
-     "reason": "GTA VI took $3.79 billion on its first day, and the company reiterated fiscal 2027 net bookings of $8.0-8.2 billion.",
+     "reason": "GTA VI took $3.79bn on its first day, and the company reiterated fiscal 2027 net bookings of $8.0-8.2bn.",
      "sources": [
       {
        "label": "CNBC",
@@ -5103,7 +5112,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-17",
      "analyst": "Harlan Sur",
-     "reason": "Wafer-equipment spending is forecast to rise 38% to $225 billion in 2027, and inspection demand at advanced nodes looks underestimated.",
+     "reason": "Wafer-equipment spending is forecast to rise 38% to $225bn in 2027, and inspection demand at advanced nodes looks underestimated.",
      "sources": [
       {
        "label": "Benzinga",
@@ -5278,7 +5287,7 @@
      "previousTarget": 250,
      "targetDate": "2026-12-17",
      "analyst": null,
-     "reason": "Technology lead in AI networking gear, a market forecast to reach about $75 billion by 2028.",
+     "reason": "Technology lead in AI networking gear, a market forecast to reach about $75bn by 2028.",
      "sources": [
       {
        "label": "Benzinga",
@@ -5731,7 +5740,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": "Bryan Smilek",
-     "reason": "GTA VI took $3.79 billion on its first day, and fiscal 2027 bookings guidance was reiterated.",
+     "reason": "GTA VI took $3.79bn on its first day, and fiscal 2027 bookings guidance was reiterated.",
      "sources": [
       {
        "label": "CNBC",
@@ -5780,7 +5789,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": "Michael Fairbanks",
-     "reason": "Signed backlog, unsigned awards and later project phases together come to nearly $8 billion, up about 90%. Data centers, factories and chip plants make up most of its E-Infrastructure work.",
+     "reason": "Signed backlog, unsigned awards and later project phases together come to nearly $8bn, up about 90%. Data centers, factories and chip plants make up most of its E-Infrastructure work.",
      "sources": [
       {
        "label": "CNBC",
@@ -6319,7 +6328,7 @@
    "analysts": [],
    "date": "2026-09-24",
    "dateBasis": "note",
-   "view": "China's AI value chain is forecast to earn $544 billion of cumulative operating profit in 2026-2030, with hardware's share falling from 93% to 30% as models and applications grow.",
+   "view": "China's AI value chain is forecast to earn $544bn of cumulative operating profit in 2026-2030, with hardware's share falling from 93% to 30% as models and applications grow.",
    "partial": false,
    "size": 3,
    "strength": "single",
@@ -6436,7 +6445,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-18",
      "analyst": null,
-     "reason": "Differentiated model capability should drive paid use; management still targets $3 billion of annualized recurring revenue by end-2026.",
+     "reason": "Differentiated model capability should drive paid use; management still targets $3bn of annualized recurring revenue by end-2026.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -7836,13 +7845,20 @@
      "ticker": "NOW",
      "company": "ServiceNow",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 160,
+     "currency": "USD",
+     "previousTarget": 150,
+     "targetDate": "2026-10-29",
      "analyst": "Samik Chatterjee",
      "reason": "Contracted future revenue should come in about two points better than expected.",
      "sources": [
+      {
+       "label": "Benzinga",
+       "title": "ServiceNow (NOW) Stock Price Target 2026 & Analyst Forecast",
+       "url": "https://www.benzinga.com/quote/NOW/price-targets",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "GuruFocus via Yahoo Finance",
        "title": "JPMorgan Names Four Software Stock Picks as Rally Builds",
@@ -7854,13 +7870,6 @@
        "label": "TechFlow",
        "title": "JPMorgan Research Analysis: IGV Up 21% Over Two Months, Infrastructure Software Driven by Upward Earnings Revisions",
        "url": "https://www.techflowpost.com/en-US/article/34493",
-       "date": null,
-       "type": "aggregator"
-      },
-      {
-       "label": "GuruFocus",
-       "title": "JPMorgan Names Four Software Stock Picks as Rally Builds",
-       "url": "https://www.gurufocus.com/news/9115843/jpmorgan-names-four-software-stock-picks-as-rally-builds",
        "date": null,
        "type": "aggregator"
       }
@@ -9677,10 +9686,10 @@
      "ticker": "CRM",
      "company": "Salesforce",
      "rating": "Buy",
-     "target": 285,
+     "target": 265,
      "currency": "USD",
-     "previousTarget": 160,
-     "targetDate": "2026-10-12",
+     "previousTarget": 285,
+     "targetDate": "2026-12-03",
      "analyst": "Tal Liani",
      "reason": "Has several ways to charge for AI as companies adopt it.",
      "sources": [
@@ -9692,16 +9701,16 @@
        "type": "press"
       },
       {
-       "label": "Seeking Alpha",
-       "title": "Microsoft, SAP stand among top global software names as AI adoption advances: BofA",
-       "url": "https://seekingalpha.com/news/4678148-microsoft-sap-stand-among-top-global-software-names-as-ai-adoption-advances-bofa",
+       "label": "MarketScreener",
+       "title": "BofA Securities Adjusts Salesforce Price Target to $265 From $285, Maintains Buy Rating",
+       "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-salesforce-price-target-to-265-from-285-maintains-buy-rating-ce7851dddf8df625",
        "date": null,
        "type": "press"
       },
       {
-       "label": "GuruFocus via Yahoo Finance",
-       "title": "Bank of America Names Top Software Stocks for AI Boom",
-       "url": "https://finance.yahoo.com/technology/ai/articles/bank-america-names-top-software-130929939.html",
+       "label": "TipRanks",
+       "title": "Salesforce price target lowered to $265 from $285 at BofA - TipRanks.com",
+       "url": "https://www.tipranks.com/news/the-fly/salesforce-price-target-lowered-to-265-from-285-at-bofa-thefly-news",
        "date": null,
        "type": "aggregator"
       }
@@ -12090,7 +12099,7 @@
    "analysts": [],
    "date": "2026-12-07",
    "dateBasis": "article",
-   "view": "Tighter US rules on overseas AI computing put home-grown supply back in focus. Citi likes contract chipmakers, chip packagers and equipment for the first quarter of 2027, then the Android phone chain for the second.",
+   "view": "Tighter US rules on overseas AI computing put homegrown supply back in focus. Citi likes contract chipmakers, chip packagers and equipment for the first quarter of 2027, then the Android phone chain for the second.",
    "partial": false,
    "size": null,
    "strength": "single",
@@ -15745,7 +15754,7 @@
    "partial": true,
    "size": null,
    "strength": "strong",
-   "conflict": "Amazon's target was raised to $350 on 19 October and cut back to $335 on 30 October. Some December round-ups still show $350.",
+   "conflict": "Amazon's target was raised to $350 on 19 October and cut back to $335 on 30 October. Some December roundups still show $350.",
    "sources": [
     {
      "label": "CNBC",
@@ -17390,7 +17399,7 @@
    "partial": false,
    "size": 15,
    "strength": "strong",
-   "conflict": "CNBC names ten of the fifteen; the other five come from Stocktwits. Amazon's target has been $335 since 30 October, though some December round-ups still show $350.",
+   "conflict": "CNBC names ten of the fifteen; the other five come from Stocktwits. Amazon's target has been $335 since 30 October, though some December roundups still show $350.",
    "sources": [
     {
      "label": "CNBC",
@@ -18234,7 +18243,7 @@
    "analysts": [],
    "date": "2026-11-24",
    "dateBasis": "article",
-   "view": "Prefers mainland A-shares to Hong Kong-listed Chinese stocks, and home-grown technology to internet companies, a sector it cut to Underweight.",
+   "view": "Prefers mainland A-shares to Hong Kong-listed Chinese stocks, and homegrown technology to internet companies, a sector it cut to Underweight.",
    "partial": true,
    "size": 14,
    "strength": "single",
@@ -18787,7 +18796,7 @@
    "partial": false,
    "size": 3,
    "strength": "strong",
-   "conflict": "UBS's current targets for Samsung and SK hynix could not be confirmed. Samsung shows as ₩470,000 on a Google Finance page from December and ₩440,000 in an October report. The last SK hynix target reported was ₩3.2 million, in July.",
+   "conflict": "UBS's current targets for Samsung and SK hynix could not be confirmed. Samsung shows as ₩470,000 on a Google Finance page from December and ₩440,000 in an October report. The last SK hynix target reported was ₩3.2m, in July.",
    "sources": [
     {
      "label": "Edaily",
@@ -20679,7 +20688,7 @@
    "region": "US",
    "kind": "sector",
    "order": "first",
-   "orderNote": "AMD \"remains\" the favorite idea in the group. The last full order found is from May (Nvidia, Broadcom, Credo, MACOM); the day AMD took first place is not known.",
+   "orderNote": "AMD remains Barclays' favorite idea among chip stocks. The last full order reported, in May, was Nvidia, Broadcom, Credo and MACOM. No report says when AMD moved to first.",
    "analysts": [
     "Tom O'Malley"
    ],
@@ -20745,7 +20754,7 @@
    "region": "US",
    "kind": "sector",
    "order": "stated",
-   "orderNote": "The same three names ran in the same order around 10 November.",
+   "orderNote": "Deutsche gave the same three names in the same order around 10 November.",
    "analysts": [
     "Melissa Weathers"
    ],
@@ -20867,7 +20876,7 @@
      "previousTarget": 330,
      "targetDate": "2026-11-10",
      "analyst": "Melissa Weathers",
-     "reason": "Inspection and process-control supplier whose own improvement levers suit a nervous market.",
+     "reason": "Inspection and process-control supplier that can lift its results through its own actions, which suits a nervous market.",
      "sources": [
       {
        "label": "Investing.com",
@@ -20919,7 +20928,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "Marvell agreed in November to buy Lumentum in an all-stock deal, so the $1,200 target may be stale.",
+   "conflict": "Marvell agreed in November to buy Lumentum in an all-stock deal, so Deutsche's $1,200 target for Lumentum may be stale.",
    "sources": [
     {
      "label": "CNBC",
@@ -20996,7 +21005,7 @@
      "previousTarget": 135,
      "targetDate": "2026-09-24",
      "analyst": "Brad Zelnick",
-     "reason": "Companies rolling out AI are upgrading its core IT service platform, with extra demand for AI Control Tower and security tools.",
+     "reason": "Companies rolling out AI are upgrading ServiceNow's core IT service platform, with extra demand for its AI Control Tower and security tools.",
      "sources": [
       {
        "label": "Quartz",
@@ -21199,7 +21208,7 @@
      "previousTarget": 31,
      "targetDate": "2026-09-02",
      "analyst": "Bryan Kraft",
-     "reason": "Consensus for 2027-28 looks too low, helped by better digital audio advertising and share buybacks.",
+     "reason": "Consensus forecasts for 2027-28 look too low, given better digital audio advertising and share buybacks.",
      "sources": [
       {
        "label": "cnyes",
@@ -21260,7 +21269,7 @@
    "partial": false,
    "size": 9,
    "strength": "single",
-   "conflict": "The list of names comes from one report (Futu); the target cuts are confirmed by several outlets. An October headline said Deutsche raised AT&S to €380, which does not fit the December move to €200 from €220.",
+   "conflict": "The list of names comes from one report (Futu); several outlets confirm the target cuts. Deutsche's AT&S target went from €380 to €220 after results, then to €200 on 4 December.",
    "sources": [
     {
      "label": "Investing.com",
@@ -21337,7 +21346,7 @@
      "previousTarget": 1100,
      "targetDate": "2026-12-04",
      "analyst": "Robert Sanders",
-     "reason": "Front-end equipment is one of the areas Deutsche expects to hold up better in the digestion year.",
+     "reason": "Front-end equipment is one of the areas Deutsche expects to hold up better in 2027, while the AI build-out is digested.",
      "sources": [
       {
        "label": "Investing.com",
@@ -21407,7 +21416,7 @@
      "previousTarget": 75,
      "targetDate": "2026-11-21",
      "analyst": "Johannes Schaller",
-     "reason": "Also 15-25% below its 10-year average forward multiple, with low double-digit growth possible without AI demand.",
+     "reason": "Trades 15-25% below its 10-year average forward multiple, with low double-digit growth possible even without AI demand.",
      "sources": [
       {
        "label": "Futu News",
@@ -21430,7 +21439,8 @@
        "date": "2026-06-11",
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -21591,17 +21601,17 @@
     {
      "ticker": "BESI.AS",
      "company": "BE Semiconductor",
-     "note": "Buy, target cut to EUR180 from EUR220, but not on the 2027 top-pick list."
+     "note": "Buy, target cut to €180 from €220, but not on the 2027 top-pick list."
     },
     {
      "ticker": "WAF.DE",
      "company": "Siltronic",
-     "note": "Buy, target cut to EUR80 from EUR90, but not on the list."
+     "note": "Buy, target cut to €80 from €90, but not on the 2027 top-pick list."
     },
     {
      "ticker": "VACN.SW",
      "company": "VAT Group",
-     "note": "Hold, target cut to CHF610 from CHF800."
+     "note": "Hold, target cut to CHF 610 from CHF 800."
     }
    ],
    "minor": true
@@ -22510,7 +22520,7 @@
    "partial": false,
    "size": 11,
    "strength": "strong",
-   "conflict": "Headlines call all 11 AI stocks, but several (Citigroup, Freeport, Sempra) are not. The Oracle raise to $342 rests on one report.",
+   "conflict": "Headlines describe all 11 as AI stocks, but several (Citigroup, Freeport, Sempra) are not. The Oracle raise to $342 rests on one report.",
    "sources": [
     {
      "label": "CNBC",
@@ -22913,7 +22923,7 @@
    "partial": false,
    "size": 4,
    "strength": "weak",
-   "conflict": "The list rests on one site. Its targets then were $300 for Marvell, $200 for Intel, NT$3,400 for TSMC and €2,149 for ASML; other reports had Marvell at $325 and then $450 before the November cut to $200. No newer HSBC chip list has been reported.",
+   "conflict": "The list rests on one site. HSBC's August targets were $300 for Marvell, $200 for Intel, NT$3,400 for TSMC and €2,149 for ASML; other reports had Marvell at $325, then $450, before November's cut to $200. No newer HSBC chip list has been reported.",
    "sources": [
     {
      "label": "Commercial Times",
@@ -22955,7 +22965,7 @@
      "previousTarget": 450,
      "targetDate": "2026-12-01",
      "analyst": "Frank Lee",
-     "reason": "Benefits from cloud spending HSBC sees as far from its peak; a later note raised its long-term earnings goal after the agreed Lumentum deal.",
+     "reason": "HSBC expects it to benefit from cloud spending that is still far from its peak.",
      "sources": [
       {
        "label": "MarketScreener",
@@ -23114,7 +23124,8 @@
      "targetDate": "2026-11-30",
      "analyst": null,
      "reason": "Domestic expansion of computing and memory capacity should help Chinese chip-equipment makers.",
-     "sources": []
+     "sources": [],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -23127,7 +23138,8 @@
      "targetDate": "2026-11-30",
      "analyst": null,
      "reason": null,
-     "sources": []
+     "sources": [],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -23140,7 +23152,8 @@
      "targetDate": "2026-11-30",
      "analyst": null,
      "reason": null,
-     "sources": []
+     "sources": [],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -23153,7 +23166,8 @@
      "targetDate": "2026-11-30",
      "analyst": null,
      "reason": null,
-     "sources": []
+     "sources": [],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -23166,7 +23180,8 @@
      "targetDate": "2026-11-30",
      "analyst": null,
      "reason": null,
-     "sources": []
+     "sources": [],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -23179,7 +23194,8 @@
      "targetDate": "2026-11-30",
      "analyst": null,
      "reason": null,
-     "sources": []
+     "sources": [],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -23259,7 +23275,7 @@
      "previousTarget": 248,
      "targetDate": "2026-10-14",
      "analyst": "Karl Ackerman",
-     "reason": "Data-center switch sales are forecast to reach $114.7bn by 2028 from $26.9bn in 2024, about 44% growth a year.",
+     "reason": "BNP expects the whole data-center switch market to reach $114.7bn by 2028 from $26.9bn in 2024, about 44% growth a year.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -23330,7 +23346,7 @@
      "previousTarget": 260,
      "targetDate": "2026-07-16",
      "analyst": "Karl Ackerman",
-     "reason": "Connectivity supplier within the AI networking theme BNP favors.",
+     "reason": "Supplies connectivity parts for AI networks, an area where BNP stays positive into 2027.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -23504,7 +23520,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-22",
      "analyst": "Brent Thill",
-     "reason": "Bottom-up model points to more than $276bn of 2028 revenue, while the shares trade at roughly 7x enterprise value to that figure.",
+     "reason": "Bottom-up model points to more than $276bn of 2028 revenue, and enterprise value is only about 7x that figure.",
      "sources": [
       {
        "label": "CNBC",
@@ -23610,7 +23626,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Market underrates margin gains in core US restaurant delivery; the pending CART deal could add about $1 to GAAP EPS.",
+     "reason": "The market underrates margin gains in core US restaurant delivery, and the pending purchase of Instacart could add about $1 to GAAP EPS.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -24421,7 +24437,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-11",
      "analyst": null,
-     "reason": "Subscription ARR can grow more than 20% a year, possibly high-20s in fiscal 2028; about 42x 2028 free cash flow looks fair against peers.",
+     "reason": "Subscription ARR can grow more than 20% a year, possibly in the high 20s percent in fiscal 2028; about 42x 2028 free cash flow looks fair against peers.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -24636,7 +24652,8 @@
        "date": null,
        "type": "press"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -24671,7 +24688,8 @@
        "date": null,
        "type": "press"
       }
-     ]
+     ],
+     "targetAbout": true
     }
    ],
    "leftOut": [],
@@ -24685,7 +24703,7 @@
    "region": "US",
    "kind": "sector",
    "order": "first",
-   "orderNote": "Anthropic is Brent Thill's top pick. Samsara comes from Samad Samana's 2027 note, and CNBC reports Twilio as a pick of the bank.",
+   "orderNote": "Anthropic is Brent Thill's top pick. Samsara comes from Samad Samana's 2027 note, and CNBC reports that Jefferies also names Twilio a top pick.",
    "analysts": [
     "Brent Thill",
     "Samad Samana"
@@ -24759,7 +24777,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-16",
      "analyst": null,
-     "reason": "A top pick because it can put AI to use in voice and messaging, not because it is shielded from it.",
+     "reason": "Chosen more for its ability to use AI in voice and messaging than for any protection from AI.",
      "sources": [
       {
        "label": "CNBC",
@@ -24991,7 +25009,8 @@
        "date": null,
        "type": "press"
       }
-     ]
+     ],
+     "targetAbout": true
     }
    ],
    "leftOut": [],
@@ -25220,7 +25239,7 @@
      "previousTarget": null,
      "targetDate": "2026-10-06",
      "analyst": null,
-     "reason": "Chip orders were 1.9 times the level of a year earlier.",
+     "reason": "Orders for chip equipment were 1.9 times the level of a year earlier.",
      "sources": [
       {
        "label": "Yahoo Finance",
@@ -25336,7 +25355,7 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Sorted by style, not ranked: Anthropic and Snowflake for growth, Microsoft and Oracle for value, Samsara as a stock-specific idea.",
+   "orderNote": "Sorted by style, not ranked: Anthropic and Snowflake for growth, Microsoft and Oracle for value or growth at a fair price, Samsara as a stock-specific idea.",
    "analysts": [
     "Kirk Materne"
    ],
@@ -25459,7 +25478,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-04",
      "analyst": "Kirk Materne",
-     "reason": "Favorite stock-specific idea and still its top pick in industry-focused software.",
+     "reason": "Evercore expects AI in the physical world to become a broader topic in 2027, which helps Samsara.",
      "sources": [
       {
        "label": "CNBC",
@@ -25531,7 +25550,7 @@
      "previousTarget": 245,
      "targetDate": "2026-12-15",
      "analyst": "Kirk Materne",
-     "reason": "A favorite value idea and the most contrarian of the five.",
+     "reason": "Liked as a value stock, and the most contrarian of Evercore's five software favorites.",
      "sources": [
       {
        "label": "CNBC",
@@ -25566,7 +25585,7 @@
     {
      "ticker": "TYL",
      "company": "Tyler Technologies",
-     "note": "Flagged, along with ticker OCTV, as an interesting smaller name, not one of the five."
+     "note": "Flagged as an interesting smaller name, but not one of the five."
     }
    ]
   },
@@ -25584,11 +25603,11 @@
    ],
    "date": "2026-12-14",
    "dateBasis": "article",
-   "view": "2027 should mark the low point for the cash-flow damage from AI spending. Mahaney calls this the best setup since 2023, with most quality names near trough valuations.",
+   "view": "Expects 2027 to be the year when AI spending hurts free cash flow most. Mahaney calls this the best setup since 2023, with most quality names near trough valuations.",
    "partial": false,
    "size": 3,
    "strength": "strong",
-   "conflict": "Another Investing.com story says Spotify replaced Netflix. Its fuller story and Mahaney's own December interview say the opposite. CNBC's article features Amazon, Netflix and Duolingo and does not mention Meta.",
+   "conflict": "One Investing.com story says Spotify replaced Netflix; a fuller one, and Mahaney's December interview, say Netflix replaced Spotify. CNBC's article features Amazon, Netflix and Duolingo and does not mention Meta.",
    "sources": [
     {
      "label": "CNBC",
@@ -25757,7 +25776,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "\"Top idea\" is CNBC's wording. Reports do not say whether Arm is on Evercore's core ideas list, or what else is.",
+   "conflict": "CNBC calls Arm a \"top idea\" at Evercore. Reports do not say whether it is on Evercore's core ideas list, or which other stocks are.",
    "sources": [
     {
      "label": "CNBC",
@@ -25785,7 +25804,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-05",
      "analyst": null,
-     "reason": "A main winner from Evercore's 'CPU Renaissance' theme. The target puts a multiple of 23 on its 2030 base-case earnings of $21.55 a share, brought back to today's value.",
+     "reason": "A main winner from Evercore's 'CPU Renaissance' theme. The target is 23 times 2030 base-case earnings of $21.55 a share, discounted back to today.",
      "sources": []
     }
    ],
@@ -25858,7 +25877,7 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Five stocks to own after the November elections, with no order. CNBC called Apple its top pick on 23 November.",
+   "orderNote": "Five stocks to own after the November elections, with no order. On 23 November CNBC reported that Apple remains a top pick at Evercore.",
    "analysts": [
     "Amit Daryanani"
    ],
@@ -25868,7 +25887,7 @@
    "partial": false,
    "size": 5,
    "strength": "single",
-   "conflict": "The five names rest on one Yahoo article from early November. In a later stress test the same analyst found Amphenol, CDW, Sensata and TE Connectivity steadier than Apple once price was counted.",
+   "conflict": "The five names rest on one Yahoo article from early November. In a later stress test the same analyst found Amphenol, CDW, Sensata and TE Connectivity steadier than Apple once valuation was taken into account.",
    "sources": [
     {
      "label": "CNBC",
@@ -26548,7 +26567,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-18",
      "analyst": "Michael Turrin",
-     "reason": "Preferred company among AI-native software firms.",
+     "reason": "AI-native software is one of the areas Wells Fargo expects to win, and Anthropic is its preferred company there.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -26584,7 +26603,7 @@
      "previousTarget": 430,
      "targetDate": "2026-12-18",
      "analyst": "Michael Turrin",
-     "reason": "A pick among industry-focused software firms.",
+     "reason": "Industry-focused software is one of the areas Wells Fargo expects to win in 2027.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -26619,7 +26638,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-18",
      "analyst": "Michael Turrin",
-     "reason": "A pick among industry-focused software firms.",
+     "reason": "Industry-focused software is one of the areas Wells Fargo expects to win in 2027.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -26733,7 +26752,7 @@
      "previousTarget": null,
      "targetDate": "2026-10-13",
      "analyst": null,
-     "reason": "AI tools in games, plus the PC and online versions of GTA 6, should help it outperform.",
+     "reason": "AI tools in games, plus the PC and online versions of GTA VI, should help it outperform.",
      "sources": [
       {
        "label": "Investing.com",
@@ -26943,7 +26962,7 @@
    "partial": true,
    "size": null,
    "strength": "strong",
-   "conflict": "No current RBC target for Meta was confirmed; the Outperform rating and the last target seen in press ($810) are from mid-2026. The analyst name comes from RBC's own page listing Brad Erickson as internet analyst. CNBC carried the call on 18 December; other outlets date it to 21 December.",
+   "conflict": "No current RBC target for Meta was confirmed; the Outperform rating and the last target seen, $810, are from mid-2026. CNBC carried the call on 18 December; other outlets date it to 21 December.",
    "sources": [
     {
      "label": "RBC Capital Markets",
@@ -26985,7 +27004,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Brad Erickson",
-     "reason": "Expects people to adopt its Muse AI products in 2027 before Meta charges for them, with several further ways to earn from them and some protection on AI spending.",
+     "reason": "Expects people to take up its Muse AI products in 2027 before Meta charges for them. Sees several other ways for Meta to earn more, and some protection against its AI spending.",
      "sources": [
       {
        "label": "CNBC",
@@ -27073,7 +27092,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-12",
      "analyst": "Rishi Jaluria",
-     "reason": "Came out of its latest results in strong shape; the target implied a return of roughly 20% at the time.",
+     "reason": "Came out of its latest results in strong shape.",
      "sources": [
       {
        "label": "TipRanks",
@@ -27089,7 +27108,8 @@
        "date": null,
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     }
    ],
    "leftOut": [
@@ -27119,7 +27139,7 @@
    "partial": false,
    "size": 3,
    "strength": "weak",
-   "conflict": "The 2027 list comes from one round-up, which dates the RBC note to 4 December. The Shopify target was kept after third-quarter results. The Constellation target is from an October 2026 article that shows a plain dollar sign; it is read as Canadian dollars because the shares trade in Toronto. In October the same analyst's picks also included Celestica. No current Kinaxis target was reported.",
+   "conflict": "The 2027 list comes from one roundup, which dates the RBC note to 4 December. Shopify's target was kept after third-quarter results. Constellation's is from October and is taken to be in Canadian dollars. No current Kinaxis target was reported.",
    "sources": [
     {
      "label": "Cantech Letter",
@@ -27443,7 +27463,7 @@
    ],
    "date": "2026-12-02",
    "dateBasis": "article",
-   "view": "Expects a volatile 2027, but valuations are near ten-year lows and most chips and parts stay short. Prefers companies gaining share or moving to higher-specification products over those that only gain from price rises.",
+   "view": "Expects a volatile 2027, but valuations are near ten-year lows and most chips and parts remain in short supply. Prefers companies gaining share or moving to higher-specification products over those that only gain from price rises.",
    "partial": false,
    "size": 14,
    "strength": "strong",
@@ -27552,7 +27572,7 @@
      "previousTarget": 6000,
      "targetDate": "2026-10-07",
      "analyst": null,
-     "reason": "Parts for optical links built into chip packages now count in its forecasts.",
+     "reason": "Nomura now includes sales of parts for optical links built into chip packages in its forecasts for Largan.",
      "sources": [
       {
        "label": "Commercial Times",
@@ -27651,7 +27671,7 @@
      "previousTarget": null,
      "targetDate": "2026-10-22",
      "analyst": "Aaron Jeng (鄭明宗)",
-     "reason": "Orders from US cloud companies should stay plentiful for two to three years, among them a Google processor and chips for Tesla.",
+     "reason": "Orders from US customers should stay plentiful for two to three years, including a Google processor and chips for Tesla.",
      "sources": [
       {
        "label": "Commercial Times",
@@ -27916,7 +27936,7 @@
    "analysts": [],
    "date": "2026-12-04",
    "dateBasis": "note",
-   "view": "Neutral on the Asian AI supply chain for 2027. Wants a more even split between AI and other holdings, and more selectivity within AI. Expects shortages to last into the first half of the 2027 fiscal year.",
+   "view": "Neutral on the Asian AI supply chain for 2027. Wants a more even split between AI and other holdings, and more selectivity within AI. Expects component shortages to last through the first half of the 2027 fiscal year.",
    "partial": false,
    "size": null,
    "strength": "single",
@@ -27997,7 +28017,7 @@
      "previousTarget": 670000,
      "targetDate": "2026-12-04",
      "analyst": null,
-     "reason": "Still expects the memory upturn to run through 2027 and 2028. The cut reflects the chip sell-off and the risk of new US rules.",
+     "reason": "Nomura still expects the memory upturn to run through 2027 and 2028. It cut the target because of the chip sell-off and the risk of new US rules.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -28032,7 +28052,7 @@
      "previousTarget": 4700000,
      "targetDate": "2026-12-04",
      "analyst": null,
-     "reason": "Still expects the memory upturn to run through 2027 and 2028. The cut reflects the chip sell-off and the risk of new US rules.",
+     "reason": "Nomura still expects the memory upturn to run through 2027 and 2028. It cut the target because of the chip sell-off and the risk of new US rules.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -28102,7 +28122,7 @@
      "previousTarget": null,
      "targetDate": "2026-10-22",
      "analyst": "Aaron Jeng (鄭明宗)",
-     "reason": "Orders from US cloud companies should stay plentiful for two to three years, among them a Google processor and chips for Tesla.",
+     "reason": "Orders from US customers should stay plentiful for two to three years, including a Google processor and chips for Tesla.",
      "sources": [
       {
        "label": "Commercial Times",
@@ -28313,7 +28333,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": "Seen as the main winner from new advanced logic plants, with about 23% of China's 2027 advanced logic equipment orders, the most of the four.",
+     "reason": "Seen as the main winner from new advanced logic plants, with about 23% of China's 2027 advanced logic equipment orders, the most among Nomura's four Chinese equipment picks.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -28663,7 +28683,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Ahead in a new type of circuit-board material that later Nvidia platforms may adopt early.",
+     "reason": "Ahead in a new type of circuit-board material that future Nvidia platforms may be quick to adopt.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -28853,7 +28873,7 @@
      "previousTarget": 6000,
      "targetDate": "2026-10-07",
      "analyst": null,
-     "reason": "Parts for optical links built into chip packages now count in its forecasts.",
+     "reason": "Nomura now includes sales of parts for optical links built into chip packages in its forecasts for Largan.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -29130,7 +29150,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": "Seen as the main winner from new advanced logic plants, with about 23% of China's 2027 advanced logic equipment orders, the most of the four.",
+     "reason": "Seen as the main winner from new advanced logic plants, with about 23% of China's 2027 advanced logic equipment orders, the most among Nomura's four Chinese equipment picks.",
      "sources": []
     },
     {
@@ -29296,7 +29316,7 @@
     "Bing Duan"
    ],
    "dateBasis": "note",
-   "view": "Says Chinese cloud companies still invest too little in AI, sees the switch to home-grown chips speeding up, and expects pluggable optical modules to stay the mainstream.",
+   "view": "Says Chinese cloud companies still invest too little in AI, sees the switch to homegrown chips speeding up, and expects pluggable optical modules to stay the mainstream.",
    "partial": false,
    "size": null,
    "conflict": null,
@@ -29363,7 +29383,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Ahead in a new type of circuit-board material that later Nvidia platforms may adopt early.",
+     "reason": "Ahead in a new type of circuit-board material that future Nvidia platforms may be quick to adopt.",
      "sources": []
     },
     {
@@ -29460,7 +29480,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-02",
      "analyst": null,
-     "reason": "The price already allows for an 80% fall in memory prices, and the shares trade on very low forward earnings.",
+     "reason": "The share price already allows for an 80% fall in memory prices, and the shares trade at a very low multiple of forward earnings.",
      "sources": []
     },
     {
@@ -29473,7 +29493,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-02",
      "analyst": null,
-     "reason": "The price already allows for an 80% fall in memory prices, and the shares trade on very low forward earnings.",
+     "reason": "The share price already allows for an 80% fall in memory prices, and the shares trade at a very low multiple of forward earnings.",
      "sources": []
     },
     {
@@ -29885,7 +29905,7 @@
    "partial": false,
    "size": 6,
    "strength": "single",
-   "conflict": "No current targets were reported for ServiceNow and Twilio. The Synopsys target is from September.",
+   "conflict": "No current target was reported for Twilio. ServiceNow's dates from October and Synopsys's from September.",
    "sources": [
     {
      "label": "Investing.com",
@@ -29927,7 +29947,7 @@
      "previousTarget": 425,
      "targetDate": "2026-12-08",
      "analyst": "Gregg Moskowitz",
-     "reason": "Product revenue rose 45% to $1.68 billion in the fiscal third quarter, and demand for its newer AI products is building.",
+     "reason": "Product revenue rose 45% to $1.68bn in the fiscal third quarter, and demand for its newer AI products is building.",
      "sources": [
       {
        "label": "Investing.com",
@@ -29957,14 +29977,21 @@
      "rank": null,
      "ticker": "NOW",
      "company": "ServiceNow",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Outperform",
+     "target": 165,
+     "currency": "USD",
+     "previousTarget": 170,
+     "targetDate": "2026-10-29",
      "analyst": "Gregg Moskowitz",
      "reason": "Seen as badly oversold. Mizuho thinks its security products strengthen its place among the AI winners.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Mizuho cuts ServiceNow stock price target on revenue guidance miss",
+       "url": "https://www.investing.com/news/analyst-ratings/mizuho-cuts-servicenow-stock-price-target-on-revenue-guidance-miss-93CH-4982245",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Investing.com via Yahoo Finance",
        "title": "Mizuho Names Top Software Picks for 2027 as Sector Eyes Rebound",
@@ -29978,13 +30005,6 @@
        "url": "https://www.investing.com/news/stock-market-news/6-software-stocks-to-buy-for-2027-mizuho-5089597",
        "date": null,
        "type": "press"
-      },
-      {
-       "label": "GuruFocus",
-       "title": "Oracle, ServiceNow and Snowflake Among Mizuho's Top Software Stock Picks for 2027",
-       "url": "https://www.gurufocus.com/news/9261161/oracle-servicenow-and-snowflake-among-mizuhos-top-software-stock-picks-for-2027",
-       "date": null,
-       "type": "aggregator"
       }
      ]
     },
@@ -30144,7 +30164,7 @@
    "region": "US",
    "kind": "sector",
    "order": "first",
-   "orderNote": "The views of Mizuho's trading-desk specialist, not its research analysts, so there are no ratings or targets. Bloom Energy is the best idea; Broadcom comes before TSMC, and Semtech before Tower.",
+   "orderNote": "The views of Mizuho's trading-desk specialist, not its research analysts, so there are no ratings or targets. Bloom Energy is the best idea; Broadcom comes before TSMC, and Semtech before Tower, though Jordan Klein thinks either could double at some point. In security the desk prefers Palo Alto, CrowdStrike and Okta, while calling the group's high valuations a worry.",
    "analysts": [
     "Jordan Klein"
    ],
@@ -30196,7 +30216,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "Seen as having the most upside: a strong order book, no reported cancellations, and a gauge of AI power demand.",
+     "reason": "Seen as having the most upside: orders are strong, no cancellations have been reported, and the stock is a gauge of AI power demand.",
      "sources": [
       {
        "label": "24/7 Wall St.",
@@ -30310,7 +30330,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "Jordan Klein thinks the shares could double at some point.",
+     "reason": null,
      "sources": [
       {
        "label": "Investing.com",
@@ -30332,7 +30352,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "Jordan Klein thinks the shares could double at some point.",
+     "reason": null,
      "sources": [
       {
        "label": "Investing.com",
@@ -30363,7 +30383,7 @@
        "type": "press"
       }
      ],
-     "firstIn": "outside AI"
+     "firstIn": "non-AI stocks"
     },
     {
      "rank": null,
@@ -30375,7 +30395,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "One of the main ideas for a stock the market could value more highly.",
+     "reason": "The trading desk sees room for the market to value the shares more highly.",
      "sources": [
       {
        "label": "24/7 Wall St.",
@@ -30420,7 +30440,7 @@
        "type": "press"
       }
      ],
-     "firstIn": "the largest companies"
+     "firstIn": "megacaps"
     },
     {
      "rank": null,
@@ -30488,7 +30508,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "One of three preferred names in security, although the group's high valuations are a worry.",
+     "reason": null,
      "sources": [
       {
        "label": "Investing.com via Yahoo Finance",
@@ -30516,7 +30536,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "One of three preferred names in security, although the group's high valuations are a worry.",
+     "reason": null,
      "sources": [
       {
        "label": "Investing.com via Yahoo Finance",
@@ -30544,7 +30564,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "One of three preferred names in security, although the group's high valuations are a worry.",
+     "reason": null,
      "sources": [
       {
        "label": "Investing.com via Yahoo Finance",
@@ -30669,7 +30689,7 @@
    "analysts": [],
    "date": "2026-12-11",
    "dateBasis": "article",
-   "view": "A house list across all sectors. None of the ten names reported is a technology company.",
+   "view": "A house list across all sectors. None of the ten names reported is a software, internet or chip company.",
    "partial": true,
    "size": null,
    "strength": "single",
@@ -30835,13 +30855,13 @@
    "order": "none",
    "orderNote": null,
    "analysts": [],
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "dateBasis": "note",
    "view": "Expects a year for picking individual stocks, not a sector-wide rerating: IT budgets look steady and AI still adds little revenue at most companies.",
    "partial": false,
    "size": 4,
    "strength": "single",
-   "conflict": "The press report ran on 19 December. The list date is that of the ServiceNow cut made in the same outlook.",
+   "conflict": "The press report on this list ran on 19 December. The day shown is that of the rating and target changes KeyBanc made with the same outlook.",
    "sources": [
     {
      "label": "Seeking Alpha",
@@ -30881,9 +30901,9 @@
      "target": 95,
      "currency": "USD",
      "previousTarget": 89,
-     "targetDate": "2026-12-15",
+     "targetDate": "2026-12-16",
      "analyst": null,
-     "reason": "Growth could speed up in the near term; KeyBanc values the shares at $110 in its best case and $60 in its worst.",
+     "reason": "Growth could speed up in the near term.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -30916,7 +30936,7 @@
      "target": 55,
      "currency": "USD",
      "previousTarget": 54,
-     "targetDate": "2026-12-15",
+     "targetDate": "2026-12-16",
      "analyst": null,
      "reason": "Underlying performance is improving, and faster US infrastructure permitting would help.",
      "sources": [
@@ -30944,9 +30964,9 @@
      "target": 130,
      "currency": "USD",
      "previousTarget": null,
-     "targetDate": "2026-12-15",
+     "targetDate": "2026-12-16",
      "analyst": null,
-     "reason": "Seen as the cleanest story in developer software: security demand and AI coding tools are pushing up code volumes.",
+     "reason": "Seen as the cleanest story in developer software: demand for security is strong, and AI coding tools are pushing up code volumes.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -31124,7 +31144,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-23",
      "analyst": null,
-     "reason": "Runs a global network that handles about a fifth of internet traffic.",
+     "reason": null,
      "sources": [
       {
        "label": "Investing.com",
@@ -31433,7 +31453,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": "Seen as a buy after a hard 2026 for the restaurant chain.",
+     "reason": "Expects more customer visits in the first half of 2027, helped by marketing, faster service and new menu items.",
      "sources": [
       {
        "label": "CNBC",
@@ -32050,7 +32070,7 @@
      "previousTarget": 143,
      "targetDate": "2026-12-21",
      "analyst": null,
-     "reason": "Cantor wants it to prove that it can deliver capacity on time.",
+     "reason": "Has signed agreements and is adding capacity.",
      "sources": [
       {
        "label": "CNBC",
@@ -32338,9 +32358,9 @@
      "previousTarget": null,
      "targetDate": "2026-12-11",
      "analyst": "Thomas Champion",
-     "reason": "Looks cheap beside Anthropic's valuation, with sales growth in the mid-20s expected for 2027.",
+     "reason": "Looks cheap beside Anthropic's valuation, with sales growth in the mid-20s percent expected for 2027.",
      "sources": [],
-     "firstIn": "the largest companies"
+     "firstIn": "megacaps"
     }
    ],
    "leftOut": [
@@ -32599,7 +32619,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-15",
      "analyst": "David Saxon",
-     "reason": "Growth should improve through 2027 as delayed customers start.",
+     "reason": "Growth should improve through 2027 as customers whose start was delayed come on board.",
      "sources": [
       {
        "label": "Investing.com",
@@ -32751,7 +32771,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-14",
      "analyst": null,
-     "reason": "Secured TSMC capacity and the Venice server processor ramp; AMD now sizes the 2030 server CPU market at $220 billion, up from $120 billion.",
+     "reason": "Secured TSMC capacity and the Venice server processor ramp; AMD now sizes the 2030 server CPU market at $220bn, up from $120bn.",
      "sources": [
       {
        "label": "Investing.com",
@@ -32804,7 +32824,7 @@
    "partial": false,
    "size": 3,
    "strength": "single",
-   "conflict": "The note dates from August and no newer Wolfe list has been reported. Reports differ on the target before it ($430 or $360).",
+   "conflict": "The note dates from August and no newer Wolfe list has been reported. Reports differ on Alphabet's previous target ($430 or $360).",
    "sources": [
     {
      "label": "Investing.com",
@@ -32859,7 +32879,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Cloud growth was expected to speed up through 2026, reaching at least the mid 40s percent in the fourth quarter.",
+     "reason": "Cloud growth was expected to speed up through 2026, reaching at least the mid-40s percent in the fourth quarter.",
      "sources": [
       {
        "label": "Investing.com",
@@ -32989,7 +33009,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-07",
      "analyst": "Cory Carpenter",
-     "reason": "Stifel sees it as the best placed company in consumer AI agents.",
+     "reason": "Stifel sees it as the best-placed company in consumer AI agents.",
      "sources": [
       {
        "label": "CNBC",
@@ -33254,14 +33274,22 @@
      "rank": null,
      "ticker": "NOW",
      "company": "ServiceNow",
-     "rating": null,
-     "target": null,
-     "currency": null,
+     "rating": "Outperform",
+     "target": 165,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
+     "targetDate": "2026-10-29",
+     "analyst": "Brian Schwartz",
      "reason": "Strong growth and cash flow at scale, with exposure to automation and security.",
-     "sources": []
+     "sources": [
+      {
+       "label": "Benzinga",
+       "title": "ServiceNow (NOW) Stock Price Target 2026 & Analyst Forecast",
+       "url": "https://www.benzinga.com/quote/NOW/price-targets",
+       "date": null,
+       "type": "press"
+      }
+     ]
     },
     {
      "rank": null,
@@ -33841,7 +33869,7 @@
        "type": "aggregator"
       }
      ],
-     "firstIn": "software for one industry"
+     "firstIn": "industry-specific software"
     },
     {
      "rank": null,
@@ -33928,7 +33956,7 @@
        "type": "aggregator"
       }
      ],
-     "firstIn": "vertical technology and services"
+     "firstIn": "industry tech and services"
     }
    ],
    "leftOut": []
@@ -33941,7 +33969,7 @@
    "region": "US",
    "kind": "house",
    "order": "none",
-   "orderNote": "Put forward by seven sector teams. The numbers in press copies are the articles' own, not a ranking.",
+   "orderNote": "Put forward by seven sector teams, with no order. Some articles number the names, but that is not a ranking.",
    "analysts": [],
    "date": "2026-12-23",
    "dateBasis": "note",
@@ -33949,7 +33977,7 @@
    "partial": false,
    "size": 12,
    "strength": "single",
-   "conflict": "No targets were reported. The reasons for its technology names come from the list above.",
+   "conflict": "No targets were reported. The reasons for the technology names come from William Blair's list of one technology pick per field.",
    "sources": [
     {
      "label": "Investing.com",
@@ -34420,7 +34448,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Added after meetings with its chief executive and investor relations team.",
+     "reason": null,
      "sources": [
       {
        "label": "CNBC",
@@ -34576,7 +34604,7 @@
    "region": "US",
    "kind": "single",
    "order": "first",
-   "orderNote": "Alphabet and Amazon both carry the Top Pick label, with no order between them. The eight stocks to watch in the December outlook are not called top picks.",
+   "orderNote": "Alphabet and Amazon both carry BMO's Top Pick label, with no order between them. BMO's December outlook also lists eight stocks to watch, but does not call them top picks.",
    "analysts": [
     "Brian Pitz"
    ],
@@ -34857,7 +34885,7 @@
    "analysts": [],
    "date": "2026-07-22",
    "dateBasis": "article",
-   "view": "Prefers companies that gain from shortages and price rises from late 2026 into 2027. Their profit forecasts may rise faster than those that rely on better specifications alone.",
+   "view": "Prefers companies that gain from shortages and price rises from late 2026 into 2027. Their profit forecasts may rise faster than those of companies that rely on better specifications alone.",
    "partial": false,
    "size": 5,
    "strength": "single",
@@ -35048,7 +35076,7 @@
    "partial": false,
    "size": 2,
    "strength": "strong",
-   "conflict": "One report says the $424 target repeats an earlier one.",
+   "conflict": "One report says BTIG had set the $424 Snowflake target earlier and only repeated it in December.",
    "sources": [
     {
      "label": "Zhitong via Stockstar",
@@ -35407,7 +35435,7 @@
      "rank": null,
      "ticker": "MSFT",
      "company": "Microsoft",
-     "rating": null,
+     "rating": "Buy",
      "target": null,
      "currency": null,
      "previousTarget": null,
@@ -35415,6 +35443,13 @@
      "analyst": "Ben Reitzes",
      "reason": "More cash could reach shareholders if spending growth slows, and use of Copilot may rise.",
      "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/10/05/monday-biggest-analyst-calls-on-wall-street.html",
+       "date": "2026-10-05",
+       "type": "press"
+      },
       {
        "label": "Oninvest",
        "title": "Melius Research Has Named the Top AI Favorites for 2027",
@@ -35889,7 +35924,7 @@
    "view": "Says companies have stopped trimming security budgets, and that a recent warning from the US National Security Agency could put the sector in focus in 2027.",
    "partial": false,
    "size": null,
-   "conflict": "Five of the six names are clear from the reports. Check Point comes from a later round-up of the same note.",
+   "conflict": "Five of the six names are clear from the reports. Check Point comes from a later roundup of the same note.",
    "sources": [
     {
      "label": "Benzinga",
@@ -36086,7 +36121,7 @@
    "company": "AMD",
    "broker": "MS",
    "analyst": "Joseph Moore",
-   "rating": "Equal Weight",
+   "rating": "Equal-weight",
    "target": 550,
    "currency": "USD",
    "previousTarget": 510,
@@ -36164,19 +36199,86 @@
   {
    "ticker": "ADBE",
    "company": "Adobe",
-   "broker": "CITI",
-   "analyst": "Tyler Radke",
+   "broker": "GS",
+   "analyst": null,
    "rating": "Sell",
-   "target": 207,
+   "target": 180,
    "currency": "USD",
-   "previousTarget": 250,
-   "date": "2026-11-04",
+   "previousTarget": 200,
+   "date": "2026-12-10",
    "sources": [
     {
-     "label": "CNBC",
-     "title": "Investors should sell this struggling software stock, Citi says",
-     "url": "https://www.cnbc.com/2026/11/04/investors-should-sell-this-struggling-software-stock-citi-says.html",
-     "date": "2026-11-04",
+     "label": "TipRanks",
+     "title": "Adobe price target lowered to $180 from $200 at Goldman Sachs - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/adobe-price-target-lowered-to-180-from-200-at-goldman-sachs-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Adobe (ADBE) Stock Forecast & Analyst Price Targets",
+     "url": "https://www.tipranks.com/stocks/adbe/forecast",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "JPM",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 250,
+   "currency": "USD",
+   "previousTarget": 270,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe (ADBE) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/adbe/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "BAC",
+   "analyst": "Tal Liani",
+   "rating": "Underperform",
+   "target": 185,
+   "currency": "USD",
+   "previousTarget": 220,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "These Analysts Slash Their Forecasts On Adobe After Q4 Results - Adobe (NASDAQ:ADBE)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64027013/these-analysts-slash-their-forecasts-on-adobe-after-q4-results",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "CITI",
+   "analyst": null,
+   "rating": "Sell",
+   "target": 183,
+   "currency": "USD",
+   "previousTarget": 207,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe (ADBE) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/adbe/price-targets",
+     "date": null,
      "type": "press"
     }
    ]
@@ -36198,6 +36300,321 @@
      "url": "https://www.investing.com/news/analyst-ratings/adobe-stock-rating-downgraded-by-bernstein-socgen-on-weak-fy27-guidance-93CH-5078266",
      "date": null,
      "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "MS",
+   "analyst": null,
+   "rating": "Underweight",
+   "target": 210,
+   "currency": "USD",
+   "previousTarget": 240,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Adobe Stock (ADBE): Why Morgan Stanley Says to Sell Ahead of Q4 Earnings Tomorrow - TipRanks.com",
+     "url": "https://www.tipranks.com/news/adobe-stock-adbe-why-morgan-stanley-says-to-sell-ahead-of-q4-earnings-tomorrow",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "UBS",
+   "analyst": "Karl Keirstead",
+   "rating": "Neutral",
+   "target": 220,
+   "currency": "USD",
+   "previousTarget": 255,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "ADBE Price Target Lowered by UBS to $220, Neutral Rating Kept",
+     "url": "https://www.gurufocus.com/news/9251045/adbe-price-target-lowered-by-ubs-to-220-neutral-rating-kept",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "BARC",
+   "analyst": "Saket Kalia",
+   "rating": "Equal Weight",
+   "target": 215,
+   "currency": "USD",
+   "previousTarget": 255,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "ADBE Price Target Lowered by Barclays to $215",
+     "url": "https://www.gurufocus.com/news/9253061/adbe-price-target-lowered-by-barclays-to-215",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "DB",
+   "analyst": null,
+   "rating": "Hold",
+   "target": 220,
+   "currency": "USD",
+   "previousTarget": 260,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "MarketScreener",
+     "title": "Adobe Inc.: Target Price Consensus and Analysts Recommendations",
+     "url": "https://in.marketscreener.com/quote/stock/ADOBE-INC-4844/consensus/",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "JEF",
+   "analyst": null,
+   "rating": "Hold",
+   "target": 225,
+   "currency": "USD",
+   "previousTarget": 250,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Proactive Investors",
+     "title": "",
+     "url": "https://proactiveinvestors.com/companies/news/1103345",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "EVR",
+   "analyst": null,
+   "rating": "In Line",
+   "target": 225,
+   "currency": "USD",
+   "previousTarget": 250,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe (ADBE) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/adbe/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "WFC",
+   "analyst": null,
+   "rating": "Underweight",
+   "target": 180,
+   "currency": "USD",
+   "previousTarget": 200,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe (ADBE) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/adbe/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "RBC",
+   "analyst": null,
+   "rating": "Outperform",
+   "target": 240,
+   "currency": "USD",
+   "previousTarget": 280,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "RBC Capital cuts Adobe stock price target to $240 from $280 on weak results",
+     "url": "https://www.investing.com/news/analyst-ratings/rbc-capital-cuts-adobe-stock-price-target-to-240-from-280-on-weak-results-93CH-5079753",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "ADBE Outperform Maintained by RBC Capital, Price Target Cut to $240",
+     "url": "https://www.gurufocus.com/news/9250198/adbe-outperform-maintained-by-rbc-capital-price-target-cut-to-240",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "MIZ",
+   "analyst": null,
+   "rating": "Neutral",
+   "target": 220,
+   "currency": "USD",
+   "previousTarget": 260,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe (ADBE) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/adbe/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "COWN",
+   "analyst": null,
+   "rating": "Hold",
+   "target": 220,
+   "currency": "USD",
+   "previousTarget": 245,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Adobe stock price target cut by TD Cowen to $220 on AI disruption fears",
+     "url": "https://www.investing.com/news/analyst-ratings/adobe-stock-price-target-cut-by-td-cowen-to-220-on-ai-disruption-fears-93CH-5078716",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "ADBE Price Target Cut to $220 by TD Cowen, Hold Rating Kept",
+     "url": "https://www.gurufocus.com/news/9250419/adbe-price-target-cut-to-220-by-td-cowen-hold-rating-kept",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "PIPR",
+   "analyst": null,
+   "rating": "Neutral",
+   "target": 230,
+   "currency": "USD",
+   "previousTarget": 250,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Adobe stock price target cut by Piper Sandler to $230 on weak ARR, soft outlook",
+     "url": "https://www.investing.com/news/analyst-ratings/adobe-stock-price-target-cut-by-piper-sandler-to-230-on-weak-arr-soft-outlook-93CH-5079697",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "ADBE Price Target Lowered by Piper Sandler to $230",
+     "url": "https://www.gurufocus.com/news/9249631/adbe-price-target-lowered-by-piper-sandler-to-230",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "STIF",
+   "analyst": null,
+   "rating": "Hold",
+   "target": 200,
+   "currency": "USD",
+   "previousTarget": 225,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe (ADBE) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/adbe/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "BAIRD",
+   "analyst": null,
+   "rating": "Neutral",
+   "target": 215,
+   "currency": "USD",
+   "previousTarget": 250,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Adobe stock price target cut to $215 by Baird on weak FY’27 guidance",
+     "url": "https://www.investing.com/news/analyst-ratings/adobe-stock-price-target-cut-to-215-by-baird-on-weak-fy27-guidance-93CH-5079108",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "ADBE Price Target Lowered by Baird to $215, Neutral Rating Kept",
+     "url": "https://www.gurufocus.com/news/9250190/adbe-price-target-lowered-by-baird-to-215-neutral-rating-kept",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "broker": "BMO",
+   "analyst": null,
+   "rating": "Market Perform",
+   "target": 220,
+   "currency": "USD",
+   "previousTarget": 270,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "BMO cuts Adobe stock price target to $220 on growth challenges",
+     "url": "https://www.investing.com/news/analyst-ratings/bmo-cuts-adobe-stock-price-target-to-220-on-growth-challenges-93CH-5079735",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "ADBE Market Perform Maintained by BMO, PT Cut to $220",
+     "url": "https://www.gurufocus.com/news/9250199/adbe-market-perform-maintained-by-bmo-pt-cut-to-220",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -38879,6 +39296,87 @@
   {
    "ticker": "CRM",
    "company": "Salesforce",
+   "broker": "JPM",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 260,
+   "currency": "USD",
+   "previousTarget": 265,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce (CRM) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/CRM/analyst-ratings",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Salesforce price target lowered to $260 from $265 at JPMorgan - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/salesforce-price-target-lowered-to-260-from-265-at-jpmorgan-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "CITI",
+   "analyst": null,
+   "rating": "Neutral",
+   "target": 198,
+   "currency": "USD",
+   "previousTarget": 263,
+   "date": "2026-11-23",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "Citi Cuts Salesforce (CRM) Price Target Amid Growth Concerns Ahead of Q3 Earnings",
+     "url": "https://www.gurufocus.com/news/9214888/citi-cuts-salesforce-crm-price-target-amid-growth-concerns-ahead-of-q3-earnings",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Stocktwits",
+     "title": "CRM Stock Eyes 4-Month Low On Weak Q4 Outlook: Needham Says It's 'Clearly Going To Pressure Shares’",
+     "url": "https://stocktwits.com/news-articles/markets/equity/crm-stock-eyes-4-month-low-after-q4-outlook-prompts-wall-street-price-target-cuts-citi-warns-of-increased-uncertainty-into-fy-28/cN55oyeR9Ab",
+     "date": null,
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "BERN",
+   "analyst": "Mark Moerdler",
+   "rating": "Underperform",
+   "target": 174,
+   "currency": "USD",
+   "previousTarget": 195,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Bernstein cuts Salesforce stock price target to $174 on weak Q4 guide",
+     "url": "https://in.investing.com/news/stock-market-news/bernstein-cuts-salesforce-stock-price-target-to-174-on-weak-q4-guide-93CH-5737682",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "CRM Underperform Maintained by Bernstein, Target Cut to $174",
+     "url": "https://www.gurufocus.com/news/9237538/crm-underperform-maintained-by-bernstein-target-cut-to-174",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
    "broker": "MS",
    "analyst": null,
    "rating": "Equal-weight",
@@ -38899,6 +39397,100 @@
   {
    "ticker": "CRM",
    "company": "Salesforce",
+   "broker": "UBS",
+   "analyst": null,
+   "rating": "Neutral",
+   "target": 222,
+   "currency": "USD",
+   "previousTarget": 260,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce Shares Tank Despite Q3 Beat, Analysts Say There's ‘Little To Show’ In AI Revenue - Salesforce",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63837427/salesforce-shares-tank-despite-q3-beat-analysts-say-theres-little-to-show-in-ai-revenue",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "BARC",
+   "analyst": "Raimo Lenschow",
+   "rating": "Overweight",
+   "target": 237,
+   "currency": "USD",
+   "previousTarget": 276,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "Barclays Cuts Salesforce (CRM) Price Target to $237, Keeps Overweight Rating",
+     "url": "https://www.gurufocus.com/news/9237259/barclays-cuts-salesforce-crm-price-target-to-237-keeps-overweight-rating",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Barclays cuts Salesforce target, disagrees with post-earnings selloff - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/barclays-cuts-salesforce-target-disagrees-with-post-earnings-selloff-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "JEF",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 230,
+   "currency": "USD",
+   "previousTarget": 300,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce (CRM) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/CRM/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "WFC",
+   "analyst": "Michael Turrin",
+   "rating": "Equal Weight",
+   "target": 170,
+   "currency": "USD",
+   "previousTarget": 200,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce (CRM) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/CRM/analyst-ratings",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "CRM Maintained by Wells Fargo, PT Lowered to $170",
+     "url": "https://www.gurufocus.com/news/9264438/crm-maintained-by-wells-fargo-pt-lowered-to-170",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
    "broker": "RBC",
    "analyst": null,
    "rating": "Sector Perform",
@@ -38911,6 +39503,26 @@
      "label": "Benzinga",
      "title": "",
      "url": "https://www.benzinga.com/quote/CRM/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "MIZ",
+   "analyst": null,
+   "rating": "Outperform",
+   "target": 240,
+   "currency": "USD",
+   "previousTarget": 280,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce Shares Tank Despite Q3 Beat, Analysts Say There's ‘Little To Show’ In AI Revenue - Salesforce",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63837427/salesforce-shares-tank-despite-q3-beat-analysts-say-theres-little-to-show-in-ai-revenue",
      "date": null,
      "type": "press"
     }
@@ -38939,9 +39551,36 @@
   {
    "ticker": "CRM",
    "company": "Salesforce",
+   "broker": "COWN",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 250,
+   "currency": "USD",
+   "previousTarget": 275,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Salesforce stock price target cut to $250 from $275 by TD Cowen on mixed 4Q guide",
+     "url": "https://www.investing.com/news/analyst-ratings/salesforce-stock-price-target-cut-to-250-from-275-by-td-cowen-on-mixed-4q-guide-93CH-5064747",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "aktiencheck.de",
+     "title": "Salesforce Stock Forecast 2027: Earnings Expected to Decline",
+     "url": "https://aktiencheck.de/en/artikel/salesforce-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
    "broker": "CANT",
    "analyst": null,
-   "rating": "Overweight-equivalent (reported as buy)",
+   "rating": "Overweight",
    "target": 300,
    "currency": "USD",
    "previousTarget": null,
@@ -38955,6 +39594,209 @@
      "type": "press"
     }
    ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "PIPR",
+   "analyst": "Billy Fitzsimmons",
+   "rating": "Overweight",
+   "target": 230,
+   "currency": "USD",
+   "previousTarget": 280,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "These Analysts Slash Their Forecasts On Salesforce After Q3 Results - Salesforce (NYSE:CRM)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63821617/these-analysts-slash-their-forecasts-on-salesforce-after-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "CRM Maintained Overweight at Piper Sandler; Target Cut to $230",
+     "url": "https://www.gurufocus.com/news/9237100/crm-maintained-overweight-at-piper-sandler-target-cut-to-230",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "NEED",
+   "analyst": "Scott Berg",
+   "rating": "Buy",
+   "target": 250,
+   "currency": "USD",
+   "previousTarget": 400,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "These Analysts Slash Their Forecasts On Salesforce After Q3 Results - Salesforce (NYSE:CRM)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63821617/these-analysts-slash-their-forecasts-on-salesforce-after-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "CRM Price Target Lowered by Needham to $250",
+     "url": "https://www.gurufocus.com/news/9237099/crm-price-target-lowered-by-needham-to-250",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "STIF",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 260,
+   "currency": "USD",
+   "previousTarget": 300,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce (CRM) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/CRM/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Salesforce price target lowered to $260 from $300 at Stifel - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/salesforce-price-target-lowered-to-260-from-300-at-stifel-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "OPCO",
+   "analyst": null,
+   "rating": "Outperform",
+   "target": 225,
+   "currency": "USD",
+   "previousTarget": 275,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "Salesforce Stock Forecast 2027: Earnings Expected to Decline",
+     "url": "https://aktiencheck.de/en/artikel/salesforce-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "BAIRD",
+   "analyst": "Rob Oliver",
+   "rating": "Outperform",
+   "target": 220,
+   "currency": "USD",
+   "previousTarget": 300,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "CRM Price Target Cut by Baird to $220 -- Outperform Rating Kept",
+     "url": "https://www.gurufocus.com/news/9237528/crm-price-target-cut-by-baird-to-220-outperform-rating-kept",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "TIKR",
+     "title": "Salesforce Keeps Sliding: Why Guggenheim Sees 64% Upside",
+     "url": "https://www.tikr.com/blog/salesforce-keeps-sliding-why-guggenheim-sees-64-upside",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "BMO",
+   "analyst": null,
+   "rating": "Outperform",
+   "target": 200,
+   "currency": "USD",
+   "previousTarget": 285,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce (CRM) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/CRM/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Salesforce price target lowered to $200 from $285 at BMO Capital - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/salesforce-price-target-lowered-to-200-from-285-at-bmo-capital-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "BTIG",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 250,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce Shares Tank Despite Q3 Beat, Analysts Say There's ‘Little To Show’ In AI Revenue - Salesforce",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63837427/salesforce-shares-tank-despite-q3-beat-analysts-say-theres-little-to-show-in-ai-revenue",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "broker": "TRST",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 240,
+   "currency": "USD",
+   "previousTarget": 275,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Salesforce price target lowered to $240 from $275 at Truist - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/salesforce-price-target-lowered-to-240-from-275-at-truist-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "aktiencheck.de",
+     "title": "Salesforce Stock Forecast 2027: Earnings Expected to Decline",
+     "url": "https://aktiencheck.de/en/artikel/salesforce-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ],
+   "about": true
   },
   {
    "ticker": "CRM",
@@ -39026,6 +39868,26 @@
   {
    "ticker": "NOW",
    "company": "ServiceNow",
+   "broker": "CITI",
+   "analyst": "Tyler Radke",
+   "rating": "Buy",
+   "target": 157,
+   "currency": "USD",
+   "previousTarget": 170,
+   "date": "2026-10-29",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "ServiceNow (NOW) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NOW/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "company": "ServiceNow",
    "broker": "BERN",
    "analyst": "Peter Weed",
    "rating": "Outperform",
@@ -39066,6 +39928,73 @@
   {
    "ticker": "NOW",
    "company": "ServiceNow",
+   "broker": "UBS",
+   "analyst": null,
+   "rating": "Neutral",
+   "target": 100,
+   "currency": "USD",
+   "previousTarget": 140,
+   "date": "2026-11-24",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "NOW Maintained by UBS -- Price Target Lowered to $100.00",
+     "url": "https://www.gurufocus.com/news/9217824/now-maintained-by-ubs-price-target-lowered-to-10000",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "broker": "BARC",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 152,
+   "currency": "USD",
+   "previousTarget": 160,
+   "date": "2026-10-29",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "ServiceNow price target lowered to $152 from $160 at Barclays - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/servicenow-price-target-lowered-to-152-from-160-at-barclays-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "NOW Maintained by Barclays -- Price Target Lowered to $152",
+     "url": "https://www.gurufocus.com/news/9151898/now-maintained-by-barclays-price-target-lowered-to-152",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "broker": "JEF",
+   "analyst": "Samad Samana",
+   "rating": null,
+   "target": 145,
+   "currency": "USD",
+   "previousTarget": 140,
+   "date": "2026-10-29",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Is ServiceNow Stock (NOW) a Buy on Today’s Nearly 26% Fall? - TipRanks.com",
+     "url": "https://www.tipranks.com/news/is-servicenow-stock-now-a-buy-on-todays-nearly-26-fall",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "company": "ServiceNow",
    "broker": "WFC",
    "analyst": "Michael Turrin",
    "rating": "Overweight",
@@ -39078,6 +40007,174 @@
      "label": "ByteWire News",
      "title": "Wells Fargo Analyst Michael Turrin Cuts ServiceNow Price Target to $150 From $175 on Dec 18",
      "url": "https://bytewire.news/wells-fargo-analyst-michael-turrin-cuts-servicenow-price-target/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "broker": "RBC",
+   "analyst": null,
+   "rating": "Outperform",
+   "target": 165,
+   "currency": "USD",
+   "previousTarget": 176,
+   "date": "2026-10-29",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "ServiceNow (NOW) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NOW/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "NOW Maintained by RBC Capital -- Price Target Lowered to $165",
+     "url": "https://www.gurufocus.com/news/9152961/now-maintained-by-rbc-capital-price-target-lowered-to-165",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "broker": "KEY",
+   "analyst": null,
+   "rating": "Underweight",
+   "target": 70,
+   "currency": "USD",
+   "previousTarget": 80,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "ServiceNow stock price target cut to $70 from $80 by KeyBanc on growth concerns",
+     "url": "https://www.investing.com/news/analyst-ratings/servicenow-stock-price-target-cut-to-70-from-80-by-keybanc-on-growth-concerns-93CH-5090336",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "NOW Price Target Lowered by KeyBanc to $70, Underweight Kept",
+     "url": "https://www.gurufocus.com/news/9258915/now-price-target-lowered-by-keybanc-to-70-underweight-kept",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "broker": "COWN",
+   "analyst": "Derrick Wood",
+   "rating": "Buy",
+   "target": 160,
+   "currency": "USD",
+   "previousTarget": 165,
+   "date": "2026-10-29",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "ServiceNow (NOW) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NOW/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "broker": "PIPR",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 175,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-10-29",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "ServiceNow stock price target cut to $70 from $80 by KeyBanc on growth concerns",
+     "url": "https://www.investing.com/news/analyst-ratings/servicenow-stock-price-target-cut-to-70-from-80-by-keybanc-on-growth-concerns-93CH-5090336",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TIKR",
+     "title": "ServiceNow Beat and Raised, and the Stock Still Sank: Why Piper Sandler Sees 56% Upside",
+     "url": "https://www.tikr.com/blog/servicenow-beat-and-raised-and-the-stock-still-sank-why-piper-sandler-sees-56-upside",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "broker": "BAIRD",
+   "analyst": null,
+   "rating": "Outperform",
+   "target": 120,
+   "currency": "USD",
+   "previousTarget": 185,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "NOW Maintained Outperform by Baird, Price Target Cut to $120",
+     "url": "https://www.gurufocus.com/news/9257249/now-maintained-outperform-by-baird-price-target-cut-to-120",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "broker": "BTIG",
+   "analyst": "Allan Verkhovski",
+   "rating": "Buy",
+   "target": 150,
+   "currency": "USD",
+   "previousTarget": 170,
+   "date": "2026-10-29",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "ServiceNow (NOW) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NOW/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "broker": "TRST",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 150,
+   "currency": "USD",
+   "previousTarget": 180,
+   "date": "2026-10-29",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Truist cuts ServiceNow stock price target on softer guidance",
+     "url": "https://www.investing.com/news/analyst-ratings/truist-cuts-servicenow-stock-price-target-on-softer-guidance-93CH-4981901",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "AI Stock Wire",
+     "title": "ServiceNow (NOW) stock falls 27% in worst day ever",
+     "url": "https://aistockwire.com/blog/servicenow-now-q3-2026-earnings-crpo-outlook-shares-fall-october-2026",
      "date": null,
      "type": "aggregator"
     }
@@ -39729,6 +40826,328 @@
      "type": "press"
     }
    ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "BAC",
+   "analyst": null,
+   "rating": "Neutral",
+   "target": 190,
+   "currency": "USD",
+   "previousTarget": 205,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Workday (WDAY) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/WDAY/price-targets?finance-key=marketwatch",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "CITI",
+   "analyst": "Steven Enders",
+   "rating": "Neutral",
+   "target": 188,
+   "currency": "USD",
+   "previousTarget": 201,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Workday Analysts Lower Their Forecasts After Q3 Results - Workday (NASDAQ:WDAY)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63638472/workday-analysts-lower-their-forecasts-after-q3-results",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "BERN",
+   "analyst": "Mark Moerdler",
+   "rating": "Outperform",
+   "target": 239,
+   "currency": "USD",
+   "previousTarget": 238,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Bernstein SocGen raises Workday stock price target to $239 on AI outlook",
+     "url": "https://www.investing.com/news/analyst-ratings/bernstein-socgen-raises-workday-stock-price-target-to-239-on-ai-outlook-93CH-5051022",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Mark Moerdler",
+     "url": "https://www.tipranks.com/experts/analysts/mark-moerdler",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "MS",
+   "analyst": "Keith Weiss",
+   "rating": "Underweight",
+   "target": 175,
+   "currency": "USD",
+   "previousTarget": 180,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Workday stock price target cut to $175 by Morgan Stanley on slowing growth",
+     "url": "https://www.investing.com/news/analyst-ratings/workday-stock-price-target-cut-to-175-by-morgan-stanley-on-slowing-growth-93CH-5050281",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Futu News",
+     "title": "Morgan Stanley: Workday (WDAY.US) reported strong Q3 results, but AI is yet to drive overall growth; target price lowered to $175",
+     "url": "https://news.futunn.com/en/post/1005690599/morgan-stanley-workday-wdayus-reported-strong-q3-results-but-ai",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "DB",
+   "analyst": null,
+   "rating": "Hold",
+   "target": 195,
+   "currency": "USD",
+   "previousTarget": 220,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "WDAY Maintained by Deutsche Bank -- Price Target Lowered to $195",
+     "url": "https://www.gurufocus.com/news/9220664/wday-maintained-by-deutsche-bank-price-target-lowered-to-195",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "EVR",
+   "analyst": null,
+   "rating": "In Line",
+   "target": 205,
+   "currency": "USD",
+   "previousTarget": 160,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Evercore ISI raises Workday stock price target to $205 on AI gains",
+     "url": "https://ca.investing.com/news/stock-market-news/evercore-isi-raises-workday-stock-price-target-to-205-on-ai-gains-93CH-4980375",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "WFC",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 225,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Mizuho cuts Workday stock price target to $200 on growth deceleration",
+     "url": "https://www.investing.com/news/analyst-ratings/mizuho-cuts-workday-stock-price-target-to-200-on-growth-deceleration-93CH-5050413",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "RBC",
+   "analyst": "Rishi Jaluria",
+   "rating": "Outperform",
+   "target": 210,
+   "currency": "USD",
+   "previousTarget": 240,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Workday stock price target cut to $210 from $240 by RBC Capital on guide",
+     "url": "https://www.investing.com/news/analyst-ratings/workday-stock-price-target-cut-to-210-from-240-by-rbc-capital-on-guide-93CH-5050966",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Workday price target lowered to $210 from $240 at RBC Capital - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/workday-price-target-lowered-to-210-from-240-at-rbc-capital-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "MIZ",
+   "analyst": "Siti Panigrahi",
+   "rating": "Outperform",
+   "target": 200,
+   "currency": "USD",
+   "previousTarget": 210,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Mizuho cuts Workday stock price target to $200 on growth deceleration",
+     "url": "https://www.investing.com/news/analyst-ratings/mizuho-cuts-workday-stock-price-target-to-200-on-growth-deceleration-93CH-5050413",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Benzinga",
+     "title": "Workday Analysts Lower Their Forecasts After Q3 Results - Workday (NASDAQ:WDAY)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63638472/workday-analysts-lower-their-forecasts-after-q3-results",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "COWN",
+   "analyst": null,
+   "rating": "Hold",
+   "target": 190,
+   "currency": "USD",
+   "previousTarget": 210,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Workday stock price target cut to $190 by TD Cowen on softer outlook",
+     "url": "https://www.investing.com/news/analyst-ratings/workday-stock-price-target-cut-to-190-by-td-cowen-on-softer-outlook-93CH-5050225",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "PIPR",
+   "analyst": "Billy Fitzsimmons",
+   "rating": "Neutral",
+   "target": 185,
+   "currency": "USD",
+   "previousTarget": 190,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Piper Sandler cuts Workday stock price target to $185 on tough comps",
+     "url": "https://www.investing.com/news/analyst-ratings/piper-sandler-cuts-workday-stock-price-target-to-185-on-tough-comps-93CH-5050933",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Benzinga",
+     "title": "Workday Analysts Lower Their Forecasts After Q3 Results - Workday (NASDAQ:WDAY)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63638472/workday-analysts-lower-their-forecasts-after-q3-results",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "NEED",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 230,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "WDAY Reiterated by Needham -- Price Target Maintained at $230",
+     "url": "https://www.gurufocus.com/news/9219890/wday-reiterated-by-needham-price-target-maintained-at-230",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "BMO",
+   "analyst": "Daniel Jester",
+   "rating": "Outperform",
+   "target": 215,
+   "currency": "USD",
+   "previousTarget": 230,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Workday price target lowered to $215 from $230 at BMO Capital - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/workday-price-target-lowered-to-215-from-230-at-bmo-capital-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "WDAY Maintained by BMO Capital -- Price Target Lowered to $215",
+     "url": "https://www.gurufocus.com/news/9220138/wday-maintained-by-bmo-capital-price-target-lowered-to-215",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday",
+   "broker": "GUGG",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 275,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "WDAY Reiterated by Guggenheim -- Price Target Maintained at $275",
+     "url": "https://www.gurufocus.com/news/9220648/wday-reiterated-by-guggenheim-price-target-maintained-at-275",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
   }
  ],
  "changes": [
@@ -40281,7 +41700,7 @@
    "company": "Nebius",
    "from": "Overweight",
    "to": "Neutral",
-   "detail": "Cantor Fitzgerald cut Nebius, WhiteFiber, Mara Holdings and Bitdeer to Neutral from Overweight when it named its five AI infrastructure picks.",
+   "detail": "Cantor Fitzgerald cut Nebius, WhiteFiber, MARA Holdings and Bitdeer to Neutral from Overweight when it named its five AI infrastructure picks.",
    "sources": [
     {
      "label": "CNBC",
@@ -40762,6 +42181,55 @@
    ]
   },
   {
+   "date": "2026-12-18",
+   "broker": "WFC",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$200",
+   "to": "$180",
+   "detail": "Wells Fargo cut its Adobe target to $180 from $200.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe (ADBE) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/adbe/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "broker": "WFC",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$200",
+   "to": "$170",
+   "detail": "Wells Fargo cut its Salesforce target to $170 from $200.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce (CRM) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/CRM/analyst-ratings",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "CRM Maintained by Wells Fargo, PT Lowered to $170",
+     "url": "https://www.gurufocus.com/news/9264438/crm-maintained-by-wells-fargo-pt-lowered-to-170",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "broker": "MS",
    "list": "ms-us-software",
@@ -41197,6 +42665,34 @@
   },
   {
    "date": "2026-12-16",
+   "broker": "KEY",
+   "list": "key-us-software",
+   "sector": "software",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "KeyBanc named Procore, Bentley Systems, JFrog and Cadence as its strongest software ideas for 2027.",
+   "sources": [
+    {
+     "label": "Seeking Alpha",
+     "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog (PCOR)",
+     "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "The Fly via TipRanks",
+     "title": "ServiceNow price target lowered to $70 from $80 at KeyBanc",
+     "url": "https://www.tipranks.com/news/the-fly/servicenow-price-target-lowered-to-70-from-80-at-keybanc-thefly-news",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
    "broker": "BAC",
    "list": "bac-us1",
    "sector": "all",
@@ -41337,6 +42833,34 @@
   },
   {
    "date": "2026-12-16",
+   "broker": "KEY",
+   "list": null,
+   "sector": "software",
+   "type": "upgrade",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "Underweight",
+   "to": "Sector Weight",
+   "detail": "KeyBanc raised Adobe to Sector Weight from Underweight, seeing limited downside, and dropped its target, which it had cut to $180 from $195 on 10 December.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe Stock Near 52-Week Low Gets Upgrade, Analyst Sees Limited Downside - Adobe (NASDAQ:ADBE)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64214434/adobe-stock-near-52-week-low-gets-upgrade-as-analyst-sees-limited-downside",
+     "date": "2026-12-16",
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "Adobe stock price target cut to $180 by KeyBanc on weakening fundamentals",
+     "url": "https://www.investing.com/news/analyst-ratings/adobe-stock-price-target-cut-to-180-by-keybanc-on-weakening-fundamentals-93CH-5079670",
+     "date": "2026-12-10",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
    "broker": "JPM",
    "list": null,
    "type": "target-raised",
@@ -41428,6 +42952,27 @@
   },
   {
    "date": "2026-12-16",
+   "broker": "KEY",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "PCOR",
+   "company": "Procore",
+   "from": "$89",
+   "to": "$95",
+   "detail": "KeyBanc raised its Procore target to $95 from $89.",
+   "sources": [
+    {
+     "label": "Seeking Alpha via TradingView",
+     "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog",
+     "url": "https://www.tradingview.com/news/seekingalpha:5f971c90f094b:0-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog/",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
    "broker": "CANT",
    "list": null,
    "sector": "equipment",
@@ -41463,6 +43008,62 @@
      "label": "TIKR",
      "title": "Spotify Falls 10% From Its High. UBS Sees 25% Upside",
      "url": "https://tikr.com/blog/spotify-falls-10-from-its-high-ubs-sees-25-upside",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "broker": "KEY",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "BSY",
+   "company": "Bentley Systems",
+   "from": "$54",
+   "to": "$55",
+   "detail": "KeyBanc raised its Bentley Systems target to $55 from $54.",
+   "sources": [
+    {
+     "label": "Seeking Alpha",
+     "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog (PCOR)",
+     "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TokenPost",
+     "title": "KeyBanc Sees 2027 as a Stock Pickers' Market for Software Shares",
+     "url": "https://www.tokenpost.com/news/insights/78817",
+     "date": "2026-12-19",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "broker": "KEY",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$80",
+   "to": "$70",
+   "detail": "KeyBanc cut its ServiceNow target to $70 from $80.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "ServiceNow stock price target cut to $70 from $80 by KeyBanc on growth concerns",
+     "url": "https://www.investing.com/news/analyst-ratings/servicenow-stock-price-target-cut-to-70-from-80-by-keybanc-on-growth-concerns-93CH-5090336",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "NOW Price Target Lowered by KeyBanc to $70, Underweight Kept",
+     "url": "https://www.gurufocus.com/news/9258915/now-price-target-lowered-by-keybanc-to-70-underweight-kept",
      "date": null,
      "type": "aggregator"
     }
@@ -41540,34 +43141,6 @@
      "label": "Seeking Alpha via TradingView",
      "title": "AVGO, DASH, and HOOD are among Jefferies's 'Franchise Picks'",
      "url": "https://www.tradingview.com/news/seekingalpha:45565208e094b:0-avgo-dash-and-hood-are-among-jefferies-s-franchise-picks/",
-     "date": null,
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "broker": "KEY",
-   "list": "key-us-software",
-   "sector": "software",
-   "type": "list-new",
-   "ticker": null,
-   "company": null,
-   "from": null,
-   "to": null,
-   "detail": "KeyBanc named Procore, Bentley Systems, JFrog and Cadence as its strongest software ideas for 2027, and cut its ServiceNow target to $70 from $80.",
-   "sources": [
-    {
-     "label": "Seeking Alpha",
-     "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog (PCOR)",
-     "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
-     "date": null,
-     "type": "press"
-    },
-    {
-     "label": "The Fly via TipRanks",
-     "title": "ServiceNow price target lowered to $70 from $80 at KeyBanc",
-     "url": "https://www.tipranks.com/news/the-fly/servicenow-price-target-lowered-to-70-from-80-at-keybanc-thefly-news",
      "date": null,
      "type": "press"
     }
@@ -41897,27 +43470,6 @@
   },
   {
    "date": "2026-12-15",
-   "broker": "KEY",
-   "list": null,
-   "sector": "software",
-   "type": "target-raised",
-   "ticker": "PCOR",
-   "company": "Procore",
-   "from": "$89",
-   "to": "$95",
-   "detail": "KeyBanc raised its Procore target to $95 from $89.",
-   "sources": [
-    {
-     "label": "Seeking Alpha via TradingView",
-     "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog",
-     "url": "https://www.tradingview.com/news/seekingalpha:5f971c90f094b:0-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog/",
-     "date": null,
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
    "broker": "BERN",
    "list": null,
    "sector": "software",
@@ -41960,28 +43512,21 @@
   },
   {
    "date": "2026-12-15",
-   "broker": "KEY",
+   "broker": "BAIRD",
    "list": null,
    "sector": "software",
-   "type": "target-raised",
-   "ticker": "BSY",
-   "company": "Bentley Systems",
-   "from": "$54",
-   "to": "$55",
-   "detail": "KeyBanc raised its Bentley Systems target to $55 from $54.",
+   "type": "target-cut",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$185",
+   "to": "$120",
+   "detail": "Baird cut its ServiceNow target to $120 from $185.",
    "sources": [
     {
-     "label": "Seeking Alpha",
-     "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog (PCOR)",
-     "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
+     "label": "GuruFocus",
+     "title": "NOW Maintained Outperform by Baird, Price Target Cut to $120",
+     "url": "https://www.gurufocus.com/news/9257249/now-maintained-outperform-by-baird-price-target-cut-to-120",
      "date": null,
-     "type": "press"
-    },
-    {
-     "label": "TokenPost",
-     "title": "KeyBanc Sees 2027 as a Stock Pickers' Market for Software Shares",
-     "url": "https://www.tokenpost.com/news/insights/78817",
-     "date": "2026-12-19",
      "type": "aggregator"
     }
    ]
@@ -43156,6 +44701,27 @@
    "sector": "software"
   },
   {
+   "date": "2026-12-11",
+   "broker": "BARC",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$255",
+   "to": "$215",
+   "detail": "Barclays cut its Adobe target to $215 from $255.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "ADBE Price Target Lowered by Barclays to $215",
+     "url": "https://www.gurufocus.com/news/9253061/adbe-price-target-lowered-by-barclays-to-215",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "broker": "CITI",
    "list": "citi-us-chips",
@@ -43814,6 +45380,370 @@
    ]
   },
   {
+   "date": "2026-12-10",
+   "broker": "GS",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$200",
+   "to": "$180",
+   "detail": "Goldman Sachs cut its Adobe target to $180 from $200.",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Adobe price target lowered to $180 from $200 at Goldman Sachs - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/adobe-price-target-lowered-to-180-from-200-at-goldman-sachs-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Adobe (ADBE) Stock Forecast & Analyst Price Targets",
+     "url": "https://www.tipranks.com/stocks/adbe/forecast",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "JPM",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$270",
+   "to": "$250",
+   "detail": "JPMorgan cut its Adobe target to $250 from $270.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe (ADBE) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/adbe/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "BAC",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$220",
+   "to": "$185",
+   "detail": "Bank of America cut its Adobe target to $185 from $220.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "These Analysts Slash Their Forecasts On Adobe After Q4 Results - Adobe (NASDAQ:ADBE)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64027013/these-analysts-slash-their-forecasts-on-adobe-after-q4-results",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "CITI",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$207",
+   "to": "$183",
+   "detail": "Citi cut its Adobe target to $183 from $207.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe (ADBE) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/adbe/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "MS",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$240",
+   "to": "$210",
+   "detail": "Morgan Stanley cut its Adobe target to $210 from $240.",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Adobe Stock (ADBE): Why Morgan Stanley Says to Sell Ahead of Q4 Earnings Tomorrow - TipRanks.com",
+     "url": "https://www.tipranks.com/news/adobe-stock-adbe-why-morgan-stanley-says-to-sell-ahead-of-q4-earnings-tomorrow",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "UBS",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$255",
+   "to": "$220",
+   "detail": "UBS cut its Adobe target to $220 from $255.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "ADBE Price Target Lowered by UBS to $220, Neutral Rating Kept",
+     "url": "https://www.gurufocus.com/news/9251045/adbe-price-target-lowered-by-ubs-to-220-neutral-rating-kept",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "DB",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$260",
+   "to": "$220",
+   "detail": "Deutsche Bank cut its Adobe target to $220 from $260.",
+   "sources": [
+    {
+     "label": "MarketScreener",
+     "title": "Adobe Inc.: Target Price Consensus and Analysts Recommendations",
+     "url": "https://in.marketscreener.com/quote/stock/ADOBE-INC-4844/consensus/",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "JEF",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$250",
+   "to": "$225",
+   "detail": "Jefferies cut its Adobe target to $225 from $250.",
+   "sources": [
+    {
+     "label": "Proactive Investors",
+     "title": "",
+     "url": "https://proactiveinvestors.com/companies/news/1103345",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "EVR",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$250",
+   "to": "$225",
+   "detail": "Evercore ISI cut its Adobe target to $225 from $250.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe (ADBE) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/adbe/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "RBC",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$280",
+   "to": "$240",
+   "detail": "RBC Capital Markets cut its Adobe target to $240 from $280.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "RBC Capital cuts Adobe stock price target to $240 from $280 on weak results",
+     "url": "https://www.investing.com/news/analyst-ratings/rbc-capital-cuts-adobe-stock-price-target-to-240-from-280-on-weak-results-93CH-5079753",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "ADBE Outperform Maintained by RBC Capital, Price Target Cut to $240",
+     "url": "https://www.gurufocus.com/news/9250198/adbe-outperform-maintained-by-rbc-capital-price-target-cut-to-240",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "MIZ",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$260",
+   "to": "$220",
+   "detail": "Mizuho cut its Adobe target to $220 from $260.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe (ADBE) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/adbe/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "COWN",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$245",
+   "to": "$220",
+   "detail": "TD Cowen cut its Adobe target to $220 from $245.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Adobe stock price target cut by TD Cowen to $220 on AI disruption fears",
+     "url": "https://www.investing.com/news/analyst-ratings/adobe-stock-price-target-cut-by-td-cowen-to-220-on-ai-disruption-fears-93CH-5078716",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "PIPR",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$250",
+   "to": "$230",
+   "detail": "Piper Sandler cut its Adobe target to $230 from $250.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Adobe stock price target cut by Piper Sandler to $230 on weak ARR, soft outlook",
+     "url": "https://www.investing.com/news/analyst-ratings/adobe-stock-price-target-cut-by-piper-sandler-to-230-on-weak-arr-soft-outlook-93CH-5079697",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "ADBE Price Target Lowered by Piper Sandler to $230",
+     "url": "https://www.gurufocus.com/news/9249631/adbe-price-target-lowered-by-piper-sandler-to-230",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "STIF",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$225",
+   "to": "$200",
+   "detail": "Stifel cut its Adobe target to $200 from $225.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Adobe (ADBE) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/adbe/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "BAIRD",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$250",
+   "to": "$215",
+   "detail": "Baird cut its Adobe target to $215 from $250.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Adobe stock price target cut to $215 by Baird on weak FY’27 guidance",
+     "url": "https://www.investing.com/news/analyst-ratings/adobe-stock-price-target-cut-to-215-by-baird-on-weak-fy27-guidance-93CH-5079108",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "ADBE Price Target Lowered by Baird to $215, Neutral Rating Kept",
+     "url": "https://www.gurufocus.com/news/9250190/adbe-price-target-lowered-by-baird-to-215-neutral-rating-kept",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "BMO",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ADBE",
+   "company": "Adobe",
+   "from": "$270",
+   "to": "$220",
+   "detail": "BMO Capital Markets cut its Adobe target to $220 from $270.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "BMO cuts Adobe stock price target to $220 on growth challenges",
+     "url": "https://www.investing.com/news/analyst-ratings/bmo-cuts-adobe-stock-price-target-to-220-on-growth-challenges-93CH-5079735",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "broker": "BNP",
    "list": null,
@@ -44229,7 +46159,7 @@
    "company": null,
    "from": null,
    "to": null,
-   "detail": "Citi named ASMPT, JCET and Montage Technology among its top picks as China turns to home-grown chips.",
+   "detail": "Citi named ASMPT, JCET and Montage Technology among its top picks as China turns to homegrown chips.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -44921,7 +46851,7 @@
    "company": "Comet",
    "from": "CHF550",
    "to": "CHF440",
-   "detail": "Deutsche Bank cut its Comet target to CHF440 from CHF550.",
+   "detail": "Deutsche Bank cut its Comet target to CHF 440 from CHF 550.",
    "sources": [
     {
      "label": "Investing.com",
@@ -44971,34 +46901,6 @@
      "title": "BTIG raises Price Target on Palo Alto Networks to $517 from $442, Maintains Buy Rating",
      "url": "https://trendonify.com/news/ratings/btig-raises-price-target-on-palo-alto-networks-to-517-from-442-maintains-buy-rating-062643",
      "date": null,
-     "type": "aggregator"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "broker": "DB",
-   "list": null,
-   "sector": "equipment",
-   "type": "target-cut",
-   "ticker": "COTN.SW",
-   "company": "Comet",
-   "from": "CHF 550",
-   "to": "CHF 440",
-   "detail": "Deutsche Bank cut its Comet target to CHF 440 from CHF 550.",
-   "sources": [
-    {
-     "label": "Investing.com",
-     "title": "Deutsche Bank sees chip stocks entering digestion phase after AI overheating",
-     "url": "https://www.investing.com/news/stock-market-news/deutsche-bank-sees-chip-stocks-entering-digestion-phase-after-ai-overheating-5067069",
-     "date": "2026-12-04",
-     "type": "press"
-    },
-    {
-     "label": "Futu News",
-     "title": "Deutsche Bank—2027 Outlook for European Semiconductor Technology Hardware: A Year of \"Clearing Backlogs\"",
-     "url": "https://news.futunn.com/en/post/1006620320/deutsche-bank-2027-outlook-for-european-semiconductor-technology-hardware-a",
-     "date": "2026-12-07",
      "type": "aggregator"
     }
    ]
@@ -45273,6 +47175,412 @@
      "url": "https://www.tipranks.com/news/the-fly/snowflake-price-target-raised-to-445-from-426-at-jpmorgan-thefly-news",
      "date": null,
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "GS",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$271",
+   "to": "$233",
+   "detail": "Goldman Sachs cut its Salesforce target to $233 from $271.",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Salesforce price target lowered to $233 from $271 at Goldman Sachs - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/salesforce-price-target-lowered-to-233-from-271-at-goldman-sachs-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "JPM",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$265",
+   "to": "$260",
+   "detail": "JPMorgan cut its Salesforce target to $260 from $265.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce (CRM) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/CRM/analyst-ratings",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Salesforce price target lowered to $260 from $265 at JPMorgan - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/salesforce-price-target-lowered-to-260-from-265-at-jpmorgan-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "BAC",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$285",
+   "to": "$265",
+   "detail": "Bank of America cut its Salesforce target to $265 from $285.",
+   "sources": [
+    {
+     "label": "MarketScreener",
+     "title": "BofA Securities Adjusts Salesforce Price Target to $265 From $285, Maintains Buy Rating",
+     "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-salesforce-price-target-to-265-from-285-maintains-buy-rating-ce7851dddf8df625",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Salesforce price target lowered to $265 from $285 at BofA - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/salesforce-price-target-lowered-to-265-from-285-at-bofa-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "BERN",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$195",
+   "to": "$174",
+   "detail": "Bernstein cut its Salesforce target to $174 from $195.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "CRM Underperform Maintained by Bernstein, Target Cut to $174",
+     "url": "https://www.gurufocus.com/news/9237538/crm-underperform-maintained-by-bernstein-target-cut-to-174",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "UBS",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$260",
+   "to": "$222",
+   "detail": "UBS cut its Salesforce target to $222 from $260.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce Shares Tank Despite Q3 Beat, Analysts Say There's ‘Little To Show’ In AI Revenue - Salesforce",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63837427/salesforce-shares-tank-despite-q3-beat-analysts-say-theres-little-to-show-in-ai-revenue",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "BARC",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$276",
+   "to": "$237",
+   "detail": "Barclays cut its Salesforce target to $237 from $276.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "Barclays Cuts Salesforce (CRM) Price Target to $237, Keeps Overweight Rating",
+     "url": "https://www.gurufocus.com/news/9237259/barclays-cuts-salesforce-crm-price-target-to-237-keeps-overweight-rating",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Barclays cuts Salesforce target, disagrees with post-earnings selloff - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/barclays-cuts-salesforce-target-disagrees-with-post-earnings-selloff-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "JEF",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$300",
+   "to": "$230",
+   "detail": "Jefferies cut its Salesforce target to $230 from $300.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce (CRM) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/CRM/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "MIZ",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$280",
+   "to": "$240",
+   "detail": "Mizuho cut its Salesforce target to $240 from $280.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce Shares Tank Despite Q3 Beat, Analysts Say There's ‘Little To Show’ In AI Revenue - Salesforce",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63837427/salesforce-shares-tank-despite-q3-beat-analysts-say-theres-little-to-show-in-ai-revenue",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "COWN",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$275",
+   "to": "$250",
+   "detail": "TD Cowen cut its Salesforce target to $250 from $275.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Salesforce stock price target cut to $250 from $275 by TD Cowen on mixed 4Q guide",
+     "url": "https://www.investing.com/news/analyst-ratings/salesforce-stock-price-target-cut-to-250-from-275-by-td-cowen-on-mixed-4q-guide-93CH-5064747",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "aktiencheck.de",
+     "title": "Salesforce Stock Forecast 2027: Earnings Expected to Decline",
+     "url": "https://aktiencheck.de/en/artikel/salesforce-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "NEED",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$400",
+   "to": "$250",
+   "detail": "Needham cut its Salesforce target to $250 from $400.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "These Analysts Slash Their Forecasts On Salesforce After Q3 Results - Salesforce (NYSE:CRM)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63821617/these-analysts-slash-their-forecasts-on-salesforce-after-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "CRM Price Target Lowered by Needham to $250",
+     "url": "https://www.gurufocus.com/news/9237099/crm-price-target-lowered-by-needham-to-250",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "PIPR",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$280",
+   "to": "$230",
+   "detail": "Piper Sandler cut its Salesforce target to $230 from $280.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "These Analysts Slash Their Forecasts On Salesforce After Q3 Results - Salesforce (NYSE:CRM)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63821617/these-analysts-slash-their-forecasts-on-salesforce-after-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "CRM Maintained Overweight at Piper Sandler; Target Cut to $230",
+     "url": "https://www.gurufocus.com/news/9237100/crm-maintained-overweight-at-piper-sandler-target-cut-to-230",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "BAIRD",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$300",
+   "to": "$220",
+   "detail": "Baird cut its Salesforce target to $220 from $300.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "CRM Price Target Cut by Baird to $220 -- Outperform Rating Kept",
+     "url": "https://www.gurufocus.com/news/9237528/crm-price-target-cut-by-baird-to-220-outperform-rating-kept",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "TIKR",
+     "title": "Salesforce Keeps Sliding: Why Guggenheim Sees 64% Upside",
+     "url": "https://www.tikr.com/blog/salesforce-keeps-sliding-why-guggenheim-sees-64-upside",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "BMO",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$285",
+   "to": "$200",
+   "detail": "BMO Capital Markets cut its Salesforce target to $200 from $285.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce (CRM) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/CRM/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Salesforce price target lowered to $200 from $285 at BMO Capital - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/salesforce-price-target-lowered-to-200-from-285-at-bmo-capital-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "STIF",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$300",
+   "to": "$260",
+   "detail": "Stifel cut its Salesforce target to $260 from $300.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Salesforce (CRM) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/CRM/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Salesforce price target lowered to $260 from $300 at Stifel - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/salesforce-price-target-lowered-to-260-from-300-at-stifel-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "TRST",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$275",
+   "to": "$240",
+   "detail": "Truist Securities cut its Salesforce target to $240 from $275.",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Salesforce price target lowered to $240 from $275 at Truist - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/salesforce-price-target-lowered-to-240-from-275-at-truist-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "aktiencheck.de",
+     "title": "Salesforce Stock Forecast 2027: Earnings Expected to Decline",
+     "url": "https://aktiencheck.de/en/artikel/salesforce-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "OPCO",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$275",
+   "to": "$225",
+   "detail": "Oppenheimer cut its Salesforce target to $225 from $275.",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "Salesforce Stock Forecast 2027: Earnings Expected to Decline",
+     "url": "https://aktiencheck.de/en/artikel/salesforce-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -45942,6 +48250,265 @@
    "sector": "memory"
   },
   {
+   "date": "2026-11-25",
+   "broker": "BAC",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "WDAY",
+   "company": "Workday",
+   "from": "$205",
+   "to": "$190",
+   "detail": "Bank of America cut its Workday target to $190 from $205.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Workday (WDAY) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/WDAY/price-targets?finance-key=marketwatch",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "broker": "CITI",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "WDAY",
+   "company": "Workday",
+   "from": "$201",
+   "to": "$188",
+   "detail": "Citi cut its Workday target to $188 from $201.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Workday Analysts Lower Their Forecasts After Q3 Results - Workday (NASDAQ:WDAY)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63638472/workday-analysts-lower-their-forecasts-after-q3-results",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "broker": "BERN",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "WDAY",
+   "company": "Workday",
+   "from": "$238",
+   "to": "$239",
+   "detail": "Bernstein raised its Workday target to $239 from $238.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Bernstein SocGen raises Workday stock price target to $239 on AI outlook",
+     "url": "https://www.investing.com/news/analyst-ratings/bernstein-socgen-raises-workday-stock-price-target-to-239-on-ai-outlook-93CH-5051022",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "broker": "MS",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "WDAY",
+   "company": "Workday",
+   "from": "$180",
+   "to": "$175",
+   "detail": "Morgan Stanley cut its Workday target to $175 from $180.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Workday stock price target cut to $175 by Morgan Stanley on slowing growth",
+     "url": "https://www.investing.com/news/analyst-ratings/workday-stock-price-target-cut-to-175-by-morgan-stanley-on-slowing-growth-93CH-5050281",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Futu News",
+     "title": "Morgan Stanley: Workday (WDAY.US) reported strong Q3 results, but AI is yet to drive overall growth; target price lowered to $175",
+     "url": "https://news.futunn.com/en/post/1005690599/morgan-stanley-workday-wdayus-reported-strong-q3-results-but-ai",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "broker": "DB",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "WDAY",
+   "company": "Workday",
+   "from": "$220",
+   "to": "$195",
+   "detail": "Deutsche Bank cut its Workday target to $195 from $220.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "WDAY Maintained by Deutsche Bank -- Price Target Lowered to $195",
+     "url": "https://www.gurufocus.com/news/9220664/wday-maintained-by-deutsche-bank-price-target-lowered-to-195",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "broker": "EVR",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "WDAY",
+   "company": "Workday",
+   "from": "$160",
+   "to": "$205",
+   "detail": "Evercore ISI raised its Workday target to $205 from $160.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Evercore ISI raises Workday stock price target to $205 on AI gains",
+     "url": "https://ca.investing.com/news/stock-market-news/evercore-isi-raises-workday-stock-price-target-to-205-on-ai-gains-93CH-4980375",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "broker": "RBC",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "WDAY",
+   "company": "Workday",
+   "from": "$240",
+   "to": "$210",
+   "detail": "RBC Capital Markets cut its Workday target to $210 from $240.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Workday stock price target cut to $210 from $240 by RBC Capital on guide",
+     "url": "https://www.investing.com/news/analyst-ratings/workday-stock-price-target-cut-to-210-from-240-by-rbc-capital-on-guide-93CH-5050966",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Workday price target lowered to $210 from $240 at RBC Capital - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/workday-price-target-lowered-to-210-from-240-at-rbc-capital-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "broker": "MIZ",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "WDAY",
+   "company": "Workday",
+   "from": "$210",
+   "to": "$200",
+   "detail": "Mizuho cut its Workday target to $200 from $210.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Mizuho cuts Workday stock price target to $200 on growth deceleration",
+     "url": "https://www.investing.com/news/analyst-ratings/mizuho-cuts-workday-stock-price-target-to-200-on-growth-deceleration-93CH-5050413",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Benzinga",
+     "title": "Workday Analysts Lower Their Forecasts After Q3 Results - Workday (NASDAQ:WDAY)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63638472/workday-analysts-lower-their-forecasts-after-q3-results",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "broker": "COWN",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "WDAY",
+   "company": "Workday",
+   "from": "$210",
+   "to": "$190",
+   "detail": "TD Cowen cut its Workday target to $190 from $210.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Workday stock price target cut to $190 by TD Cowen on softer outlook",
+     "url": "https://www.investing.com/news/analyst-ratings/workday-stock-price-target-cut-to-190-by-td-cowen-on-softer-outlook-93CH-5050225",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "broker": "PIPR",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "WDAY",
+   "company": "Workday",
+   "from": "$190",
+   "to": "$185",
+   "detail": "Piper Sandler cut its Workday target to $185 from $190.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Piper Sandler cuts Workday stock price target to $185 on tough comps",
+     "url": "https://www.investing.com/news/analyst-ratings/piper-sandler-cuts-workday-stock-price-target-to-185-on-tough-comps-93CH-5050933",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "broker": "BMO",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "WDAY",
+   "company": "Workday",
+   "from": "$230",
+   "to": "$215",
+   "detail": "BMO Capital Markets cut its Workday target to $215 from $230.",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Workday price target lowered to $215 from $230 at BMO Capital - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/workday-price-target-lowered-to-215-from-230-at-bmo-capital-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "WDAY Maintained by BMO Capital -- Price Target Lowered to $215",
+     "url": "https://www.gurufocus.com/news/9220138/wday-maintained-by-bmo-capital-price-target-lowered-to-215",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-11-24",
    "broker": "MS",
    "list": "ms-china-focus",
@@ -46113,6 +48680,27 @@
      "url": "https://www.cnbc.com/2026/11/24/tuesday-wall-street-calls-like-nvidia-anthropic.html",
      "date": "2026-11-24",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "broker": "UBS",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$140",
+   "to": "$100",
+   "detail": "UBS cut its ServiceNow target to $100 from $140.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "NOW Maintained by UBS -- Price Target Lowered to $100.00",
+     "url": "https://www.gurufocus.com/news/9217824/now-maintained-by-ubs-price-target-lowered-to-10000",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -46470,6 +49058,34 @@
      "url": "https://www.cnbc.com/2026/11/23/nvidia-has-reinstated-ceo-jensen-huang-analysts-upgraded-the-stock.html",
      "date": "2026-11-23",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "broker": "CITI",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRM",
+   "company": "Salesforce",
+   "from": "$263",
+   "to": "$198",
+   "detail": "Citi cut its Salesforce target to $198 from $263.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "Citi Cuts Salesforce (CRM) Price Target Amid Growth Concerns Ahead of Q3 Earnings",
+     "url": "https://www.gurufocus.com/news/9214888/citi-cuts-salesforce-crm-price-target-amid-growth-concerns-ahead-of-q3-earnings",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Stocktwits",
+     "title": "CRM Stock Eyes 4-Month Low On Weak Q4 Outlook: Needham Says It's 'Clearly Going To Pressure Shares’",
+     "url": "https://stocktwits.com/news-articles/markets/equity/crm-stock-eyes-4-month-low-after-q4-outlook-prompts-wall-street-price-target-cuts-citi-warns-of-increased-uncertainty-into-fy-28/cN55oyeR9Ab",
+     "date": null,
+     "type": "social"
     }
    ]
   },
@@ -47757,7 +50373,7 @@
    "company": "Nvidia",
    "from": "Outperform",
    "to": "Market Perform",
-   "detail": "William Blair cut Nvidia to Market Perform from Outperform, citing closer scrutiny and a possible gap at the top.",
+   "detail": "William Blair cut Nvidia to Market Perform from Outperform, citing closer scrutiny and a possible leadership gap.",
    "sources": [
     {
      "label": "CNBC",
@@ -49575,6 +52191,216 @@
    ]
   },
   {
+   "date": "2026-10-29",
+   "broker": "JPM",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$150",
+   "to": "$160",
+   "detail": "JPMorgan raised its ServiceNow target to $160 from $150.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "ServiceNow (NOW) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NOW/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "CITI",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$170",
+   "to": "$157",
+   "detail": "Citi cut its ServiceNow target to $157 from $170.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "ServiceNow (NOW) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NOW/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "BARC",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$160",
+   "to": "$152",
+   "detail": "Barclays cut its ServiceNow target to $152 from $160.",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "ServiceNow price target lowered to $152 from $160 at Barclays - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/servicenow-price-target-lowered-to-152-from-160-at-barclays-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "NOW Maintained by Barclays -- Price Target Lowered to $152",
+     "url": "https://www.gurufocus.com/news/9151898/now-maintained-by-barclays-price-target-lowered-to-152",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "JEF",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$140",
+   "to": "$145",
+   "detail": "Jefferies raised its ServiceNow target to $145 from $140.",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Is ServiceNow Stock (NOW) a Buy on Today’s Nearly 26% Fall? - TipRanks.com",
+     "url": "https://www.tipranks.com/news/is-servicenow-stock-now-a-buy-on-todays-nearly-26-fall",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "RBC",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$176",
+   "to": "$165",
+   "detail": "RBC Capital Markets cut its ServiceNow target to $165 from $176.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "ServiceNow (NOW) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NOW/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "NOW Maintained by RBC Capital -- Price Target Lowered to $165",
+     "url": "https://www.gurufocus.com/news/9152961/now-maintained-by-rbc-capital-price-target-lowered-to-165",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "MIZ",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$170",
+   "to": "$165",
+   "detail": "Mizuho cut its ServiceNow target to $165 from $170.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Mizuho cuts ServiceNow stock price target on revenue guidance miss",
+     "url": "https://www.investing.com/news/analyst-ratings/mizuho-cuts-servicenow-stock-price-target-on-revenue-guidance-miss-93CH-4982245",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "COWN",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$165",
+   "to": "$160",
+   "detail": "TD Cowen cut its ServiceNow target to $160 from $165.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "ServiceNow (NOW) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NOW/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "TRST",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$180",
+   "to": "$150",
+   "detail": "Truist Securities cut its ServiceNow target to $150 from $180.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Truist cuts ServiceNow stock price target on softer guidance",
+     "url": "https://www.investing.com/news/analyst-ratings/truist-cuts-servicenow-stock-price-target-on-softer-guidance-93CH-4981901",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "AI Stock Wire",
+     "title": "ServiceNow (NOW) stock falls 27% in worst day ever",
+     "url": "https://aistockwire.com/blog/servicenow-now-q3-2026-earnings-crpo-outlook-shares-fall-october-2026",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "BTIG",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$170",
+   "to": "$150",
+   "detail": "BTIG cut its ServiceNow target to $150 from $170.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "ServiceNow (NOW) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NOW/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-10-28",
    "broker": "DAIW",
    "list": null,
@@ -50480,7 +53306,7 @@
    "company": "Manhattan Associates",
    "from": "Equal-weight",
    "to": "Overweight",
-   "detail": "Morgan Stanley upgraded Manhattan Associates to Overweight from Equal-weight. It is now one of its 2027 software picks.",
+   "detail": "Morgan Stanley upgraded Manhattan Associates to Overweight from Equal-weight, and in December made it one of its 2027 software picks.",
    "sources": [
     {
      "label": "CNBC",
@@ -50501,7 +53327,7 @@
    "company": "Tyler Technologies",
    "from": "Equal Weight",
    "to": "Overweight",
-   "detail": "Wells Fargo upgraded Tyler Technologies to Overweight from Equal Weight. It is now one of its 2027 software picks.",
+   "detail": "Wells Fargo upgraded Tyler Technologies to Overweight from Equal Weight, and in December made it one of its 2027 software picks.",
    "sources": [
     {
      "label": "CNBC",
@@ -50816,7 +53642,7 @@
    "company": "Lattice Semiconductor",
    "from": null,
    "to": null,
-   "detail": "William Blair started Lattice Semiconductor at Outperform. It is now its chip pick for 2027.",
+   "detail": "William Blair started Lattice Semiconductor at Outperform, and in December named it its chip pick for 2027.",
    "sources": [
     {
      "label": "CNBC",

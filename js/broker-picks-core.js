@@ -233,8 +233,37 @@
     }).sort((a, b) => b.date.localeCompare(a.date) || a.broker.localeCompare(b.broker));
   }
 
+  // After results, many brokers move one stock's target on the same day. Three or more such moves become one row that holds them.
+  const PLAIN_MOVE = /^[^.]+ (?:cut|raised) its [^.]+ target to .+ from .+\.$/;
+  const FOLD_FROM = 3;
+  const digits = text => Number(String(text).replace(/[^\d.]/g, ''));
+  function foldMoves(rows) {
+    const keyOf = c => (c.type.startsWith('target-') && c.ticker && c.from && c.to && PLAIN_MOVE.test(c.detail)
+      ? [c.date, companyKey(c.ticker), String(c.to).replace(/[\d.,\s]/g, '')].join(' ') : null);
+    const groups = new Map();
+    for (const c of rows) {
+      const key = keyOf(c);
+      if (key) groups.set(key, [...(groups.get(key) || []), c]);
+    }
+    const done = new Set();
+    return rows.flatMap(c => {
+      const key = keyOf(c);
+      const moves = groups.get(key);
+      if (!moves || moves.length < FOLD_FROM) return [c];
+      if (done.has(key)) return [];
+      done.add(key);
+      const sorted = [...moves].sort((a, b) => digits(b.to) - digits(a.to));
+      const raised = moves.filter(m => m.type === 'target-raised').length;
+      const cut = moves.length - raised;
+      const [high, low] = [sorted[0].to, sorted[sorted.length - 1].to];
+      const what = raised && cut ? `moved their ${c.company} targets, ${raised} up and ${cut} down` : `${cut ? 'cut' : 'raised'} their ${c.company} targets`;
+      return [{ date: c.date, ticker: c.ticker, company: c.company, type: raised && cut ? 'target-moved' : c.type, moves: sorted,
+        detail: `${moves.length} brokers ${what}. The new ones ${high === low ? `are all ${high}` : `run from ${low} to ${high}`}.` }];
+    });
+  }
+
   return {
     SECTORS, SECTOR_LABEL, ORDER_NOTE, firsts, orderNote, STRENGTH_LABEL, CHANGE_LABEL, SAME_COMPANY,
-    companyKey, money, day, daysBetween, isCovered, isTech, isFirst, orderedPicks, byBroker, byStock, targetRange, changeLog, lastChange,
+    companyKey, money, day, daysBetween, isCovered, isTech, isFirst, orderedPicks, byBroker, byStock, targetRange, changeLog, foldMoves, lastChange,
   };
 });

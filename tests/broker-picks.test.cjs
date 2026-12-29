@@ -135,6 +135,25 @@ test('the change log runs newest first and follows the filters', () => {
   assert.equal(Core.lastChange(DATA, 'CCC'), null);
 });
 
+test('three or more brokers moving one target on one day share a row, and nothing is lost in it', () => {
+  const usd = n => `$${n.toLocaleString('en-US')}`;
+  const move = (broker, to, from, extra = {}) => ({ date: '2026-12-10', broker, type: to > from ? 'target-raised' : 'target-cut', ticker: 'ADBE', company: 'Adobe', from: usd(from), to: usd(to),
+    detail: `${broker} ${to > from ? 'raised' : 'cut'} its Adobe target to ${usd(to)} from ${usd(from)}.`, sources: src, ...extra });
+  const other = { date: '2026-12-10', broker: 'DDD', type: 'downgrade', ticker: 'ADBE', company: 'Adobe', from: 'Buy', to: 'Hold', detail: 'Delta cut Adobe to Hold.', sources: src };
+  const [row, kept, ...rest] = Core.foldMoves([move('AAA', 180, 200), other, move('BBB', 250, 270), move('CCC', 1100, 1200)]);
+  assert.deepEqual(rest, []);
+  assert.equal(row.detail, '3 brokers cut their Adobe targets. The new ones run from $180 to $1,100.');
+  assert.equal(row.type, 'target-cut');
+  assert.deepEqual(row.moves.map(m => m.broker), ['CCC', 'BBB', 'AAA']); // highest new target first
+  assert.equal(kept, other);
+  assert.equal(Core.foldMoves([move('AAA', 180, 200), move('BBB', 210, 200), move('CCC', 180, 200)])[0].detail, '3 brokers moved their Adobe targets, 1 up and 2 down. The new ones run from $180 to $210.');
+  assert.equal(Core.foldMoves([move('AAA', 180, 200), move('BBB', 180, 210), move('CCC', 180, 220)])[0].detail, '3 brokers cut their Adobe targets. The new ones are all $180.');
+  assert.equal(Core.foldMoves([move('AAA', 180, 200), move('BBB', 180, 210)]).length, 2); // two stay as they are
+  assert.equal(Core.foldMoves([move('AAA', 180, 200), move('BBB', 180, 210), move('CCC', 180, 220, { date: '2026-12-11' })]).length, 3); // another day
+  assert.equal(Core.foldMoves([move('AAA', 180, 200), move('BBB', 180, 210), move('CCC', 1800, 2200, { to: 'NT$1,800', from: 'NT$2,200' })]).length, 3); // another currency
+  assert.equal(Core.foldMoves([move('AAA', 180, 200), move('BBB', 180, 210), move('CCC', 180, 220, { detail: 'Gamma called Adobe a top pick and raised its target to $180 from $170.' })]).length, 3); // it says more than the move
+});
+
 test('prices and days read the way a person writes them', () => {
   assert.equal(Core.money(470, 'USD'), '$470');
   assert.equal(Core.money(1100, 'USD'), '$1,100');

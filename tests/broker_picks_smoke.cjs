@@ -213,6 +213,26 @@ const noSidewaysScroll = page => page.evaluate(() => document.documentElement.sc
     await long.context().close();
     dataset = JSON.stringify(DATASET);
   });
+  await check('several brokers moving one target on one day share a row that opens to each move', async () => {
+    const entry = DATASET.changes[1];
+    const moves = [['AAA', 'Alpha Securities', 470], ['BBB', 'Beta Bank', 510], ['CCC', 'Gamma Research', 450]]
+      .map(([broker, name, to]) => ({ ...entry, broker, to: `$${to}`, detail: `${name} cut its Broadcom target to $${to} from $520.` }));
+    dataset = JSON.stringify({ ...DATASET, changes: [...moves, DATASET.changes[2]] });
+    const folded = await open({}, `${base}#changes`);
+    const row = folded.locator('.changes-table tbody tr').first();
+    assert.equal(await folded.locator('.changes-table tbody tr').count(), 2);
+    assert.equal(await folded.locator('#results-count').textContent(), '4 changes'); // every move still counts
+    assert.equal(await row.locator('th').textContent(), '3 brokers');
+    assert.match(await row.locator('summary').textContent(), /^Targets cut 3 brokers cut their Broadcom targets\. The new ones run from \$450 to \$510\.$/);
+    assert.equal(await row.locator('.moves li').first().isVisible(), false);
+    await row.locator('summary').click();
+    assert.deepEqual((await texts(folded, '.moves li')).map(t => t.split('.')[0]), ['Beta Bank cut its Broadcom target to $510 from $520', 'Alpha Securities cut its Broadcom target to $470 from $520', 'Gamma Research cut its Broadcom target to $450 from $520']);
+    assert.equal(await row.locator('.moves li a').count(), 3); // each with its own source
+    await folded.locator('#view-brokers').click();
+    assert.match((await texts(folded, '#latest li'))[0], /3 brokers cut their Broadcom targets/);
+    await folded.context().close();
+    dataset = JSON.stringify(DATASET);
+  });
   await check('a long change log starts with its newest 60 rows and opens in full', async () => {
     const entry = DATASET.changes[1];
     dataset = JSON.stringify({ ...DATASET, changes: Array.from({ length: 75 }, (_, i) => ({ ...entry, detail: `Entry ${i + 1}.` })) });

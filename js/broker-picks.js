@@ -47,7 +47,7 @@
   }
   const rankMark = pick => (pick.rank ? `<span class="rank" title="Number ${pick.rank} in the broker's order">${pick.rank}</span>` : '');
   const firstRows = (rows, name) => (fullTables.has(name) ? rows : rows.slice(0, FIRST_ROWS));
-  const showAllButton = (rows, name) => (firstRows(rows, name).length < rows.length ? `<button type="button" class="show-all" data-show-all="${name}">Show all ${rows.length}</button>` : '');
+  const showAllButton = (rows, name, total = rows.length) => (firstRows(rows, name).length < rows.length ? `<button type="button" class="show-all" data-show-all="${name}">Show all ${total}</button>` : '');
   const filters = () => ({ sector: $('filter-sector').value, broker: $('filter-broker').value, coverage: $('filter-stocks').value === 'coverage', query: $('search').value });
 
   // ---- by broker ----
@@ -132,7 +132,7 @@
       if (rows.length) title += ' in tech'; else rows = recent('any');
     }
     $('latest').hidden = view !== 'brokers' || !rows.length;
-    $('latest').innerHTML = rows.length ? `<h3>${title}</h3><ul>${rows.slice(0, 3).map(c => `<li><time datetime="${escape(c.date)}">${escape(day(c.date))}</time><span>${escape(c.detail)}</span></li>`).join('')}</ul><button type="button" class="text-button" data-view="changes">All changes</button>` : '';
+    $('latest').innerHTML = rows.length ? `<h3>${title}</h3><ul>${Core.foldMoves(rows).slice(0, 3).map(c => `<li><time datetime="${escape(c.date)}">${escape(day(c.date))}</time><span>${escape(c.detail)}</span></li>`).join('')}</ul><button type="button" class="text-button" data-view="changes">All changes</button>` : '';
   }
 
   // ---- by stock ----
@@ -183,20 +183,30 @@
     $('stock-detail').innerHTML = `<h2 id="stock-title">${escape(row.company)} <span class="model-id">${escape([...row.tickers].join(' · '))}</span>${row.covered ? ` ${star}` : ''}</h2>
       <p>${row.brokerCount ? `Preferred by ${plural(row.brokerCount, 'broker')}${row.firstCount ? `, first choice at ${row.firstCount}` : ''}.` : 'No tracked broker has it on a list.'}${ranges ? ` Targets: ${escape(ranges)}.` : ''}</p>
       <div class="table-scroll"><table class="data-table stock-table"><thead><tr><th scope="col">Broker</th><th scope="col">List</th><th scope="col">Target</th><th scope="col">Why</th><th scope="col">Source</th></tr></thead><tbody>${table}</tbody></table></div>
-      ${changes.length ? `<h3>Changes</h3><ul class="change-log">${changes.map(c => `<li><time datetime="${escape(c.date)}">${escape(day(c.date))}</time><span>${escape(c.detail)}</span></li>`).join('')}</ul>` : ''}`;
+      ${changes.length ? `<h3>Changes</h3><ul class="change-log">${Core.foldMoves(changes).map(c => `<li><time datetime="${escape(c.date)}">${escape(day(c.date))}</time><span>${changeText(c)}</span></li>`).join('')}</ul>` : ''}`;
     if (!$('stock-dialog').open) $('stock-dialog').showModal();
     $('stock-dialog').scrollTop = 0;
   }
 
   // ---- changes ----
+  // Several brokers' moves on one day open to a line each, with its source.
+  function changeText(c, tag = '') {
+    if (!c.moves) return `${tag}${escape(c.detail)}`;
+    return `<details class="moves"><summary>${tag}${escape(c.detail)}</summary><ul>${c.moves.map(m => `<li>${escape(m.detail)} ${sourceLinks(m.sources)}</li>`).join('')}</ul></details>`;
+  }
+  function changeTag(c) {
+    const label = Core.CHANGE_LABEL[c.type] || 'Target moved';
+    return `<span class="tag change-${escape(c.type)}">${escape(c.moves ? label.replace('Target', 'Targets') : label)}</span> `;
+  }
   function renderChanges() {
-    const rows = Core.changeLog(data, filters());
+    const all = Core.changeLog(data, filters());
+    const rows = Core.foldMoves(all);
     const brokers = new Map(data.brokers.map(b => [b.id, b]));
-    $('results-count').textContent = plural(rows.length, 'change');
+    $('results-count').textContent = plural(all.length, 'change');
     $('changes-panel').innerHTML = rows.length ? `<div class="table-scroll"><table class="data-table changes-table"><thead><tr><th scope="col">Date</th><th scope="col">Broker</th><th scope="col">Stock</th><th scope="col">What changed</th><th scope="col">Source</th></tr></thead><tbody>${firstRows(rows, 'changes').map(c => {
       const covered = c.ticker && Core.isCovered(data, c.ticker);
-      return `<tr><td class="cell-date"><time datetime="${escape(c.date)}">${escape(day(c.date))}</time></td><th scope="row">${escape(brokers.get(c.broker).name)}</th><td class="cell-stock">${c.ticker ? `<button type="button" class="row-title" data-stock="${escape(Core.companyKey(c.ticker))}"><b>${escape(isUsTicker(c.ticker) ? c.ticker : c.company)}</b>${covered ? `&nbsp;${star}` : ''}</button>` : '<span class="blank">List</span>'}</td><td class="cell-change"><span class="tag change-${escape(c.type)}">${escape(Core.CHANGE_LABEL[c.type] || c.type)}</span> ${escape(c.detail)}</td><td class="cell-source">${sourceLinks(c.sources)}</td></tr>`;
-    }).join('')}</tbody></table></div>${showAllButton(rows, 'changes')}` : '<p class="empty">No changes match these filters.</p>';
+      return `<tr><td class="cell-date"><time datetime="${escape(c.date)}">${escape(day(c.date))}</time></td><th scope="row">${escape(c.moves ? `${c.moves.length} brokers` : brokers.get(c.broker).name)}</th><td class="cell-stock">${c.ticker ? `<button type="button" class="row-title" data-stock="${escape(Core.companyKey(c.ticker))}"><b>${escape(isUsTicker(c.ticker) ? c.ticker : c.company)}</b>${covered ? `&nbsp;${star}` : ''}</button>` : '<span class="blank">List</span>'}</td><td class="cell-change">${changeText(c, changeTag(c))}</td><td class="cell-source">${c.moves ? '<span class="blank">With each move</span>' : sourceLinks(c.sources)}</td></tr>`;
+    }).join('')}</tbody></table></div>${showAllButton(rows, 'changes', all.length)}` : '<p class="empty">No changes match these filters.</p>';
   }
 
   // ---- page ----
