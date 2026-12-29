@@ -148,6 +148,11 @@ class RuleTests(unittest.TestCase):
             d['changes'].append({**d['changes'][0], 'date': '2026-12-20'})
         self.assertIn('newest to oldest', self.problems(add_newer_at_the_end))
 
+    def test_every_log_entry_belongs_to_a_sector(self):
+        self.assertEqual(self.problems(lambda d: d['changes'][0].update(list=None, sector='chips')), '')
+        self.assertIn('needs a sector', self.problems(lambda d: d['changes'][0].update(list=None)))
+        self.assertIn('needs a sector', self.problems(lambda d: d['changes'][0].update(list='gone')))
+
     def test_the_house_broker_is_not_tracked(self):
         self.assertIn('CLSA', self.problems(lambda d: d['brokers'].append({'id': 'CLSA', 'name': 'CLSA', 'short': 'CLSA'})))
 
@@ -200,6 +205,15 @@ class ChangeLogTests(unittest.TestCase):
         self.assertEqual(self.changes(cut), [
             ('target-cut', 'AVGO', '$500', '$470', '2026-12-22'),
             ('target-raised', 'TSM', '$520', '$560', '2026-12-23')])
+
+    def test_an_entry_carries_the_sector_of_its_stock(self):
+        new = example()
+        new['lists'][0]['picks'][0].update(target=470, previousTarget=500, targetDate='2026-12-22')
+        new['targets'][0].update(target=560, previousTarget=520, date='2026-12-23')
+        made = {c['ticker']: c['sector'] for c in broker_picks.changes_between(example(), new)}
+        self.assertEqual(made, {'AVGO': 'chips', 'TSM': broker_picks.home_sector(new, 'TSM')})
+        house = {'lists': [{'sector': 'all', 'picks': [pick('KO', 'Coca-Cola'), pick('NVDA', 'Nvidia')]}, {'sector': 'tech', 'picks': [pick('NVDA', 'Nvidia'), pick('ECHO', 'EchoStar')]}, {'sector': 'chips', 'picks': [pick('NVDA', 'Nvidia'), pick('2330.TW', 'TSMC')]}]}
+        self.assertEqual([broker_picks.home_sector(house, t) for t in ('KO', 'NVDA', 'ECHO', 'TSM', 'XYZ')], ['all', 'chips', 'tech', 'chips', 'all'])
 
     def test_a_target_found_for_the_first_time_is_not_a_change(self):
         self.assertEqual(self.changes(lambda d: d['lists'][0]['picks'][2].update(target=250, currency='USD', targetDate='2026-12-20')), [])

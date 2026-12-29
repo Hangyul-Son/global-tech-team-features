@@ -219,6 +219,9 @@ def problems(data, coverage=None):
             days.append(change['date'])
         if not change.get('detail'):
             found.append(f'{where}: needs a sentence')
+        # Without one it would show under every sector filter.
+        if change.get('sector') not in SECTORS and change.get('list') not in list_ids:
+            found.append(f'{where}: needs a sector, or the list it belongs to')
         found += source_problems(change.get('sources'), where, latest)
     if days != sorted(days, reverse=True):
         found.append('changes must run from newest to oldest')
@@ -241,6 +244,13 @@ def newest_target(entry):
     return entry.get('targetDate') or entry.get('date')
 
 
+def home_sector(data, ticker):
+    """The sector most lists put a stock in, leaving out house and mixed lists; 'all' when no technology list has it."""
+    held = [entry['sector'] for entry in data['lists'] for pick in entry['picks'] if company(pick['ticker']) == company(ticker)]
+    single = [s for s in held if s not in ('tech', 'all')]
+    return max(sorted(set(single)), key=single.count) if single else 'tech' if 'tech' in held else 'all'
+
+
 def changes_between(old, new):
     """What the brokers changed between two versions of the dataset, as change-log entries."""
     names = {b['id']: b['name'] for b in new['brokers']}
@@ -249,7 +259,7 @@ def changes_between(old, new):
     made = []
 
     def add(kind, entry, stock, detail, when, sources, was=None, now=None):
-        made.append({'date': when, 'broker': entry['broker'], 'list': entry.get('id'), 'type': kind,
+        made.append({'date': when, 'broker': entry['broker'], 'list': entry.get('id'), 'sector': entry['sector'], 'type': kind,
                      'ticker': stock and stock['ticker'], 'company': stock and stock['company'],
                      'from': was, 'to': now, 'detail': detail, 'sources': sources})
 
@@ -297,7 +307,7 @@ def changes_between(old, new):
     for target in new.get('targets', []):
         was = old_targets.get((target['broker'], target['ticker'], target['currency']))
         if was:
-            compare_target({'broker': target['broker'], 'id': None}, was, target, target['sources'])
+            compare_target({'broker': target['broker'], 'id': None, 'sector': home_sector(new, target['ticker'])}, was, target, target['sources'])
 
     known = {(c['broker'], c.get('ticker'), c['type'], c.get('to'), c['date']) for c in new.get('changes', [])}
     unique = {}

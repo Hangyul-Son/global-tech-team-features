@@ -324,7 +324,7 @@
    "partial": false,
    "size": 8,
    "strength": "single",
-   "conflict": "The exact day in mid-December is not shown. Meta's target is $860 on CNBC and $885 on one target tracker.",
+   "conflict": "The exact day in mid-December is not shown. CNBC's story on Meta's results still had Goldman's target at $860; two other reports show it going to $885 that day.",
    "sources": [
     {
      "label": "CNBC",
@@ -440,6 +440,13 @@
      "sources": [
       {
        "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/10/30/amazon-earnings-analysts-stock.html",
+       "date": "2026-10-30",
+       "type": "press"
+      },
+      {
+       "label": "CNBC",
        "title": "This hyperscaler made Goldman Sachs' list of top picks for October",
        "url": "https://www.cnbc.com/2026/10/02/goldman-sachs-list-of-top-picks-for-october.html",
        "date": "2026-10-02",
@@ -449,13 +456,6 @@
        "label": "TheStreet",
        "title": "",
        "url": "https://www.thestreet.com/investing/stocks/goldman-sachs-amazon-stock-370-target",
-       "date": null,
-       "type": "press"
-      },
-      {
-       "label": "FX168",
-       "title": "高盛公布2027年八大首选互联网股，Uber、SpaceX及亚马逊位列前三",
-       "url": "https://www.fx168news.com/article/1127404",
        "date": null,
        "type": "press"
       }
@@ -571,20 +571,13 @@
      "ticker": "META",
      "company": "Meta",
      "rating": "Buy",
-     "target": 860,
+     "target": 885,
      "currency": "USD",
-     "previousTarget": 725,
+     "previousTarget": 860,
      "targetDate": "2026-10-22",
      "analyst": "Eric Sheridan",
      "reason": "Core business momentum and early signs that AI spending pays off at scale support a positive risk/reward view.",
      "sources": [
-      {
-       "label": "CNBC",
-       "title": "Meta Platforms beat the Street. Here's why analysts are bullish on the stock",
-       "url": "https://www.cnbc.com/2026/10/22/meta-platforms-beat-the-street-heres-why-analysts-are-bullish-on-the-stock.html",
-       "date": "2026-10-22",
-       "type": "press"
-      },
       {
        "label": "FX168",
        "title": "高盛公布2027年八大首选互联网股，Uber、SpaceX及亚马逊位列前三",
@@ -593,11 +586,18 @@
        "type": "press"
       },
       {
-       "label": "Investing.com Germany",
-       "title": "Uber, Netflix, Alphabet: Goldman wettet gegen den Markt",
-       "url": "https://de.investing.com/news/stock-market-news/uber-netflix-alphabet-goldman-wettet-gegen-den-markt--zwei-bestehen-den-check-3821691",
+       "label": "Tapbit (citing BlockBeats)",
+       "title": "Meta drops 7%, why does Goldman Sachs raise its target price? The growth and risks behind the $230 billion AI investment",
+       "url": "https://www.tapbit.com/en/news/articles/meta-drops-7-why-does-3511",
        "date": null,
-       "type": "press"
+       "type": "aggregator"
+      },
+      {
+       "label": "Price Target",
+       "title": "",
+       "url": "https://price-target.com/analyst/eric-sheridan/",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -1824,6 +1824,13 @@
      "sources": [
       {
        "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/10/30/amazon-earnings-analysts-stock.html",
+       "date": "2026-10-30",
+       "type": "press"
+      },
+      {
+       "label": "CNBC",
        "title": "This hyperscaler made Goldman Sachs' list of top picks for October",
        "url": "https://www.cnbc.com/2026/10/02/goldman-sachs-list-of-top-picks-for-october.html",
        "date": "2026-10-02",
@@ -1835,13 +1842,6 @@
        "url": "https://de.investing.com/news/stock-market-news/goldmans-topliste-im-check-nur-12-von-20-werten-schlagen-den-sp-500-3792542",
        "date": "2026-12-01",
        "type": "press"
-      },
-      {
-       "label": "TechFlow",
-       "title": "Goldman Sachs Research: Maintains Amazon \"Buy\" Rating and $370 Price Target, Expects AWS Growth to Exceed 40% from 2027",
-       "url": "https://www.techflowpost.com/en-US/article/35937/goldman-sachs-amazon-aws-full-stack-inference-agents-370",
-       "date": null,
-       "type": "aggregator"
       }
      ]
     },
@@ -16266,10 +16266,10 @@
        "type": "press"
       },
       {
-       "label": "ROIC.ai",
-       "title": "Morgan Stanley's Wilson Says Correction Is Over, Unveils 10 Fresh Money Buys",
-       "url": "https://www.roic.ai/news/morgan-stanleys-wilson-says-correction-is-over-unveils-10-fresh-money-buys-11-30-2026",
-       "date": "2026-11-30",
+       "label": "Price Target",
+       "title": "",
+       "url": "https://price-target.com/analyst/brian-nowak/",
+       "date": null,
        "type": "aggregator"
       }
      ]
@@ -39670,7 +39670,7 @@
    "company": null,
    "from": null,
    "to": null,
-   "detail": "Deutsche Bank kept its order for US chip equipment into 2027: Lam Research, Entegris, then Onto Innovation.",
+   "detail": "Deutsche Bank set its 2027 order in US chip equipment: Lam Research, Entegris, then Onto Innovation, the same three as before.",
    "sources": [
     {
      "label": "Investing.com",
@@ -41260,7 +41260,7 @@
    "date": "2026-12-16",
    "broker": "MIZ",
    "list": null,
-   "sector": null,
+   "sector": "software",
    "type": "target-cut",
    "ticker": "DDOG",
    "company": "Datadog",
@@ -41309,7 +41309,7 @@
    "date": "2026-12-16",
    "broker": "UBS",
    "list": null,
-   "sector": null,
+   "sector": "internet",
    "type": "target-raised",
    "ticker": "SPOT",
    "company": "Spotify",
@@ -41757,7 +41757,7 @@
    "date": "2026-12-15",
    "broker": "KEY",
    "list": null,
-   "sector": null,
+   "sector": "software",
    "type": "target-raised",
    "ticker": "PCOR",
    "company": "Procore",
@@ -41813,6 +41813,34 @@
      "url": "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html",
      "date": "2026-12-15",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "broker": "KEY",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "BSY",
+   "company": "Bentley Systems",
+   "from": "$54",
+   "to": "$55",
+   "detail": "KeyBanc raised its Bentley Systems target to $55 from $54.",
+   "sources": [
+    {
+     "label": "Seeking Alpha",
+     "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog (PCOR)",
+     "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TokenPost",
+     "title": "KeyBanc Sees 2027 as a Stock Pickers' Market for Software Shares",
+     "url": "https://www.tokenpost.com/news/insights/78817",
+     "date": "2026-12-19",
+     "type": "aggregator"
     }
    ]
   },
@@ -42576,7 +42604,7 @@
    "date": "2026-12-14",
    "broker": "UBS",
    "list": null,
-   "sector": null,
+   "sector": "all",
    "type": "target-raised",
    "ticker": "MA",
    "company": "Mastercard",
@@ -43403,7 +43431,7 @@
      "type": "aggregator"
     }
    ],
-   "sector": null
+   "sector": "all"
   },
   {
    "date": "2026-12-10",
@@ -43424,7 +43452,7 @@
      "type": "aggregator"
     }
    ],
-   "sector": null
+   "sector": "all"
   },
   {
    "date": "2026-12-10",
@@ -43626,7 +43654,7 @@
    "date": "2026-12-10",
    "broker": "BTIG",
    "list": null,
-   "sector": null,
+   "sector": "software",
    "type": "target-raised",
    "ticker": "CRWD",
    "company": "CrowdStrike",
@@ -43773,7 +43801,7 @@
    "date": "2026-12-09",
    "broker": "MS",
    "list": null,
-   "sector": null,
+   "sector": "equipment",
    "type": "target-cut",
    "ticker": "6857.T",
    "company": "Advantest",
@@ -43913,7 +43941,7 @@
    "date": "2026-12-08",
    "broker": "COWN",
    "list": null,
-   "sector": null,
+   "sector": "tech",
    "type": "target-cut",
    "ticker": "EQIX",
    "company": "Equinix",
@@ -44297,7 +44325,7 @@
    "company": "CrowdStrike",
    "from": "$335",
    "to": "$360",
-   "detail": "In a 7 December note on security stocks, Dan Ives raised his CrowdStrike target to $360 from $335 and Palo Alto Networks to $550 from $500.",
+   "detail": "In a 7 December note on security stocks, Dan Ives raised his targets for CrowdStrike to $360 from $335, Palo Alto Networks to $550 from $500, Check Point to $215 from $170, Qualys to $290 from $230, Tenable to $65 from $52 and Telos to $12 from $9.",
    "sources": [
     {
      "label": "Benzinga",
@@ -44492,6 +44520,27 @@
      "label": "GuruFocus",
      "title": "SNPS Price Target Raised to $650 by Baird",
      "url": "https://www.gurufocus.com/news/9242224/snps-price-target-raised-to-650-by-baird",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "broker": "BAC",
+   "list": null,
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "ENR.DE",
+   "company": "Siemens Energy",
+   "from": "€220",
+   "to": "€250",
+   "detail": "Bank of America raised its Siemens Energy target to €250 from €220.",
+   "sources": [
+    {
+     "label": "Finimize",
+     "title": "BofA Puts Siemens Energy On Its “25 Stocks For 2027” List",
+     "url": "https://finimize.com/content/bofa-puts-siemens-energy-on-its-25-stocks-for-2027-list",
      "date": null,
      "type": "aggregator"
     }
@@ -44767,7 +44816,7 @@
    "date": "2026-12-04",
    "broker": "BTIG",
    "list": null,
-   "sector": null,
+   "sector": "software",
    "type": "target-raised",
    "ticker": "PANW",
    "company": "Palo Alto Networks",
@@ -44780,6 +44829,34 @@
      "title": "BTIG raises Price Target on Palo Alto Networks to $517 from $442, Maintains Buy Rating",
      "url": "https://trendonify.com/news/ratings/btig-raises-price-target-on-palo-alto-networks-to-517-from-442-maintains-buy-rating-062643",
      "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "broker": "DB",
+   "list": null,
+   "sector": "equipment",
+   "type": "target-cut",
+   "ticker": "COTN.SW",
+   "company": "Comet",
+   "from": "CHF 550",
+   "to": "CHF 440",
+   "detail": "Deutsche Bank cut its Comet target to CHF 440 from CHF 550.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Deutsche Bank sees chip stocks entering digestion phase after AI overheating",
+     "url": "https://www.investing.com/news/stock-market-news/deutsche-bank-sees-chip-stocks-entering-digestion-phase-after-ai-overheating-5067069",
+     "date": "2026-12-04",
+     "type": "press"
+    },
+    {
+     "label": "Futu News",
+     "title": "Deutsche Bank—2027 Outlook for European Semiconductor Technology Hardware: A Year of \"Clearing Backlogs\"",
+     "url": "https://news.futunn.com/en/post/1006620320/deutsche-bank-2027-outlook-for-european-semiconductor-technology-hardware-a",
+     "date": "2026-12-07",
      "type": "aggregator"
     }
    ]
@@ -45544,6 +45621,34 @@
      "url": "https://news.futunn.com/en/post/1006462803/nomura-china-ai-the-trend-of-domestic-substitution-may-accelerate",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "broker": "JPM",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "2423.HK",
+   "company": "KE Holdings",
+   "from": "HK$65",
+   "to": "HK$67",
+   "detail": "JPMorgan raised its KE Holdings target to HK$67 from HK$65.",
+   "sources": [
+    {
+     "label": "etnet",
+     "title": "摩通升貝殼目標價至67元，料股價仍有進一步上行空間",
+     "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?section=categorized&category=property&newsid=20261129067",
+     "date": "2026-11-29",
+     "type": "press"
+    },
+    {
+     "label": "AASTOCKS",
+     "title": "《大行》摩通升貝殼(02423.HK)目標價至67元 AI效率與二手市場動能推動盈利增長",
+     "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1557846/latest-news",
+     "date": null,
+     "type": "press"
     }
    ]
   },
@@ -47259,7 +47364,7 @@
    "date": "2026-11-13",
    "broker": "UBS",
    "list": null,
-   "sector": null,
+   "sector": "software",
    "type": "target-raised",
    "ticker": "FROG",
    "company": "JFrog",
@@ -47273,13 +47378,6 @@
      "url": "https://research.ibb.ubs.com/openaccess/compliance/4390096_1_new.html",
      "date": null,
      "type": "broker"
-    },
-    {
-     "label": "Livewire Markets",
-     "title": "UBS's top tech picks: Eight stocks with double-digit upside",
-     "url": "https://www.livewiremarkets.com/wires/ubs-s-top-tech-picks-eight-stocks-with-double-digit-upside",
-     "date": null,
-     "type": "press"
     }
    ]
   },
@@ -47498,7 +47596,7 @@
      "type": "aggregator"
     }
    ],
-   "sector": null
+   "sector": "software"
   },
   {
    "date": "2026-11-12",
@@ -47607,6 +47705,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/11/11/stocks-moving-the-most-today-live-updates.html",
+     "date": "2026-11-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "broker": "JPM",
+   "list": "jpm-focus",
+   "sector": "all",
+   "type": "upgrade",
+   "ticker": "MRCY",
+   "company": "Mercury Systems",
+   "from": "Neutral",
+   "to": "Overweight",
+   "detail": "JPMorgan upgraded Mercury Systems to Overweight from Neutral after its results and trimmed the target to $102 from $110.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/11/jpmorgan-mercury-systems-upgrade.html",
      "date": "2026-11-11",
      "type": "press"
     }
@@ -48048,6 +48167,27 @@
   },
   {
    "date": "2026-11-04",
+   "broker": "DB",
+   "list": null,
+   "sector": "tech",
+   "type": "target-cut",
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "from": "$150",
+   "to": "$125",
+   "detail": "Deutsche Bank cut its CoreWeave target to $125 from $150 for higher financing costs and kept Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/04/wednesday-biggest-wall-street-analyst-calls-of-the-day.html",
+     "date": "2026-11-04",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-04",
    "broker": "JPM",
    "list": null,
    "type": "target-raised",
@@ -48204,7 +48344,7 @@
    "date": "2026-11-04",
    "broker": "UBS",
    "list": null,
-   "sector": null,
+   "sector": "tech",
    "type": "target-raised",
    "ticker": "ECHO",
    "company": "EchoStar",
@@ -48685,9 +48825,30 @@
   },
   {
    "date": "2026-10-30",
+   "broker": "HSBC",
+   "list": "hsbc-us-buys",
+   "sector": "all",
+   "type": "upgrade",
+   "ticker": "GEV",
+   "company": "GE Vernova",
+   "from": "Hold",
+   "to": "Buy",
+   "detail": "HSBC upgraded GE Vernova to Buy from Hold and raised its target to $1,100 from $1,040.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/30/big-friday-wall-street-analyst-calls-include-spacex-amazon-intel.html",
+     "date": "2026-10-30",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
    "broker": "UBS",
    "list": null,
-   "sector": null,
+   "sector": "internet",
    "type": "target-cut",
    "ticker": "PINS",
    "company": "Pinterest",
@@ -48699,6 +48860,167 @@
      "label": "TIKR",
      "title": "61% Upside for Pinterest? UBS Thinks So, and Here’s How",
      "url": "https://www.tikr.com/blog/61-upside-for-pinterest-ubs-thinks-so-and-heres-how",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "broker": "CITI",
+   "list": null,
+   "sector": "equipment",
+   "type": "target-raised",
+   "ticker": "ENTG",
+   "company": "Entegris",
+   "from": "$195",
+   "to": "$200",
+   "detail": "Citi raised its Entegris target to $200 from $195.",
+   "sources": [
+    {
+     "label": "Defense World",
+     "title": "Entegris (NASDAQ:ENTG) Stock Price Expected to Rise, Citigroup Analyst Says",
+     "url": "https://www.defenseworld.net/2026/11/01/entegris-nasdaqentg-stock-price-expected-to-rise-citigroup-analyst-says.html",
+     "date": "2026-11-01",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "broker": "DB",
+   "list": null,
+   "sector": "tech",
+   "type": "target-cut",
+   "ticker": "EQIX",
+   "company": "Equinix",
+   "from": "$1,270",
+   "to": "$1,218",
+   "detail": "Deutsche Bank cut its Equinix target to $1,218 from $1,270.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "This data center stock remains a Top Pick, Deutsche Bank says",
+     "url": "https://www.investing.com/news/stock-market-news/this-data-center-stock-remains-a-top-pick-deutsche-bank-says-5018847",
+     "date": "2026-11-12",
+     "type": "press"
+    },
+    {
+     "label": "MarketScreener",
+     "title": "Equinix, Inc.: target price consensus and analysts recommendations",
+     "url": "https://www.marketscreener.com/quote/stock/EQUINIX-INC-20565916/consensus/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "broker": "GS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "from": "$375",
+   "to": "$370",
+   "detail": "Goldman Sachs cut its Amazon target to $370 from $375.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/30/amazon-earnings-analysts-stock.html",
+     "date": "2026-10-30",
+     "type": "press"
+    },
+    {
+     "label": "TheStreet",
+     "title": "",
+     "url": "https://www.thestreet.com/investing/stocks/goldman-sachs-amazon-stock-370-target",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "broker": "BERN",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "INTC",
+   "company": "Intel",
+   "from": "$110",
+   "to": "$75",
+   "detail": "Bernstein cut its Intel target to $75 from $110.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Intel issued weaker-than-expected guidance. Analysts have lost confidence in it",
+     "url": "https://www.cnbc.com/2026/10/30/intel-guidance-analyst-price-targets.html",
+     "date": "2026-10-30",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "broker": "UBS",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "INTC",
+   "company": "Intel",
+   "from": "$100",
+   "to": "$80",
+   "detail": "UBS cut its Intel target to $80 from $100.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Intel issued weaker-than-expected guidance. Analysts have lost confidence in it",
+     "url": "https://www.cnbc.com/2026/10/30/intel-guidance-analyst-price-targets.html",
+     "date": "2026-10-30",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "broker": "BARC",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "INTC",
+   "company": "Intel",
+   "from": "$100",
+   "to": "$75",
+   "detail": "Barclays cut its Intel target to $75 from $100.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Intel issued weaker-than-expected guidance. Analysts have lost confidence in it",
+     "url": "https://www.cnbc.com/2026/10/30/intel-guidance-analyst-price-targets.html",
+     "date": "2026-10-30",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "broker": "BERN",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$248",
+   "to": "$266",
+   "detail": "Bernstein raised its ServiceNow target to $266 from $248.",
+   "sources": [
+    {
+     "label": "Yahoo Finance",
+     "title": "",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-remains-down-20-over-124522549.html",
      "date": null,
      "type": "press"
     }
@@ -48852,6 +49174,167 @@
    ]
   },
   {
+   "date": "2026-10-29",
+   "broker": "GS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "GOOGL",
+   "company": "Alphabet",
+   "from": "$435",
+   "to": "$385",
+   "detail": "Goldman Sachs cut its Alphabet target to $385 from $435.",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "Eric Sheridan (Goldman Sachs) Price Targets & Track Record",
+     "url": "https://price-target.com/analyst/eric-sheridan/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "BAC",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "from": "$600",
+   "to": "$630",
+   "detail": "Bank of America raised its Microsoft target to $630 from $600.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/29/thursday-biggest-analyst-calls-like-anthropic.html",
+     "date": "2026-10-29",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "MS",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "from": "$600",
+   "to": "$650",
+   "detail": "Morgan Stanley raised its Microsoft target to $650 from $600.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/29/microsoft-beat-the-street-on-earnings-report-heres-what-analysts-say.html",
+     "date": "2026-10-29",
+     "type": "press"
+    },
+    {
+     "label": "Oninvest",
+     "title": "Morgan Stanley named Microsoft its top pick in the software sector for 2027 and expects the stock to rise 54%, with a price target of $650",
+     "url": "https://en.oninvest.com/article/the-best-choice-in-challenging-times-microsoft-is-now-morgan-stanley-s-top-pick-for-2027",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "BARC",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "from": "$600",
+   "to": "$610",
+   "detail": "Barclays raised its Microsoft target to $610 from $600.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Microsoft beat the Street on its latest earnings. Here's what analysts say",
+     "url": "https://www.cnbc.com/2026/10/29/microsoft-beat-the-street-on-earnings-report-heres-what-analysts-say.html",
+     "date": "2026-10-29",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "MS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "GOOGL",
+   "company": "Alphabet",
+   "from": "$400",
+   "to": "$375",
+   "detail": "Morgan Stanley cut its Alphabet target to $375 from $400.",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "",
+     "url": "https://price-target.com/analyst/brian-nowak/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "BAC",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "GOOGL",
+   "company": "Alphabet",
+   "from": "$430",
+   "to": "$380",
+   "detail": "Bank of America cut its Alphabet target to $380 from $430.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Alphabet Q3 results missed. They led one analyst to downgrade the stock",
+     "url": "https://www.cnbc.com/2026/10/29/alphabet-q3-earnings-analyst-reaction.html",
+     "date": "2026-10-29",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "CITI",
+   "list": null,
+   "sector": "hardware",
+   "type": "target-raised",
+   "ticker": "APH",
+   "company": "Amphenol",
+   "from": "$112",
+   "to": "$115",
+   "detail": "Citi raised its Amphenol target to $115 from $112.",
+   "sources": [
+    {
+     "label": "Daily Political",
+     "title": "Amphenol (NYSE:APH) Shares Up 5.5%",
+     "url": "https://www.dailypolitical.com/2026/11/30/amphenol-nyseaph-shares-up-5-5-whats-next.html",
+     "date": "2026-11-30",
+     "type": "aggregator"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Amphenol (APH) Stock Price, Quote & Analysis",
+     "url": "https://www.tipranks.com/stocks/aph",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-10-27",
    "broker": "BAC",
    "list": "bac-us1",
@@ -48868,6 +49351,48 @@
      "title": "",
      "url": "https://seekingalpha.com/news/4658273-spacex-added-to-bofas-us-1-list-of-top-stock-picks",
      "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-27",
+   "broker": "BERN",
+   "list": null,
+   "sector": "tech",
+   "type": "target-raised",
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "from": "$51",
+   "to": "$54",
+   "detail": "Bernstein raised its CoreWeave target to $54 from $51 but kept Underperform.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/27/biggest-calls-tuesday-on-wall-street-include-spacex-coreweave.html",
+     "date": "2026-10-27",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-27",
+   "broker": "ROSE",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "PLTR",
+   "company": "Palantir",
+   "from": "$225",
+   "to": "$260",
+   "detail": "Rosenblatt raised its Palantir target to $260 from $225.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Buy Palantir ahead of earnings, says Rosenblatt",
+     "url": "https://www.cnbc.com/2026/10/27/palantir-rosenblatt-price-target-earnings.html",
+     "date": "2026-10-27",
      "type": "press"
     }
    ]
@@ -48911,6 +49436,27 @@
      "url": "https://www.cnbc.com/2026/10/26/spacexs-ai-infrastructure-plans-are-not-fully-priced-in-analysts-say.html",
      "date": "2026-10-26",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "broker": "MS",
+   "list": null,
+   "sector": "equipment",
+   "type": "target-cut",
+   "ticker": "MKSI",
+   "company": "MKS",
+   "from": "$345",
+   "to": "$330",
+   "detail": "Morgan Stanley cut its MKS target to $330 from $345.",
+   "sources": [
+    {
+     "label": "Stockcircle",
+     "title": "MKS Instruments Target Price (MKSI)",
+     "url": "https://stockcircle.com/stocks/mksi/target-price",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -49027,6 +49573,132 @@
    ]
   },
   {
+   "date": "2026-10-22",
+   "broker": "GS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "META",
+   "company": "Meta",
+   "from": "$860",
+   "to": "$885",
+   "detail": "Goldman Sachs raised its Meta target to $885 from $860.",
+   "sources": [
+    {
+     "label": "Tapbit (citing BlockBeats)",
+     "title": "Meta drops 7%, why does Goldman Sachs raise its target price? The growth and risks behind the $230 billion AI investment",
+     "url": "https://www.tapbit.com/en/news/articles/meta-drops-7-why-does-3511",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Price Target",
+     "title": "",
+     "url": "https://price-target.com/analyst/eric-sheridan/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "broker": "JPM",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "TXN",
+   "company": "Texas Instruments",
+   "from": "$340",
+   "to": "$365",
+   "detail": "JPMorgan raised its Texas Instruments target to $365 from $340.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "These Analysts Revise Their Forecasts On Texas Instruments Following Q3 Results",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62537249/these-analysts-revise-their-forecasts-on-texas-instruments-following-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "WallStreetZen",
+     "title": "How to Buy Texas Instruments Stock: Invest in TXN Shares Today (Dec 17, 2026)",
+     "url": "https://www.wallstreetzen.com/how-to-buy-texas-instruments-stock",
+     "date": "2026-12-17",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "broker": "EVR",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "META",
+   "company": "Meta",
+   "from": "$860",
+   "to": "$870",
+   "detail": "Evercore ISI raised its Meta target to $870 from $860.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Evercore ISI raises Meta stock price target on strong ad growth",
+     "url": "https://www.investing.com/news/analyst-ratings/evercore-isi-raises-meta-stock-price-target-on-strong-ad-growth-93CH-4964924",
+     "date": "2026-10-22",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "broker": "BARC",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "META",
+   "company": "Meta",
+   "from": "$780",
+   "to": "$880",
+   "detail": "Barclays raised its Meta target to $880 from $780.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Meta Platforms beat the Street. Here's why analysts are bullish on the stock",
+     "url": "https://www.cnbc.com/2026/10/22/meta-platforms-beat-the-street-heres-why-analysts-are-bullish-on-the-stock.html",
+     "date": "2026-10-22",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "broker": "CITI",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "META",
+   "company": "Meta",
+   "from": "$895",
+   "to": "$905",
+   "detail": "Citi raised its Meta target to $905 from $895.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/22/meta-platforms-beat-the-street-heres-why-analysts-are-bullish-on-the-stock.html",
+     "date": "2026-10-22",
+     "type": "press"
+    },
+    {
+     "label": "The Fly via TipRanks",
+     "title": "Citi reiterates Meta as top pick on Muse expansion",
+     "url": "https://www.tipranks.com/news/the-fly/citi-reiterates-meta-as-top-pick-on-muse-expansion-thefly-news",
+     "date": "2026-12-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-10-21",
    "broker": "UBS",
    "list": null,
@@ -49041,6 +49713,76 @@
     {
      "label": "CNBC",
      "title": "",
+     "url": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html",
+     "date": "2026-10-21",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "broker": "GS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "SPCX",
+   "company": "SpaceX",
+   "from": "$230",
+   "to": "$245",
+   "detail": "Goldman Sachs had its SpaceX target at $245 after the third-quarter results, up from $230 on 6 October.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html",
+     "date": "2026-10-21",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/06/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-10-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "broker": "JPM",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "SPCX",
+   "company": "SpaceX",
+   "from": "$240",
+   "to": "$500",
+   "detail": "JPMorgan raised its SpaceX target to $500 from $240.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "JPMorgan says SpaceX will triple after huge third-quarter earnings beat",
+     "url": "https://www.cnbc.com/2026/10/21/jpmorgan-says-spacex-to-triple-after-huge-third-quarter-earnings-beat-.html",
+     "date": "2026-10-21",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "broker": "BARC",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "SPCX",
+   "company": "SpaceX",
+   "from": "$254",
+   "to": "$300",
+   "detail": "Barclays raised its SpaceX target to $300 from $254.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "SpaceX is ripping higher after strong earnings. Analysts see more gains ahead",
      "url": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html",
      "date": "2026-10-21",
      "type": "press"
@@ -49195,6 +49937,27 @@
    ]
   },
   {
+   "date": "2026-10-19",
+   "broker": "DB",
+   "list": null,
+   "sector": "equipment",
+   "type": "target-raised",
+   "ticker": "LRCX",
+   "company": "Lam Research",
+   "from": "$320",
+   "to": "$375",
+   "detail": "Deutsche Bank raised its Lam Research target to $375 from $320.",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "",
+     "url": "https://www.tipranks.com/news/lam-research-stock-jumps-ahead-of-this-weeks-earnings-heres-why",
+     "date": "2026-10-19",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-10-16",
    "broker": "NOM",
    "list": null,
@@ -49219,6 +49982,27 @@
      "url": "https://news.futunn.com/hk/post/1001355431/major-brokerage-nomura-raises-taiwan-semiconductor-s-target-price-to",
      "date": "2026-10-16",
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-16",
+   "broker": "EVR",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "SPCX",
+   "company": "SpaceX",
+   "from": "$230",
+   "to": "$275",
+   "detail": "Evercore ISI raised its SpaceX target to $275 from $230.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Buy SpaceX ahead of earnings, says Evercore ISI",
+     "url": "https://www.cnbc.com/2026/10/16/spacex-evercore-isi-price-target.html",
+     "date": "2026-10-16",
+     "type": "press"
     }
    ]
   },
@@ -49261,6 +50045,69 @@
      "url": "https://www.cnbc.com/2026/10/14/wednesday-top-analyst-calls-on-wall-street-like-spacex.html",
      "date": "2026-10-14",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-14",
+   "broker": "GS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "META",
+   "company": "Meta",
+   "from": "$725",
+   "to": "$860",
+   "detail": "Goldman Sachs raised its Meta target to $860 from $725 and kept Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/14/wednesday-top-analyst-calls-on-wall-street-like-spacex.html",
+     "date": "2026-10-14",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-14",
+   "broker": "HSBC",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "2330.TW",
+   "company": "TSMC",
+   "from": "NT$3,400",
+   "to": "NT$3,800",
+   "detail": "HSBC raised its TSMC target to NT$3,800 from NT$3,400.",
+   "sources": [
+    {
+     "label": "Commercial Times",
+     "title": "台積目標價 外資最高喊4,410元",
+     "url": "https://www.ctee.com.tw/news/20261014700084-439901",
+     "date": "2026-10-14",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-14",
+   "broker": "BNP",
+   "list": null,
+   "sector": "hardware",
+   "type": "target-raised",
+   "ticker": "ANET",
+   "company": "Arista",
+   "from": "$248",
+   "to": "$290",
+   "detail": "BNP Paribas raised its Arista target to $290 from $248.",
+   "sources": [
+    {
+     "label": "ad-hoc-news",
+     "title": "Arista Networks stock: BNP Paribas raises target for Arista Networks stock to USD 290.00",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/arista-networks-stock-bnp-paribas-raises-target-for-arista-networks-stock-to-usd-290-00/70374948",
+     "date": "2026-10-14",
+     "type": "aggregator"
     }
    ]
   },
@@ -49391,6 +50238,62 @@
    ]
   },
   {
+   "date": "2026-10-12",
+   "broker": "BAC",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "9988.HK",
+   "company": "Alibaba",
+   "from": "HK$172",
+   "to": "HK$175",
+   "detail": "Bank of America raised its Alibaba target to HK$175 from HK$172.",
+   "sources": [
+    {
+     "label": "Investing.com Hong Kong",
+     "title": "美銀證券重申阿里巴巴「買入」評級，上調目標價，靜待9月季度業績",
+     "url": "https://hk.investing.com/news/stock-market-news/article-1693845",
+     "date": "2026-10-12",
+     "type": "press"
+    },
+    {
+     "label": "Futu News",
+     "title": "",
+     "url": "https://news.futunn.com/post/1004251416/bank-of-america-securities-maintains-target-price-of-hkd-175",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "broker": "BNP",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "NOW",
+   "company": "ServiceNow",
+   "from": "$140",
+   "to": "$160",
+   "detail": "BNP Paribas raised its ServiceNow target to $160 from $140.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Analyst Calls ServiceNow a Top Software Pick",
+     "url": "https://www.benzinga.com/markets/tech/26/10/62333596/analyst-calls-servicenow-a-top-software-pick",
+     "date": "2026-10-09",
+     "type": "press"
+    },
+    {
+     "label": "Yahoo Finance",
+     "title": "BNP Paribas Sees Major Turning Point for ServiceNow Stock",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-sees-major-turning-185406984.html",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-10-08",
    "broker": "GS",
    "list": null,
@@ -49448,6 +50351,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/10/08/thursday-top-wall-street-analyst-calls.html",
+     "date": "2026-10-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "broker": "CITI",
+   "list": null,
+   "sector": "hardware",
+   "type": "target-raised",
+   "ticker": "ANET",
+   "company": "Arista",
+   "from": "$215",
+   "to": "$248",
+   "detail": "Citi raised its Arista target to $248 from $215.",
+   "sources": [
+    {
+     "label": "The Fly via TipRanks",
+     "title": "Arista Networks price target raised to $248 from $215 at Citi",
+     "url": "https://www.tipranks.com/news/the-fly/arista-networks-price-target-raised-to-248-from-215-at-citi-thefly-news",
      "date": "2026-10-08",
      "type": "press"
     }
@@ -49538,6 +50462,55 @@
    ]
   },
   {
+   "date": "2026-10-07",
+   "broker": "DB",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "CDNS",
+   "company": "Cadence",
+   "from": "$400",
+   "to": "$420",
+   "detail": "Deutsche Bank raised its Cadence target to $420 from $400.",
+   "sources": [
+    {
+     "label": "ad-hoc-news",
+     "title": "Cadence Design Systems stock: Deutsche Bank keeps USD 420.00 target for Cadence Design Systems stock",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/cadence-design-systems-stock-deutsche-bank-keeps-usd-420-00-target-for-cadence-design-systems-stock/70342126",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "broker": "MACQ",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "2330.TW",
+   "company": "TSMC",
+   "from": "NT$4,200",
+   "to": "NT$4,410",
+   "detail": "Macquarie raised its TSMC target to NT$4,410 from NT$4,200.",
+   "sources": [
+    {
+     "label": "Economic Daily News",
+     "title": "",
+     "url": "https://money.udn.com/money/amp/story/5607/9801116",
+     "date": "2026-10-08",
+     "type": "press"
+    },
+    {
+     "label": "People News",
+     "title": "外資喊4410元新天價！台積電法說會前夕 目標價掀上修潮",
+     "url": "https://www.peoplenews.tw/articles/economic-news/60309",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-10-06",
    "broker": "WBLR",
    "list": "wblr-tech-nine",
@@ -49548,6 +50521,27 @@
    "from": null,
    "to": null,
    "detail": "William Blair started Lattice Semiconductor at Outperform. It is now its chip pick for 2027.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/06/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-10-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "broker": "GS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "NFLX",
+   "company": "Netflix",
+   "from": "$94",
+   "to": "$90",
+   "detail": "Goldman Sachs cut its Netflix target to $90 from $94 and kept Buy.",
    "sources": [
     {
      "label": "CNBC",
@@ -49582,6 +50576,55 @@
      "title": "",
      "url": "https://technews.tw/2026/10/06/morgan-stanley-increases-its-support-for-the-two-leading-semiconductor-foundries/",
      "date": "2026-10-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "broker": "MIZ",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "INTC",
+   "company": "Intel",
+   "from": "$92",
+   "to": "$114",
+   "detail": "Mizuho raised its Intel target to $114 from $92.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Tuesday's biggest analyst calls of the day: Nvidia, AMD, Meta, Procter & Gamble",
+     "url": "https://www.cnbc.com/2026/10/06/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-10-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "broker": "JEF",
+   "list": null,
+   "sector": "equipment",
+   "type": "target-raised",
+   "ticker": "6857.T",
+   "company": "Advantest",
+   "from": "¥38,500",
+   "to": "¥41,000",
+   "detail": "Jefferies raised its Advantest target to ¥41,000 from ¥38,500.",
+   "sources": [
+    {
+     "label": "Yahoo Finance",
+     "title": "Jefferies Names Top Japan Semiconductor Equipment Stocks to Buy",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-names-top-japan-semiconductor-051845754.html",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "Jefferies Names Top Japan Semiconductor Equipment Stocks to Buy",
+     "url": "https://au.investing.com/news/stock-market-news/jefferies-names-top-japan-semiconductor-equipment-stocks-to-buy-4674099",
+     "date": null,
      "type": "press"
     }
    ]
@@ -49632,7 +50675,7 @@
    "date": "2026-10-05",
    "broker": "DAIW",
    "list": null,
-   "sector": null,
+   "sector": "hardware",
    "type": "target-raised",
    "ticker": "2308.TW",
    "company": "Delta Electronics",
