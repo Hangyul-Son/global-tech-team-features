@@ -111,6 +111,12 @@ class RuleTests(unittest.TestCase):
             d['lists'][0]['sources'] = [source('A paper', 'https://paper.example.com/a'), source('Another', 'https://other.example.org/b')]
         self.assertEqual(self.problems(two_papers), '')
 
+    def test_copies_of_one_report_count_once(self):
+        original = source('Seeking Alpha', 'https://seekingalpha.com/news/1')
+        copy_of_it = source('Seeking Alpha via TradingView', 'https://www.tradingview.com/news/1')
+        self.assertEqual(broker_picks.earned_strength([original, copy_of_it]), 'single')
+        self.assertEqual(broker_picks.earned_strength([original, source('AASTOCKS', 'https://www.aastocks.com/1')]), 'strong')
+
     def test_a_first_choice_in_part_of_a_list_is_named_briefly(self):
         self.assertEqual(self.problems(lambda d: d['lists'][1]['picks'][0].update(firstIn='analog')), '')
         self.assertIn('firstIn names one part', self.problems(lambda d: d['lists'][1]['picks'][0].update(firstIn='')))

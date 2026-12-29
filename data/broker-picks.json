@@ -6513,7 +6513,7 @@
      "previousTarget": null,
      "targetDate": "2026-10-22",
      "analyst": null,
-     "reason": null,
+     "reason": "Leads in advanced logic tools, has the widest front-end range and is winning more memory customers.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -6523,16 +6523,16 @@
        "type": "press"
       },
       {
-       "label": "AASTOCKS",
-       "title": "《大行》摩通更新2027年高度確信10大中國選股 新增宏發科技(600885.SH) 剔除建行(00939.HK)",
-       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1559660/latest-news",
+       "label": "NetEase",
+       "title": "摩通：中国半导体设备行业需求增长加速 维持该板块正面看法",
+       "url": "https://www.163.com/dy/article/L9S6CPL105568W0A.html",
        "date": null,
        "type": "press"
       },
       {
-       "label": "Zhitong via Investing.com",
-       "title": "小摩：更新2027年高度确信10大中国选股 新增宏发科技(600885.SH) 剔除建设银行(00939)",
-       "url": "https://cn.investing.com/news/stock-market-news/article-3714356",
+       "label": "AASTOCKS",
+       "title": "《大行》摩通更新2027年高度確信10大中國選股 新增宏發科技(600885.SH) 剔除建行(00939.HK)",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1559660/latest-news",
        "date": null,
        "type": "press"
       }
@@ -6548,7 +6548,7 @@
      "previousTarget": null,
      "targetDate": "2026-10-22",
      "analyst": null,
-     "reason": null,
+     "reason": "Gains from testing demand for power and analog chips, a new logic testing business and busy packaging plants.",
      "sources": [
       {
        "label": "NetEase",
@@ -6996,8 +6996,15 @@
      "previousTarget": 375,
      "targetDate": "2026-12-17",
      "analyst": null,
-     "reason": null,
+     "reason": "Expects growth to speed up, helped by a large AI contract and demand for security that quantum computers cannot break.",
      "sources": [
+      {
+       "label": "The Fly via TipRanks",
+       "title": "JPMorgan ups Cloudflare target, adds to Analyst Focus List",
+       "url": "https://www.tipranks.com/news/the-fly/jpmorgan-ups-cloudflare-target-adds-to-analyst-focus-list-thefly-news",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Seeking Alpha via TradingView",
        "title": "JPMorgan's list of top growth stock picks for 2027 looks well beyond AI",
@@ -7010,13 +7017,6 @@
        "title": "JPMorgan names Palantir, Shopify, Cloudflare top growth stocks for 2027",
        "url": "https://www.tradingview.com/news/invezz:55a503bec094b:0-jpmorgan-names-palantir-shopify-cloudflare-top-growth-stocks-for-2027/",
        "date": "2026-12-18",
-       "type": "aggregator"
-      },
-      {
-       "label": "TradingView",
-       "title": "Key facts: Cloudflare Q4 outlook raised; JPMorgan names 2027 growth pick, sets $435 target",
-       "url": "https://www.tradingview.com/news/tradingview:a4a0b19f5254f:0-key-facts-cloudflare-q4-outlook-raised-jpmorgan-names-2027-growth-pick-sets-435-target/",
-       "date": null,
        "type": "aggregator"
       }
      ]
@@ -13714,8 +13714,15 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Mark Newman",
-     "reason": null,
+     "reason": "On 2028 earnings the shares trade about 70% below their three-year average multiple, and still 54% below in his worst case.",
      "sources": [
+      {
+       "label": "Futu News",
+       "title": "",
+       "url": "https://news.futunn.com/post/1004633114/ai-stocks-hit-by-indiscriminate-sell-off-bernstein-highlights-six",
+       "date": null,
+       "type": "aggregator"
+      },
       {
        "label": "Longbridge",
        "title": "Bernstein Releases 'AI Sell-Off Mispricing List': Dell and Broadcom Top Picks, CoreWeave 'Hasn't Fallen Enough'",
@@ -13896,8 +13903,15 @@
      "previousTarget": null,
      "targetDate": "2026-11-17",
      "analyst": null,
-     "reason": null,
+     "reason": "Leader in batch atomic layer deposition tools.",
      "sources": [
+      {
+       "label": "BigGo Finance",
+       "title": "Bernstein Lifts Wafer-Fab Equipment Forecast to $279 Billion for 2028, Names Top Chip-Tool Picks",
+       "url": "https://finance.biggo.com/news/09340d1a-944e-450f-8202-c68817285624",
+       "date": null,
+       "type": "aggregator"
+      },
       {
        "label": "Longbridge",
        "title": "Bernstein Releases 'AI Sell-Off Mispricing List': Dell and Broadcom Top Picks, CoreWeave 'Hasn't Fallen Enough'",
@@ -13909,13 +13923,6 @@
        "label": "Futu News",
        "title": "Bernstein releases an 'AI sell-off overreaction list': Dell, Broadcom, etc. are top picks, while CoreWeave and others 'haven't fallen enough yet'",
        "url": "https://news.futunn.com/en/post/1005486233/bernstein-released-a-list-of-unjustly-sold-off-stocks-in",
-       "date": null,
-       "type": "aggregator"
-      },
-      {
-       "label": "BigGo Finance",
-       "title": "Bernstein Lifts Wafer-Fab Equipment Forecast to $279 Billion for 2028, Names Top Chip-Tool Picks",
-       "url": "https://finance.biggo.com/news/09340d1a-944e-450f-8202-c68817285624",
        "date": null,
        "type": "aggregator"
       }
@@ -16852,7 +16859,7 @@
      "sources": [
       {
        "label": "Commercial Times",
-       "title": "",
+       "title": "獲利高速成長期！大摩看好世芯拿下第三家客戶 目標價維持5,888元",
        "url": "https://www.ctee.com.tw/news/20261118701587-430201",
        "date": "2026-11-18",
        "type": "press"
@@ -20274,8 +20281,15 @@
      "previousTarget": 220,
      "targetDate": "2026-11-03",
      "analyst": "Karl Keirstead",
-     "reason": null,
+     "reason": "Sales should grow 68% a year to 2028, against 63% in consensus forecasts.",
      "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/11/03/palantir-stock-q3-earnings-analyst-ratings.html",
+       "date": "2026-11-03",
+       "type": "press"
+      },
       {
        "label": "Livewire Markets",
        "title": "UBS's top tech picks: Eight stocks with double-digit upside",
@@ -20475,7 +20489,7 @@
      "previousTarget": 750,
      "targetDate": "2026-12-14",
      "analyst": "Timothy Chiodo",
-     "reason": null,
+     "reason": "Named as a winner from AI-driven activity in capital markets.",
      "sources": [
       {
        "label": "Investing.com",
@@ -28241,7 +28255,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": null,
+     "reason": "Sells a lot to memory makers, so it gains directly as China buys more etching tools at home.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -28251,17 +28265,17 @@
        "type": "press"
       },
       {
+       "label": "FX168",
+       "title": "野村：预计中国先进逻辑产能建设较预期更为激进，首选拓荆、中微，上调北方华创排序",
+       "url": "https://www.fx168news.com/article/1127646",
+       "date": null,
+       "type": "press"
+      },
+      {
        "label": "Futu News",
        "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
        "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
        "date": "2026-12-04",
-       "type": "aggregator"
-      },
-      {
-       "label": "AIbase",
-       "title": "Nomura Stays Neutral on Asia's 2027 AI Supply Chain, Favors a More Balanced Book",
-       "url": "https://news.aibase.com/flash/397599494375043286",
-       "date": null,
        "type": "aggregator"
       }
      ]
@@ -28276,7 +28290,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": null,
+     "reason": "Seen as the main winner from new advanced logic plants, with about 23% of China's 2027 advanced logic equipment orders, the most of the four.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -28286,17 +28300,17 @@
        "type": "press"
       },
       {
+       "label": "FX168",
+       "title": "野村：预计中国先进逻辑产能建设较预期更为激进，首选拓荆、中微，上调北方华创排序",
+       "url": "https://www.fx168news.com/article/1127646",
+       "date": null,
+       "type": "press"
+      },
+      {
        "label": "Futu News",
        "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
        "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
        "date": "2026-12-04",
-       "type": "aggregator"
-      },
-      {
-       "label": "AIbase",
-       "title": "Nomura Stays Neutral on Asia's 2027 AI Supply Chain, Favors a More Balanced Book",
-       "url": "https://news.aibase.com/flash/397599494375043286",
-       "date": null,
        "type": "aggregator"
       }
      ]
@@ -28311,7 +28325,7 @@
      "previousTarget": 913,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": null,
+     "reason": "Sells a lot to memory makers, so it gains directly as China buys more deposition and bonding tools at home.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -28626,7 +28640,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Ahead in a new type of circuit-board material that later Nvidia platforms may adopt early.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -28641,6 +28655,13 @@
        "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
        "date": "2026-12-04",
        "type": "aggregator"
+      },
+      {
+       "label": "Futu News",
+       "title": "Nomura’s Outlook on China’s AI Sector Over the Next Two Years: Cloud Investment Remains Insufficient, Domestic Substitution Accelerates, and Optical Communications Trends Diverge",
+       "url": "https://news.futunn.com/en/post/1006345044/nomura-s-outlook-on-china-s-ai-sector-over-the",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -28654,7 +28675,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Its AI circuit-board business has strong momentum. Its chip substrates should gain from Chinese demand for AI chips and memory.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -28668,6 +28689,13 @@
        "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
        "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
        "date": "2026-12-04",
+       "type": "aggregator"
+      },
+      {
+       "label": "Futu News",
+       "title": "Nomura’s Outlook on China’s AI Sector Over the Next Two Years: Cloud Investment Remains Insufficient, Domestic Substitution Accelerates, and Optical Communications Trends Diverge",
+       "url": "https://news.futunn.com/en/post/1006345044/nomura-s-outlook-on-china-s-ai-sector-over-the",
+       "date": null,
        "type": "aggregator"
       }
      ]
@@ -30035,9 +30063,9 @@
        "type": "press"
       },
       {
-       "label": "GuruFocus",
-       "title": "Oracle, ServiceNow and Snowflake Among Mizuho's Top Software Stock Picks for 2027",
-       "url": "https://www.gurufocus.com/news/9261161/oracle-servicenow-and-snowflake-among-mizuhos-top-software-stock-picks-for-2027",
+       "label": "TIKR",
+       "title": "Mizuho Cut Its Oracle Target to $250 From $320. It Still Sees 158% Upside",
+       "url": "https://www.tikr.com/blog/mizuho-cut-its-oracle-target-to-250-from-320-it-still-sees-158-upside",
        "date": null,
        "type": "aggregator"
       }
@@ -33898,7 +33926,7 @@
    "partial": false,
    "size": 12,
    "strength": "single",
-   "conflict": "No targets were reported. The reasons for its technology names are in the list above.",
+   "conflict": "No targets were reported. The reasons for its technology names come from the list above.",
    "sources": [
     {
      "label": "Investing.com",
@@ -33940,7 +33968,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Search advertising should gain as AI use and AI revenue grow.",
      "sources": [
       {
        "label": "Investing.com",
@@ -33975,7 +34003,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Growth at its cloud unit has sped up. The main risk is heavy data-center spending.",
      "sources": [
       {
        "label": "Investing.com",
@@ -34010,7 +34038,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Has room to grow in security, customer management and AI.",
      "sources": [
       {
        "label": "Investing.com",
@@ -34027,10 +34055,10 @@
        "type": "press"
       },
       {
-       "label": "AI Stock Wire",
-       "title": "Which software stocks is Wall Street recommending for 2027?",
-       "url": "https://aistockwire.com/blog/software-stock-picks-2027-banks-crowdstrike-crwd-snowflake-snow",
-       "date": "2026-12-26",
+       "label": "PrimeXBT",
+       "title": "William Blair names nine tech stocks to buy for a pivotal 2027 in AI",
+       "url": "https://primexbt.com/news/william-blair-names-nine-tech-stocks-to-buy-for-a-pivotal-2027-in-ai/",
+       "date": null,
        "type": "aggregator"
       }
      ]
@@ -34073,7 +34101,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "The valuation looks attractive given its software and AI openings.",
      "sources": [
       {
        "label": "Investing.com",
@@ -34088,6 +34116,13 @@
        "url": "https://finance.yahoo.com/markets/stocks/articles/william-blair-reveals-top-12-144933514.html",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "PrimeXBT",
+       "title": "William Blair names nine tech stocks to buy for a pivotal 2027 in AI",
+       "url": "https://primexbt.com/news/william-blair-names-nine-tech-stocks-to-buy-for-a-pivotal-2027-in-ai/",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -34101,7 +34136,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "AI increases the data companies must protect and raises the threat of automated attacks.",
      "sources": [
       {
        "label": "Investing.com",
@@ -34118,10 +34153,10 @@
        "type": "press"
       },
       {
-       "label": "AI Stock Wire",
-       "title": "Which software stocks is Wall Street recommending for 2027?",
-       "url": "https://aistockwire.com/blog/software-stock-picks-2027-banks-crowdstrike-crwd-snowflake-snow",
-       "date": "2026-12-26",
+       "label": "PrimeXBT",
+       "title": "William Blair names nine tech stocks to buy for a pivotal 2027 in AI",
+       "url": "https://primexbt.com/news/william-blair-names-nine-tech-stocks-to-buy-for-a-pivotal-2027-in-ai/",
+       "date": null,
        "type": "aggregator"
       }
      ]
@@ -34136,7 +34171,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Data centers want its low-power programmable chips. Sales should grow at least 60% in 2027, including a full year of its AMI acquisition.",
      "sources": [
       {
        "label": "Investing.com",
@@ -34227,7 +34262,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Earnings per share could grow 20% or more in 2027, against 13% in current estimates.",
      "sources": [
       {
        "label": "Investing.com",
@@ -34242,6 +34277,13 @@
        "url": "https://finance.yahoo.com/markets/stocks/articles/william-blair-reveals-top-12-144933514.html",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "PrimeXBT",
+       "title": "William Blair names nine tech stocks to buy for a pivotal 2027 in AI",
+       "url": "https://primexbt.com/news/william-blair-names-nine-tech-stocks-to-buy-for-a-pivotal-2027-in-ai/",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
