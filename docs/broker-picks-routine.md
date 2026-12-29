@@ -62,6 +62,7 @@ The sources below gave the most this year. Search results shorten what an articl
 | Japan | Kabutan's daily rating table | Rating and target changes on Japanese chip equipment |
 | All | BigGo Finance | Broker notes on Asian chips, summarized in English |
 | X, by hand | @marketsday, @ACInvestorBlog, @TipRanks | Fast lists of the morning's calls |
+| Telegram | KISemicon, HanaResearch, KiwoomResearch (public previews at `t.me/s/`) | Korean houses' own research only; the last week of December had no foreign broker's picks, so skip them unless a search points there |
 
 **When standing lists change** (as seen since October 2026):
 
