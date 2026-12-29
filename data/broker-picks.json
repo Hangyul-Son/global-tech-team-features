@@ -12069,7 +12069,7 @@
      "rank": null,
      "ticker": "CPNG",
      "company": "Coupang",
-     "rating": null,
+     "rating": "Buy",
      "target": null,
      "currency": null,
      "previousTarget": null,
@@ -12077,6 +12077,13 @@
      "analyst": null,
      "reason": null,
      "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/11/04/wednesday-biggest-wall-street-analyst-calls-of-the-day.html",
+       "date": "2026-11-04",
+       "type": "press"
+      },
       {
        "label": "Global Economic",
        "title": "씨티은행, 내년 코스피 목표 7500 낮춰…삼전·심텍·코스맥스 추천",
@@ -12089,13 +12096,6 @@
        "title": "씨티 \"내년 코스피 7,500…AI 반도체 성장세 지속\"",
        "url": "https://news.nate.com/view/20261209n09236",
        "date": "2026-12-09",
-       "type": "press"
-      },
-      {
-       "label": "PPSS",
-       "title": "씨티, 내년 코스피 '7500' 전망…삼성전자 등 유망주 12곳 제시",
-       "url": "https://www.ppss.kr/news/articleView.html?idxno=325663",
-       "date": null,
        "type": "press"
       }
      ]
@@ -45687,6 +45687,27 @@
   },
   {
    "date": "2026-12-18",
+   "broker": "KEY",
+   "list": null,
+   "sector": "internet",
+   "type": "upgrade",
+   "ticker": "W",
+   "company": "Wayfair",
+   "from": "Sector Weight",
+   "to": "Overweight",
+   "detail": "KeyBanc upgraded Wayfair to Overweight from Sector Weight after the share price fell.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
+     "date": "2026-12-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
    "broker": "CITI",
    "list": null,
    "type": "target-cut",
@@ -48648,6 +48669,27 @@
   },
   {
    "date": "2026-12-11",
+   "broker": "RBC",
+   "list": null,
+   "sector": "all",
+   "type": "upgrade",
+   "ticker": "AFRM",
+   "company": "Affirm",
+   "from": "Sector Perform",
+   "to": "Outperform",
+   "detail": "RBC upgraded Affirm to Outperform from Sector Perform.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/11/fridays-biggest-analyst-calls.html",
+     "date": "2026-12-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
    "broker": "JEF",
    "list": null,
    "type": "target-raised",
@@ -50377,6 +50419,48 @@
   },
   {
    "date": "2026-12-08",
+   "broker": "TRST",
+   "list": null,
+   "sector": "hardware",
+   "type": "upgrade",
+   "ticker": "KEYS",
+   "company": "Keysight Technologies",
+   "from": "Hold",
+   "to": "Buy",
+   "detail": "Truist upgraded Keysight to Buy from Hold with a $350 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/08/big-tuesday-analyst-calls-on-wall-street.html",
+     "date": "2026-12-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "broker": "GUGG",
+   "list": null,
+   "sector": "internet",
+   "type": "started",
+   "ticker": "ABNB",
+   "company": "Airbnb",
+   "from": null,
+   "to": "$205",
+   "detail": "Guggenheim started Airbnb at Buy with a $205 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/08/big-tuesday-analyst-calls-on-wall-street.html",
+     "date": "2026-12-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
    "broker": "HSBC",
    "list": null,
    "type": "target-cut",
@@ -51343,6 +51427,27 @@
   },
   {
    "date": "2026-12-04",
+   "broker": "MS",
+   "list": null,
+   "sector": "tech",
+   "type": "upgrade",
+   "ticker": "WISE.L",
+   "company": "Wise",
+   "from": "Equal-weight",
+   "to": "Overweight",
+   "detail": "Morgan Stanley upgraded Wise to Overweight from Equal-weight as its regulatory worries clear.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/04/friday-biggest-analyst-calls-like-spacex-ford.html",
+     "date": "2026-12-04",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
    "broker": "DB",
    "list": null,
    "type": "target-cut",
@@ -51638,6 +51743,27 @@
      "title": "Texas Instruments (TXN) price targets",
      "url": "https://www.benzinga.com/quote/TXN/price-targets",
      "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "OPCO",
+   "list": null,
+   "sector": "tech",
+   "type": "started",
+   "ticker": "RELY",
+   "company": "Remitly",
+   "from": null,
+   "to": "$30",
+   "detail": "Oppenheimer started Remitly at Outperform with a $30 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/03/big-wall-street-calls-with-stocks-like-nvidia.html",
+     "date": "2026-12-03",
      "type": "press"
     }
    ]
@@ -52862,6 +52988,27 @@
   },
   {
    "date": "2026-12-01",
+   "broker": "GUGG",
+   "list": null,
+   "sector": "tech",
+   "type": "started",
+   "ticker": "XYZ",
+   "company": "Block",
+   "from": null,
+   "to": "Buy",
+   "detail": "Guggenheim started Block at Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
+     "date": "2026-12-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
    "broker": "JPM",
    "list": null,
    "type": "target-raised",
@@ -53073,6 +53220,27 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/12/01/anthropic-stock-baird-outperform-ai.html",
      "date": "2026-12-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "broker": "UBS",
+   "list": null,
+   "sector": "all",
+   "type": "upgrade",
+   "ticker": "AFRM",
+   "company": "Affirm",
+   "from": "Neutral",
+   "to": "Buy",
+   "detail": "UBS upgraded Affirm to Buy from Neutral after the share price fell.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
+     "date": "2026-11-30",
      "type": "press"
     }
    ]
@@ -54598,6 +54766,27 @@
   },
   {
    "date": "2026-11-19",
+   "broker": "UBS",
+   "list": null,
+   "sector": "software",
+   "type": "upgrade",
+   "ticker": "BOX",
+   "company": "Box",
+   "from": "Neutral",
+   "to": "Buy",
+   "detail": "UBS upgraded Box to Buy from Neutral, expecting AI to speed up its growth.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/19/thursday-biggest-analyst-calls-like-anthropic.html",
+     "date": "2026-11-19",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
    "broker": "CITI",
    "list": null,
    "type": "target-cut",
@@ -54817,6 +55006,27 @@
      "url": "https://www.tikr.com/blog/goldman-sachs-cut-its-broadcom-target-to-460-and-the-reason-has-nothing-to-do-with-broadcoms-earnings",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "broker": "JPM",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "MANH",
+   "company": "Manhattan Associates",
+   "from": null,
+   "to": "$308",
+   "detail": "JPMorgan started Manhattan Associates at Overweight with a $308 target for December 2027.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/18/top-wednesday-stocks-by-analyst-calls-like-nvidia.html",
+     "date": "2026-11-18",
+     "type": "press"
     }
    ]
   },
@@ -55795,6 +56005,27 @@
   },
   {
    "date": "2026-11-12",
+   "broker": "BTIG",
+   "list": null,
+   "sector": "tech",
+   "type": "started",
+   "ticker": "QNT",
+   "company": "Quantinuum",
+   "from": null,
+   "to": "$60",
+   "detail": "BTIG started Quantinuum at Buy with a $60 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/12/big-wall-street-analyst-calls-thursday-like-nvidia.html",
+     "date": "2026-11-12",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-12",
    "broker": "CITI",
    "list": null,
    "type": "target-raised",
@@ -55951,6 +56182,27 @@
    "date": "2026-11-11",
    "broker": "JEF",
    "list": null,
+   "sector": "equipment",
+   "type": "started",
+   "ticker": "TER",
+   "company": "Teradyne",
+   "from": null,
+   "to": "$284",
+   "detail": "Jefferies started Teradyne at Buy with a $284 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/11/wednesday-biggest-wall-street-calls-like-nvidia.html",
+     "date": "2026-11-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "broker": "JEF",
+   "list": null,
    "sector": "chips",
    "type": "target-cut",
    "ticker": "IFX.DE",
@@ -56049,6 +56301,27 @@
    "from": null,
    "to": null,
    "detail": "BTIG started MongoDB at Buy with a $417 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/10/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-11-10",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "broker": "JEF",
+   "list": null,
+   "sector": "tech",
+   "type": "upgrade",
+   "ticker": "RIOT",
+   "company": "Riot Platforms",
+   "from": "Hold",
+   "to": "Buy",
+   "detail": "Jefferies upgraded Riot Platforms to Buy from Hold.",
    "sources": [
     {
      "label": "CNBC",
@@ -56285,6 +56558,27 @@
   },
   {
    "date": "2026-11-06",
+   "broker": "WBLR",
+   "list": null,
+   "sector": "software",
+   "type": "upgrade",
+   "ticker": "APPN",
+   "company": "Appian",
+   "from": "Market Perform",
+   "to": "Outperform",
+   "detail": "William Blair upgraded Appian to Outperform from Market Perform after its results.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/06/biggest-friday-wall-street-analyst-calls-like-nvidia.html",
+     "date": "2026-11-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-06",
    "broker": "CITI",
    "list": null,
    "type": "target-raised",
@@ -56341,6 +56635,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/11/05/here-are-thursdays-biggest-analyst-calls-of-the-day-more.html",
+     "date": "2026-11-05",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "broker": "BMO",
+   "list": null,
+   "sector": "chips",
+   "type": "started",
+   "ticker": "ALAB",
+   "company": "Astera Labs",
+   "from": null,
+   "to": "$375",
+   "detail": "BMO started Astera Labs at Outperform with a $375 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/05/astera-labs-bmo-ai-outperform.html",
      "date": "2026-11-05",
      "type": "press"
     }
@@ -56476,6 +56791,48 @@
    "from": "$150",
    "to": "$125",
    "detail": "Deutsche Bank cut its CoreWeave target to $125 from $150 for higher financing costs and kept Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/04/wednesday-biggest-wall-street-analyst-calls-of-the-day.html",
+     "date": "2026-11-04",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "broker": "CANT",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "NTSK",
+   "company": "Netskope",
+   "from": null,
+   "to": "$28",
+   "detail": "Cantor started Netskope at Overweight with a $28 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/04/wednesday-biggest-wall-street-analyst-calls-of-the-day.html",
+     "date": "2026-11-04",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "broker": "CITI",
+   "list": "citi-korea",
+   "sector": "internet",
+   "type": "upgrade",
+   "ticker": "CPNG",
+   "company": "Coupang",
+   "from": "Neutral",
+   "to": "Buy",
+   "detail": "Citi upgraded Coupang to Buy from Neutral.",
    "sources": [
     {
      "label": "CNBC",
@@ -56763,6 +57120,27 @@
    "from": "Buy",
    "to": "Neutral",
    "detail": "Bank of America cut Marvell to Neutral and its target to $225 from $400, worried about the all-stock deal for Lumentum.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/03/big-wall-street-analyst-calls-tuesday-include-apple-spacex-palantir.html",
+     "date": "2026-11-03",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "broker": "GS",
+   "list": null,
+   "sector": "internet",
+   "type": "upgrade",
+   "ticker": "SIRI",
+   "company": "Sirius XM",
+   "from": "Neutral",
+   "to": "Buy",
+   "detail": "Goldman Sachs upgraded Sirius XM to Buy from Neutral and raised its target to $37 from $33.",
    "sources": [
     {
      "label": "CNBC",
@@ -59764,6 +60142,48 @@
   },
   {
    "date": "2026-10-08",
+   "broker": "RJF",
+   "list": null,
+   "sector": "internet",
+   "type": "upgrade",
+   "ticker": "U",
+   "company": "Unity",
+   "from": "Market Perform",
+   "to": "Outperform",
+   "detail": "Raymond James upgraded Unity to Outperform from Market Perform, saying a new partnership makes it more competitive.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/08/thursday-top-wall-street-analyst-calls.html",
+     "date": "2026-10-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "broker": "ROSE",
+   "list": null,
+   "sector": "tech",
+   "type": "started",
+   "ticker": "NBIS",
+   "company": "Nebius",
+   "from": null,
+   "to": "Buy",
+   "detail": "Rosenblatt started Nebius at Buy, placing it just below CoreWeave among AI cloud providers.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/08/thursday-top-wall-street-analyst-calls.html",
+     "date": "2026-10-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
    "broker": "CITI",
    "list": null,
    "sector": "hardware",
@@ -60228,6 +60648,48 @@
    "from": "Neutral",
    "to": "Outperform",
    "detail": "Daiwa upgraded HPE to Outperform from Neutral on its networking business.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/02/biggest-wall-street-calls-on-friday-include-nvidia-spacex.html",
+     "date": "2026-10-02",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "broker": "RBC",
+   "list": null,
+   "sector": "equipment",
+   "type": "started",
+   "ticker": "ONTO",
+   "company": "Onto Innovation",
+   "from": null,
+   "to": "Outperform",
+   "detail": "RBC started Onto Innovation at Outperform.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/02/biggest-wall-street-calls-on-friday-include-nvidia-spacex.html",
+     "date": "2026-10-02",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "broker": "RBC",
+   "list": null,
+   "sector": "chips",
+   "type": "started",
+   "ticker": "ALGM",
+   "company": "Allegro MicroSystems",
+   "from": null,
+   "to": "Outperform",
+   "detail": "RBC started Allegro MicroSystems at Outperform.",
    "sources": [
     {
      "label": "CNBC",
