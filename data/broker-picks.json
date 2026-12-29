@@ -9579,7 +9579,7 @@
      "currency": "USD",
      "previousTarget": 600,
      "targetDate": "2026-10-29",
-     "analyst": "Frederic Boulan",
+     "analyst": "Tal Liani",
      "reason": "Its joined-up AI products for companies give it the best chance to earn money from AI.",
      "sources": [
       {
@@ -9628,7 +9628,7 @@
      "currency": "USD",
      "previousTarget": 160,
      "targetDate": "2026-10-12",
-     "analyst": "Frederic Boulan",
+     "analyst": "Tal Liani",
      "reason": "Has several ways to charge for AI as companies adopt it.",
      "sources": [
       {
@@ -20313,7 +20313,7 @@
      "rating": "Buy",
      "target": 130,
      "currency": "USD",
-     "previousTarget": 120,
+     "previousTarget": 125,
      "targetDate": "2026-11-13",
      "analyst": null,
      "reason": null,
@@ -31216,7 +31216,7 @@
      "rank": null,
      "ticker": "KO",
      "company": "Coca-Cola",
-     "rating": null,
+     "rating": "Buy",
      "target": 112,
      "currency": "USD",
      "previousTarget": 104,
@@ -33664,7 +33664,7 @@
      "rank": null,
      "ticker": "LSCC",
      "company": "Lattice Semiconductor",
-     "rating": null,
+     "rating": "Outperform",
      "target": null,
      "currency": null,
      "previousTarget": null,
@@ -34056,7 +34056,7 @@
      "rank": null,
      "ticker": "LSCC",
      "company": "Lattice Semiconductor",
-     "rating": null,
+     "rating": "Outperform",
      "target": null,
      "currency": null,
      "previousTarget": null,
@@ -34238,7 +34238,7 @@
    "region": "US",
    "kind": "house",
    "order": "none",
-   "orderNote": "Each analyst gives up to two names, and a stock stays on for six months at most. Only technology names are shown. The November update also added EQT, Matador Resources, Healthcare Services Group, American Public Education and MiniMed.",
+   "orderNote": "Each analyst gives up to two names, and a stock stays on for six months at most. Only the technology names reported since October are shown. Unity and Aehr Test Systems joined in September, and no removal was reported. The November update also added EQT, Matador Resources, Healthcare Services Group, American Public Education and MiniMed.",
    "analysts": [],
    "date": "2026-11-23",
    "dateBasis": "article",
@@ -34246,7 +34246,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "No December update was found, so the members may have changed. Reports disagree on Credo: one has it added in October, another removed in August.",
+   "conflict": "No December update was found, so the members may have changed. Investing.com has Credo added in October, but Seeking Alpha's account of the same update does not name it.",
    "sources": [
     {
      "label": "CNBC",
@@ -38688,6 +38688,13 @@
     {
      "label": "CNBC",
      "title": "",
+     "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
+     "date": "2026-12-18",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "",
      "url": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
      "date": "2026-12-28",
      "type": "press"
@@ -40391,20 +40398,20 @@
    "company": "SS&C Technologies",
    "from": null,
    "to": null,
-   "detail": "Bank of America started SS&C Technologies at Buy with a $100 target, in a note of 18 December that CNBC reported on the 28th.",
+   "detail": "Bank of America started SS&C Technologies at Buy with a $100 target.",
    "sources": [
     {
      "label": "CNBC",
      "title": "",
-     "url": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
-     "date": "2026-12-28",
+     "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
+     "date": "2026-12-18",
      "type": "press"
     },
     {
      "label": "CNBC",
      "title": "",
-     "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-     "date": "2026-12-27",
+     "url": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
+     "date": "2026-12-28",
      "type": "press"
     }
    ]
@@ -46978,7 +46985,7 @@
    "company": "Coca-Cola",
    "from": "$104",
    "to": "$112",
-   "detail": "TD Cowen named Coca-Cola its top pick in its group for 2027 and raised the target to $112 from $104.",
+   "detail": "TD Cowen named Coca-Cola a best idea for 2027 and raised the target to $112 from $104.",
    "sources": [
     {
      "label": "CNBC",
@@ -47368,9 +47375,9 @@
    "type": "target-raised",
    "ticker": "FROG",
    "company": "JFrog",
-   "from": "$120",
+   "from": "$125",
    "to": "$130",
-   "detail": "UBS raised its JFrog target to $130 from $120.",
+   "detail": "UBS raised its JFrog target to $130 from $125.",
    "sources": [
     {
      "label": "UBS research disclosures",
@@ -50108,6 +50115,27 @@
      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/arista-networks-stock-bnp-paribas-raises-target-for-arista-networks-stock-to-usd-290-00/70374948",
      "date": "2026-10-14",
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-13",
+   "broker": "UBS",
+   "list": "ubs-us-tmt",
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "FROG",
+   "company": "JFrog",
+   "from": "$120",
+   "to": "$125",
+   "detail": "UBS raised its JFrog target to $125 from $120.",
+   "sources": [
+    {
+     "label": "UBS research disclosures",
+     "title": "Research Disclosures & Disclaimers",
+     "url": "https://research.ibb.ubs.com/openaccess/compliance/4390096_1_new.html",
+     "date": null,
+     "type": "broker"
     }
    ]
   },
