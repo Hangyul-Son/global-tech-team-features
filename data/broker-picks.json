@@ -2301,7 +2301,7 @@
     {
      "rank": null,
      "ticker": "VRTX",
-     "company": "Vertex Pharmaceuticals",
+     "company": "Vertex",
      "rating": "Buy",
      "target": null,
      "currency": null,
@@ -5617,7 +5617,7 @@
     {
      "rank": null,
      "ticker": "TTWO",
-     "company": "Take-Two Interactive",
+     "company": "Take-Two",
      "rating": null,
      "target": 310,
      "currency": "USD",
@@ -6473,7 +6473,7 @@
     {
      "rank": null,
      "ticker": "TTWO",
-     "company": "Take-Two Interactive",
+     "company": "Take-Two",
      "rating": null,
      "target": 310,
      "currency": "USD",
@@ -6886,7 +6886,7 @@
     {
      "rank": null,
      "ticker": "AMS.MC",
-     "company": "Amadeus IT Group",
+     "company": "Amadeus",
      "rating": "Overweight",
      "target": 70,
      "currency": "EUR",
@@ -6914,7 +6914,7 @@
     {
      "rank": null,
      "ticker": "SGE.L",
-     "company": "Sage Group",
+     "company": "Sage",
      "rating": "Overweight",
      "target": 14,
      "currency": "GBP",
@@ -10981,7 +10981,7 @@
     {
      "rank": null,
      "ticker": "SGE.L",
-     "company": "Sage Group",
+     "company": "Sage",
      "rating": "Buy",
      "target": 14.74,
      "currency": "GBP",
@@ -11280,7 +11280,7 @@
     {
      "rank": null,
      "ticker": "DIS",
-     "company": "Walt Disney",
+     "company": "Disney",
      "rating": "Buy",
      "target": 195,
      "currency": "USD",
@@ -11504,7 +11504,7 @@
     {
      "rank": null,
      "ticker": "SGE.L",
-     "company": "Sage Group",
+     "company": "Sage",
      "rating": "Buy",
      "target": 14.74,
      "currency": "GBP",
@@ -16733,6 +16733,27 @@
        "type": "aggregator"
       }
      ]
+    },
+    {
+     "rank": null,
+     "ticker": "688825.SS",
+     "company": "Changxin Memory (CXMT)",
+     "rating": "Outperform",
+     "target": 60,
+     "currency": "CNY",
+     "previousTarget": null,
+     "targetDate": "2026-12-07",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "Webull",
+       "title": "Bernstein: Storage prices will peak in 2027 and cut Micron's (MU.US) target price to $760",
+       "url": "https://www.webull.com/news/16051217832477696",
+       "date": "2026-12-07",
+       "type": "aggregator"
+      }
+     ]
     }
    ],
    "leftOut": [
@@ -16740,11 +16761,6 @@
      "ticker": "000660.KS",
      "company": "SK hynix",
      "note": "Outperform with a ₩1,600,000 target, but not on the reported list; Samsung was preferred."
-    },
-    {
-     "ticker": "CXMT",
-     "company": "ChangXin Memory (CXMT)",
-     "note": "On Bernstein's list and still rated Outperform in December, with a reported target of RMB 60. It is not shown among the picks because no report gave its stock code."
     },
     {
      "ticker": "MU",
@@ -22103,7 +22119,7 @@
     {
      "rank": null,
      "ticker": "AMS.MC",
-     "company": "Amadeus IT Group",
+     "company": "Amadeus",
      "rating": "Overweight",
      "target": 80,
      "currency": "EUR",
@@ -22129,7 +22145,7 @@
     {
      "rank": null,
      "ticker": "SGE.L",
-     "company": "Sage Group",
+     "company": "Sage",
      "rating": "Overweight",
      "target": 12.95,
      "currency": "GBP",
@@ -22867,7 +22883,7 @@
     {
      "rank": null,
      "ticker": "DIS",
-     "company": "Walt Disney",
+     "company": "Disney",
      "rating": null,
      "target": null,
      "currency": null,
@@ -30315,7 +30331,7 @@
     {
      "rank": null,
      "ticker": "VRTX",
-     "company": "Vertex Pharmaceuticals",
+     "company": "Vertex",
      "rating": "Buy",
      "target": 640,
      "currency": "USD",
@@ -30716,7 +30732,7 @@
     {
      "rank": null,
      "ticker": "TTWO",
-     "company": "Take-Two Interactive",
+     "company": "Take-Two",
      "rating": "Buy",
      "target": 300,
      "currency": "USD",
@@ -33158,7 +33174,7 @@
     {
      "rank": null,
      "ticker": "TTWO",
-     "company": "Take-Two Interactive",
+     "company": "Take-Two",
      "rating": "Overweight",
      "target": 300,
      "currency": "USD",
@@ -37166,7 +37182,7 @@
     {
      "rank": null,
      "ticker": "TTWO",
-     "company": "Take-Two Interactive",
+     "company": "Take-Two",
      "rating": null,
      "target": null,
      "currency": null,
@@ -38664,7 +38680,7 @@
     {
      "rank": null,
      "ticker": "TTWO",
-     "company": "Take-Two Interactive",
+     "company": "Take-Two",
      "rating": "Outperform",
      "target": 295,
      "currency": "USD",
@@ -39791,7 +39807,7 @@
     {
      "rank": 1,
      "ticker": "DIS",
-     "company": "Walt Disney",
+     "company": "Disney",
      "rating": "Buy",
      "target": 160,
      "currency": "USD",
@@ -40270,7 +40286,7 @@
     {
      "rank": null,
      "ticker": "TTWO",
-     "company": "Take-Two Interactive",
+     "company": "Take-Two",
      "rating": "Outperform",
      "target": 289,
      "currency": "USD",
@@ -41877,7 +41893,7 @@
     {
      "rank": null,
      "ticker": "SOFI",
-     "company": "SoFi Technologies",
+     "company": "SoFi",
      "rating": null,
      "target": null,
      "currency": null,
@@ -44684,7 +44700,7 @@
    "rating": "Neutral",
    "target": 320,
    "currency": "USD",
-   "previousTarget": 380,
+   "previousTarget": 332,
    "date": "2026-11-17",
    "sources": [
     {
@@ -44692,6 +44708,13 @@
      "title": "Tuesday's biggest analyst calls: Nvidia, Anthropic, SpaceX, Amazon, Tesla, Alphabet & more",
      "url": "https://www.cnbc.com/2026/11/17/tuesday-wall-street-analyst-calls-like-nvidia-anthropic.html",
      "date": "2026-11-17",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/29/alphabet-q3-earnings-analyst-reaction.html",
+     "date": "2026-10-29",
      "type": "press"
     }
    ]
@@ -45159,7 +45182,7 @@
    "target": 160,
    "currency": "USD",
    "previousTarget": null,
-   "date": "2026-12-18",
+   "date": "2026-12-17",
    "sources": [
     {
      "label": "CNBC",
@@ -45540,13 +45563,33 @@
    "target": 375,
    "currency": "USD",
    "previousTarget": null,
-   "date": "2026-11-05",
+   "date": "2026-11-04",
    "sources": [
     {
      "label": "CNBC",
      "title": "Semiconductor stocks are sliding. This one is a buy, BMO says",
      "url": "https://www.cnbc.com/2026/11/05/astera-labs-bmo-ai-outperform.html",
      "date": "2026-11-05",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "broker": "BARC",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 289,
+   "currency": "USD",
+   "previousTarget": 319,
+   "date": "2026-11-03",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/03/stocks-making-the-biggest-moves-midday-aapl-pltr-nvda-coin-be.html",
+     "date": "2026-11-03",
      "type": "press"
     }
    ]
@@ -45575,6 +45618,26 @@
      "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-falls-most-in-nearly-a-month-why-this-analyst-sees-over-36-upside/cZtVt0fRBTa",
      "date": null,
      "type": "social"
+    }
+   ]
+  },
+  {
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "broker": "BMO",
+   "analyst": null,
+   "rating": "Outperform",
+   "target": 230,
+   "currency": "USD",
+   "previousTarget": 260,
+   "date": "2026-11-19",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/19/thursday-biggest-analyst-calls-like-anthropic.html",
+     "date": "2026-11-19",
+     "type": "press"
     }
    ]
   },
@@ -45823,6 +45886,26 @@
   {
    "ticker": "688825.SS",
    "company": "Changxin Memory (CXMT)",
+   "broker": "UBS",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 70,
+   "currency": "CNY",
+   "previousTarget": null,
+   "date": "2026-08-07",
+   "sources": [
+    {
+     "label": "Wallstreetcn",
+     "title": "目标价70元!瑞银首次覆盖长鑫科技:超级周期+本土刚需,利润率有望迎来“戴维斯双击”",
+     "url": "https://wallstreetcn.com/articles/3778957",
+     "date": "2026-08-07",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "688825.SS",
+   "company": "Changxin Memory (CXMT)",
    "broker": "HSBC",
    "analyst": null,
    "rating": "Buy",
@@ -45857,6 +45940,26 @@
      "url": "https://news.futunn.com/en/post/1006237597/nomura-s-2027-forecast-for-the-greater-china-semiconductor-sector",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CMCSA",
+   "company": "Comcast",
+   "broker": "JPM",
+   "analyst": "Sebastiano Petti",
+   "rating": "Overweight",
+   "target": 34,
+   "currency": "USD",
+   "previousTarget": 29,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+     "date": "2026-12-15",
+     "type": "press"
     }
    ]
   },
@@ -46188,6 +46291,86 @@
    ]
   },
   {
+   "ticker": "DIS",
+   "company": "Disney",
+   "broker": "GS",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 155,
+   "currency": "USD",
+   "previousTarget": 143,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/23/wednesdays-biggest-street-analyst-calls.html",
+     "date": "2026-12-23",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "DIS",
+   "company": "Disney",
+   "broker": "JEF",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 155,
+   "currency": "USD",
+   "previousTarget": 140,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "DIS Buy Rating Reiterated by Jefferies, Price Target Raised to $155",
+     "url": "https://www.gurufocus.com/news/9255495/dis-buy-rating-reiterated-by-jefferies-price-target-raised-to-155",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "DIS",
+   "company": "Disney",
+   "broker": "GUGG",
+   "analyst": null,
+   "rating": null,
+   "target": 145,
+   "currency": "USD",
+   "previousTarget": 135,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
+     "date": "2026-12-23",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ECHO",
+   "company": "EchoStar",
+   "broker": "JPM",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 144,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-10-16",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/16/friday-analyst-calls-spacex-nvidia-tesla-apple.html",
+     "date": "2026-10-16",
+     "type": "press"
+    }
+   ]
+  },
+  {
    "ticker": "ESTC",
    "company": "Elastic",
    "broker": "CITI",
@@ -46224,6 +46407,46 @@
      "url": "https://www.newsbreak.com/tipranks-336537182/5078240304850-barclays-upgrades-digital-realty-dlr-and-equinix-eqix-ahead-of-2027",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "GEV",
+   "company": "GE Vernova",
+   "broker": "JPM",
+   "analyst": "Julian Mitchell",
+   "rating": "Neutral",
+   "target": 950,
+   "currency": "USD",
+   "previousTarget": 1000,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html",
+     "date": "2026-12-07",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "GEV",
+   "company": "GE Vernova",
+   "broker": "CITI",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 1000,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+     "date": "2026-12-21",
+     "type": "press"
     }
    ]
   },
@@ -46396,9 +46619,16 @@
    "rating": null,
    "target": 50,
    "currency": "USD",
-   "previousTarget": null,
+   "previousTarget": 80,
    "date": "2026-12-17",
    "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+     "date": "2026-12-17",
+     "type": "press"
+    },
     {
      "label": "vlsi.kr",
      "title": "Wells Fargo Cuts Micron Target to $860 and Picks AMD and Broadcom for 2027: 7 Facts",
@@ -47041,6 +47271,26 @@
   {
    "ticker": "META",
    "company": "Meta",
+   "broker": "TRST",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 1000,
+   "currency": "USD",
+   "previousTarget": 763,
+   "date": "2026-10-13",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/13/tuesday-big-wall-street-analyst-calls-like-nvidia.html",
+     "date": "2026-10-13",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "META",
+   "company": "Meta",
    "broker": "IVES",
    "analyst": null,
    "rating": "Outperform",
@@ -47546,6 +47796,46 @@
     }
    ],
    "about": true
+  },
+  {
+   "ticker": "NFLX",
+   "company": "Netflix",
+   "broker": "KEY",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 85,
+   "currency": "USD",
+   "previousTarget": 92,
+   "date": "2026-10-13",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/13/tuesday-big-wall-street-analyst-calls-like-nvidia.html",
+     "date": "2026-10-13",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "NFLX",
+   "company": "Netflix",
+   "broker": "GUGG",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 80,
+   "currency": "USD",
+   "previousTarget": 75,
+   "date": "2026-10-01",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/01/thursdays-biggest-analyst-calls-on-wall-street.html",
+     "date": "2026-10-01",
+     "type": "press"
+    }
+   ]
   },
   {
    "ticker": "NVDA",
@@ -48606,6 +48896,26 @@
      "title": "This software stock's dip offers 'attractive entry point,' KeyBanc says",
      "url": "https://www.cnbc.com/2026/11/13/palo-alto-networks-keybanc-upgrade.html",
      "date": "2026-11-13",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "HOOD",
+   "company": "Robinhood",
+   "broker": "PIPR",
+   "analyst": "Patrick Moley",
+   "rating": "Overweight",
+   "target": 110,
+   "currency": "USD",
+   "previousTarget": 145,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
+     "date": "2026-12-09",
      "type": "press"
     }
    ]
@@ -50342,42 +50652,22 @@
    ]
   },
   {
-   "ticker": "DIS",
-   "company": "Walt Disney",
-   "broker": "GS",
+   "ticker": "VRT",
+   "company": "Vertiv",
+   "broker": "BMO",
    "analyst": null,
-   "rating": "Buy",
-   "target": 155,
+   "rating": "Outperform",
+   "target": 329,
    "currency": "USD",
-   "previousTarget": 143,
-   "date": "2026-12-23",
+   "previousTarget": null,
+   "date": "2026-10-05",
    "sources": [
     {
      "label": "CNBC",
      "title": "",
-     "url": "https://www.cnbc.com/2026/12/23/wednesdays-biggest-street-analyst-calls.html",
-     "date": "2026-12-23",
+     "url": "https://www.cnbc.com/2026/10/05/monday-biggest-analyst-calls-on-wall-street.html",
+     "date": "2026-10-05",
      "type": "press"
-    }
-   ]
-  },
-  {
-   "ticker": "DIS",
-   "company": "Walt Disney",
-   "broker": "JEF",
-   "analyst": null,
-   "rating": "Buy",
-   "target": 155,
-   "currency": "USD",
-   "previousTarget": 140,
-   "date": "2026-12-14",
-   "sources": [
-    {
-     "label": "GuruFocus",
-     "title": "DIS Buy Rating Reiterated by Jefferies, Price Target Raised to $155",
-     "url": "https://www.gurufocus.com/news/9255495/dis-buy-rating-reiterated-by-jefferies-price-target-raised-to-155",
-     "date": null,
-     "type": "aggregator"
     }
    ]
   },
@@ -50992,7 +51282,7 @@
    "sector": "internet",
    "type": "new-first",
    "ticker": "DIS",
-   "company": "Walt Disney",
+   "company": "Disney",
    "from": null,
    "to": null,
    "detail": "Needham's media analyst Laura Martin made Disney the top media pick for 2027 and raised the target to $160 from $135.",
@@ -51085,6 +51375,27 @@
   },
   {
    "date": "2026-12-23",
+   "broker": "GUGG",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "DIS",
+   "company": "Disney",
+   "from": "$135",
+   "to": "$145",
+   "detail": "Guggenheim raised its Disney target to $145 from $135.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
+     "date": "2026-12-23",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
    "broker": "STIF",
    "list": null,
    "sector": "internet",
@@ -51111,10 +51422,10 @@
    "sector": "internet",
    "type": "target-raised",
    "ticker": "DIS",
-   "company": "Walt Disney",
+   "company": "Disney",
    "from": "$143",
    "to": "$155",
-   "detail": "Goldman Sachs raised its Walt Disney target to $155 from $143.",
+   "detail": "Goldman Sachs raised its Disney target to $155 from $143.",
    "sources": [
     {
      "label": "CNBC",
@@ -51620,34 +51931,6 @@
    "to": null,
    "detail": "RBC named Meta a best idea for 2027, expecting people to adopt its Muse AI products before Meta charges for them.",
    "sources": [
-    {
-     "label": "CNBC",
-     "title": "",
-     "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
-     "date": "2026-12-18",
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "broker": "DAIW",
-   "list": null,
-   "sector": "software",
-   "type": "started",
-   "ticker": "ANT",
-   "company": "Anthropic",
-   "from": null,
-   "to": null,
-   "detail": "Daiwa started Anthropic at Buy with a $160 target.",
-   "sources": [
-    {
-     "label": "CNBC",
-     "title": "",
-     "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
-     "date": "2026-12-18",
-     "type": "press"
-    },
     {
      "label": "CNBC",
      "title": "",
@@ -52261,6 +52544,34 @@
   },
   {
    "date": "2026-12-17",
+   "broker": "DAIW",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "ANT",
+   "company": "Anthropic",
+   "from": null,
+   "to": null,
+   "detail": "Daiwa started Anthropic at Buy with a $160 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
+     "date": "2026-12-18",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
+     "date": "2026-12-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
    "broker": "UBS",
    "list": "ubs-us-house",
    "sector": "all",
@@ -52319,6 +52630,27 @@
      "url": "https://aktiencheck.de/en/artikel/jpmorgan-value-aktien-2027-kursziele",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "broker": "WFC",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "INTC",
+   "company": "Intel",
+   "from": "$80",
+   "to": "$50",
+   "detail": "Wells Fargo cut its Intel target to $50 from $80 in its 2027 chip outlook.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+     "date": "2026-12-17",
+     "type": "press"
     }
    ]
   },
@@ -53358,7 +53690,7 @@
    "sector": "internet",
    "type": "pick-added",
    "ticker": "DIS",
-   "company": "Walt Disney",
+   "company": "Disney",
    "from": null,
    "to": null,
    "detail": "Bank of America added Disney to its US 1 List and raised its target to $195 from $135.",
@@ -53487,8 +53819,15 @@
    "company": "Comcast",
    "from": "Neutral",
    "to": "Overweight",
-   "detail": "JPMorgan upgraded Comcast to Overweight from Neutral ahead of the split planned for mid-2027.",
+   "detail": "JPMorgan upgraded Comcast to Overweight from Neutral ahead of the split planned for mid-2027, and raised its target to $34 from $29.",
    "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+     "date": "2026-12-15",
+     "type": "press"
+    },
     {
      "label": "CNBC",
      "title": "",
@@ -54531,6 +54870,34 @@
    "date": "2026-12-14",
    "broker": "CITI",
    "list": null,
+   "sector": "all",
+   "type": "upgrade",
+   "ticker": "GEV",
+   "company": "GE Vernova",
+   "from": "Neutral",
+   "to": "Buy",
+   "detail": "Citi upgraded GE Vernova to Buy from Neutral with a $1,000 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+     "date": "2026-12-21",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/14/big-monday-wall-street-analyst-calls-like-anthropic.html",
+     "date": "2026-12-14",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "broker": "CITI",
+   "list": null,
    "type": "target-raised",
    "ticker": "AAPL",
    "company": "Apple",
@@ -54856,10 +55223,10 @@
    "sector": "internet",
    "type": "target-raised",
    "ticker": "DIS",
-   "company": "Walt Disney",
+   "company": "Disney",
    "from": "$140",
    "to": "$155",
-   "detail": "Jefferies raised its Walt Disney target to $155 from $140.",
+   "detail": "Jefferies raised its Disney target to $155 from $140.",
    "sources": [
     {
      "label": "GuruFocus",
@@ -56923,6 +57290,48 @@
   },
   {
    "date": "2026-12-09",
+   "broker": "PIPR",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "HOOD",
+   "company": "Robinhood",
+   "from": "$145",
+   "to": "$110",
+   "detail": "Piper Sandler cut its Robinhood target to $110 from $145 and kept Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
+     "date": "2026-12-09",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "broker": "JPM",
+   "list": null,
+   "sector": "all",
+   "type": "upgrade",
+   "ticker": "AR",
+   "company": "Antero Resources",
+   "from": "Neutral",
+   "to": "Overweight",
+   "detail": "JPMorgan upgraded Antero Resources to Overweight from Neutral.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/09/biggest-street-analyst-calls-wednesday-like-nvidia.html",
+     "date": "2026-12-09",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
    "broker": "JPM",
    "list": null,
    "type": "target-raised",
@@ -57889,6 +58298,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/investingclub/2026/12/07/our-top-10-things-to-watch-in-the-stock-market-monday.html",
+     "date": "2026-12-07",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "broker": "JPM",
+   "list": null,
+   "sector": "all",
+   "type": "downgrade",
+   "ticker": "GEV",
+   "company": "GE Vernova",
+   "from": "Overweight",
+   "to": "Neutral",
+   "detail": "JPMorgan cut GE Vernova to Neutral from Overweight and its target to $950 from $1,000. It expects orders for power equipment to peak.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html",
      "date": "2026-12-07",
      "type": "press"
     }
@@ -59108,6 +59538,27 @@
      "title": "ANALYSE FLASH Jefferies hebt Ziel fuer SAP auf 260 Euro   Buy f130c958 3b80 487b 9c51 303ac22f9606",
      "url": "https://live.deutsche-boerse.com/nachrichten/ANALYSE-FLASH-Jefferies-hebt-Ziel-fuer-SAP-auf-260-Euro---Buy-f130c958-3b80-487b-9c51-303ac22f9606",
      "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "broker": "UBS",
+   "list": null,
+   "sector": "all",
+   "type": "upgrade",
+   "ticker": "SAN.PA",
+   "company": "Sanofi",
+   "from": "Neutral",
+   "to": "Buy",
+   "detail": "UBS upgraded Sanofi to Buy from Neutral.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/03/big-wall-street-calls-with-stocks-like-nvidia.html",
+     "date": "2026-12-03",
      "type": "press"
     }
    ]
@@ -61536,6 +61987,27 @@
   },
   {
    "date": "2026-11-24",
+   "broker": "OPCO",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "ANT",
+   "company": "Anthropic",
+   "from": null,
+   "to": "$150",
+   "detail": "Oppenheimer started Anthropic at Outperform with a $150 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
+     "date": "2026-11-24",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
    "broker": "JPM",
    "list": null,
    "type": "target-cut",
@@ -62271,6 +62743,27 @@
   },
   {
    "date": "2026-11-20",
+   "broker": "COWN",
+   "list": null,
+   "sector": "all",
+   "type": "upgrade",
+   "ticker": "UNH",
+   "company": "UnitedHealth",
+   "from": null,
+   "to": "Buy",
+   "detail": "TD Cowen upgraded UnitedHealth to Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/20/fridays-biggest-analyst-calls-like-anthropic.html",
+     "date": "2026-11-20",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
    "broker": "MS",
    "list": null,
    "type": "target-cut",
@@ -62588,6 +63081,27 @@
      "url": "https://longbridge.com/en/news/306194578",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "broker": "BMO",
+   "list": null,
+   "sector": "all",
+   "type": "upgrade",
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "from": "Market Perform",
+   "to": "Outperform",
+   "detail": "BMO upgraded Bloom Energy to Outperform from Market Perform but cut its target to $230 from $260.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/19/thursday-biggest-analyst-calls-like-anthropic.html",
+     "date": "2026-11-19",
+     "type": "press"
     }
    ]
   },
@@ -63167,6 +63681,34 @@
   },
   {
    "date": "2026-11-17",
+   "broker": "UBS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "GOOGL",
+   "company": "Alphabet",
+   "from": "$332",
+   "to": "$320",
+   "detail": "UBS cut its Alphabet target again, to $320, when a new analyst took over the stock. It had gone to $332 from $380 after the third-quarter results.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/17/tuesday-wall-street-analyst-calls-like-nvidia-anthropic.html",
+     "date": "2026-11-17",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/29/alphabet-q3-earnings-analyst-reaction.html",
+     "date": "2026-10-29",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
    "broker": "CITI",
    "list": null,
    "type": "target-raised",
@@ -63234,27 +63776,6 @@
     }
    ],
    "sector": "internet"
-  },
-  {
-   "date": "2026-11-17",
-   "broker": "UBS",
-   "list": null,
-   "sector": "internet",
-   "type": "target-cut",
-   "ticker": "GOOGL",
-   "company": "Alphabet",
-   "from": "$380",
-   "to": "$320",
-   "detail": "UBS cut its Alphabet target to $320 from $380.",
-   "sources": [
-    {
-     "label": "CNBC",
-     "title": "Tuesday's biggest analyst calls: Nvidia, Anthropic, SpaceX, Amazon, Tesla, Alphabet & more",
-     "url": "https://www.cnbc.com/2026/11/17/tuesday-wall-street-analyst-calls-like-nvidia-anthropic.html",
-     "date": "2026-11-17",
-     "type": "press"
-    }
-   ]
   },
   {
    "date": "2026-11-16",
@@ -64378,6 +64899,69 @@
   },
   {
    "date": "2026-11-10",
+   "broker": "CITI",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$315",
+   "to": "$285",
+   "detail": "Citi cut its Nvidia target to $285 from $315 ahead of results and kept Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/10/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-11-10",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "broker": "WFC",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$315",
+   "to": "$300",
+   "detail": "Wells Fargo cut its Nvidia target to $300 from $315 and kept Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/10/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-11-10",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "broker": "JPM",
+   "list": null,
+   "sector": "all",
+   "type": "started",
+   "ticker": "STRL",
+   "company": "Sterling Infrastructure",
+   "from": null,
+   "to": "Overweight",
+   "detail": "JPMorgan started Sterling Infrastructure at Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/10/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-11-10",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-10",
    "broker": "DB",
    "list": null,
    "type": "target-cut",
@@ -64805,27 +65389,6 @@
   },
   {
    "date": "2026-11-05",
-   "broker": "BMO",
-   "list": null,
-   "sector": "chips",
-   "type": "started",
-   "ticker": "ALAB",
-   "company": "Astera Labs",
-   "from": null,
-   "to": "$375",
-   "detail": "BMO started Astera Labs at Outperform with a $375 target.",
-   "sources": [
-    {
-     "label": "CNBC",
-     "title": "",
-     "url": "https://www.cnbc.com/2026/11/05/astera-labs-bmo-ai-outperform.html",
-     "date": "2026-11-05",
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-05",
    "broker": "HSBC",
    "list": null,
    "sector": "hardware",
@@ -65044,6 +65607,27 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/11/04/wednesday-biggest-wall-street-analyst-calls-of-the-day.html",
      "date": "2026-11-04",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "broker": "BMO",
+   "list": null,
+   "sector": "chips",
+   "type": "started",
+   "ticker": "ALAB",
+   "company": "Astera Labs",
+   "from": null,
+   "to": "$375",
+   "detail": "BMO started Astera Labs at Outperform with a $375 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/05/astera-labs-bmo-ai-outperform.html",
+     "date": "2026-11-05",
      "type": "press"
     }
    ]
@@ -65435,6 +66019,48 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/11/03/big-wall-street-analyst-calls-tuesday-include-apple-spacex-palantir.html",
+     "date": "2026-11-03",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "broker": "MS",
+   "list": null,
+   "sector": "hardware",
+   "type": "target-cut",
+   "ticker": "AAPL",
+   "company": "Apple",
+   "from": "$355",
+   "to": "$350",
+   "detail": "Morgan Stanley cut its Apple target to $350 from $355 and kept Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/03/apple-earnings-analysts-margin-outlook.html",
+     "date": "2026-11-03",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "broker": "BARC",
+   "list": null,
+   "sector": "all",
+   "type": "upgrade",
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "from": "Equal Weight",
+   "to": "Overweight",
+   "detail": "Barclays upgraded Bloom Energy to Overweight from Equal Weight but cut its target to $289 from $319.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/03/stocks-making-the-biggest-moves-midday-aapl-pltr-nvda-coin-be.html",
      "date": "2026-11-03",
      "type": "press"
     }
@@ -66149,6 +66775,69 @@
   },
   {
    "date": "2026-10-30",
+   "broker": "WFC",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "INTC",
+   "company": "Intel",
+   "from": "$120",
+   "to": "$80",
+   "detail": "Wells Fargo cut its Intel target to $80 from $120.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/30/intel-guidance-analyst-price-targets.html",
+     "date": "2026-10-30",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "broker": "UBS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "from": "$348",
+   "to": "$352",
+   "detail": "UBS raised its Amazon target to $352 from $348.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/30/amazon-earnings-analysts-stock.html",
+     "date": "2026-10-30",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "broker": "MS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "RBLX",
+   "company": "Roblox",
+   "from": "$55",
+   "to": "$50",
+   "detail": "Morgan Stanley cut its Roblox target to $50 from $55 and kept Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/30/big-friday-wall-street-analyst-calls-include-spacex-amazon-intel.html",
+     "date": "2026-10-30",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
    "broker": "UBS",
    "list": null,
    "sector": "internet",
@@ -66605,6 +67294,48 @@
      "title": "Alphabet (GOOGL) Stock Price Target 2026 & Analyst Forecast",
      "url": "https://www.benzinga.com/quote/GOOGL/price-targets",
      "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "UBS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "GOOGL",
+   "company": "Alphabet",
+   "from": "$380",
+   "to": "$332",
+   "detail": "UBS cut its Alphabet target to $332 from $380.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/29/alphabet-q3-earnings-analyst-reaction.html",
+     "date": "2026-10-29",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "CITI",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "from": "$636",
+   "to": "$680",
+   "detail": "Citi raised its Microsoft target to $680 from $636.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/29/microsoft-beat-the-street-on-earnings-report-heres-what-analysts-say.html",
+     "date": "2026-10-29",
      "type": "press"
     }
    ]
@@ -67276,6 +68007,27 @@
   },
   {
    "date": "2026-10-27",
+   "broker": "GS",
+   "list": null,
+   "sector": "hardware",
+   "type": "target-raised",
+   "ticker": "AAPL",
+   "company": "Apple",
+   "from": "$360",
+   "to": "$390",
+   "detail": "Goldman Sachs raised its Apple target to $390 from $360 and kept Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/27/biggest-calls-tuesday-on-wall-street-include-spacex-coreweave.html",
+     "date": "2026-10-27",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-27",
    "broker": "ROSE",
    "list": null,
    "sector": "software",
@@ -67710,6 +68462,27 @@
   },
   {
    "date": "2026-10-22",
+   "broker": "JPM",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "META",
+   "company": "Meta",
+   "from": "$920",
+   "to": "$940",
+   "detail": "JPMorgan raised its Meta target to $940 from $920 and kept Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/22/wall-street-analyst-calls-nvidia-tesla-meta-spacex.html",
+     "date": "2026-10-22",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-22",
    "broker": "GS",
    "list": null,
    "sector": "internet",
@@ -67969,6 +68742,48 @@
   },
   {
    "date": "2026-10-21",
+   "broker": "WFC",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "SPCX",
+   "company": "SpaceX",
+   "from": "$214",
+   "to": "$274",
+   "detail": "Wells Fargo raised its SpaceX target to $274 from $214.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html",
+     "date": "2026-10-21",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "broker": "CITI",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "SPCX",
+   "company": "SpaceX",
+   "from": "$200",
+   "to": "$240",
+   "detail": "Citi raised its SpaceX target to $240 from $200.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html",
+     "date": "2026-10-21",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-21",
    "broker": "JPM",
    "list": null,
    "sector": "internet",
@@ -68074,6 +68889,69 @@
   },
   {
    "date": "2026-10-20",
+   "broker": "JEF",
+   "list": null,
+   "sector": "all",
+   "type": "started",
+   "ticker": "TRI",
+   "company": "Thomson Reuters",
+   "from": null,
+   "to": "Buy",
+   "detail": "Jefferies started Thomson Reuters at Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/20/tuesday-big-wall-street-analyst-calls-like-spacex.html",
+     "date": "2026-10-20",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "broker": "RJF",
+   "list": null,
+   "sector": "software",
+   "type": "upgrade",
+   "ticker": "AKAM",
+   "company": "Akamai",
+   "from": "Outperform",
+   "to": "Strong Buy",
+   "detail": "Raymond James upgraded Akamai to Strong Buy from Outperform.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/20/tuesday-big-wall-street-analyst-calls-like-spacex.html",
+     "date": "2026-10-20",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "broker": "ROSE",
+   "list": null,
+   "sector": "chips",
+   "type": "started",
+   "ticker": "SITM",
+   "company": "SiTime",
+   "from": null,
+   "to": "Buy",
+   "detail": "Rosenblatt started SiTime at Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/20/tuesday-big-wall-street-analyst-calls-like-spacex.html",
+     "date": "2026-10-20",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-20",
    "broker": "NOM",
    "list": null,
    "sector": "internet",
@@ -68122,10 +69000,17 @@
    "type": "upgrade",
    "ticker": "DDOG",
    "company": "Datadog",
-   "from": null,
-   "to": null,
-   "detail": "Bernstein upgraded Datadog to Outperform.",
+   "from": "Market Perform",
+   "to": "Outperform",
+   "detail": "Bernstein upgraded Datadog to Outperform from Market Perform and raised its target to $350 from $237.",
    "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/19/this-software-has-nearly-doubled-for-the-year-bernstein-sees-even-more-upside.html",
+     "date": "2026-10-19",
+     "type": "press"
+    },
     {
      "label": "CNBC",
      "title": "",
@@ -68263,6 +69148,27 @@
   },
   {
    "date": "2026-10-19",
+   "broker": "MS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "META",
+   "company": "Meta",
+   "from": "$775",
+   "to": "$820",
+   "detail": "Morgan Stanley raised its Meta target to $820 from $775 and kept Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/19/mondays-biggest-analyst-calls-include-coreweave.html",
+     "date": "2026-10-19",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-19",
    "broker": "DB",
    "list": null,
    "sector": "equipment",
@@ -68279,6 +69185,27 @@
      "url": "https://www.tipranks.com/news/lam-research-stock-jumps-ahead-of-this-weeks-earnings-heres-why",
      "date": "2026-10-19",
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-16",
+   "broker": "JPM",
+   "list": null,
+   "sector": "tech",
+   "type": "upgrade",
+   "ticker": "ECHO",
+   "company": "EchoStar",
+   "from": null,
+   "to": "Overweight",
+   "detail": "JPMorgan moved EchoStar to Overweight with a $144 target after a period without a rating.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/16/friday-analyst-calls-spacex-nvidia-tesla-apple.html",
+     "date": "2026-10-16",
+     "type": "press"
     }
    ]
   },
@@ -68508,6 +69435,27 @@
   },
   {
    "date": "2026-10-14",
+   "broker": "TRST",
+   "list": null,
+   "sector": "equipment",
+   "type": "started",
+   "ticker": "ENTG",
+   "company": "Entegris",
+   "from": null,
+   "to": "Buy",
+   "detail": "Truist started Entegris at Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/14/wednesday-top-analyst-calls-on-wall-street-like-spacex.html",
+     "date": "2026-10-14",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-14",
    "broker": "HSBC",
    "list": null,
    "sector": "chips",
@@ -68613,6 +69561,48 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/10/13/galaxy-digital-citi-upgrade-buy.html",
+     "date": "2026-10-13",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-13",
+   "broker": "TRST",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "META",
+   "company": "Meta",
+   "from": "$763",
+   "to": "$1,000",
+   "detail": "Truist raised its Meta target to $1,000 from $763 and kept Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/13/tuesday-big-wall-street-analyst-calls-like-nvidia.html",
+     "date": "2026-10-13",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-13",
+   "broker": "KEY",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "NFLX",
+   "company": "Netflix",
+   "from": "$92",
+   "to": "$85",
+   "detail": "KeyBanc cut its Netflix target to $85 from $92 and kept Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/13/tuesday-big-wall-street-analyst-calls-like-nvidia.html",
      "date": "2026-10-13",
      "type": "press"
     }
@@ -68781,6 +69771,48 @@
      "label": "MarketScreener",
      "title": "Jefferies & Co Adjusts Equinix Price Target to $1,300 From $1,340",
      "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-equinix-price-target-to-1-300-from-1-340-ce785ddcd08ff123",
+     "date": "2026-10-12",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "broker": "EVR",
+   "list": null,
+   "sector": "all",
+   "type": "started",
+   "ticker": "HOOD",
+   "company": "Robinhood",
+   "from": null,
+   "to": "Outperform",
+   "detail": "Evercore ISI started Robinhood at Outperform.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/12/big-wall-street-analyst-calls-like-spacex.html",
+     "date": "2026-10-12",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "broker": "JPM",
+   "list": null,
+   "sector": "hardware",
+   "type": "target-raised",
+   "ticker": "AAPL",
+   "company": "Apple",
+   "from": "$340",
+   "to": "$360",
+   "detail": "JPMorgan raised its Apple target to $360 from $340 and kept Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/12/big-wall-street-analyst-calls-like-spacex.html",
      "date": "2026-10-12",
      "type": "press"
     }
@@ -69096,6 +70128,27 @@
   },
   {
    "date": "2026-10-08",
+   "broker": "STIF",
+   "list": null,
+   "sector": "equipment",
+   "type": "upgrade",
+   "ticker": "ENTG",
+   "company": "Entegris",
+   "from": "Hold",
+   "to": "Buy",
+   "detail": "Stifel upgraded Entegris to Buy from Hold.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/08/thursday-top-wall-street-analyst-calls.html",
+     "date": "2026-10-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
    "broker": "CITI",
    "list": null,
    "sector": "hardware",
@@ -69390,6 +70443,111 @@
   },
   {
    "date": "2026-10-06",
+   "broker": "MIZ",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "AMD",
+   "company": "AMD",
+   "from": "$580",
+   "to": "$705",
+   "detail": "Mizuho raised its AMD target to $705 from $580 and kept Outperform.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/06/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-10-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "broker": "CITI",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "AMD",
+   "company": "AMD",
+   "from": "$575",
+   "to": "$800",
+   "detail": "Citi raised its AMD target to $800 from $575 and kept Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/06/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-10-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "broker": "GS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "SPCX",
+   "company": "SpaceX",
+   "from": "$220",
+   "to": "$230",
+   "detail": "Goldman Sachs raised its SpaceX target to $230 from $220 and kept Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/06/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-10-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "broker": "WFC",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "GOOGL",
+   "company": "Alphabet",
+   "from": "$411",
+   "to": "$417",
+   "detail": "Wells Fargo raised its Alphabet target to $417 from $411 and kept Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/06/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-10-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "broker": "WFC",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "META",
+   "company": "Meta",
+   "from": "$796",
+   "to": "$1,000",
+   "detail": "Wells Fargo raised its Meta target to $1,000 from $796 and kept Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/06/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-10-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
    "broker": "MS",
    "list": null,
    "sector": "chips",
@@ -69518,6 +70676,48 @@
    "from": "Hold",
    "to": "Buy",
    "detail": "Melius Research upgraded Microsoft to Buy from Hold and said to buy on weakness.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/05/monday-biggest-analyst-calls-on-wall-street.html",
+     "date": "2026-10-05",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "broker": "BMO",
+   "list": null,
+   "sector": "all",
+   "type": "started",
+   "ticker": "VRT",
+   "company": "Vertiv",
+   "from": null,
+   "to": "$329",
+   "detail": "BMO started Vertiv at Outperform with a $329 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/05/monday-biggest-analyst-calls-on-wall-street.html",
+     "date": "2026-10-05",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "broker": "JEF",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "IOT",
+   "company": "Samsara",
+   "from": null,
+   "to": "Buy",
+   "detail": "Jefferies started Samsara at Buy.",
    "sources": [
     {
      "label": "CNBC",
@@ -69684,6 +70884,27 @@
   },
   {
    "date": "2026-10-02",
+   "broker": "KEY",
+   "list": null,
+   "sector": "internet",
+   "type": "upgrade",
+   "ticker": "ABNB",
+   "company": "Airbnb",
+   "from": "Sector Weight",
+   "to": "Overweight",
+   "detail": "KeyBanc upgraded Airbnb to Overweight from Sector Weight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/02/biggest-wall-street-calls-on-friday-include-nvidia-spacex.html",
+     "date": "2026-10-02",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-02",
    "broker": "GS",
    "list": null,
    "sector": "all",
@@ -69824,6 +71045,48 @@
      "label": "24/7 Wall St.",
      "title": "Synopsys Investor Day Impresses BofA and KeyBanc, Driving Higher Price Targets and Stronger Growth Outlook - 24/7 Wall St.",
      "url": "https://247wallst.com/investing/2026/10/01/synopsys-investor-day-impresses-bofa-and-keybanc-driving-higher-price-targets-and-stronger-growth-outlook/",
+     "date": "2026-10-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "broker": "MS",
+   "list": null,
+   "sector": "hardware",
+   "type": "target-cut",
+   "ticker": "AAPL",
+   "company": "Apple",
+   "from": "$360",
+   "to": "$355",
+   "detail": "Morgan Stanley cut its Apple target to $355 from $360 and kept Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/01/thursdays-biggest-analyst-calls-on-wall-street.html",
+     "date": "2026-10-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "broker": "GUGG",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "NFLX",
+   "company": "Netflix",
+   "from": "$75",
+   "to": "$80",
+   "detail": "Guggenheim raised its Netflix target to $80 from $75 and kept Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/01/thursdays-biggest-analyst-calls-on-wall-street.html",
      "date": "2026-10-01",
      "type": "press"
     }
