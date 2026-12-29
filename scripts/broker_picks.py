@@ -82,10 +82,15 @@ def source_problems(sources, where, latest):
     return found
 
 
+def publisher(source):
+    """Who wrote a report. 'Seeking Alpha via TradingView' is Seeking Alpha's, wherever it is read."""
+    return (source.get('label') or '').split(' via ')[0].strip().lower()
+
+
 def earned_strength(sources):
-    """How well a set of sources supports a list: strong, single or weak."""
+    """How well a set of sources supports a list: strong, single or weak. Copies of one report count once."""
     solid = [s for s in sources if s.get('type') in ('broker', 'press')]
-    if any(s.get('type') == 'broker' or host_is(s['url'], MAJOR_HOSTS) for s in solid) or len({urlsplit(s['url']).hostname for s in solid}) >= 2:
+    if any(s.get('type') == 'broker' or host_is(s['url'], MAJOR_HOSTS) for s in solid) or len({publisher(s) for s in solid}) >= 2:
         return 'strong'
     return 'single' if solid else 'weak'
 
@@ -193,12 +198,17 @@ def problems(data, coverage=None):
             found.append(f'{where}: marked as part of a list but holds all {len(picks)} names')
 
     seen = set()
+    on_list = {(e.get('broker'), company(p.get('ticker')), p.get('currency')): e.get('id')
+               for e in data.get('lists', []) for p in e.get('picks') or [] if p.get('target') is not None}
     for entry in data.get('targets', []):
         where = f"target {entry.get('broker')} {entry.get('ticker')}"
-        key = (entry.get('broker'), entry.get('ticker'), entry.get('currency'))
+        key = (entry.get('broker'), company(entry.get('ticker')), entry.get('currency'))
         if key in seen:
             found.append(f'{where}: listed twice')
         seen.add(key)
+        # Two copies drift apart: one gets the next move and the other does not.
+        if key in on_list:
+            found.append(f'{where}: list {on_list[key]} already holds this number, so keep it there')
         if entry.get('broker') not in brokers:
             found.append(f'{where}: unknown broker')
         if entry.get('target') is None:

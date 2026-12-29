@@ -143,6 +143,13 @@ class RuleTests(unittest.TestCase):
         self.assertIn('about is true or left out', self.problems(lambda d: d['lists'][0].update(about='roughly')))
         self.assertIn('targetAbout is true or left out', self.problems(lambda d: d['lists'][0]['picks'][0].update(targetAbout=False)))
 
+    def test_a_target_is_kept_in_one_place(self):
+        data = example()
+        data['targets'].append({**data['targets'][0], 'ticker': 'NVDA', 'company': 'Nvidia', 'broker': 'BBB', 'target': 300})
+        self.assertTrue(any('list bbb-chips already holds this number' in p for p in broker_picks.problems(data)))
+        data['targets'][-1]['currency'] = 'EUR'  # another currency is another number
+        self.assertEqual(broker_picks.problems(data), [])
+
     def test_changes_run_from_newest_to_oldest(self):
         def add_newer_at_the_end(d):
             d['changes'].append({**d['changes'][0], 'date': '2026-12-20'})

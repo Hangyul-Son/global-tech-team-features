@@ -26,7 +26,7 @@ The rule the owner set: **the lists stay as they are until a broker changes some
 
 **Analysts.** A list's `analysts` are the people who wrote the list. A pick's `analyst` is filled only when a report ties that person to the stock, often because the target came from a separate note. The page never lends one to the other.
 
-**Further targets** (`targets`) hold a broker's newest target on a stock that is not on one of its lists, for the starred coverage companies and for stocks another broker has on a list.
+**Further targets** (`targets`) hold a broker's newest target on a stock that is not on one of its lists, for the starred coverage companies and for stocks another broker has on a list. A number that is on a list stays there; the check command refuses a second copy.
 
 **Not used:** broker PDFs that were not published, paid terminal data, and sites whose terms forbid automated collection (Stock Analysis is blocked by the check command). x.com is never opened; its posts are read only as far as a search engine shows them.
 
