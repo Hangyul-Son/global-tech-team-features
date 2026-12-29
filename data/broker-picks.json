@@ -647,17 +647,17 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "The report lists six stocks to buy and gives no order. In November he had also named AMD as a favourite.",
+   "orderNote": "The report lists six stocks to buy and gives no order. In November he had also named AMD as a favorite.",
    "analysts": [
     "James Schneider"
    ],
    "date": "2026-12-03",
    "dateBasis": "note",
-   "view": "Sees no peak yet in AI data-centre building. Equipment is the part of the sector he likes most, with spending up 40% in both 2026 and 2027.",
+   "view": "Sees no peak yet in AI data-center building. Equipment is the part of the sector he likes most, with spending up 40% in both 2026 and 2027.",
    "partial": false,
    "size": 6,
    "strength": "single",
-   "conflict": "Goldman's trading desk left Nvidia off its own favoured list on 22 December. Its research team still rates it Buy.",
+   "conflict": "Goldman's trading desk left Nvidia off its own favored list on 22 December. Its research team still rates it Buy.",
    "sources": [
     {
      "label": "CNBC",
@@ -1066,7 +1066,7 @@
    ],
    "date": "2026-12-03",
    "dateBasis": "note",
-   "view": "Equipment is Goldman's favoured chip segment. It sees wafer-fab equipment spending up 40% in both 2026 and 2027 and 30% in 2028 (about $155bn, $218bn and $281bn).",
+   "view": "Equipment is Goldman's favored chip segment. It sees wafer-fab equipment spending up 40% in both 2026 and 2027 and 30% in 2028 (about $155bn, $218bn and $281bn).",
    "partial": true,
    "size": null,
    "strength": "strong",
@@ -1254,7 +1254,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Goldman grew more positive before results after the share price fell; AI-defence deals run from $0.5 million to $6 million.",
+     "reason": "Goldman grew more positive before results after the share price fell; AI-defense deals run from $0.5 million to $6 million.",
      "sources": [
       {
        "label": "Yahoo Finance",
@@ -1431,7 +1431,7 @@
    "partial": true,
    "size": null,
    "strength": "strong",
-   "conflict": "NetEase left Goldman's Asia-Pacific Conviction List on 2 December yet was still favoured in games on 8 December.",
+   "conflict": "NetEase left Goldman's Asia-Pacific Conviction List on 2 December yet was still favored in games on 8 December.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -1748,17 +1748,17 @@
     {
      "ticker": "0700.HK",
      "company": "Tencent",
-     "note": "Buy with a HK$610 target, but not named as a favourite"
+     "note": "Buy with a HK$610 target, but not named as a favorite"
     },
     {
      "ticker": "9988.HK",
      "company": "Alibaba",
-     "note": "Buy with a HK$156 target (US$160 for the US shares), but not named as a favourite"
+     "note": "Buy with a HK$156 target (US$160 for the US shares), but not named as a favorite"
     },
     {
      "ticker": "TCOM",
      "company": "Trip.com",
-     "note": "Buy with a US$68 target, but not named as a favourite"
+     "note": "Buy with a US$68 target, but not named as a favorite"
     }
    ]
   },
@@ -1925,7 +1925,7 @@
      "previousTarget": 122,
      "targetDate": "2026-12-15",
      "analyst": "Mark Delaney",
-     "reason": "Sales should grow faster than expected on demand for AI data-centre connections.",
+     "reason": "Sales should grow faster than expected on demand for AI data-center connections.",
      "sources": [
       {
        "label": "CNBC",
@@ -1960,7 +1960,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": "Powers data centres under long-term contracts; Goldman's top-rated independent power producer.",
+     "reason": "Powers data centers under long-term contracts; Goldman's top-rated independent power producer.",
      "sources": [
       {
        "label": "CNBC",
@@ -1995,7 +1995,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": "Supplies power for data centres; the target implied about 16% upside.",
+     "reason": "Supplies power for data centers; the target implied about 16% upside.",
      "sources": [
       {
        "label": "CNBC",
@@ -2682,6 +2682,28 @@
     },
     {
      "rank": null,
+     "ticker": "2383.TW",
+     "company": "Elite Material",
+     "rating": "Buy",
+     "target": 11700,
+     "currency": "TWD",
+     "previousTarget": null,
+     "targetDate": "2026-11-02",
+     "analyst": null,
+     "reason": "Leads in the laminates used in AI server boards and is moving into higher-margin substrate materials.",
+     "sources": [
+      {
+       "label": "China Times (wantrich)",
+       "title": "",
+       "url": "https://wantrich.chinatimes.com/news/20261102900125-420101",
+       "date": "2026-11-02",
+       "type": "press"
+      }
+     ],
+     "since": "2026-11-02"
+    },
+    {
+     "rank": null,
      "ticker": "300750.SZ",
      "company": "CATL",
      "rating": "Buy",
@@ -2746,7 +2768,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-02",
      "analyst": null,
-     "reason": "Heavy spending on power grids and demand for aluminium parts in electric vehicles.",
+     "reason": "Heavy spending on power grids and demand for aluminum parts in electric vehicles.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -2953,6 +2975,50 @@
        "type": "press"
       }
      ]
+    },
+    {
+     "rank": null,
+     "ticker": "5101.T",
+     "company": "Yokohama Rubber",
+     "rating": "Buy",
+     "target": 10000,
+     "currency": "JPY",
+     "previousTarget": null,
+     "targetDate": "2026-11-02",
+     "analyst": null,
+     "reason": "Low costs, and tires for the electric cars China exports.",
+     "sources": [
+      {
+       "label": "China Times (wantrich)",
+       "title": "",
+       "url": "https://wantrich.chinatimes.com/news/20261102900125-420101",
+       "date": "2026-11-02",
+       "type": "press"
+      }
+     ],
+     "since": "2026-11-02"
+    },
+    {
+     "rank": null,
+     "ticker": "JSWSTEEL.NS",
+     "company": "JSW Steel",
+     "rating": "Buy",
+     "target": 1545,
+     "currency": "INR",
+     "previousTarget": null,
+     "targetDate": "2026-11-02",
+     "analyst": null,
+     "reason": "Adding capacity and selling a larger share of high-value specialty steel.",
+     "sources": [
+      {
+       "label": "China Times (wantrich)",
+       "title": "",
+       "url": "https://wantrich.chinatimes.com/news/20261102900125-420101",
+       "date": "2026-11-02",
+       "type": "press"
+      }
+     ],
+     "since": "2026-11-02"
     }
    ],
    "leftOut": [
@@ -2964,7 +3030,7 @@
     {
      "ticker": "9999.HK",
      "company": "NetEase",
-     "note": "Removed on 2 December; still a favoured China games name"
+     "note": "Removed on 2 December; still a favored China games name"
     },
     {
      "ticker": "1364.HK",
@@ -2984,6 +3050,16 @@
     {
      "ticker": "0388.HK",
      "company": "Hong Kong Exchanges and Clearing",
+     "note": "Removed in the November update."
+    },
+    {
+     "ticker": "8046.TW",
+     "company": "Nan Ya PCB",
+     "note": "Removed in the November update."
+    },
+    {
+     "ticker": "600183.SS",
+     "company": "Shengyi Technology",
      "note": "Removed in the November update."
     }
    ]
@@ -3144,7 +3220,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Growth in data centres lifts demand for its fuel cells.",
+     "reason": "Growth in data centers lifts demand for its fuel cells.",
      "sources": [
       {
        "label": "CNBC",
@@ -3270,7 +3346,7 @@
      "previousTarget": null,
      "targetDate": "2026-10-02",
      "analyst": "Alberto Gandolfi",
-     "reason": "Data centres and battery storage are the main triggers, and the valuation now carries less risk.",
+     "reason": "Data centers and battery storage are the main triggers, and the valuation now carries less risk.",
      "sources": [
       {
        "label": "CNBC",
@@ -3426,7 +3502,7 @@
    "region": "Taiwan",
    "kind": "sector",
    "order": "none",
-   "orderNote": "The two it favours most among 15 newly covered stocks. The reports do not say \"top pick\".",
+   "orderNote": "The two it favors most among 15 newly covered stocks. The reports do not say \"top pick\".",
    "analysts": [],
    "date": "2026-12-04",
    "dateBasis": "article",
@@ -3490,24 +3566,25 @@
     {
      "ticker": "3661.TW",
      "company": "Alchip",
-     "note": "Buy, target NT$5,774, but not named as most favoured"
+     "note": "Buy, target NT$5,774, but not named as most favored"
     },
     {
      "ticker": "3443.TW",
      "company": "Global Unichip",
-     "note": "Buy, target NT$8,420, but not named as most favoured"
+     "note": "Buy, target NT$8,420, but not named as most favored"
     },
     {
      "ticker": "3035.TW",
      "company": "Faraday",
-     "note": "Buy, target NT$235, but not named as most favoured"
+     "note": "Buy, target NT$235, but not named as most favored"
     },
     {
      "ticker": "7856.TW",
      "company": "HTSI (漢測)",
-     "note": "Buy, target NT$2,530, but not named as most favoured; cnyes prints a different company name by mistake"
+     "note": "Buy, target NT$2,530, but not named as most favored; cnyes prints a different company name by mistake"
     }
-   ]
+   ],
+   "minor": true
   },
   {
    "id": "gs-laggards",
@@ -3527,7 +3604,7 @@
    "partial": false,
    "size": 18,
    "strength": "single",
-   "conflict": "A trading idea for one quarter, not a list of top picks for the year. The reports gave no targets.",
+   "conflict": "A trading idea for one quarter, not a list of top picks for the year. The reports gave no targets, so the four shown come from Goldman's other lists.",
    "sources": [
     {
      "label": "Yahoo Finance",
@@ -3556,14 +3633,29 @@
      "rank": null,
      "ticker": "AVGO",
      "company": "Broadcom",
-     "rating": null,
-     "target": null,
-     "currency": null,
+     "rating": "Buy",
+     "target": 460,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-12-03",
      "analyst": null,
      "reason": "From the screen for growth at a reasonable price.",
-     "sources": []
+     "sources": [
+      {
+       "label": "cnyes",
+       "title": "高盛點名「6檔」半導體股！看好AI資料中心擴建至2028年、輝達目標價220美元",
+       "url": "https://news.cnyes.com/news/id/6681600",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Futu News",
+       "title": "Goldman Sachs: Data Center Boom Far From Peaking; Buy These 6 AI Hardware Stocks",
+       "url": "https://news.futunn.com/en/post/1006718838/goldman-sachs-data-center-boom-far-from-peaking-buy-these",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
     },
     {
      "rank": null,
@@ -3634,27 +3726,57 @@
      "rank": null,
      "ticker": "CELH",
      "company": "Celsius Holdings",
-     "rating": null,
-     "target": null,
-     "currency": null,
+     "rating": "Buy",
+     "target": 45,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-12-01",
      "analyst": null,
      "reason": "Goldman expects earnings above market estimates.",
-     "sources": []
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "Tuesday's big analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir & more",
+       "url": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
+       "date": "2026-12-01",
+       "type": "press"
+      },
+      {
+       "label": "StreetInsider",
+       "title": "Goldman Sachs Monthly Adjustment of US Directors' Cut Conviction List, 'inclusion on this list is not a stock rating'",
+       "url": "https://www.streetinsider.com/Analyst+Comments/Goldman+Sachs+Monthly+Adjustment+of+US+Directors+Cut+Conviction+List%2C+inclusion+on+this+list+is+not+a+stock+rating/27416708.html",
+       "date": "2026-12-01",
+       "type": "press"
+      }
+     ]
     },
     {
      "rank": null,
      "ticker": "HII",
      "company": "Huntington Ingalls",
-     "rating": null,
-     "target": null,
-     "currency": null,
+     "rating": "Buy",
+     "target": 439,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-10-02",
      "analyst": null,
      "reason": "Goldman expects earnings above market estimates.",
-     "sources": []
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "This hyperscaler made Goldman Sachs' list of top picks for October",
+       "url": "https://www.cnbc.com/2026/10/02/goldman-sachs-list-of-top-picks-for-october.html",
+       "date": "2026-10-02",
+       "type": "press"
+      },
+      {
+       "label": "Investing.com Germany",
+       "title": "Goldmans Topliste im Check: Nur 12 von 20 Werten schlagen den S&P 500",
+       "url": "https://de.investing.com/news/stock-market-news/goldmans-topliste-im-check-nur-12-von-20-werten-schlagen-den-sp-500-3792542",
+       "date": "2026-12-01",
+       "type": "press"
+      }
+     ]
     },
     {
      "rank": null,
@@ -3751,14 +3873,29 @@
      "rank": null,
      "ticker": "UBER",
      "company": "Uber",
-     "rating": null,
-     "target": null,
-     "currency": null,
+     "rating": "Buy",
+     "target": 110,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-11-05",
      "analyst": null,
      "reason": "From the screen for returns above the cost of capital.",
-     "sources": []
+     "sources": [
+      {
+       "label": "Investing.com Germany",
+       "title": "Uber, Netflix, Alphabet: Goldman wettet gegen den Markt",
+       "url": "https://de.investing.com/news/stock-market-news/uber-netflix-alphabet-goldman-wettet-gegen-den-markt--zwei-bestehen-den-check-3821691",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Futu News",
+       "title": "Goldman Sachs unveiled its top eight preferred internet stocks for 2027, with Uber, SpaceX, and Amazon taking the top three spots.",
+       "url": "https://news.futunn.com/en/post/1007638246/goldman-sachs-unveiled-its-top-eight-preferred-internet-stocks-for",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
     },
     {
      "rank": null,
@@ -4027,7 +4164,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-04",
      "analyst": "Harlan Sur",
-     "reason": "Favoured small/mid-cap AI connectivity name; its Scorpio switches are running above $1 billion of annualised revenue.",
+     "reason": "Favored small/mid-cap AI connectivity name; its Scorpio switches are running above $1 billion of annualised revenue.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -4236,7 +4373,7 @@
      "previousTarget": 43334,
      "targetDate": "2026-12-12",
      "analyst": null,
-     "reason": "Strong capital-return story after a buyback programme of up to 2.2 trillion yen, though NAND prices are expected to soften first.",
+     "reason": "Strong capital-return story after a buyback program of up to 2.2 trillion yen, though NAND prices are expected to soften first.",
      "sources": [
       {
        "label": "Zhitong Finance via Investing.com",
@@ -4499,7 +4636,7 @@
      "previousTarget": 415,
      "targetDate": "2026-12-16",
      "analyst": "Brian Essex",
-     "reason": "Named as the longer-term favourite rather than an early-2027 pick.",
+     "reason": "Named as the longer-term favorite rather than an early-2027 pick.",
      "sources": [
       {
        "label": "Futu News",
@@ -4742,7 +4879,7 @@
     {
      "rank": null,
      "ticker": "U",
-     "company": "Unity Software",
+     "company": "Unity",
      "rating": "Overweight",
      "target": 64,
      "currency": "USD",
@@ -5592,7 +5729,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": "Michael Fairbanks",
-     "reason": "Signed backlog, unsigned awards and later project phases together come to nearly $8 billion, up about 90%. Data centres dominate its E-Infrastructure work.",
+     "reason": "Signed backlog, unsigned awards and later project phases together come to nearly $8 billion, up about 90%. Data centers dominate its E-Infrastructure work.",
      "sources": [
       {
        "label": "CNBC",
@@ -5692,7 +5829,7 @@
     {
      "ticker": "GOOGL",
      "company": "Alphabet",
-     "note": "Removed 9 November in favour of Meta; Overweight rating kept"
+     "note": "Removed 9 November in favor of Meta; Overweight rating kept"
     },
     {
      "ticker": "PTCT",
@@ -5911,7 +6048,7 @@
      "previousTarget": 175,
      "targetDate": "2026-11-09",
      "analyst": "Toby Ogg",
-     "reason": "AI spending is expected to move from trials to live use, which favours core business-record software; shares showed 41% upside to the December 2028 target.",
+     "reason": "AI spending is expected to move from trials to live use, which favors core business-record software; shares showed 41% upside to the December 2028 target.",
      "sources": [
       {
        "label": "CNBC",
@@ -5967,7 +6104,7 @@
      "previousTarget": 10,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": "One of two covered companies seen as best placed to earn money from AI; organic growth of about 10% is modelled for 2027 and 2028, above consensus.",
+     "reason": "One of two covered companies seen as best placed to earn money from AI; organic growth of about 10% is modeled for 2027 and 2028, above consensus.",
      "sources": [
       {
        "label": "Yahoo Finance",
@@ -6287,7 +6424,7 @@
    "analysts": [],
    "date": "2026-12-14",
    "dateBasis": "note",
-   "view": "A barbell for 2027: growth through AI supply-chain and healthcare innovation names, defence through high-dividend stocks.",
+   "view": "A barbell for 2027: growth through AI supply-chain and healthcare innovation names, defense through high-dividend stocks.",
    "partial": true,
    "size": 10,
    "strength": "strong",
@@ -6665,7 +6802,7 @@
    ],
    "date": "2026-12-15",
    "dateBasis": "note",
-   "view": "Growth ideas centre on biotech and pharma, AI infrastructure, security software and natural gas. The bank cut its end-2027 S&P 500 target from 8,200 to 7,700 on 15 December.",
+   "view": "Growth ideas center on biotech and pharma, AI infrastructure, security software and natural gas. The bank cut its end-2027 S&P 500 target from 8,200 to 7,700 on 15 December.",
    "partial": true,
    "size": 101,
    "strength": "single",
@@ -7753,7 +7890,8 @@
      "company": "HubSpot",
      "note": "Cut to Neutral from Overweight in the same October review"
     }
-   ]
+   ],
+   "minor": true
   },
   {
    "id": "bac-us-chips",
@@ -8557,7 +8695,7 @@
      "previousTarget": 72,
      "targetDate": "2026-12-15",
      "analyst": null,
-     "reason": "Top analog pick: the share price implies about a 62% cut to 2027 data-centre sales, which BofA sees as too harsh given more power and optical content.",
+     "reason": "Top analog pick: the share price implies about a 62% cut to 2027 data-center sales, which BofA sees as too harsh given more power and optical content.",
      "sources": [
       {
        "label": "Investing.com",
@@ -8765,7 +8903,8 @@
      ]
     }
    ],
-   "leftOut": []
+   "leftOut": [],
+   "minor": true
   },
   {
    "id": "bac-europe-software",
@@ -9366,7 +9505,7 @@
      "previousTarget": 220,
      "targetDate": "2026-12-07",
      "analyst": null,
-     "reason": "Demand from data centres and spending on electrification.",
+     "reason": "Demand from data centers and spending on electrification.",
      "sources": [
       {
        "label": "Finimize",
@@ -9389,7 +9528,7 @@
    "region": "Global",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Six names seen as best placed to earn money from AI, with no order. It is not labelled a list for 2027.",
+   "orderNote": "Six names seen as best placed to earn money from AI, with no order. It is not labeled a list for 2027.",
    "analysts": [
     "Frederic Boulan"
    ],
@@ -9399,7 +9538,7 @@
    "partial": false,
    "size": 6,
    "strength": "single",
-   "conflict": "The day is worked out from the age of the reports. They gave no targets.",
+   "conflict": "The day is worked out from the age of the reports. They gave no targets, so the three shown come from separate notes.",
    "sources": [
     {
      "label": "Seeking Alpha",
@@ -9436,39 +9575,69 @@
      "ticker": "MSFT",
      "company": "Microsoft",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 630,
+     "currency": "USD",
+     "previousTarget": 600,
+     "targetDate": "2026-10-29",
      "analyst": "Frederic Boulan",
      "reason": "Its joined-up AI products for companies give it the best chance to earn money from AI.",
-     "sources": []
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/10/29/thursday-biggest-analyst-calls-like-anthropic.html",
+       "date": "2026-10-29",
+       "type": "press"
+      }
+     ]
     },
     {
      "rank": null,
      "ticker": "SAP.DE",
      "company": "SAP",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 247,
+     "currency": "EUR",
+     "previousTarget": 244,
+     "targetDate": "2026-12-07",
      "analyst": "Frederic Boulan",
      "reason": "Its deep store of business data is a solid base for selling AI features.",
-     "sources": []
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "BofA names top European tech stock picks for 2027",
+       "url": "https://www.investing.com/news/stock-market-news/bofa-names-top-european-tech-stock-picks-for-2027-5078245",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "StreetInsider",
+       "title": "These 2 European stocks are new Top Picks at BofA for 2027",
+       "url": "https://www.streetinsider.com/Hot+List/These+2+European+stocks+are+new+Top+Picks+at+BofA+for+2027/27447302.html",
+       "date": null,
+       "type": "press"
+      }
+     ]
     },
     {
      "rank": null,
      "ticker": "CRM",
      "company": "Salesforce",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 285,
+     "currency": "USD",
+     "previousTarget": 160,
+     "targetDate": "2026-10-12",
      "analyst": "Frederic Boulan",
      "reason": "Has several ways to charge for AI as companies adopt it.",
      "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/10/12/big-wall-street-analyst-calls-like-spacex.html",
+       "date": "2026-10-12",
+       "type": "press"
+      },
       {
        "label": "Seeking Alpha",
        "title": "Microsoft, SAP stand among top global software names as AI adoption advances: BofA",
@@ -9482,13 +9651,6 @@
        "url": "https://finance.yahoo.com/technology/ai/articles/bank-america-names-top-software-130929939.html",
        "date": null,
        "type": "press"
-      },
-      {
-       "label": "nashnova",
-       "title": "BofA Bullish on AI Monetization Potential of Six Software Stocks Including Microsoft and SAP",
-       "url": "https://www.nashnova.com/feed/special/bofa-bullish-on-ai-monetization-potential-of-six-software-stocks-including-19018",
-       "date": null,
-       "type": "aggregator"
       }
      ]
     },
@@ -10221,7 +10383,7 @@
    "analysts": [],
    "date": "2026-12-18",
    "dateBasis": "article",
-   "view": "Citi favours data and AI platforms that gain as large companies adopt AI in 2027, and is cautious on some older application software makers.",
+   "view": "Citi favors data and AI platforms that gain as large companies adopt AI in 2027, and is cautious on some older application software makers.",
    "partial": false,
    "size": 4,
    "strength": "single",
@@ -10987,7 +11149,7 @@
     {
      "rank": 2,
      "ticker": "U",
-     "company": "Unity Software",
+     "company": "Unity",
      "rating": "Buy",
      "target": 59,
      "currency": "USD",
@@ -11250,7 +11412,7 @@
      "previousTarget": null,
      "targetDate": "2026-10-12",
      "analyst": null,
-     "reason": "Citi's July note expected its fibre arrays for co-packaged optics to reach volume production as early as the second half of 2027.",
+     "reason": "Citi's July note expected its fiber arrays for co-packaged optics to reach volume production as early as the second half of 2027.",
      "sources": [
       {
        "label": "Investing.com Hong Kong",
@@ -11285,7 +11447,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Part of the Apple supply chain, which Citi favours for steadier earnings and richer specifications.",
+     "reason": "Part of the Apple supply chain, which Citi favors for steadier earnings and richer specifications.",
      "sources": [
       {
        "label": "Investing.com Hong Kong",
@@ -11320,7 +11482,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Part of the Apple supply chain, which Citi favours for steadier earnings and richer specifications.",
+     "reason": "Part of the Apple supply chain, which Citi favors for steadier earnings and richer specifications.",
      "sources": [
       {
        "label": "Investing.com Hong Kong",
@@ -11355,7 +11517,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Part of the Apple supply chain, which Citi favours for steadier earnings and richer specifications.",
+     "reason": "Part of the Apple supply chain, which Citi favors for steadier earnings and richer specifications.",
      "sources": [
       {
        "label": "Investing.com Hong Kong",
@@ -11394,8 +11556,8 @@
    "order": "none",
    "orderNote": "Twelve names in several sectors, with no order. The first four are chips and hardware.",
    "analysts": [],
-   "date": "2026-12-09",
-   "dateBasis": "article",
+   "date": "2026-12-08",
+   "dateBasis": "note",
    "view": "Prefers memory, where supply stays short, and companies with strong balance sheets. Sees Korean chip exports growing 36% in 2027 and sets a KOSPI target of 7,500.",
    "partial": false,
    "size": 12,
@@ -11445,6 +11607,13 @@
      "reason": "Should gain from strong demand for AI training and everyday AI use.",
      "sources": [
       {
+       "label": "Aju Business Daily",
+       "title": "내년 메모리 호황 주춤하나…씨티, 삼성전자·SK하이닉스 목표가 하향",
+       "url": "https://www.ajunews.com/view/20261218153841276",
+       "date": "2026-12-18",
+       "type": "press"
+      },
+      {
        "label": "Global Economic",
        "title": "씨티은행, 내년 코스피 목표 7500 낮춰…삼전·심텍·코스맥스 추천",
        "url": "https://www.g-enews.com/article/Economy/2026/12/202612091007077280153ddfb15a_1",
@@ -11456,13 +11625,6 @@
        "title": "씨티 \"내년 코스피 7,500…AI 반도체 성장세 지속\"",
        "url": "https://news.nate.com/view/20261209n09236",
        "date": "2026-12-09",
-       "type": "press"
-      },
-      {
-       "label": "PPSS",
-       "title": "씨티, 내년 코스피 '7500' 전망…삼성전자 등 유망주 12곳 제시",
-       "url": "https://www.ppss.kr/news/articleView.html?idxno=325663",
-       "date": null,
        "type": "press"
       }
      ]
@@ -11877,7 +12039,7 @@
    "partial": false,
    "size": null,
    "strength": "single",
-   "conflict": "Citi's ASMPT target was HK$250 on 23 October. We did not find the day it was cut to HK$190.",
+   "conflict": "One report dates the ASMPT cut to HK$190 from HK$250 to 30 October. No target was found for JCET.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -11909,7 +12071,7 @@
      "rating": "Buy",
      "target": 190,
      "currency": "HKD",
-     "previousTarget": null,
+     "previousTarget": 250,
      "targetDate": "2026-12-07",
      "analyst": null,
      "reason": "Sees a very strong spending cycle in packaging equipment, both standard and advanced.",
@@ -11942,7 +12104,8 @@
      "sources": []
     }
    ],
-   "leftOut": []
+   "leftOut": [],
+   "minor": true
   },
   {
    "id": "citi-europe-internet",
@@ -12091,7 +12254,7 @@
    "view": "Sees a broad upgrade of company IT systems, but notes worries that AI demand may be peaking and that PC sales are weak.",
    "partial": false,
    "size": null,
-   "conflict": "Citi kept both top picks after their late-November results. The third name, Everpure, is less well supported than the other two.",
+   "conflict": "Citi kept its Buy rating and $550 target on Dell after the late-November results. The top-pick label comes from the note before them. The third name, Everpure, is less well supported.",
    "sources": [
     {
      "label": "The Inference",
@@ -12131,11 +12294,18 @@
      "target": 550,
      "currency": "USD",
      "previousTarget": 600,
-     "targetDate": "2026-11-16",
+     "targetDate": "2026-11-25",
      "analyst": null,
      "reason": "A large backlog of AI server orders, and business IT upgrades that were put off for years.",
-     "sources": [],
-     "targetAbout": true
+     "sources": [
+      {
+       "label": "TIKR",
+       "title": "Dell Has Slumped Since September: Why Citi Sees 54% Upside Even After Cutting Its Target",
+       "url": "https://www.tikr.com/blog/dell-has-slumped-since-september-why-citi-sees-54-upside-even-after-cutting-its-target",
+       "date": null,
+       "type": "press"
+      }
+     ]
     },
     {
      "rank": null,
@@ -12185,6 +12355,7 @@
    "broker": "CITI",
    "title": "US IT hardware",
    "sector": "hardware",
+   "minor": true,
    "strength": "single",
    "date": "2026-11-16",
    "about": true
@@ -12498,18 +12669,25 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Dell is the top pick among AI infrastructure suppliers. Seagate is called the best risk and reward in Mark Newman's coverage.",
+   "orderNote": "Dell is the top pick among AI infrastructure suppliers. Seagate is called the best risk and reward in Mark Newman's coverage, and on 23 November he called it the firm's top pick.",
    "analysts": [
     "Mark Newman"
    ],
    "date": "2026-12-17",
    "dateBasis": "article",
-   "view": "Tested hardware stocks against three cases, the worst a 40% drop in data-centre shipments. Sees Apple as best placed to gain from falling memory prices.",
+   "view": "Tested hardware stocks against three cases, the worst a 40% drop in data-center shipments. Sees Apple as best placed to gain from falling memory prices.",
    "partial": true,
    "size": null,
    "strength": "single",
    "conflict": "The note date is approximate: articles appeared around 16 to 18 December. The Seagate target is from mid-November. One Korean site says Bernstein cut SanDisk to $160 from $375; others give $160 as a worst-case value, so it is not shown as a target.",
    "sources": [
+    {
+     "label": "TIKR",
+     "title": "Seagate Just Dropped 14% in a Month. Analyst Mark Newman: “Our Top Pick Is Still Seagate”",
+     "url": "https://www.tikr.com/blog/seagate-stock-drop-mark-newman-top-pick",
+     "date": "2026-12-02",
+     "type": "press"
+    },
     {
      "label": "Investing.com",
      "title": "Dell stock price target cut to $580 by Bernstein SocGen on valuation reset",
@@ -12528,13 +12706,6 @@
      "label": "Futu News",
      "title": "Quantifying the 'Three Futures' of AI Transactions: Base Case, Downside, and Crash",
      "url": "https://news.futunn.com/en/post/1007635315/quantifying-the-three-futures-of-ai-transactions-base-case-downside",
-     "date": null,
-     "type": "aggregator"
-    },
-    {
-     "label": "Longbridge",
-     "title": "These hardware stocks look like the safest bets in an 'AI doomsday' scenario, analyst says",
-     "url": "https://longbridge.com/en/news/308972676",
      "date": null,
      "type": "aggregator"
     }
@@ -12953,7 +13124,8 @@
      ]
     }
    ],
-   "leftOut": []
+   "leftOut": [],
+   "minor": true
   },
   {
    "region": "Global",
@@ -13083,7 +13255,8 @@
    "title": "European and Japanese chip equipment",
    "sector": "equipment",
    "strength": "strong",
-   "date": "2026-12-15"
+   "date": "2026-12-15",
+   "minor": true
   },
   {
    "id": "bern-china-ai-chips",
@@ -13360,7 +13533,7 @@
    "analysts": [],
    "date": "2026-11-23",
    "dateBasis": "note",
-   "view": "Bernstein compared 66 AI-related stocks by how much of their profit depends on data centres, and argues that many fell too far.",
+   "view": "Bernstein compared 66 AI-related stocks by how much of their profit depends on data centers, and argues that many fell too far.",
    "partial": true,
    "size": null,
    "strength": "single",
@@ -13703,7 +13876,7 @@
    "region": "Asia",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Named as top picks by one news site in early October. No order was given.",
+   "orderNote": "Named as top picks by BigGo Finance in early October. No order was given.",
    "analysts": [
     "Mark Li"
    ],
@@ -13737,11 +13910,11 @@
      "type": "press"
     },
     {
-     "label": "Investing.com",
-     "title": "Bernstein sees Samsung gaining HBM share, cuts SK Hynix target",
-     "url": "https://ca.investing.com/news/stock-market-news/bernstein-sees-samsung-gaining-hbm-share-cuts-sk-hynix-target-4858413",
+     "label": "BigGo Finance",
+     "title": "AI Compute Demand Holds Firm: Bernstein Names TSMC, Samsung, and MediaTek as Top Semiconductor Picks",
+     "url": "https://finance.biggo.com/news/72f82400-8ef1-4d3f-9211-0f312a9b8b4b",
      "date": null,
-     "type": "press"
+     "type": "aggregator"
     }
    ],
    "picks": [
@@ -13755,7 +13928,7 @@
      "previousTarget": 5500,
      "targetDate": "2026-12-10",
      "analyst": null,
-     "reason": "Custom AI chips for Google could bring in about $16bn in 2027 and $44bn in 2028.",
+     "reason": "Custom AI chips could bring in about $16bn in 2027 and $44bn in 2028.",
      "sources": [
       {
        "label": "Tencent News",
@@ -13881,7 +14054,7 @@
    "analysts": [],
    "date": "2026-11-30",
    "dateBasis": "note",
-   "view": "US chip shares had fallen 37% from their June peak while profit forecasts rose. It tested cuts of 10%, 20% and 30% to sales forecasts.",
+   "view": "US chip shares had fallen 37% from their June peak while profit forecasts rose. Bernstein tested how earnings and valuations would hold up if sales forecasts were cut by 10%, 20% and 30%.",
    "partial": false,
    "size": 5,
    "strength": "single",
@@ -13925,7 +14098,7 @@
      "target": 200,
      "currency": "USD",
      "previousTarget": 400.0,
-     "targetDate": "2026-12-15",
+     "targetDate": "2026-12-21",
      "analyst": null,
      "reason": "The cheapest of the five under stress, at about 13 times forward earnings if sales forecasts fall 20%.",
      "sources": [
@@ -13960,7 +14133,7 @@
      "target": 475,
      "currency": "USD",
      "previousTarget": 575,
-     "targetDate": "2026-12-15",
+     "targetDate": "2026-12-21",
      "analyst": null,
      "reason": "Would trade at about 23 times forward earnings after a 20% cut to sales forecasts.",
      "sources": [
@@ -14127,7 +14300,7 @@
    "partial": false,
    "size": 9,
    "strength": "strong",
-   "conflict": "One Chinese report of the 9 November list also names Astera Labs and Marvell as networking favourites; BigGo and Futu say networking had no recommended names. The MKS target comes from a ratings tracker only.",
+   "conflict": "One Chinese report of the 9 November list also names Astera Labs and Marvell as networking favorites; BigGo and Futu say networking had no recommended names. The MKS target comes from a ratings tracker only.",
    "sources": [
     {
      "label": "CNBC",
@@ -14169,7 +14342,7 @@
      "previousTarget": 505,
      "targetDate": "2026-12-10",
      "analyst": "Joseph Moore",
-     "reason": "Shares have lagged and trade near 10.7 times the bank's 2028 earnings estimate. Less exposed to China export limits, with Google under 40% of modelled 2027 AI sales.",
+     "reason": "Shares have lagged and trade near 10.7 times the bank's 2028 earnings estimate. Less exposed to China export limits, with Google under 40% of modeled 2027 AI sales.",
      "sources": [
       {
        "label": "CNBC",
@@ -14802,7 +14975,7 @@
      "previousTarget": 193,
      "targetDate": "2026-12-07",
      "analyst": "Erik Woodring",
-     "reason": "Favourite way to own ordinary corporate IT spending rather than AI, with earnings per share seen growing about 13% a year over 2026 to 2028.",
+     "reason": "Favorite way to own ordinary corporate IT spending rather than AI, with earnings per share seen growing about 13% a year over 2026 to 2028.",
      "sources": [
       {
        "label": "Futu News",
@@ -15361,7 +15534,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "One of few application software names the bank favours. It is very selective there because buyers may push such spending back.",
+     "reason": "One of few application software names the bank favors. It is very selective there because buyers may push such spending back.",
      "sources": [
       {
        "label": "FX168",
@@ -15389,7 +15562,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "One of few application software names the bank favours. It is very selective there because buyers may push such spending back.",
+     "reason": "One of few application software names the bank favors. It is very selective there because buyers may push such spending back.",
      "sources": [
       {
        "label": "FX168",
@@ -15417,7 +15590,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "One of few application software names the bank favours. It is very selective there because buyers may push such spending back.",
+     "reason": "One of few application software names the bank favors. It is very selective there because buyers may push such spending back.",
      "sources": [
       {
        "label": "FX168",
@@ -15563,7 +15736,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-14",
      "analyst": "Brian Nowak",
-     "reason": "Computing capacity is modelled to grow about 139% a year to 2028. The target uses 12 times estimated 2028 sales.",
+     "reason": "Computing capacity is modeled to grow about 139% a year to 2028. The target uses 12 times estimated 2028 sales.",
      "sources": [
       {
        "label": "CNBC",
@@ -16239,7 +16412,7 @@
     {
      "ticker": "NVDA",
      "company": "Nvidia",
-     "note": "Not among the ten additions, even as chips came back into favour."
+     "note": "Not among the ten additions, even as chips came back into favor."
     },
     {
      "ticker": "WMT",
@@ -16363,7 +16536,7 @@
      "rank": null,
      "ticker": "6857.T",
      "company": "Advantest",
-     "rating": null,
+     "rating": "Overweight",
      "target": 42000,
      "currency": "JPY",
      "previousTarget": 49000,
@@ -16500,7 +16673,7 @@
    "analysts": [],
    "date": "2026-11-11",
    "dateBasis": "article",
-   "view": "The sell-off in AI suppliers went too far. Data-centre delays from 2028 into 2029 should not derail overall AI spending.",
+   "view": "The sell-off in AI suppliers went too far. Data-center delays from 2028 into 2029 should not derail overall AI spending.",
    "partial": false,
    "size": 9,
    "strength": "single",
@@ -16544,22 +16717,22 @@
      "target": 3088,
      "currency": "TWD",
      "previousTarget": 2988,
-     "targetDate": "2026-10-06",
+     "targetDate": "2026-11-19",
      "analyst": "Charlie Chan",
      "reason": "Careful expansion lowers the risk of idle plants, and better power efficiency at 2nm and 1.4nm supports its pricing.",
      "sources": [
       {
        "label": "TechNews",
-       "title": "",
-       "url": "https://technews.tw/2026/10/06/morgan-stanley-increases-its-support-for-the-two-leading-semiconductor-foundries/",
-       "date": "2026-10-06",
+       "title": "大摩看好台積電先進製程與 AI 結構性領先優勢，力挺目標價 3,088 元",
+       "url": "https://finance.technews.tw/2026/11/19/morgan-stanley-is-bullish-on-tsmcs-structural-advantages-in-advanced-process-technology-and-ai",
+       "date": "2026-11-19",
        "type": "press"
       },
       {
        "label": "TechNews",
-       "title": "大摩看好台積電先進製程與 AI 結構性領先優勢，力挺目標價 3,088 元",
-       "url": "https://finance.technews.tw/2026/11/19/morgan-stanley-is-bullish-on-tsmcs-structural-advantages-in-advanced-process-technology-and-ai",
-       "date": "2026-11-19",
+       "title": "",
+       "url": "https://technews.tw/2026/10/06/morgan-stanley-increases-its-support-for-the-two-leading-semiconductor-foundries/",
+       "date": "2026-10-06",
        "type": "press"
       },
       {
@@ -16609,7 +16782,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Linked to Amazon's Trainium custom-chip programme.",
+     "reason": "Linked to Amazon's Trainium custom-chip program.",
      "sources": [
       {
        "label": "Storm Media",
@@ -17359,7 +17532,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "The bank's 2027 outlook for communications infrastructure also favours it, in a report built around scale, power and capital.",
+     "reason": "The bank's 2027 outlook for communications infrastructure also favors it, in a report built around scale, power and capital.",
      "sources": [
       {
        "label": "CNBC",
@@ -17640,7 +17813,7 @@
    ],
    "date": "2026-11-15",
    "dateBasis": "note",
-   "view": "Buying order by market is Japan, then Korea, then Taiwan. The bank favours Asian chips for the year ahead and Chinese names that replace imported technology.",
+   "view": "Buying order by market is Japan, then Korea, then Taiwan. The bank favors Asian chips for the year ahead and Chinese names that replace imported technology.",
    "partial": true,
    "size": null,
    "strength": "single",
@@ -17754,22 +17927,22 @@
      "target": 3088,
      "currency": "TWD",
      "previousTarget": 2988,
-     "targetDate": "2026-10-06",
+     "targetDate": "2026-11-19",
      "analyst": "Charlie Chan",
      "reason": "Dominates advanced chipmaking and is expected to raise prices 5% to 10% in 2027. Earnings per share are seen at NT$148.64 that year.",
      "sources": [
       {
        "label": "TechNews",
-       "title": "",
-       "url": "https://technews.tw/2026/10/06/morgan-stanley-increases-its-support-for-the-two-leading-semiconductor-foundries/",
-       "date": "2026-10-06",
+       "title": "大摩看好台積電先進製程與 AI 結構性領先優勢，力挺目標價 3,088 元",
+       "url": "https://finance.technews.tw/2026/11/19/morgan-stanley-is-bullish-on-tsmcs-structural-advantages-in-advanced-process-technology-and-ai",
+       "date": "2026-11-19",
        "type": "press"
       },
       {
        "label": "TechNews",
-       "title": "大摩看好台積電先進製程與 AI 結構性領先優勢，力挺目標價 3,088 元",
-       "url": "https://finance.technews.tw/2026/11/19/morgan-stanley-is-bullish-on-tsmcs-structural-advantages-in-advanced-process-technology-and-ai",
-       "date": "2026-11-19",
+       "title": "",
+       "url": "https://technews.tw/2026/10/06/morgan-stanley-increases-its-support-for-the-two-leading-semiconductor-foundries/",
+       "date": "2026-10-06",
        "type": "press"
       },
       {
@@ -18027,7 +18200,8 @@
        "date": null,
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -18337,7 +18511,7 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "CNBC puts AMD and Broadcom level. Taiwan's TechNews calls Broadcom the first choice in computing and networking, and Texas Instruments in analog.",
+   "orderNote": "CNBC puts AMD and Broadcom level. Taiwan's TechNews calls Broadcom the first choice in computing and networking, and Texas Instruments in analog. The same report also likes Marvell and stays positive on Micron.",
    "analysts": [
     "Timothy Arcuri"
    ],
@@ -18352,6 +18526,13 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/12/23/wednesdays-biggest-street-analyst-calls.html",
      "date": "2026-12-23",
+     "type": "press"
+    },
+    {
+     "label": "China Times",
+     "title": "《外資》半導體好日子到頭了？外資揭2027年挑戰、點名投資亮點 - 財經 - 時報資訊",
+     "url": "https://www.chinatimes.com/realtimenews/20261229001466-260410",
+     "date": "2026-12-29",
      "type": "press"
     },
     {
@@ -18416,7 +18597,7 @@
      "previousTarget": 700,
      "targetDate": "2026-11-25",
      "analyst": "Timothy Arcuri",
-     "reason": "In June UBS raised its target, expecting AMD to win more of the server processor market as AI agents spread.",
+     "reason": "Should gain as AI agents spread. UBS has expected it to win more of the server processor market since June.",
      "sources": [
       {
        "label": "CNBC",
@@ -18791,7 +18972,7 @@
      "previousTarget": 259,
      "targetDate": "2026-11-04",
      "analyst": "David Vogt",
-     "reason": "Power limits push cloud companies to spread AI work across linked data centres, which UBS expects to lift growth above 20%.",
+     "reason": "Power limits push cloud companies to spread AI work across linked data centers, which UBS expects to lift growth above 20%.",
      "sources": [
       {
        "label": "CNBC",
@@ -19066,11 +19247,11 @@
      "ticker": "MA",
      "company": "Mastercard",
      "rating": "Buy",
-     "target": 670,
+     "target": 800,
      "currency": "USD",
-     "previousTarget": null,
-     "targetDate": "2026-09-21",
-     "analyst": null,
+     "previousTarget": 750,
+     "targetDate": "2026-12-14",
+     "analyst": "Timothy Chiodo",
      "reason": "Named as a winner from AI-driven activity in capital markets.",
      "sources": [
       {
@@ -19081,18 +19262,18 @@
        "type": "press"
       },
       {
+       "label": "TIKR",
+       "title": "UBS Raises Its Mastercard Target to $800. Is It Still Too Low?",
+       "url": "https://www.tikr.com/blog/ubs-raises-its-mastercard-target-to-800-is-it-still-too-low",
+       "date": "2026-12-15",
+       "type": "press"
+      },
+      {
        "label": "Investing.com",
        "title": "UBS Names Top Picks Across Technology, Media and Telecom Sectors",
        "url": "https://www.investing.com/news/stock-market-news/ubs-names-top-picks-across-technology-media-and-telecom-sectors-93CH-4909379",
        "date": "2026-09-21",
        "type": "press"
-      },
-      {
-       "label": "Longbridge",
-       "title": "UBS has picked its top 14 US stock picks for 2027. NVIDIA's Jensen Huang isn't on the list",
-       "url": "https://longbridge.com/en/topics/45892631",
-       "date": null,
-       "type": "aggregator"
       }
      ]
     },
@@ -19475,7 +19656,8 @@
      "company": "Baidu",
      "note": "Removed from the portfolio in the November update."
     }
-   ]
+   ],
+   "minor": true
   },
   {
    "id": "ubs-europe-chips",
@@ -19632,7 +19814,7 @@
     {
      "ticker": "ASM.AS",
      "company": "ASM International",
-     "note": "Cut from Buy to Neutral on 15 December, with the target down from 1,380 to 720 euros. It was UBS's second-favourite European chip stock in September."
+     "note": "Cut from Buy to Neutral on 15 December, with the target down from 1,380 to 720 euros. It was UBS's second-favorite European chip stock in September."
     }
    ],
    "minor": true
@@ -19645,7 +19827,7 @@
    "region": "Taiwan",
    "kind": "sector",
    "order": "none",
-   "orderNote": "UBS named 21 favourites in four groups: contract chipmakers, chip designers, packaging and test, and silicon wafers. Nine could be read; no order was given.",
+   "orderNote": "UBS named 21 favorites in four groups: contract chipmakers, chip designers, packaging and test, and silicon wafers. Nine could be read, and one of them has since been cut. No order was given.",
    "analysts": [],
    "date": "2026-11-10",
    "dateBasis": "article",
@@ -19653,7 +19835,7 @@
    "partial": true,
    "size": 21,
    "strength": "single",
-   "conflict": "Rests on one newspaper. UBS cut its ASPEED target to NT$10,000 eight days later, so ASPEED may no longer be a favourite.",
+   "conflict": "Rests on one newspaper.",
    "sources": [
     {
      "label": "Commercial Times",
@@ -19697,6 +19879,13 @@
      "analyst": null,
      "reason": "Should keep more than 80% of the most advanced contract chipmaking.",
      "sources": [
+      {
+       "label": "Next Apple News",
+       "title": "台積電法說會前瞻｜9大法人目標價一次看 估明年EPS挑戰150元｜壹蘋新聞網",
+       "url": "https://news.nextapple.com/finance/20261014/16E2C16009F67827FEFAE7C64DC3FA01",
+       "date": "2026-10-14",
+       "type": "press"
+      },
       {
        "label": "Commercial Times",
        "title": "國安基金進場發威！瑞銀看好21檔半導體股 台積電、聯發科入列",
@@ -19834,41 +20023,6 @@
     },
     {
      "rank": null,
-     "ticker": "5274.TWO",
-     "company": "Aspeed Technology",
-     "rating": null,
-     "target": 10000,
-     "currency": "TWD",
-     "previousTarget": null,
-     "targetDate": "2026-11-18",
-     "analyst": null,
-     "reason": null,
-     "sources": [
-      {
-       "label": "Commercial Times",
-       "title": "國安基金進場發威！瑞銀看好21檔半導體股 台積電、聯發科入列",
-       "url": "https://www.ctee.com.tw/news/20261110700050-439901",
-       "date": "2026-11-10",
-       "type": "press"
-      },
-      {
-       "label": "Commercial Times",
-       "title": "國安基金進場發威！瑞銀看好21檔半導體股 台積電、聯發科入列",
-       "url": "https://www.ctee.com.tw/news/20261110700050-430201",
-       "date": "2026-11-10",
-       "type": "press"
-      },
-      {
-       "label": "TechNews",
-       "title": "三大因素衝擊信驊營運上調空間有限，瑞銀大砍目標價至 10,000 元",
-       "url": "https://finance.technews.tw/2026/11/18/three-factors-limit-aspeeds-room-for-upward-adjustment-of-operating-rates",
-       "date": "2026-11-18",
-       "type": "press"
-      }
-     ]
-    },
-    {
-     "rank": null,
      "ticker": "6187.TWO",
      "company": "All Ring Tech",
      "rating": null,
@@ -19952,7 +20106,13 @@
      ]
     }
    ],
-   "leftOut": []
+   "leftOut": [
+    {
+     "ticker": "5274.TWO",
+     "company": "ASPEED Technology",
+     "note": "Cut to Neutral from Buy on 18 November, eight days after the list, with the target at NT$10,000 from NT$19,000."
+    }
+   ]
   },
   {
    "id": "ubs-us-tmt",
@@ -19962,7 +20122,7 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "One favourite for each part of the sector, with no order across them.",
+   "orderNote": "One favorite for each part of the sector, with no order across them.",
    "analysts": [],
    "date": "2026-09-21",
    "dateBasis": "article",
@@ -19970,7 +20130,7 @@
    "partial": false,
    "size": 14,
    "strength": "strong",
-   "conflict": "From September, so it is older than UBS's 2027 house list of 16 December.",
+   "conflict": "From September, so it is older than UBS's 2027 house list of 16 December. The Celestica target may be out of date: one automated report has UBS raising it to $453 in late October.",
    "sources": [
     {
      "label": "Investing.com",
@@ -20093,13 +20253,20 @@
      "ticker": "SNX",
      "company": "TD Synnex",
      "rating": "Buy",
-     "target": 352,
+     "target": 379,
      "currency": "USD",
-     "previousTarget": null,
-     "targetDate": "2026-09-21",
-     "analyst": null,
+     "previousTarget": 352,
+     "targetDate": "2026-09-25",
+     "analyst": "David Vogt",
      "reason": "Strong data-center spending, including its work building equipment for the largest cloud companies.",
      "sources": [
+      {
+       "label": "Benzinga",
+       "title": "TD Synnex Analysts Boost Their Forecasts After Q3 Results - TD Synnex (NYSE:SNX)",
+       "url": "https://www.benzinga.com/news/26/09/62005844/td-synnex-analysts-boost-their-forecasts-after-q3-results",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Investing.com",
        "title": "UBS Names Top Picks Across Technology, Media and Telecom Sectors",
@@ -20144,13 +20311,20 @@
      "ticker": "FROG",
      "company": "JFrog",
      "rating": "Buy",
-     "target": 120,
+     "target": 130,
      "currency": "USD",
-     "previousTarget": null,
-     "targetDate": "2026-09-21",
+     "previousTarget": 120,
+     "targetDate": "2026-11-13",
      "analyst": null,
      "reason": null,
      "sources": [
+      {
+       "label": "UBS research disclosures",
+       "title": "Research Disclosures & Disclaimers",
+       "url": "https://research.ibb.ubs.com/openaccess/compliance/4390096_1_new.html",
+       "date": null,
+       "type": "broker"
+      },
       {
        "label": "Livewire Markets",
        "title": "UBS's top tech picks: Eight stocks with double-digit upside",
@@ -20158,21 +20332,27 @@
        "date": null,
        "type": "press"
       }
-     ],
-     "targetAbout": true
+     ]
     },
     {
      "rank": null,
      "ticker": "PINS",
      "company": "Pinterest",
      "rating": "Buy",
-     "target": 33,
+     "target": 32,
      "currency": "USD",
-     "previousTarget": null,
-     "targetDate": "2026-09-21",
+     "previousTarget": 33,
+     "targetDate": "2026-10-30",
      "analyst": null,
-     "reason": "New products built on AI should help growth. It has the largest upside on the list.",
+     "reason": "New products built on AI should help growth.",
      "sources": [
+      {
+       "label": "TIKR",
+       "title": "61% Upside for Pinterest? UBS Thinks So, and Here’s How",
+       "url": "https://www.tikr.com/blog/61-upside-for-pinterest-ubs-thinks-so-and-heres-how",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Investing.com",
        "title": "UBS Names Top Picks Across Technology, Media and Telecom Sectors",
@@ -20195,13 +20375,21 @@
      "ticker": "SPOT",
      "company": "Spotify",
      "rating": "Buy",
-     "target": 690,
+     "target": 725,
      "currency": "USD",
-     "previousTarget": null,
-     "targetDate": "2026-09-21",
+     "previousTarget": 675,
+     "targetDate": "2026-12-16",
      "analyst": null,
      "reason": "Steady growth in subscribers and revenue.",
-     "sources": [],
+     "sources": [
+      {
+       "label": "TIKR",
+       "title": "Spotify Falls 10% From Its High. UBS Sees 25% Upside",
+       "url": "https://tikr.com/blog/spotify-falls-10-from-its-high-ubs-sees-25-upside",
+       "date": null,
+       "type": "press"
+      }
+     ],
      "firstIn": "media"
     },
     {
@@ -20209,13 +20397,20 @@
      "ticker": "MA",
      "company": "Mastercard",
      "rating": "Buy",
-     "target": 670,
+     "target": 800,
      "currency": "USD",
-     "previousTarget": null,
-     "targetDate": "2026-09-21",
-     "analyst": null,
+     "previousTarget": 750,
+     "targetDate": "2026-12-14",
+     "analyst": "Timothy Chiodo",
      "reason": null,
      "sources": [
+      {
+       "label": "TIKR",
+       "title": "UBS Raises Its Mastercard Target to $800. Is It Still Too Low?",
+       "url": "https://www.tikr.com/blog/ubs-raises-its-mastercard-target-to-800-is-it-still-too-low",
+       "date": "2026-12-15",
+       "type": "press"
+      },
       {
        "label": "Investing.com",
        "title": "UBS Names Top Picks Across Technology, Media and Telecom Sectors",
@@ -20301,7 +20496,7 @@
      "previousTarget": null,
      "targetDate": "2026-09-21",
      "analyst": null,
-     "reason": "Scale in wireless and fibre, with subscriber numbers growing in both.",
+     "reason": "Scale in wireless and fiber, with subscriber numbers growing in both.",
      "sources": [],
      "firstIn": "telecom"
     },
@@ -20310,11 +20505,11 @@
      "ticker": "ECHO",
      "company": "EchoStar",
      "rating": "Buy",
-     "target": 150,
+     "target": 160,
      "currency": "USD",
-     "previousTarget": null,
-     "targetDate": "2026-09-21",
-     "analyst": null,
+     "previousTarget": 150,
+     "targetDate": "2026-11-04",
+     "analyst": "John Hodulik",
      "reason": "Trades well below the value of its assets, which include a stake in SpaceX.",
      "sources": [
       {
@@ -20330,6 +20525,13 @@
        "url": "https://www.livewiremarkets.com/wires/ubs-s-top-tech-picks-eight-stocks-with-double-digit-upside",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "GuruFocus",
+       "title": "ECHO Maintained by UBS -- Price Target Raised to $160",
+       "url": "https://www.gurufocus.com/news/9171855/echo-maintained-by-ubs-price-target-raised-to-160",
+       "date": null,
+       "type": "aggregator"
       }
      ],
      "firstIn": "communications infrastructure"
@@ -20363,7 +20565,8 @@
      ]
     }
    ],
-   "leftOut": []
+   "leftOut": [],
+   "minor": true
   },
   {
    "id": "barc-us-chips",
@@ -20373,7 +20576,7 @@
    "region": "US",
    "kind": "sector",
    "order": "first",
-   "orderNote": "AMD \"remains\" the favourite idea in the group. The last full order found is from May (Nvidia, Broadcom, Credo, MACOM); the day AMD took first place is not known.",
+   "orderNote": "AMD \"remains\" the favorite idea in the group. The last full order found is from May (Nvidia, Broadcom, Credo, MACOM); the day AMD took first place is not known.",
    "analysts": [
     "Tom O'Malley"
    ],
@@ -20425,7 +20628,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-04",
      "analyst": "Tom O'Malley",
-     "reason": "Kept as the favourite after third-quarter results because its processor and AI graphics-chip businesses are both speeding up.",
+     "reason": "Kept as the favorite after third-quarter results because its processor and AI graphics-chip businesses are both speeding up.",
      "sources": []
     }
    ],
@@ -20609,7 +20812,7 @@
    ],
    "date": "2026-10-01",
    "dateBasis": "article",
-   "view": "Deutsche says simply buying the biggest names or general chip exposure no longer captures the AI trade. It favours hardware bottlenecks and software companies that are turning AI agents into revenue.",
+   "view": "Deutsche says simply buying the biggest names or general chip exposure no longer captures the AI trade. It favors hardware bottlenecks and software companies that are turning AI agents into revenue.",
    "partial": true,
    "size": null,
    "strength": "single",
@@ -20865,7 +21068,7 @@
      "previousTarget": 229,
      "targetDate": "2026-11-02",
      "analyst": "Benjamin Soff",
-     "reason": "Data-centre bottlenecks give it pricing power, and it gains from AI spending by Amazon, Alphabet and Meta.",
+     "reason": "Data-center bottlenecks give it pricing power, and it gains from AI spending by Amazon, Alphabet and Meta.",
      "sources": [
       {
        "label": "MarketScreener",
@@ -20996,7 +21199,7 @@
      "previousTarget": 2150,
      "targetDate": "2026-12-04",
      "analyst": "Robert Sanders",
-     "reason": "Front-end equipment is a part of the sector Deutsche relatively favours.",
+     "reason": "Front-end equipment is a part of the sector Deutsche relatively favors.",
      "sources": [
       {
        "label": "Investing.com",
@@ -21314,7 +21517,7 @@
    ],
    "date": "2026-08-31",
    "dateBasis": "note",
-   "view": "Deutsche sees AI spending spreading from GPUs to optical links, with lasers and optical parts needed whichever design data centres adopt.",
+   "view": "Deutsche sees AI spending spreading from GPUs to optical links, with lasers and optical parts needed whichever design data centers adopt.",
    "partial": false,
    "size": 2,
    "strength": "single",
@@ -21448,7 +21651,7 @@
   {
    "id": "db-datacentre",
    "broker": "DB",
-   "title": "Data-centre landlords",
+   "title": "Data-center landlords",
    "sector": "tech",
    "region": "US",
    "kind": "sector",
@@ -22343,7 +22546,7 @@
      "previousTarget": 365,
      "targetDate": "2026-11-12",
      "analyst": "Wesley Brooks",
-     "reason": "Well placed in data-centre power and cooling equipment; shares were about 45% below their May peak.",
+     "reason": "Well placed in data-center power and cooling equipment; shares were about 45% below their May peak.",
      "sources": [
       {
        "label": "Benzinga",
@@ -22413,7 +22616,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-12",
      "analyst": "Samantha Hoh",
-     "reason": "On-site power for data centres, a profitable service business and nearly 3GW already installed.",
+     "reason": "On-site power for data centers, a profitable service business and nearly 3GW already installed.",
      "sources": [
       {
        "label": "Benzinga",
@@ -22951,7 +23154,7 @@
      "previousTarget": 248,
      "targetDate": "2026-10-14",
      "analyst": "Karl Ackerman",
-     "reason": "Data-centre switch sales are forecast to reach $114.7bn by 2028 from $26.9bn in 2024, about 44% growth a year.",
+     "reason": "Data-center switch sales are forecast to reach $114.7bn by 2028 from $26.9bn in 2024, about 44% growth a year.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -23021,7 +23224,7 @@
      "previousTarget": 260,
      "targetDate": "2026-07-16",
      "analyst": "Karl Ackerman",
-     "reason": "Connectivity supplier within the AI networking theme BNP favours.",
+     "reason": "Connectivity supplier within the AI networking theme BNP favors.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -23113,7 +23316,7 @@
    "analysts": [],
    "date": "2026-12-15",
    "dateBasis": "note",
-   "view": "The house list. The December refresh leans on AI revenue, data-centre spending, new products and market-share gains.",
+   "view": "The house list. The December refresh leans on AI revenue, data-center spending, new products and market-share gains.",
    "partial": false,
    "size": 27,
    "strength": "strong",
@@ -24381,7 +24584,7 @@
    ],
    "date": "2026-12-23",
    "dateBasis": "article",
-   "view": "Stays selective in 2027 and favours companies with data of their own that AI newcomers can't copy.",
+   "view": "Stays selective in 2027 and favors companies with data of their own that AI newcomers can't copy.",
    "partial": true,
    "size": null,
    "strength": "strong",
@@ -24629,7 +24832,7 @@
      "previousTarget": 192,
      "targetDate": "2026-12-08",
      "analyst": null,
-     "reason": "Sits at the centre of China's AI build-out across cloud, models, chips and apps. Target was cut in November on US chip export limits and slower cloud growth.",
+     "reason": "Sits at the center of China's AI build-out across cloud, models, chips and apps. Target was cut in November on US chip export limits and slower cloud growth.",
      "sources": [
       {
        "label": "Yahoo Finance (Investing.com)",
@@ -25012,7 +25215,8 @@
    "sector": "chips",
    "strength": "weak",
    "date": "2026-12-21",
-   "about": true
+   "about": true,
+   "minor": true
   },
   {
    "id": "evr-software",
@@ -25028,7 +25232,7 @@
    ],
    "date": "2026-12-17",
    "dateBasis": "note",
-   "view": "Constructive on software. Spending should centre on building AI into daily work, defending against rising cyber threats and getting company data ready for AI.",
+   "view": "Constructive on software. Spending should center on building AI into daily work, defending against rising cyber threats and getting company data ready for AI.",
    "partial": false,
    "size": 5,
    "strength": "strong",
@@ -25074,7 +25278,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-10",
      "analyst": "Kirk Materne",
-     "reason": "A favourite growth idea. Coverage began with revenue modelled to grow 89% a year through 2030.",
+     "reason": "A favorite growth idea. Coverage began with revenue modeled to grow 89% a year through 2030.",
      "sources": [
       {
        "label": "CNBC",
@@ -25109,7 +25313,7 @@
      "previousTarget": 360,
      "targetDate": "2026-09-03",
      "analyst": "Kirk Materne",
-     "reason": "A favourite growth idea and top pick in data software, helped by early traction for its CoCo and Cowork AI products.",
+     "reason": "A favorite growth idea and top pick in data software, helped by early traction for its CoCo and Cowork AI products.",
      "sources": [
       {
        "label": "CNBC",
@@ -25145,7 +25349,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-04",
      "analyst": "Kirk Materne",
-     "reason": "Favourite stock-specific idea and still its top pick in industry-focused software. Target is about 13x enterprise value to 2027 sales.",
+     "reason": "Favorite stock-specific idea and still its top pick in industry-focused software. Target is about 13x enterprise value to 2027 sales.",
      "sources": [
       {
        "label": "CNBC",
@@ -25182,7 +25386,7 @@
      "previousTarget": 528,
      "targetDate": "2026-11-11",
      "analyst": "Kirk Materne",
-     "reason": "A favourite idea for growth at a fair price: trades around 16x 2028 GAAP earnings.",
+     "reason": "A favorite idea for growth at a fair price: trades around 16x 2028 GAAP earnings.",
      "sources": [
       {
        "label": "CNBC",
@@ -25217,7 +25421,7 @@
      "previousTarget": 245,
      "targetDate": "2026-12-15",
      "analyst": "Kirk Materne",
-     "reason": "A favourite value idea and the most contrarian of the five.",
+     "reason": "A favorite value idea and the most contrarian of the five.",
      "sources": [
       {
        "label": "CNBC",
@@ -25550,7 +25754,7 @@
    ],
    "date": "2026-11-06",
    "dateBasis": "article",
-   "view": "Expects tighter rules on data centers to weigh on pure AI infrastructure stocks, so it favours steadier technology companies.",
+   "view": "Expects tighter rules on data centers to weigh on pure AI infrastructure stocks, so it favors steadier technology companies.",
    "partial": false,
    "size": 5,
    "strength": "single",
@@ -25611,6 +25815,13 @@
        "url": "https://finance.yahoo.com/technology/articles/evercore-names-5-tech-stocks-171239665.html",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "GuruFocus",
+       "title": "Apple Stocks Rise 1.04% as Evercore Brands the $5.08 Trillion Giant a Super Staple",
+       "url": "https://www.gurufocus.com/news/9245063/apple-stocks-rise-104-as-evercore-brands-the-508-trillion-giant-a-super-staple",
+       "date": "2026-12-07",
+       "type": "aggregator"
       }
      ]
     },
@@ -25812,7 +26023,7 @@
      "previousTarget": 700,
      "targetDate": "2026-12-17",
      "analyst": "Joe Quatrochi",
-     "reason": "MI400 ramp and share gains in AI accelerators and server processors. Data-centre GPU sales seen at $44.7bn in 2027 and $71.6bn in 2028.",
+     "reason": "MI400 ramp and share gains in AI accelerators and server processors. Data-center GPU sales seen at $44.7bn in 2027 and $71.6bn in 2028.",
      "sources": [
       {
        "label": "CNBC",
@@ -25987,7 +26198,7 @@
      "previousTarget": 2400,
      "targetDate": "2026-12-17",
      "analyst": "Joe Quatrochi",
-     "reason": "Favoured in chip equipment because its valuation looks attractive against peers.",
+     "reason": "Favored in chip equipment because its valuation looks attractive against peers.",
      "sources": [
       {
        "label": "Investing.com",
@@ -26104,7 +26315,7 @@
    "region": "US",
    "kind": "sector",
    "order": "first",
-   "orderNote": "CrowdStrike is named the top pick in the sector. Oracle and Anthropic are the favourites in their own areas.",
+   "orderNote": "CrowdStrike is named the top pick in the sector. Oracle and Anthropic are the favorites in their own areas.",
    "analysts": [
     "Michael Turrin"
    ],
@@ -26377,7 +26588,7 @@
     {
      "rank": null,
      "ticker": "U",
-     "company": "Unity Software",
+     "company": "Unity",
      "rating": "Overweight",
      "target": 64,
      "currency": "USD",
@@ -26453,7 +26664,7 @@
    ],
    "date": "2026-12-05",
    "dateBasis": "article",
-   "view": "Moving data between chips, servers and data centres is the next AI bottleneck. Networking parts could outgrow total AI spending over the next three to four years.",
+   "view": "Moving data between chips, servers and data centers is the next AI bottleneck. Networking parts could outgrow total AI spending over the next three to four years.",
    "partial": false,
    "size": 3,
    "strength": "single",
@@ -27114,7 +27325,7 @@
    "region": "Taiwan",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Fourteen names favoured by its head of Taiwan research, with no order.",
+   "orderNote": "Fourteen names favored by its head of Taiwan research, with no order.",
    "analysts": [
     "Aaron Jeng (鄭明宗)"
    ],
@@ -27124,7 +27335,7 @@
    "partial": false,
    "size": 14,
    "strength": "strong",
-   "conflict": "Reports gave no targets for most of the 14. The TSMC target dates from July.",
+   "conflict": "Reports on the list gave no targets for most of the 14. Those shown come from separate notes.",
    "sources": [
     {
      "label": "Commercial Times",
@@ -27148,10 +27359,10 @@
      "type": "press"
     },
     {
-     "label": "Commercial Times",
-     "title": "台積法說倒數 外資讚聲不絕 估全年營收財測升至年增40％、目標價喊上3,425元",
-     "url": "https://www.ctee.com.tw/news/20260701700049-439901",
-     "date": "2026-07-01",
+     "label": "United Daily News",
+     "title": "聯發科2028年 ASIC 營收 野村、伯恩斯坦預估相差155億美元",
+     "url": "https://udn.com/news/story/7252/9953770",
+     "date": null,
      "type": "press"
     }
    ],
@@ -27161,13 +27372,20 @@
      "ticker": "2330.TW",
      "company": "TSMC",
      "rating": "Buy",
-     "target": 3425,
+     "target": 3745,
      "currency": "TWD",
-     "previousTarget": null,
-     "targetDate": "2026-07-01",
-     "analyst": "Aaron Jeng (鄭明宗)",
+     "previousTarget": 3615,
+     "targetDate": "2026-10-16",
+     "analyst": null,
      "reason": null,
      "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》野村升台積電目標價至3,745元新台幣 AI半導體需求持續上升",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1549671/latest-news",
+       "date": "2026-10-16",
+       "type": "press"
+      },
       {
        "label": "Commercial Times",
        "title": "迎戰2027 野村喊買14檔科技股",
@@ -27176,18 +27394,11 @@
        "type": "press"
       },
       {
-       "label": "China Times",
-       "title": "1分鐘讀財經》缺貨、漲價潮燒到2027！外資揭密「14檔黑馬」抱到明年大贏",
-       "url": "https://www.chinatimes.com/realtimenews/20261202001309-260410",
-       "date": "2026-12-02",
-       "type": "press"
-      },
-      {
-       "label": "Commercial Times",
-       "title": "台積法說倒數 外資讚聲不絕 估全年營收財測升至年增40％、目標價喊上3,425元",
-       "url": "https://www.ctee.com.tw/news/20260701700049-439901",
-       "date": "2026-07-01",
-       "type": "press"
+       "label": "Futu News",
+       "title": "《大行》野村升台積電目標價至3,745元新台幣 AI半導體需求持續上升",
+       "url": "https://news.futunn.com/hk/post/1001355431/major-brokerage-nomura-raises-taiwan-semiconductor-s-target-price-to",
+       "date": "2026-10-16",
+       "type": "aggregator"
       }
      ]
     },
@@ -27224,12 +27435,12 @@
      "ticker": "3008.TW",
      "company": "Largan Precision",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 8300,
+     "currency": "TWD",
+     "previousTarget": 6000,
+     "targetDate": "2026-10-07",
      "analyst": null,
-     "reason": null,
+     "reason": "Parts for optical links built into chip packages now count in its forecasts.",
      "sources": [
       {
        "label": "Commercial Times",
@@ -27244,8 +27455,16 @@
        "url": "https://www.chinatimes.com/realtimenews/20261202001309-260410",
        "date": "2026-12-02",
        "type": "press"
+      },
+      {
+       "label": "EBC Finance",
+       "title": "大立光法說前夕！ 野村先喊買：目標上看8300",
+       "url": "https://fnc.ebc.net.tw/fncnews/stock/220221",
+       "date": null,
+       "type": "press"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -27315,28 +27534,36 @@
      "ticker": "3443.TW",
      "company": "Global Unichip",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 9600,
+     "currency": "TWD",
      "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "targetDate": "2026-10-22",
+     "analyst": "Aaron Jeng (鄭明宗)",
+     "reason": "Orders from US cloud companies should stay plentiful for two to three years, among them a Google processor and chips for Tesla.",
      "sources": [
+      {
+       "label": "Commercial Times",
+       "title": "創意下一站萬金股？外資最高喊1.2萬元 Google、特斯拉專案撐起成長想像",
+       "url": "https://www.ctee.com.tw/news/20261022700245-430201",
+       "date": "2026-10-22",
+       "type": "press"
+      },
+      {
+       "label": "Commercial Times",
+       "title": "ASIC性價比取勝 供應鏈雙箭頭目標價還在升",
+       "url": "https://www.ctee.com.tw/news/20261220700579-430201",
+       "date": "2026-12-20",
+       "type": "press"
+      },
       {
        "label": "Commercial Times",
        "title": "迎戰2027 野村喊買14檔科技股",
        "url": "https://www.ctee.com.tw/news/20261202700084-430201",
        "date": "2026-12-02",
        "type": "press"
-      },
-      {
-       "label": "China Times",
-       "title": "1分鐘讀財經》缺貨、漲價潮燒到2027！外資揭密「14檔黑馬」抱到明年大贏",
-       "url": "https://www.chinatimes.com/realtimenews/20261202001309-260410",
-       "date": "2026-12-02",
-       "type": "press"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -27581,7 +27808,7 @@
    "partial": false,
    "size": null,
    "strength": "single",
-   "conflict": "Built from press summaries. They agree on the groups, but one leaves out Piotech. The TSMC target dates from July.",
+   "conflict": "Built from press summaries. They agree on the groups, but one leaves out Piotech. Most targets come from separate notes.",
    "sources": [
     {
      "label": "Sina Finance",
@@ -27598,16 +27825,16 @@
      "type": "press"
     },
     {
-     "label": "Commercial Times",
-     "title": "台積法說倒數 外資讚聲不絕 估全年營收財測升至年增40％、目標價喊上3,425元",
-     "url": "https://www.ctee.com.tw/news/20260701700049-439901",
-     "date": "2026-07-01",
-     "type": "press"
-    },
-    {
      "label": "Seoul Economic Daily",
      "title": "[영상] 개미들 기대 키우고 ‘찬물’…“67만전자·470만닉스” 외치던 노무라, 결국 말 바꿨다",
      "url": "https://m.sedaily.com/article/20124022",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "United Daily News",
+     "title": "聯發科2028年 ASIC 營收 野村、伯恩斯坦預估相差155億美元",
+     "url": "https://udn.com/news/story/7252/9953770",
      "date": null,
      "type": "press"
     }
@@ -27618,13 +27845,20 @@
      "ticker": "2330.TW",
      "company": "TSMC",
      "rating": "Buy",
-     "target": 3425,
+     "target": 3745,
      "currency": "TWD",
-     "previousTarget": null,
-     "targetDate": "2026-07-01",
+     "previousTarget": 3615,
+     "targetDate": "2026-10-16",
      "analyst": null,
      "reason": null,
      "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》野村升台積電目標價至3,745元新台幣 AI半導體需求持續上升",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1549671/latest-news",
+       "date": "2026-10-16",
+       "type": "press"
+      },
       {
        "label": "Sina Finance",
        "title": "野村：2027财年亚洲AI供应链维持中性立场，波动加剧下主张更均衡配置",
@@ -27633,17 +27867,10 @@
        "type": "press"
       },
       {
-       "label": "Commercial Times",
-       "title": "台積法說倒數 外資讚聲不絕 估全年營收財測升至年增40％、目標價喊上3,425元",
-       "url": "https://www.ctee.com.tw/news/20260701700049-439901",
-       "date": "2026-07-01",
-       "type": "press"
-      },
-      {
        "label": "Futu News",
-       "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
-       "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
-       "date": "2026-12-04",
+       "title": "《大行》野村升台積電目標價至3,745元新台幣 AI半導體需求持續上升",
+       "url": "https://news.futunn.com/hk/post/1001355431/major-brokerage-nomura-raises-taiwan-semiconductor-s-target-price-to",
+       "date": "2026-10-16",
        "type": "aggregator"
       }
      ]
@@ -27758,35 +27985,36 @@
      "ticker": "3443.TW",
      "company": "Global Unichip",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 9600,
+     "currency": "TWD",
      "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "targetDate": "2026-10-22",
+     "analyst": "Aaron Jeng (鄭明宗)",
+     "reason": "Orders from US cloud companies should stay plentiful for two to three years, among them a Google processor and chips for Tesla.",
      "sources": [
+      {
+       "label": "Commercial Times",
+       "title": "創意下一站萬金股？外資最高喊1.2萬元 Google、特斯拉專案撐起成長想像",
+       "url": "https://www.ctee.com.tw/news/20261022700245-430201",
+       "date": "2026-10-22",
+       "type": "press"
+      },
+      {
+       "label": "Commercial Times",
+       "title": "ASIC性價比取勝 供應鏈雙箭頭目標價還在升",
+       "url": "https://www.ctee.com.tw/news/20261220700579-430201",
+       "date": "2026-12-20",
+       "type": "press"
+      },
       {
        "label": "Sina Finance",
        "title": "野村：2027财年亚洲AI供应链维持中性立场，波动加剧下主张更均衡配置",
        "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-04/doc-inkayizm5725449.shtml",
        "date": "2026-12-04",
        "type": "press"
-      },
-      {
-       "label": "Futu News",
-       "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
-       "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
-       "date": "2026-12-04",
-       "type": "aggregator"
-      },
-      {
-       "label": "AIBase",
-       "title": "Nomura Stays Neutral on Asia's 2027 AI Supply Chain, Favors a More Balanced Book",
-       "url": "https://news.aibase.com/flash/397599494375043286",
-       "date": null,
-       "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -28005,11 +28233,18 @@
      "rating": "Buy",
      "target": 900,
      "currency": "CNY",
-     "previousTarget": null,
+     "previousTarget": 913,
      "targetDate": "2026-12-01",
      "analyst": null,
      "reason": null,
      "sources": [
+      {
+       "label": "Sina Finance",
+       "title": "野村看好中国半导体上游：中国半导体生产设备市场2027财年有望突破千亿美元 首推拓荆科技",
+       "url": "https://finance.sina.com.cn/stock/hkstock/hkyx/2026-10-09/doc-iniurwae1006821.shtml",
+       "date": "2026-10-09",
+       "type": "press"
+      },
       {
        "label": "Sina Finance",
        "title": "野村：2027财年亚洲AI供应链维持中性立场，波动加剧下主张更均衡配置",
@@ -28022,13 +28257,6 @@
        "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
        "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
        "date": "2026-12-04",
-       "type": "aggregator"
-      },
-      {
-       "label": "AIBase",
-       "title": "Nomura Stays Neutral on Asia's 2027 AI Supply Chain, Favors a More Balanced Book",
-       "url": "https://news.aibase.com/flash/397599494375043286",
-       "date": null,
        "type": "aggregator"
       }
      ]
@@ -28143,10 +28371,10 @@
      "ticker": "8035.T",
      "company": "Tokyo Electron",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 12600,
+     "currency": "JPY",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-11-18",
      "analyst": null,
      "reason": null,
      "sources": [
@@ -28155,6 +28383,13 @@
        "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
        "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
        "date": "2026-12-04",
+       "type": "aggregator"
+      },
+      {
+       "label": "Kabuka (rating table)",
+       "title": "東京エレクトロン (8035)",
+       "url": "https://www.kabuka.jp.net/rating/8035.html",
+       "date": null,
        "type": "aggregator"
       },
       {
@@ -28367,13 +28602,20 @@
      "ticker": "300308.SZ",
      "company": "Zhongji Innolight",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 1196,
+     "currency": "CNY",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-11-02",
      "analyst": null,
      "reason": null,
      "sources": [
+      {
+       "label": "Tencent News",
+       "title": "",
+       "url": "https://news.qq.com/rain/a/20261104A055KE00",
+       "date": "2026-11-04",
+       "type": "press"
+      },
       {
        "label": "Sina Finance",
        "title": "野村：2027财年亚洲AI供应链维持中性立场，波动加剧下主张更均衡配置",
@@ -28382,13 +28624,14 @@
        "type": "press"
       },
       {
-       "label": "Futu News",
-       "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
-       "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
-       "date": "2026-12-04",
-       "type": "aggregator"
+       "label": "AASTOCKS",
+       "title": "《大行》野村降中際旭創(03308.HK)目標價至1,387元 行業上升周期未受市場動盪影響",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1552488/latest-news",
+       "date": null,
+       "type": "press"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -28479,12 +28722,12 @@
      "ticker": "3008.TW",
      "company": "Largan Precision",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 8300,
+     "currency": "TWD",
+     "previousTarget": 6000,
+     "targetDate": "2026-10-07",
      "analyst": null,
-     "reason": null,
+     "reason": "Parts for optical links built into chip packages now count in its forecasts.",
      "sources": [
       {
        "label": "Sina Finance",
@@ -28494,13 +28737,21 @@
        "type": "press"
       },
       {
+       "label": "EBC Finance",
+       "title": "大立光法說前夕！ 野村先喊買：目標上看8300",
+       "url": "https://fnc.ebc.net.tw/fncnews/stock/220221",
+       "date": null,
+       "type": "press"
+      },
+      {
        "label": "Futu News",
        "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
        "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
        "date": "2026-12-04",
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -28563,10 +28814,10 @@
      "ticker": "INFY.NS",
      "company": "Infosys",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 1450,
+     "currency": "INR",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-12-01",
      "analyst": null,
      "reason": null,
      "sources": [
@@ -28578,13 +28829,21 @@
        "type": "press"
       },
       {
+       "label": "IndiaIPO",
+       "title": "TCS, Infy to Sagility: Nomura lists 11 IT stocks with 12% to 42% upside potential",
+       "url": "https://www.indiaipo.in/news/detail/tcs-infy-to-sagility-nomura-lists-11-it-stocks-with-12-to-42-upside-potential",
+       "date": null,
+       "type": "press"
+      },
+      {
        "label": "Futu News",
        "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
        "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
        "date": "2026-12-04",
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -28619,10 +28878,10 @@
      "ticker": "COFORGE.NS",
      "company": "Coforge",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 2720,
+     "currency": "INR",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-12-01",
      "analyst": null,
      "reason": null,
      "sources": [
@@ -28634,13 +28893,21 @@
        "type": "press"
       },
       {
+       "label": "IndiaIPO",
+       "title": "TCS, Infy to Sagility: Nomura lists 11 IT stocks with 12% to 42% upside potential",
+       "url": "https://www.indiaipo.in/news/detail/tcs-infy-to-sagility-nomura-lists-11-it-stocks-with-12-to-42-upside-potential",
+       "date": null,
+       "type": "press"
+      },
+      {
        "label": "Futu News",
        "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
        "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
        "date": "2026-12-04",
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     }
    ],
    "leftOut": []
@@ -28700,11 +28967,19 @@
      "rating": "Buy",
      "target": 900,
      "currency": "CNY",
-     "previousTarget": null,
+     "previousTarget": 913,
      "targetDate": "2026-12-01",
      "analyst": null,
      "reason": "Sells a lot to memory makers, so it gains directly as China buys more deposition and bonding tools at home.",
-     "sources": []
+     "sources": [
+      {
+       "label": "Sina Finance",
+       "title": "野村看好中国半导体上游：中国半导体生产设备市场2027财年有望突破千亿美元 首推拓荆科技",
+       "url": "https://finance.sina.com.cn/stock/hkstock/hkyx/2026-10-09/doc-iniurwae1006821.shtml",
+       "date": "2026-10-09",
+       "type": "press"
+      }
+     ]
     },
     {
      "rank": 2,
@@ -28729,7 +29004,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": "Seen as the main winner from new advanced logic plants, with about 23% of the 2027 orders among the four.",
+     "reason": "Seen as the main winner from new advanced logic plants, with about 23% of China's 2027 advanced logic equipment orders, the most of the four.",
      "sources": []
     },
     {
@@ -28775,6 +29050,232 @@
      "note": "Rated Neutral in the 1 December Greater China chip outlook."
     }
    ]
+  },
+  {
+   "region": "Asia",
+   "kind": "sector",
+   "order": "none",
+   "orderNote": "First choices by company size, with no order across them: three large companies, then Coforge in mid caps and Sagility in small caps.",
+   "analysts": [],
+   "dateBasis": "article",
+   "view": "Thinks fears that AI will hurt Indian IT are overdone, and sees growth picking up again.",
+   "partial": false,
+   "size": null,
+   "conflict": null,
+   "sources": [
+    {
+     "label": "IndiaIPO",
+     "title": "TCS, Infy to Sagility: Nomura lists 11 IT stocks with 12% to 42% upside potential",
+     "url": "https://www.indiaipo.in/news/detail/tcs-infy-to-sagility-nomura-lists-11-it-stocks-with-12-to-42-upside-potential",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Moneycontrol via TradingView",
+     "title": "AI threat to Indian IT overblown, growth revival in sight; Nomura picks TCS, Infosys, Coforge, upgrades 3 stocks",
+     "url": "https://www.tradingview.com/news/moneycontrol:9df6cd39b094b:0-ai-threat-to-indian-it-overblown-growth-revival-in-sight-nomura-picks-tcs-infosys-coforge-upgrades-3-stocks/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "TCS.NS",
+     "company": "TCS",
+     "rating": "Buy",
+     "target": 2900,
+     "currency": "INR",
+     "previousTarget": null,
+     "targetDate": "2026-12-01",
+     "analyst": null,
+     "reason": null,
+     "sources": [],
+     "firstIn": "large companies",
+     "targetAbout": true
+    },
+    {
+     "rank": null,
+     "ticker": "INFY.NS",
+     "company": "Infosys",
+     "rating": "Buy",
+     "target": 1450,
+     "currency": "INR",
+     "previousTarget": null,
+     "targetDate": "2026-12-01",
+     "analyst": null,
+     "reason": null,
+     "sources": [],
+     "targetAbout": true
+    },
+    {
+     "rank": null,
+     "ticker": "CTSH",
+     "company": "Cognizant",
+     "rating": "Buy",
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "COFORGE.NS",
+     "company": "Coforge",
+     "rating": "Buy",
+     "target": 2720,
+     "currency": "INR",
+     "previousTarget": null,
+     "targetDate": "2026-12-01",
+     "analyst": null,
+     "reason": null,
+     "sources": [],
+     "firstIn": "mid caps",
+     "targetAbout": true
+    },
+    {
+     "rank": null,
+     "ticker": "SAGILITY.NS",
+     "company": "Sagility",
+     "rating": "Buy",
+     "target": 66,
+     "currency": "INR",
+     "previousTarget": null,
+     "targetDate": "2026-12-01",
+     "analyst": null,
+     "reason": null,
+     "sources": [],
+     "firstIn": "small caps",
+     "targetAbout": true
+    }
+   ],
+   "leftOut": [],
+   "id": "nom-india-it",
+   "broker": "NOM",
+   "title": "Indian IT services",
+   "sector": "tech",
+   "minor": true,
+   "strength": "single",
+   "date": "2026-12-01",
+   "about": true
+  },
+  {
+   "region": "Greater China",
+   "kind": "sector",
+   "order": "none",
+   "orderNote": "Four top picks with no order.",
+   "analysts": [
+    "Bing Duan"
+   ],
+   "dateBasis": "note",
+   "view": "Says Chinese cloud companies still invest too little in AI, sees the switch to home-grown chips speeding up, and expects optical suppliers to fare very differently from each other.",
+   "partial": false,
+   "size": null,
+   "conflict": null,
+   "sources": [
+    {
+     "label": "Futu News",
+     "title": "Nomura’s Outlook on China’s AI Sector Over the Next Two Years: Cloud Investment Remains Insufficient, Domestic Substitution Accelerates, and Optical Communications Trends Diverge",
+     "url": "https://news.futunn.com/en/post/1006345044/nomura-s-outlook-on-china-s-ai-sector-over-the",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Futu News",
+     "title": "Nomura China AI: the trend of domestic substitution may accelerate",
+     "url": "https://news.futunn.com/en/post/1006462803/nomura-china-ai-the-trend-of-domestic-substitution-may-accelerate",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Longbridge",
+     "title": "Nomura's Outlook on China's AI Over the Next Two Years: Cloud Investment Remains Insufficient, Domestic Substitution Acc…",
+     "url": "https://longbridge.com/en/news/307578591",
+     "date": null,
+     "type": "aggregator"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "300308.SZ",
+     "company": "Zhongji Innolight",
+     "rating": "Buy",
+     "target": 1196,
+     "currency": "CNY",
+     "previousTarget": null,
+     "targetDate": "2026-11-02",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "Tencent News",
+       "title": "",
+       "url": "https://news.qq.com/rain/a/20261104A055KE00",
+       "date": "2026-11-04",
+       "type": "press"
+      },
+      {
+       "label": "Futu News",
+       "title": "Nomura’s Outlook on China’s AI Sector Over the Next Two Years: Cloud Investment Remains Insufficient, Domestic Substitution Accelerates, and Optical Communications Trends Diverge",
+       "url": "https://news.futunn.com/en/post/1006345044/nomura-s-outlook-on-china-s-ai-sector-over-the",
+       "date": null,
+       "type": "aggregator"
+      }
+     ],
+     "targetAbout": true
+    },
+    {
+     "rank": null,
+     "ticker": "600183.SS",
+     "company": "Shengyi Technology",
+     "rating": "Buy",
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Ahead in a new type of circuit-board material that later Nvidia platforms may adopt early.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "002916.SZ",
+     "company": "Shennan Circuits",
+     "rating": "Buy",
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Strong orders for AI circuit boards. Its chip substrates should gain from Chinese demand for AI chips and memory.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "0268.HK",
+     "company": "Kingdee International",
+     "rating": "Buy",
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Nomura expects solid sales growth and better profitability in fiscal 2027, and sees no near-term threat from AI models.",
+     "sources": []
+    }
+   ],
+   "leftOut": [],
+   "id": "nom-china-ai",
+   "broker": "NOM",
+   "title": "China AI",
+   "sector": "tech",
+   "minor": true,
+   "strength": "single",
+   "date": "2026-11-30"
   },
   {
    "id": "macq-korea-ten",
@@ -29501,12 +30002,12 @@
     {
      "ticker": "ADBE",
      "company": "Adobe",
-     "note": "Named as one of Mizuho's least favoured software stocks for 2027."
+     "note": "Named as one of Mizuho's least favored software stocks for 2027."
     },
     {
      "ticker": "FTNT",
      "company": "Fortinet",
-     "note": "Named as one of Mizuho's least favoured software stocks for 2027."
+     "note": "Named as one of Mizuho's least favored software stocks for 2027."
     }
    ]
   },
@@ -29862,7 +30363,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": null,
+     "reason": "One of his three preferred names in security, a group whose high valuations worry him.",
      "sources": [
       {
        "label": "Yahoo Finance (Investing.com)",
@@ -29890,7 +30391,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": null,
+     "reason": "One of his three preferred names in security, a group whose high valuations worry him.",
      "sources": [
       {
        "label": "Yahoo Finance (Investing.com)",
@@ -29918,7 +30419,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": null,
+     "reason": "One of his three preferred names in security, a group whose high valuations worry him.",
      "sources": [
       {
        "label": "Yahoo Finance (Investing.com)",
@@ -30006,11 +30507,18 @@
      "rating": "Outperform",
      "target": 205,
      "currency": "USD",
-     "previousTarget": 200,
+     "previousTarget": null,
      "targetDate": "2026-11-24",
      "analyst": "Greg Konrad",
      "reason": "The clearest vertical integration in the group: it is the leading launch provider and uses that to build out Starlink.",
      "sources": [
+      {
+       "label": "CM Elite Group",
+       "title": "Mizuho's SpaceX buy rating is a transfer of coverage, not a new call",
+       "url": "https://www.cmelitegroup.com/trends-and-insights/mizuhos-spacex-buy-rating-is-a-transfer-of-coverage-not-a-new-call-though-analysts-see-about-90-upside/",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Crypto Briefing",
        "title": "Mizuho rates SpaceX Outperform with a $205 price target",
@@ -30454,9 +30962,16 @@
      "currency": "USD",
      "previousTarget": null,
      "targetDate": "2026-12-14",
-     "analyst": null,
+     "analyst": "Derrick Wood",
      "reason": "Growth is driven by its customers' AI projects.",
      "sources": [
+      {
+       "label": "TIKR",
+       "title": "Snowflake Is Up 30% in a Year. TD Cowen Sees Another 54%",
+       "url": "https://www.tikr.com/blog/snowflake-is-up-31-in-a-year-td-cowen-sees-another-54",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Investing.com",
        "title": "Snowflake named TD Cowen's top software pick for 2027 as AI demand drives growth",
@@ -30470,13 +30985,6 @@
        "url": "https://za.investing.com/news/stock-market-news/td-cowen-reiterates-snowflake-stock-buy-rating-names-it-best-idea-for-2027-93CH-4618944",
        "date": null,
        "type": "press"
-      },
-      {
-       "label": "aktiencheck.de",
-       "title": "The Best AI Stock Picks for 2027: Seven Firms Favor Broadcom",
-       "url": "https://aktiencheck.de/en/artikel/beste-ki-aktientipps-2027",
-       "date": null,
-       "type": "aggregator"
       }
      ],
      "since": "2026-12-09"
@@ -31857,7 +32365,7 @@
    "region": "US",
    "kind": "single",
    "order": "first",
-   "orderNote": null,
+   "orderNote": "Disney is Laura Martin's top media pick for 2027.",
    "analysts": [
     "Laura Martin"
    ],
@@ -31924,7 +32432,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "Walt Disney, the media pick, is in the list above. No chip, software or internet name was reported.",
+   "conflict": "Walt Disney, Needham's media pick for 2027, also joined the Conviction List and is shown in its separate media list. No chip, software or internet name was reported.",
    "sources": [
     {
      "label": "Yahoo Finance",
@@ -31964,7 +32472,7 @@
      "target": 165,
      "currency": "USD",
      "previousTarget": null,
-     "targetDate": "2026-12-21",
+     "targetDate": "2026-12-15",
      "analyst": "David Saxon",
      "reason": "Growth should improve through 2027 as delayed customers start.",
      "sources": [
@@ -31982,9 +32490,7 @@
        "date": null,
        "type": "press"
       }
-     ],
-     "firstIn": "Medical technology",
-     "targetAbout": true
+     ]
     },
     {
      "rank": null,
@@ -31994,26 +32500,25 @@
      "target": 359,
      "currency": "USD",
      "previousTarget": null,
-     "targetDate": "2026-12-21",
+     "targetDate": "2026-12-17",
      "analyst": null,
      "reason": "Comparisons get easier in 2027 after a cyber incident and a slowdown in 2026.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Needham reiterates Stryker stock Buy, names it Top Pick for 2027",
+       "url": "https://www.investing.com/news/analyst-ratings/needham-reiterates-stryker-stock-buy-names-it-top-pick-for-2027-93CH-5092078",
+       "date": "2026-12-17",
+       "type": "press"
+      },
       {
        "label": "TipRanks (The Fly)",
        "title": "Stryker named 2027 Top Pick, added to Conviction List at Needham",
        "url": "https://www.tipranks.com/news/the-fly/stryker-named-2027-top-pick-added-to-conviction-list-at-needham-thefly-news",
        "date": null,
        "type": "press"
-      },
-      {
-       "label": "Investing.com",
-       "title": "Needham reiterates Stryker stock Buy, names it Top Pick for 2027",
-       "url": "https://www.investing.com/news/analyst-ratings/needham-reiterates-stryker-stock-buy-names-it-top-pick-for-2027-93CH-5092078",
-       "date": null,
-       "type": "press"
       }
-     ],
-     "targetAbout": true
+     ]
     },
     {
      "rank": null,
@@ -32044,7 +32549,7 @@
    "region": "US",
    "kind": "sector",
    "order": "first",
-   "orderNote": "Two separate calls: SiTime was named top pick among chips on 6 November, and AMD a favourite before its results on 27 October. Neither was labelled a pick for 2027.",
+   "orderNote": "Two separate calls: AMD was named top chip pick before its results on 27 October, then SiTime on 6 November. Neither was labeled a pick for 2027.",
    "analysts": [],
    "dateBasis": "article",
    "view": "Chip stocks with large data-center sales had fallen about 25% in a month, yet supplier results still pointed to firm demand.",
@@ -32324,7 +32829,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-07",
      "analyst": "Cory Carpenter",
-     "reason": "AWS growth is modelled at 42% in 2027 against 37% in 2026, and Amazon can fund its spending until free cash flow breaks even.",
+     "reason": "AWS growth is modeled at 42% in 2027 against 37% in 2026, and Amazon can fund its spending until free cash flow breaks even.",
      "sources": [
       {
        "label": "CNBC",
@@ -32827,13 +33332,20 @@
      "ticker": "SMTC",
      "company": "Semtech",
      "rating": "Outperform",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 300,
+     "currency": "USD",
+     "previousTarget": 225,
+     "targetDate": "2026-10-16",
      "analyst": null,
      "reason": null,
      "sources": [
+      {
+       "label": "Proactive Investors",
+       "title": "",
+       "url": "https://www.proactiveinvestors.com/companies/news/1100248",
+       "date": "2026-10-16",
+       "type": "press"
+      },
       {
        "label": "Yahoo Finance (Stocktwits)",
        "title": "Baird Leaves NVDA, MU Off 2027 Top Picks, Keeps GFS, STX, Says Report",
@@ -33158,7 +33670,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Data centers want its low-power programmable chips. Sales should grow at least 60% in 2027.",
+     "reason": "Data centers want its low-power programmable chips. Sales should grow at least 60% in 2027, including a full year of its AMI acquisition.",
      "sources": [
       {
        "label": "PrimeXBT",
@@ -33290,7 +33802,8 @@
        "date": null,
        "type": "aggregator"
       }
-     ]
+     ],
+     "firstIn": "vertical technology and services"
     }
    ],
    "leftOut": []
@@ -33725,7 +34238,7 @@
    "region": "US",
    "kind": "house",
    "order": "none",
-   "orderNote": "Each analyst gives up to two names, and a stock stays on for six months at most. Only names confirmed in public are shown.",
+   "orderNote": "Each analyst gives up to two names, and a stock stays on for six months at most. Only technology names are shown. The November update also added EQT, Matador Resources, Healthcare Services Group, American Public Education and MiniMed.",
    "analysts": [],
    "date": "2026-11-23",
    "dateBasis": "article",
@@ -33733,7 +34246,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "No December update was found, so the members may have changed.",
+   "conflict": "No December update was found, so the members may have changed. Reports disagree on Credo: one has it added in October, another removed in August.",
    "sources": [
     {
      "label": "CNBC",
@@ -33831,7 +34344,7 @@
    ],
    "date": "2026-08-21",
    "dateBasis": "note",
-   "view": "Favours chip companies exposed to AI and selected makers of analog chips.",
+   "view": "Favors chip companies exposed to AI and selected makers of analog chips.",
    "partial": false,
    "size": null,
    "strength": "single",
@@ -33917,13 +34430,14 @@
      "company": "Nvidia",
      "note": "Was the top large-cap pick; removed as a top pick in November 2026 with the target cut to $240 from $340. Outperform kept. No report says the status was restored."
     }
-   ]
+   ],
+   "minor": true
   },
   {
    "region": "US",
    "kind": "single",
    "order": "first",
-   "orderNote": "Alphabet was named Top Pick in October. The 2027 outlook in December names eight stocks to watch without calling them top picks: Amazon, Anthropic, Alphabet, eBay, Meta, Netflix, Take-Two and Uber.",
+   "orderNote": "Alphabet and Amazon both carry the Top Pick label, with no order between them. The eight stocks to watch in the December outlook are not called top picks.",
    "analysts": [
     "Brian Pitz"
    ],
@@ -33931,7 +34445,7 @@
    "view": null,
    "partial": false,
    "size": null,
-   "conflict": "No report since October says whether Alphabet is still the top pick.",
+   "conflict": "The December outlook singles out Alphabet among the largest companies but does not repeat the Top Pick label. The label on Amazon was last reported in early November.",
    "sources": [
     {
      "label": "CNBC",
@@ -33983,6 +34497,34 @@
        "type": "press"
       }
      ]
+    },
+    {
+     "rank": 1,
+     "ticker": "AMZN",
+     "company": "Amazon",
+     "rating": "Outperform",
+     "target": 390,
+     "currency": "USD",
+     "previousTarget": 380,
+     "targetDate": "2026-10-30",
+     "analyst": "Brian Pitz",
+     "reason": "Kept as a Top Pick after mixed third-quarter results, which still brought a record operating margin of 13.9%.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/10/30/amazon-earnings-analysts-stock.html",
+       "date": "2026-10-30",
+       "type": "press"
+      },
+      {
+       "label": "StreetInsider",
+       "title": "",
+       "url": "https://www.streetinsider.com/dr/news.php?id=27286088",
+       "date": "2026-11-04",
+       "type": "press"
+      }
+     ]
     }
    ],
    "leftOut": [],
@@ -34001,7 +34543,7 @@
    "region": "Taiwan",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Nine names favoured for 2027, with no order.",
+   "orderNote": "Nine names favored for 2027, with no order.",
    "analysts": [],
    "date": "2026-12-21",
    "dateBasis": "article",
@@ -34009,7 +34551,7 @@
    "partial": false,
    "size": 9,
    "strength": "single",
-   "conflict": "Rests on one newspaper, which gave no targets or reasons for single stocks.",
+   "conflict": "Rests on one newspaper, which gave no targets or reasons for single stocks. The two targets shown come from separate notes in October.",
    "sources": [
     {
      "label": "Commercial Times (工商時報)",
@@ -34109,27 +34651,44 @@
      "rank": null,
      "ticker": "2308.TW",
      "company": "Delta Electronics",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Buy",
+     "target": 3088,
+     "currency": "TWD",
+     "previousTarget": 2988,
+     "targetDate": "2026-10-05",
      "analyst": null,
      "reason": null,
-     "sources": []
+     "sources": [
+      {
+       "label": "China Times (wantrich)",
+       "title": "",
+       "url": "https://wantrich.chinatimes.com/news/20261005900121-420101",
+       "date": "2026-10-05",
+       "type": "press"
+      }
+     ]
     },
     {
      "rank": null,
      "ticker": "3653.TW",
      "company": "Jentech",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Buy",
+     "target": 10000,
+     "currency": "TWD",
+     "previousTarget": 9420,
+     "targetDate": "2026-10-05",
      "analyst": null,
      "reason": null,
-     "sources": []
+     "sources": [
+      {
+       "label": "ABMedia",
+       "title": "大和點名台達電目標價 3,000 元、健策上看五位數！AI 散熱升級成重點",
+       "url": "https://abmedia.io/delta-jentech-target-price",
+       "date": null,
+       "type": "press"
+      }
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -34163,7 +34722,7 @@
    "partial": false,
    "size": 5,
    "strength": "single",
-   "conflict": "From July, before the autumn sell-off. Later undated reports give NT$2,460 for Nan Ya PCB and NT$3,088 for Delta.",
+   "conflict": "From July, before the autumn sell-off. The Nan Ya PCB and Delta targets were raised in October; the other three date from July.",
    "sources": [
     {
      "label": "Commercial Times",
@@ -34193,13 +34752,21 @@
      "ticker": "8046.TW",
      "company": "Nan Ya PCB",
      "rating": "Buy",
-     "target": 2444,
+     "target": 2460,
      "currency": "TWD",
-     "previousTarget": 1444,
-     "targetDate": "2026-07-22",
+     "previousTarget": 2444,
+     "targetDate": "2026-10-05",
      "analyst": null,
      "reason": "Chip substrates have the most room for price rises among the parts in short supply, so its margins should widen fastest.",
-     "sources": []
+     "sources": [
+      {
+       "label": "TechNews",
+       "title": "",
+       "url": "https://finance.technews.tw/2026/10/05/daiwa-securities-strongly-supports-nan-ya-powers-target-price-of-nt2460/",
+       "date": "2026-10-05",
+       "type": "press"
+      }
+     ]
     },
     {
      "rank": null,
@@ -34262,18 +34829,18 @@
      "ticker": "3533.TW",
      "company": "Lotes",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 3533,
+     "currency": "TWD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-07-22",
      "analyst": null,
      "reason": null,
      "sources": [
       {
        "label": "Economic Daily News",
-       "title": "大和：資料中心硬體受惠短缺題材 看好五檔台股 南電目標價上調近70%",
+       "title": "",
        "url": "https://money.udn.com/money/story/5607/9637759",
-       "date": null,
+       "date": "2026-07-22",
        "type": "press"
       },
       {
@@ -34290,13 +34857,20 @@
      "ticker": "2308.TW",
      "company": "Delta Electronics",
      "rating": "Buy",
-     "target": 2922,
+     "target": 3088,
      "currency": "TWD",
-     "previousTarget": null,
-     "targetDate": "2026-07-22",
+     "previousTarget": 2988,
+     "targetDate": "2026-10-05",
      "analyst": null,
      "reason": null,
      "sources": [
+      {
+       "label": "China Times (wantrich)",
+       "title": "",
+       "url": "https://wantrich.chinatimes.com/news/20261005900121-420101",
+       "date": "2026-10-05",
+       "type": "press"
+      },
       {
        "label": "Economic Daily News",
        "title": "大和：資料中心硬體受惠短缺題材 看好五檔台股 南電目標價上調近70%",
@@ -34329,8 +34903,8 @@
    "analysts": [
     "Gray Powell"
    ],
-   "date": "2026-12-12",
-   "dateBasis": "article",
+   "date": "2026-12-10",
+   "dateBasis": "note",
    "view": "Sees the most upside in security and infrastructure software, where prices look too low for the improving results.",
    "partial": false,
    "size": 2,
@@ -34375,24 +34949,30 @@
      "target": 424,
      "currency": "USD",
      "previousTarget": null,
-     "targetDate": "2026-12-14",
+     "targetDate": "2026-12-10",
      "analyst": "Gray Powell",
      "reason": "Product sales could grow 38% in its 2028 fiscal year, against 32% in market estimates, while it trades below its fast-growing peers.",
-     "sources": [],
-     "targetAbout": true
+     "sources": []
     },
     {
      "rank": 2,
      "ticker": "MDB",
      "company": "MongoDB",
-     "rating": null,
-     "target": null,
-     "currency": null,
+     "rating": "Buy",
+     "target": 417,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-11-10",
      "analyst": "Gray Powell",
      "reason": null,
      "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/11/10/tuesday-biggest-analyst-calls-like-nvidia.html",
+       "date": "2026-11-10",
+       "type": "press"
+      },
       {
        "label": "TradingView (Seeking Alpha)",
        "title": "Snowflake receives 'top pick' designation among software for 2027: BTIG",
@@ -34424,8 +35004,8 @@
    "analysts": [
     "Gray Powell"
    ],
-   "date": "2026-12-12",
-   "dateBasis": "article",
+   "date": "2026-12-10",
+   "dateBasis": "note",
    "view": "Expects security budgets to step up in 2027 as companies put AI safety first.",
    "partial": false,
    "size": 5,
@@ -34459,28 +35039,43 @@
      "rank": 1,
      "ticker": "PANW",
      "company": "Palo Alto Networks",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Buy",
+     "target": 517,
+     "currency": "USD",
+     "previousTarget": 442,
+     "targetDate": "2026-12-04",
      "analyst": "Gray Powell",
-     "reason": null,
-     "sources": []
+     "reason": "A federal push for encryption that quantum computers cannot break should bring new spending.",
+     "sources": [
+      {
+       "label": "Trendonify",
+       "title": "BTIG raises Price Target on Palo Alto Networks to $517 from $442, Maintains Buy Rating",
+       "url": "https://trendonify.com/news/ratings/btig-raises-price-target-on-palo-alto-networks-to-517-from-442-maintains-buy-rating-062643",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
     },
     {
      "rank": 1,
      "ticker": "CRWD",
      "company": "CrowdStrike",
-     "rating": null,
+     "rating": "Buy",
      "target": 281,
      "currency": "USD",
      "previousTarget": 239,
-     "targetDate": "2026-12-14",
+     "targetDate": "2026-12-10",
      "analyst": "Gray Powell",
      "reason": null,
-     "sources": [],
-     "targetAbout": true
+     "sources": [
+      {
+       "label": "GuruFocus",
+       "title": "CRWD Maintained Buy by BTIG, Price Target Raised to $281",
+       "url": "https://www.gurufocus.com/news/9249982/crwd-maintained-buy-by-btig-price-target-raised-to-281",
+       "date": "2026-12-10",
+       "type": "aggregator"
+      }
+     ]
     },
     {
      "rank": null,
@@ -34584,7 +35179,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Ben Reitzes",
-     "reason": "Worry that quantum computers could break current security should push customers to replace Cisco switches.",
+     "reason": "Worry that quantum computers could break current security should push customers to upgrade to newer Cisco switches.",
      "sources": [
       {
        "label": "Oninvest",
@@ -34637,7 +35232,7 @@
      "rating": null,
      "target": 420,
      "currency": "USD",
-     "previousTarget": null,
+     "previousTarget": 400,
      "targetDate": "2026-12-10",
      "analyst": "Ben Reitzes",
      "reason": "Chip sales to Google should keep growing through 2031.",
@@ -34692,15 +35287,15 @@
    "region": "US",
    "kind": "sector",
    "order": "first",
-   "orderNote": "Palo Alto and CrowdStrike are the top picks, level with each other. Rubrik and Okta are also favoured.",
+   "orderNote": "Palo Alto and CrowdStrike are the top picks, level with each other. Rubrik and Okta are also favored.",
    "analysts": [],
-   "date": "2026-11-13",
+   "date": "2026-11-17",
    "dateBasis": "article",
    "view": null,
    "partial": false,
    "size": 4,
    "strength": "single",
-   "conflict": "Written before the autumn results, and not labelled a list for 2027. The day is approximate.",
+   "conflict": "Written before the autumn results, and not labeled a list for 2027. The day is approximate.",
    "sources": [
     {
      "label": "TIKR",
@@ -34746,7 +35341,7 @@
      "target": 300,
      "currency": "USD",
      "previousTarget": null,
-     "targetDate": "2026-11-13",
+     "targetDate": "2026-11-17",
      "analyst": null,
      "reason": null,
      "sources": [
@@ -34803,7 +35398,7 @@
      "target": 235,
      "currency": "USD",
      "previousTarget": null,
-     "targetDate": "2026-11-13",
+     "targetDate": "2026-11-17",
      "analyst": null,
      "reason": null,
      "sources": [
@@ -34829,12 +35424,12 @@
     {
      "ticker": "ZS",
      "company": "Zscaler",
-     "note": "Buy, but not a favourite; target later raised to $340 from $250 to match CrowdStrike's offer."
+     "note": "Buy, but not a favorite; target later raised to $340 from $250 to match CrowdStrike's offer."
     },
     {
      "ticker": "SAIL",
      "company": "SailPoint",
-     "note": "Buy, but not named as a favourite in November; it was preferred in August."
+     "note": "Buy, but not named as a favorite in November; it was preferred in August."
     }
    ],
    "about": true
@@ -34857,7 +35452,7 @@
    "partial": false,
    "size": 1,
    "strength": "strong",
-   "conflict": "A standing Best Idea, not a pick labelled for 2027. The $400 target was the highest on Wall Street.",
+   "conflict": "A standing Best Idea, not a pick labeled for 2027. The $400 target was the highest on Wall Street.",
    "sources": [
     {
      "label": "CNBC",
@@ -34906,12 +35501,12 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Five favourites with no order. Amazon replaced Nvidia from the October list.",
+   "orderNote": "Five favorites with no order. Amazon replaced Nvidia from the October list.",
    "analysts": [
     "Dan Ives"
    ],
-   "date": "2026-12-21",
-   "dateBasis": "article",
+   "date": "2026-12-20",
+   "dateBasis": "note",
    "view": "Thinks the market underrates how fast companies that build AI infrastructure and software will grow.",
    "partial": false,
    "size": 5,
@@ -35061,7 +35656,7 @@
      "target": 360,
      "currency": "USD",
      "previousTarget": 335,
-     "targetDate": "2026-12-16",
+     "targetDate": "2026-12-07",
      "analyst": "Dan Ives",
      "reason": "The leader in security in his view, with the planned purchase of Zscaler adding growth.",
      "sources": [
@@ -35074,9 +35669,9 @@
       },
       {
        "label": "Benzinga",
-       "title": "",
-       "url": "https://www.benzinga.com/node/64432325",
-       "date": null,
+       "title": "Cybersecurity to Outperform in 2027: 6 Stocks Have Dan Ives 'Doubling Down'",
+       "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/63923014/cybersecurity-to-outperform-in-2027-6-stocks-have-dan-ives-doubling-down",
+       "date": "2026-12-07",
        "type": "press"
       },
       {
@@ -35086,8 +35681,7 @@
        "date": null,
        "type": "press"
       }
-     ],
-     "targetAbout": true
+     ]
     },
     {
      "rank": null,
@@ -35132,6 +35726,117 @@
      "note": "On the October list; replaced by Amazon in December because of the turmoil around its chief executive."
     }
    ]
+  },
+  {
+   "region": "US",
+   "kind": "sector",
+   "order": "none",
+   "orderNote": "Six stocks he favors more strongly for 2027, with no order.",
+   "analysts": [
+    "Dan Ives"
+   ],
+   "dateBasis": "note",
+   "view": "Says companies have stopped trimming security budgets, and that a recent warning from the US National Security Agency could put the sector in focus in 2027.",
+   "partial": false,
+   "size": null,
+   "conflict": "Five of the six names are clear from the reports. Check Point comes from a later round-up of the same note.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Cybersecurity to Outperform in 2027: 6 Stocks Have Dan Ives 'Doubling Down'",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/63923014/cybersecurity-to-outperform-in-2027-6-stocks-have-dan-ives-doubling-down",
+     "date": "2026-12-07",
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "PANW",
+     "company": "Palo Alto Networks",
+     "rating": "Outperform",
+     "target": 550,
+     "currency": "USD",
+     "previousTarget": 500,
+     "targetDate": "2026-12-07",
+     "analyst": "Dan Ives",
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "CRWD",
+     "company": "CrowdStrike",
+     "rating": "Outperform",
+     "target": 360,
+     "currency": "USD",
+     "previousTarget": 335,
+     "targetDate": "2026-12-07",
+     "analyst": "Dan Ives",
+     "reason": "The leader in security in his view, with the planned purchase of Zscaler adding growth.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "CHKP",
+     "company": "Check Point",
+     "rating": "Outperform",
+     "target": 215,
+     "currency": "USD",
+     "previousTarget": 170,
+     "targetDate": "2026-12-07",
+     "analyst": "Dan Ives",
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "QLYS",
+     "company": "Qualys",
+     "rating": "Outperform",
+     "target": 290,
+     "currency": "USD",
+     "previousTarget": 230,
+     "targetDate": "2026-12-07",
+     "analyst": "Dan Ives",
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "TLS",
+     "company": "Telos",
+     "rating": "Outperform",
+     "target": 12,
+     "currency": "USD",
+     "previousTarget": 9,
+     "targetDate": "2026-12-07",
+     "analyst": "Dan Ives",
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "TENB",
+     "company": "Tenable",
+     "rating": "Outperform",
+     "target": 65,
+     "currency": "USD",
+     "previousTarget": 52,
+     "targetDate": "2026-12-07",
+     "analyst": "Dan Ives",
+     "reason": null,
+     "sources": []
+    }
+   ],
+   "leftOut": [],
+   "id": "ives-security",
+   "broker": "IVES",
+   "title": "Security software for 2027",
+   "sector": "software",
+   "minor": true,
+   "strength": "single",
+   "date": "2026-12-07"
   }
  ],
  "targets": [
@@ -35596,26 +36301,6 @@
    ]
   },
   {
-   "ticker": "AMZN",
-   "company": "Amazon",
-   "broker": "BMO",
-   "analyst": null,
-   "rating": "Outperform",
-   "target": 390,
-   "currency": "USD",
-   "previousTarget": 380,
-   "date": "2026-10-30",
-   "sources": [
-    {
-     "label": "CNBC",
-     "title": "Amazon shares are tumbling after third-quarter earnings miss. Analysts say buy the dip",
-     "url": "https://www.cnbc.com/2026/10/30/amazon-earnings-analysts-stock.html",
-     "date": "2026-10-30",
-     "type": "press"
-    }
-   ]
-  },
-  {
    "ticker": "ANT",
    "company": "Anthropic",
    "broker": "JPM",
@@ -35911,6 +36596,26 @@
      "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
      "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
      "date": "2026-12-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ANT",
+   "company": "Anthropic",
+   "broker": "MELS",
+   "analyst": "Ben Reitzes",
+   "rating": "Buy",
+   "target": 155,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-19",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/19/anthropic-is-ready-for-its-ipo-three-analysts-see-huge-gains-for-the-stock.html",
+     "date": "2026-11-19",
      "type": "press"
     }
    ]
@@ -37165,26 +37870,6 @@
   {
    "ticker": "MSFT",
    "company": "Microsoft",
-   "broker": "BAC",
-   "analyst": null,
-   "rating": "Buy",
-   "target": 630,
-   "currency": "USD",
-   "previousTarget": 600,
-   "date": "2026-10-29",
-   "sources": [
-    {
-     "label": "CNBC",
-     "title": "Microsoft beat the Street on its latest earnings. Here's what analysts say",
-     "url": "https://www.cnbc.com/2026/10/29/microsoft-beat-the-street-on-earnings-report-heres-what-analysts-say.html",
-     "date": "2026-10-29",
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "ticker": "MSFT",
-   "company": "Microsoft",
    "broker": "BERN",
    "analyst": "Mark Moerdler",
    "rating": "Outperform",
@@ -37511,13 +38196,53 @@
    "target": 240,
    "currency": "USD",
    "previousTarget": 340,
-   "date": "2026-11-13",
+   "date": "2026-11-12",
    "sources": [
     {
      "label": "Investing.com",
      "title": "BMO cuts Nvidia stock price target on CEO governance concerns",
      "url": "https://www.investing.com/news/analyst-ratings/bmo-cuts-nvidia-stock-price-target-on-ceo-governance-concerns-93CH-5022271",
      "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "broker": "MELS",
+   "analyst": "Ben Reitzes",
+   "rating": "Buy",
+   "target": 220,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-23",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/23/nvidia-has-reinstated-ceo-jensen-huang-analysts-upgraded-the-stock.html",
+     "date": "2026-11-23",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "broker": "IVES",
+   "analyst": "Dan Ives",
+   "rating": "Outperform",
+   "target": 250,
+   "currency": "USD",
+   "previousTarget": 225,
+   "date": "2026-11-24",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/24/tuesday-wall-street-calls-like-nvidia-anthropic.html",
+     "date": "2026-11-24",
      "type": "press"
     }
    ]
@@ -37591,7 +38316,7 @@
    "target": 180,
    "currency": "USD",
    "previousTarget": 210,
-   "date": "2026-12-09",
+   "date": "2026-12-15",
    "sources": [
     {
      "label": "CNBC",
@@ -37684,6 +38409,26 @@
      "label": "CNBC Investing Club",
      "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
      "url": "https://www.cnbc.com/investingclub/2026/12/09/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+     "date": "2026-12-09",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "broker": "TRST",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 150,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/09/biggest-street-analyst-calls-wednesday-like-nvidia.html",
      "date": "2026-12-09",
      "type": "press"
     }
@@ -37930,21 +38675,21 @@
    ]
   },
   {
-   "ticker": "CRM",
-   "company": "Salesforce",
+   "ticker": "SSNC",
+   "company": "SS&C Technologies",
    "broker": "BAC",
-   "analyst": null,
+   "analyst": "Eli Abboud",
    "rating": "Buy",
-   "target": 285,
+   "target": 100,
    "currency": "USD",
-   "previousTarget": 160,
-   "date": "2026-10-12",
+   "previousTarget": null,
+   "date": "2026-12-18",
    "sources": [
     {
      "label": "CNBC",
      "title": "",
-     "url": "https://www.cnbc.com/2026/10/12/big-wall-street-analyst-calls-like-spacex.html",
-     "date": "2026-10-12",
+     "url": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
+     "date": "2026-12-28",
      "type": "press"
     }
    ]
@@ -38038,13 +38783,20 @@
    "target": 300,
    "currency": "USD",
    "previousTarget": null,
-   "date": "2026-12-25",
+   "date": "2026-12-03",
    "sources": [
     {
      "label": "24/7 Wall St.",
      "title": "Salesforce's 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months",
      "url": "https://247wallst.com/investing/2026/12/25/salesforces-15-one-month-drop-caps-a-volatile-year-guggenheim-predicts-90-returns-in-12-months/",
      "date": "2026-12-25",
+     "type": "press"
+    },
+    {
+     "label": "TIKR",
+     "title": "Salesforce Keeps Sliding: Why Guggenheim Sees 64% Upside",
+     "url": "https://www.tikr.com/blog/salesforce-keeps-sliding-why-guggenheim-sees-64-upside",
+     "date": null,
      "type": "press"
     }
    ]
@@ -38590,26 +39342,6 @@
    ]
   },
   {
-   "ticker": "2330.TW",
-   "company": "TSMC",
-   "broker": "MS",
-   "analyst": "Charlie Chan",
-   "rating": "Overweight",
-   "target": 3088,
-   "currency": "TWD",
-   "previousTarget": null,
-   "date": "2026-11-19",
-   "sources": [
-    {
-     "label": "TechNews",
-     "title": "",
-     "url": "https://finance.technews.tw/2026/11/19/morgan-stanley-is-bullish-on-tsmcs-structural-advantages-in-advanced-process-technology-and-ai",
-     "date": "2026-11-19",
-     "type": "press"
-    }
-   ]
-  },
-  {
    "ticker": "TSM",
    "company": "TSMC",
    "broker": "BARC",
@@ -38637,9 +39369,16 @@
    "rating": "Buy",
    "target": 610,
    "currency": "HKD",
-   "previousTarget": null,
+   "previousTarget": 650,
    "date": "2026-12-28",
    "sources": [
+    {
+     "label": "Gelonghui",
+     "title": "",
+     "url": "https://m.gelonghui.com/live/2769227",
+     "date": "2026-11-19",
+     "type": "press"
+    },
     {
      "label": "Futu News",
      "title": "",
@@ -38984,7 +39723,7 @@
    "sector": "internet",
    "type": "rank",
    "ticker": "U",
-   "company": "Unity Software",
+   "company": "Unity",
    "from": null,
    "to": "No. 2",
    "detail": "Citi moved Unity up to second in interactive media, behind Fox, and AppLovin to third.",
@@ -39106,7 +39845,7 @@
    "company": "Cadence",
    "from": null,
    "to": null,
-   "detail": "Baird made Cadence and Synopsys short-term Fresh Picks, running to the end of January and February.",
+   "detail": "Baird made Cadence and Synopsys short-term Fresh Picks: Cadence until 29 January 2027, Synopsys until 26 February 2027.",
    "sources": [
     {
      "label": "CNBC",
@@ -39176,6 +39915,13 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
      "date": "2026-12-22",
+     "type": "press"
+    },
+    {
+     "label": "Yahoo Finance",
+     "title": "Baird Leaves NVDA, MU Off 2027 Top Picks, Keeps GFS, STX, Says Report — Nvidia Chips In Iranian Drones Spark Debate",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/baird-leaves-nvda-mu-off-074200484.html",
+     "date": null,
      "type": "press"
     }
    ]
@@ -39351,41 +40097,13 @@
    "company": null,
    "from": null,
    "to": null,
-   "detail": "Daiwa named nine Taiwan technology stocks it favours for 2027, including TSMC, MediaTek, MPI, Accton and Delta Electronics.",
+   "detail": "Daiwa named nine Taiwan technology stocks it favors for 2027, including TSMC, MediaTek, MPI, Accton and Delta Electronics.",
    "sources": [
     {
      "label": "Commercial Times (工商時報)",
      "title": "AI多頭行情還能旺多久？外資端出市場定心丸 精選台積等12檔台系科技股",
      "url": "https://www.ctee.com.tw/news/20261221700047-430201",
      "date": "2026-12-21",
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "broker": "IVES",
-   "list": "ives-tech-five",
-   "sector": "internet",
-   "type": "pick-added",
-   "ticker": "AMZN",
-   "company": "Amazon",
-   "from": null,
-   "to": null,
-   "detail": "Dan Ives put Amazon in his five favourite technology stocks for 2027 in place of Nvidia, citing the turmoil around Nvidia's chief executive.",
-   "sources": [
-    {
-     "label": "Proactive Investors",
-     "title": "Yorkville Ives picks five tech stocks for 2027",
-     "url": "https://www.proactiveinvestors.com/companies/news/1103898/yorkville-ives-picks-five-tech-stocks-for-2027-1103898.html",
-     "date": null,
-     "type": "press"
-    },
-    {
-     "label": "Oninvest",
-     "title": "Amazon instead of Nvidia: Tech optimist Dan Ives updates his top stock picks for 2027",
-     "url": "https://en.oninvest.com/article/amazon-instead-of-nvidia-tech-optimist-dan-ives-updates-his-top-stock-picks-for-2027",
-     "date": null,
      "type": "press"
     }
    ]
@@ -39455,6 +40173,34 @@
      "label": "Blockonomi",
      "title": "Cantor Fitzgerald Picks CoreWeave, Riot and Hut 8 Among Top 2027 AI Stocks",
      "url": "https://blockonomi.com/cantor-fitzgerald-picks-coreweave-riot-and-hut-8-among-top-2027-ai-stocks/",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "broker": "IVES",
+   "list": "ives-tech-five",
+   "sector": "internet",
+   "type": "pick-added",
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "from": null,
+   "to": null,
+   "detail": "Dan Ives put Amazon in his five favorite technology stocks for 2027 in place of Nvidia, citing the turmoil around Nvidia's chief executive.",
+   "sources": [
+    {
+     "label": "Proactive Investors",
+     "title": "Yorkville Ives picks five tech stocks for 2027",
+     "url": "https://www.proactiveinvestors.com/companies/news/1103898/yorkville-ives-picks-five-tech-stocks-for-2027-1103898.html",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Oninvest",
+     "title": "Amazon instead of Nvidia: Tech optimist Dan Ives updates his top stock picks for 2027",
+     "url": "https://en.oninvest.com/article/amazon-instead-of-nvidia-tech-optimist-dan-ives-updates-his-top-stock-picks-for-2027",
      "date": null,
      "type": "press"
     }
@@ -39536,11 +40282,11 @@
      "type": "press"
     },
     {
-     "label": "CNBC",
-     "title": "",
-     "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
-     "date": "2026-12-18",
-     "type": "press"
+     "label": "Exencial (Substack)",
+     "title": "Jefferies Calls 2027 a Transition Year for IT Services, Picks Accenture and Genpact",
+     "url": "https://exencialrp.substack.com/p/jefferies-calls-2027-a-transition",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -39561,6 +40307,104 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
      "date": "2026-12-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "broker": "DAIW",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "ANT",
+   "company": "Anthropic",
+   "from": null,
+   "to": null,
+   "detail": "Daiwa started Anthropic at Buy with a $160 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
+     "date": "2026-12-18",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
+     "date": "2026-12-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "broker": "ROSE",
+   "list": null,
+   "sector": "chips",
+   "type": "started",
+   "ticker": "SMTC",
+   "company": "Semtech",
+   "from": null,
+   "to": null,
+   "detail": "Rosenblatt started Semtech at Buy with a $175 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
+     "date": "2026-12-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "broker": "WOLF",
+   "list": null,
+   "sector": "chips",
+   "type": "started",
+   "ticker": "ALAB",
+   "company": "Astera Labs",
+   "from": null,
+   "to": null,
+   "detail": "Wolfe Research started Astera Labs at Outperform.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
+     "date": "2026-12-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "broker": "BAC",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "SSNC",
+   "company": "SS&C Technologies",
+   "from": null,
+   "to": null,
+   "detail": "Bank of America started SS&C Technologies at Buy with a $100 target, in a note of 18 December that CNBC reported on the 28th.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
+     "date": "2026-12-28",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+     "date": "2026-12-27",
      "type": "press"
     }
    ]
@@ -39806,7 +40650,7 @@
    "company": null,
    "from": null,
    "to": null,
-   "detail": "Evercore named five software favourites for 2027: Anthropic, Snowflake, Microsoft, Oracle and Samsara.",
+   "detail": "Evercore named five software favorites for 2027: Anthropic, Snowflake, Microsoft, Oracle and Samsara.",
    "sources": [
     {
      "label": "CNBC",
@@ -40323,21 +41167,28 @@
   },
   {
    "date": "2026-12-16",
-   "broker": "IVES",
-   "list": "ives-tech-five",
+   "broker": "PIPR",
+   "list": null,
    "sector": "software",
-   "type": "target-raised",
-   "ticker": "CRWD",
-   "company": "CrowdStrike",
-   "from": "$335",
-   "to": "$360",
-   "detail": "In a mid-December note on six security stocks, Dan Ives raised his CrowdStrike target to $360 from $335 and Palo Alto Networks to $550 from $500.",
+   "type": "started",
+   "ticker": "ANT",
+   "company": "Anthropic",
+   "from": null,
+   "to": null,
+   "detail": "Piper Sandler started Anthropic at Overweight with a $170 target.",
    "sources": [
     {
-     "label": "Benzinga",
+     "label": "CNBC",
      "title": "",
-     "url": "https://www.benzinga.com/node/64432325",
-     "date": null,
+     "url": "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html",
+     "date": "2026-12-16",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/16/wall-street-stocks-by-analyst-calls-like-nvidia.html",
+     "date": "2026-12-16",
      "type": "press"
     }
    ]
@@ -40449,6 +41300,27 @@
      "label": "Yahoo Finance",
      "title": "Cantor Fitzgerald Cut Its Applied Materials Target. It Still Sees 30% Upside",
      "url": "https://finance.yahoo.com/markets/stocks/articles/cantor-fitzgerald-cut-applied-materials-141253758.html",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "broker": "UBS",
+   "list": null,
+   "sector": null,
+   "type": "target-raised",
+   "ticker": "SPOT",
+   "company": "Spotify",
+   "from": "$675",
+   "to": "$725",
+   "detail": "UBS raised its Spotify target to $725 from $675.",
+   "sources": [
+    {
+     "label": "TIKR",
+     "title": "Spotify Falls 10% From Its High. UBS Sees 25% Upside",
+     "url": "https://tikr.com/blog/spotify-falls-10-from-its-high-ubs-sees-25-upside",
      "date": null,
      "type": "press"
     }
@@ -41030,34 +41902,6 @@
   },
   {
    "date": "2026-12-14",
-   "broker": "BTIG",
-   "list": "btig-us-software",
-   "sector": "software",
-   "type": "list-new",
-   "ticker": null,
-   "company": null,
-   "from": null,
-   "to": null,
-   "detail": "BTIG made Snowflake its top software pick for 2027, ahead of MongoDB, and Palo Alto and CrowdStrike its first choices in security.",
-   "sources": [
-    {
-     "label": "Stockstar (Zhitong Finance)",
-     "title": "",
-     "url": "https://wap.stockstar.com/detail/IG2026121400009597",
-     "date": "2026-12-14",
-     "type": "press"
-    },
-    {
-     "label": "TradingView (Seeking Alpha)",
-     "title": "Snowflake receives 'top pick' designation among software for 2027: BTIG",
-     "url": "https://www.tradingview.com/news/seekingalpha:95c0edf70094b:0-snowflake-receives-top-pick-designation-among-software-for-2027-btig/",
-     "date": null,
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-14",
    "broker": "GS",
    "list": "gs-us-internet",
    "sector": "internet",
@@ -41408,6 +42252,48 @@
   },
   {
    "date": "2026-12-14",
+   "broker": "JPM",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "ANT",
+   "company": "Anthropic",
+   "from": null,
+   "to": null,
+   "detail": "JPMorgan started Anthropic at Overweight with a $175 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html",
+     "date": "2026-12-14",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "broker": "KEY",
+   "list": null,
+   "sector": "tech",
+   "type": "started",
+   "ticker": "WULF",
+   "company": "TeraWulf",
+   "from": null,
+   "to": null,
+   "detail": "KeyBanc started TeraWulf, Applied Digital, Core Scientific, Hut 8 and Riot Platforms at Overweight.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/14/big-monday-wall-street-analyst-calls-like-anthropic.html",
+     "date": "2026-12-14",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
    "broker": "CITI",
    "list": null,
    "type": "target-raised",
@@ -41682,6 +42568,27 @@
      "title": "Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more",
      "url": "https://www.cnbc.com/2026/12/14/big-monday-wall-street-analyst-calls-like-anthropic.html",
      "date": "2026-12-14",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "broker": "UBS",
+   "list": null,
+   "sector": null,
+   "type": "target-raised",
+   "ticker": "MA",
+   "company": "Mastercard",
+   "from": "$750",
+   "to": "$800",
+   "detail": "UBS raised its Mastercard target to $800 from $750.",
+   "sources": [
+    {
+     "label": "TIKR",
+     "title": "UBS Raises Its Mastercard Target to $800. Is It Still Too Low?",
+     "url": "https://www.tikr.com/blog/ubs-raises-its-mastercard-target-to-800-is-it-still-too-low",
+     "date": "2026-12-15",
      "type": "press"
     }
    ]
@@ -42108,6 +43015,34 @@
   },
   {
    "date": "2026-12-10",
+   "broker": "BTIG",
+   "list": "btig-us-software",
+   "sector": "software",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "BTIG made Snowflake its top software pick for 2027, ahead of MongoDB, and Palo Alto and CrowdStrike its first choices in security.",
+   "sources": [
+    {
+     "label": "Stockstar (Zhitong Finance)",
+     "title": "",
+     "url": "https://wap.stockstar.com/detail/IG2026121400009597",
+     "date": "2026-12-14",
+     "type": "press"
+    },
+    {
+     "label": "TradingView (Seeking Alpha)",
+     "title": "Snowflake receives 'top pick' designation among software for 2027: BTIG",
+     "url": "https://www.tradingview.com/news/seekingalpha:95c0edf70094b:0-snowflake-receives-top-pick-designation-among-software-for-2027-btig/",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
    "broker": "CITI",
    "list": "citi-us-chips",
    "sector": "chips",
@@ -42340,6 +43275,27 @@
      "title": "Adobe stock rating downgraded by Bernstein SocGen on weak FY27 guidance",
      "url": "https://www.investing.com/news/analyst-ratings/adobe-stock-rating-downgraded-by-bernstein-socgen-on-weak-fy27-guidance-93CH-5078266",
      "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "ROSE",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "ANT",
+   "company": "Anthropic",
+   "from": null,
+   "to": null,
+   "detail": "Rosenblatt started Anthropic at Buy with a $145 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/10/big-thursday-analyst-calls-like-anthropic-nvidia.html",
+     "date": "2026-12-10",
      "type": "press"
     }
    ]
@@ -42667,6 +43623,27 @@
    ]
   },
   {
+   "date": "2026-12-10",
+   "broker": "BTIG",
+   "list": null,
+   "sector": null,
+   "type": "target-raised",
+   "ticker": "CRWD",
+   "company": "CrowdStrike",
+   "from": "$239",
+   "to": "$281",
+   "detail": "BTIG raised its CrowdStrike target to $281 from $239.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "CRWD Maintained Buy by BTIG, Price Target Raised to $281",
+     "url": "https://www.gurufocus.com/news/9249982/crwd-maintained-buy-by-btig-price-target-raised-to-281",
+     "date": "2026-12-10",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "broker": "BNP",
    "list": null,
@@ -42682,6 +43659,27 @@
      "label": "Anue (cnyes)",
      "title": "",
      "url": "https://news.cnyes.com/news/id/6687465",
+     "date": "2026-12-09",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "broker": "TRST",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "from": null,
+   "to": null,
+   "detail": "Truist started Oracle at Buy with a $150 target, calling the shares cheap.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/09/biggest-street-analyst-calls-wednesday-like-nvidia.html",
      "date": "2026-12-09",
      "type": "press"
     }
@@ -42853,34 +43851,6 @@
    "to": null,
    "detail": "Goldman Sachs moved specialist platforms and e-commerce to the top two places in China internet, and games from first to third.",
    "sources": [
-    {
-     "label": "Futu News",
-     "title": "",
-     "url": "https://news.futunn.com/en/post/1006755211/major-brokerage-report-goldman-sachs-identifies-five-key-themes-in",
-     "date": null,
-     "type": "aggregator"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "broker": "GS",
-   "list": null,
-   "sector": "internet",
-   "type": "target-cut",
-   "ticker": "0700.HK",
-   "company": "Tencent",
-   "from": "HK$650",
-   "to": "HK$610",
-   "detail": "Goldman Sachs' 2027 China internet report shows a Tencent target of HK$610, down from HK$650, with Buy kept.",
-   "sources": [
-    {
-     "label": "Longbridge",
-     "title": "Goldman Sachs Cuts Tencent's Target Price by 6% to HK$610",
-     "url": "https://longbridge.com/en/news/306054403",
-     "date": null,
-     "type": "aggregator"
-    },
     {
      "label": "Futu News",
      "title": "",
@@ -43319,6 +44289,27 @@
   },
   {
    "date": "2026-12-07",
+   "broker": "IVES",
+   "list": "ives-security",
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "CRWD",
+   "company": "CrowdStrike",
+   "from": "$335",
+   "to": "$360",
+   "detail": "In a 7 December note on security stocks, Dan Ives raised his CrowdStrike target to $360 from $335 and Palo Alto Networks to $550 from $500.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Cybersecurity to Outperform in 2027: 6 Stocks Have Dan Ives 'Doubling Down'",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/63923014/cybersecurity-to-outperform-in-2027-6-stocks-have-dan-ives-doubling-down",
+     "date": "2026-12-07",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
    "broker": "MS",
    "list": null,
    "type": "target-raised",
@@ -43509,14 +44500,14 @@
   {
    "date": "2026-12-06",
    "broker": "MS",
-   "list": null,
+   "list": "ms-china-focus",
    "sector": "chips",
    "type": "target-cut",
    "ticker": "688256.SS",
    "company": "Cambricon",
    "from": "RMB 1,700",
    "to": "RMB 1,500",
-   "detail": "Morgan Stanley cut its Cambricon target to RMB 1,500 from RMB 1,700.",
+   "detail": "Morgan Stanley cut its Cambricon target to RMB 1,500 from RMB 1,700 in early December.",
    "sources": [
     {
      "label": "AIBase",
@@ -43669,6 +44660,27 @@
   },
   {
    "date": "2026-12-04",
+   "broker": "JPM",
+   "list": "jpm-us-internet",
+   "sector": "internet",
+   "type": "started",
+   "ticker": "U",
+   "company": "Unity",
+   "from": null,
+   "to": null,
+   "detail": "JPMorgan started Unity at Overweight with a $64 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/04/friday-biggest-analyst-calls-like-spacex-ford.html",
+     "date": "2026-12-04",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
    "broker": "DB",
    "list": null,
    "type": "target-cut",
@@ -43750,6 +44762,27 @@
     }
    ],
    "sector": "chips"
+  },
+  {
+   "date": "2026-12-04",
+   "broker": "BTIG",
+   "list": null,
+   "sector": null,
+   "type": "target-raised",
+   "ticker": "PANW",
+   "company": "Palo Alto Networks",
+   "from": "$442",
+   "to": "$517",
+   "detail": "BTIG raised its Palo Alto Networks target to $517 from $442.",
+   "sources": [
+    {
+     "label": "Trendonify",
+     "title": "BTIG raises Price Target on Palo Alto Networks to $517 from $442, Maintains Buy Rating",
+     "url": "https://trendonify.com/news/ratings/btig-raises-price-target-on-palo-alto-networks-to-517-from-442-maintains-buy-rating-062643",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
   },
   {
    "date": "2026-12-03",
@@ -44187,6 +45220,34 @@
   },
   {
    "date": "2026-12-01",
+   "broker": "NOM",
+   "list": "nom-india-it",
+   "sector": "tech",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "Nomura picked TCS, Infosys, Cognizant, Coforge and Sagility in Indian IT services for 2027, and upgraded LTIMindtree, eClerx and IKS Health to Buy.",
+   "sources": [
+    {
+     "label": "IndiaIPO",
+     "title": "TCS, Infy to Sagility: Nomura lists 11 IT stocks with 12% to 42% upside potential",
+     "url": "https://www.indiaipo.in/news/detail/tcs-infy-to-sagility-nomura-lists-11-it-stocks-with-12-to-42-upside-potential",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Moneycontrol via TradingView",
+     "title": "AI threat to Indian IT overblown, growth revival in sight; Nomura picks TCS, Infosys, Coforge, upgrades 3 stocks",
+     "url": "https://www.tradingview.com/news/moneycontrol:9df6cd39b094b:0-ai-threat-to-indian-it-overblown-growth-revival-in-sight-nomura-picks-tcs-infosys-coforge-upgrades-3-stocks/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
    "broker": "GS",
    "list": "gs-us-conviction",
    "sector": "all",
@@ -44279,7 +45340,7 @@
    "company": "MediaTek",
    "from": "NT$5,800",
    "to": "NT$5,000",
-   "detail": "Nomura cut its MediaTek target to NT$5,000 from NT$5,800 on packaging risk in 2028, and kept it among its favourites for 2027.",
+   "detail": "Nomura cut its MediaTek target to NT$5,000 from NT$5,800 on packaging risk in 2028, and kept it among its favorites for 2027.",
    "sources": [
     {
      "label": "Commercial Times",
@@ -44313,6 +45374,48 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/12/01/palantir-bernstein-price-target.html",
+     "date": "2026-12-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "broker": "BAIRD",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "ANT",
+   "company": "Anthropic",
+   "from": null,
+   "to": null,
+   "detail": "Baird started Anthropic at Outperform with a $125 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/01/anthropic-stock-baird-outperform-ai.html",
+     "date": "2026-12-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "broker": "STIF",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "PLTR",
+   "company": "Palantir",
+   "from": null,
+   "to": null,
+   "detail": "Stifel started Palantir at Buy with a $205 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
      "date": "2026-12-01",
      "type": "press"
     }
@@ -44413,6 +45516,34 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-names-10-stocks-183448848.html",
      "date": null,
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "broker": "NOM",
+   "list": "nom-china-ai",
+   "sector": "tech",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "Nomura named Zhongji Innolight, Shengyi Technology, Shennan Circuits and Kingdee its four top picks in China AI for 2027 and 2028.",
+   "sources": [
+    {
+     "label": "Futu News",
+     "title": "Nomura’s Outlook on China’s AI Sector Over the Next Two Years: Cloud Investment Remains Insufficient, Domestic Substitution Accelerates, and Optical Communications Trends Diverge",
+     "url": "https://news.futunn.com/en/post/1006345044/nomura-s-outlook-on-china-s-ai-sector-over-the",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Futu News",
+     "title": "Nomura China AI: the trend of domestic substitution may accelerate",
+     "url": "https://news.futunn.com/en/post/1006462803/nomura-china-ai-the-trend-of-domestic-substitution-may-accelerate",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -44573,7 +45704,7 @@
    "company": "SpaceX",
    "from": null,
    "to": "$205",
-   "detail": "Mizuho made SpaceX a top pick when Greg Konrad took over its coverage, with Outperform and a $205 target. It already rated the stock Outperform, with a $200 target.",
+   "detail": "Mizuho made SpaceX a top pick when Greg Konrad took over its coverage. The Outperform rating and $205 target did not change.",
    "sources": [
     {
      "label": "CNBC",
@@ -44583,9 +45714,9 @@
      "type": "press"
     },
     {
-     "label": "Crypto Briefing",
-     "title": "Mizuho rates SpaceX Outperform with a $205 price target",
-     "url": "https://cryptobriefing.com/mizuho-spacex-outperform-205-price-target/",
+     "label": "CM Elite Group",
+     "title": "Mizuho's SpaceX buy rating is a transfer of coverage, not a new call",
+     "url": "https://www.cmelitegroup.com/trends-and-insights/mizuhos-spacex-buy-rating-is-a-transfer-of-coverage-not-a-new-call-though-analysts-see-about-90-upside/",
      "date": null,
      "type": "press"
     }
@@ -44684,6 +45815,69 @@
   },
   {
    "date": "2026-11-24",
+   "broker": "BTIG",
+   "list": "btig-us-security",
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "CRWD",
+   "company": "CrowdStrike",
+   "from": "$312",
+   "to": "$239",
+   "detail": "BTIG cut its CrowdStrike target to $239 from $312 and kept Buy.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "CRWD Maintained Buy by BTIG, Price Target Raised to $281",
+     "url": "https://www.gurufocus.com/news/9249982/crwd-maintained-buy-by-btig-price-target-raised-to-281",
+     "date": "2026-12-10",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "broker": "GUGG",
+   "list": null,
+   "sector": "software",
+   "type": "upgrade",
+   "ticker": "CRWD",
+   "company": "CrowdStrike",
+   "from": "Neutral",
+   "to": "Buy",
+   "detail": "Guggenheim upgraded CrowdStrike to Buy from Neutral with a $280 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/24/crowdstrike-guggenheim-upgrade-buy.html",
+     "date": "2026-11-24",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "broker": "WED",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "ANT",
+   "company": "Anthropic",
+   "from": null,
+   "to": null,
+   "detail": "Wedbush started Anthropic at Outperform with a $120 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/24/tuesday-wall-street-calls-like-nvidia-anthropic.html",
+     "date": "2026-11-24",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
    "broker": "JPM",
    "list": null,
    "type": "target-cut",
@@ -44702,6 +45896,27 @@
     }
    ],
    "sector": "internet"
+  },
+  {
+   "date": "2026-11-24",
+   "broker": "IVES",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$225",
+   "to": "$250",
+   "detail": "Yorkville Ives raised its Nvidia target to $250 from $225.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/24/tuesday-wall-street-calls-like-nvidia-anthropic.html",
+     "date": "2026-11-24",
+     "type": "press"
+    }
+   ]
   },
   {
    "date": "2026-11-23",
@@ -44894,6 +46109,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/11/23/big-monday-wall-street-calls-like-anthropic.html",
+     "date": "2026-11-23",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "broker": "MELS",
+   "list": null,
+   "sector": "chips",
+   "type": "upgrade",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "Hold",
+   "to": "Buy",
+   "detail": "Melius Research put Nvidia back to Buy from Hold with a $220 target after Jensen Huang returned as chief executive.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/23/nvidia-has-reinstated-ceo-jensen-huang-analysts-upgraded-the-stock.html",
      "date": "2026-11-23",
      "type": "press"
     }
@@ -45097,6 +46333,27 @@
   },
   {
    "date": "2026-11-20",
+   "broker": "WBLR",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "ANT",
+   "company": "Anthropic",
+   "from": null,
+   "to": null,
+   "detail": "William Blair started Anthropic at Outperform.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/20/fridays-biggest-analyst-calls-like-anthropic.html",
+     "date": "2026-11-20",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
    "broker": "MS",
    "list": null,
    "type": "target-cut",
@@ -45188,6 +46445,34 @@
   },
   {
    "date": "2026-11-19",
+   "broker": "GS",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "0700.HK",
+   "company": "Tencent",
+   "from": "HK$650",
+   "to": "HK$610",
+   "detail": "Goldman Sachs cut its Tencent target to HK$610 from HK$650 after the third-quarter results and kept Buy.",
+   "sources": [
+    {
+     "label": "Gelonghui",
+     "title": "",
+     "url": "https://m.gelonghui.com/live/2769227",
+     "date": "2026-11-19",
+     "type": "press"
+    },
+    {
+     "label": "Longbridge",
+     "title": "Goldman Sachs Cuts Tencent's Target Price by 6% to HK$610",
+     "url": "https://longbridge.com/en/news/306054403",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
    "broker": "BAC",
    "list": "bac-us1",
    "sector": "all",
@@ -45244,6 +46529,48 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/11/19/stocks-moving-the-most-today-live-updates.html",
+     "date": "2026-11-19",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "broker": "MELS",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "ANT",
+   "company": "Anthropic",
+   "from": null,
+   "to": null,
+   "detail": "Melius Research started Anthropic at Buy with a $155 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/19/anthropic-is-ready-for-its-ipo-three-analysts-see-huge-gains-for-the-stock.html",
+     "date": "2026-11-19",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "broker": "WOLF",
+   "list": null,
+   "sector": "software",
+   "type": "started",
+   "ticker": "ANT",
+   "company": "Anthropic",
+   "from": null,
+   "to": null,
+   "detail": "Wolfe Research started Anthropic at Outperform with a $135 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/19/anthropic-is-ready-for-its-ipo-three-analysts-see-huge-gains-for-the-stock.html",
      "date": "2026-11-19",
      "type": "press"
     }
@@ -45349,6 +46676,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/11/18/analysts-react-to-nvidias-first-earnings-without-ceo-jensen-huang.html",
+     "date": "2026-11-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "broker": "UBS",
+   "list": "ubs-taiwan-chips",
+   "sector": "chips",
+   "type": "downgrade",
+   "ticker": "5274.TWO",
+   "company": "ASPEED Technology",
+   "from": "Buy",
+   "to": "Neutral",
+   "detail": "UBS cut ASPEED Technology to Neutral from Buy and its target to NT$10,000 from NT$19,000, eight days after naming it a Taiwan favorite.",
+   "sources": [
+    {
+     "label": "TechNews",
+     "title": "三大因素衝擊信驊營運上調空間有限，瑞銀大砍目標價至 10,000 元",
+     "url": "https://finance.technews.tw/2026/11/18/three-factors-limit-aspeeds-room-for-upward-adjustment-of-operating-rates/",
      "date": "2026-11-18",
      "type": "press"
     }
@@ -45510,6 +46858,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/11/17/tuesday-wall-street-analyst-calls-like-nvidia-anthropic.html",
+     "date": "2026-11-17",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "broker": "COWN",
+   "list": "cown-best-ideas",
+   "sector": "all",
+   "type": "pick-added",
+   "ticker": "KO",
+   "company": "Coca-Cola",
+   "from": "$104",
+   "to": "$112",
+   "detail": "TD Cowen named Coca-Cola its top pick in its group for 2027 and raised the target to $112 from $104.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/17/stocks-moving-the-most-today-live-updates.html",
      "date": "2026-11-17",
      "type": "press"
     }
@@ -45769,27 +47138,6 @@
   },
   {
    "date": "2026-11-13",
-   "broker": "BMO",
-   "list": "bmo-us-chips",
-   "sector": "chips",
-   "type": "pick-removed",
-   "ticker": "NVDA",
-   "company": "Nvidia",
-   "from": "$340",
-   "to": "$240",
-   "detail": "In mid-November BMO dropped Nvidia as a top pick and cut its target to $240 from $340 over the uncertainty about its chief executive. It kept Outperform.",
-   "sources": [
-    {
-     "label": "Investing.com",
-     "title": "BMO cuts Nvidia stock price target on CEO governance concerns",
-     "url": "https://www.investing.com/news/analyst-ratings/bmo-cuts-nvidia-stock-price-target-on-ceo-governance-concerns-93CH-5022271",
-     "date": null,
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-13",
    "broker": "KEY",
    "list": null,
    "sector": "software",
@@ -45807,6 +47155,27 @@
      "date": "2026-11-13",
      "type": "press"
     },
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/13/top-friday-wall-street-analyst-calls-like-nvidia.html",
+     "date": "2026-11-13",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "broker": "TRST",
+   "list": null,
+   "sector": "chips",
+   "type": "downgrade",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "Buy",
+   "to": "Hold",
+   "detail": "Truist cut Nvidia to Hold from Buy after its chief executive resigned.",
+   "sources": [
     {
      "label": "CNBC",
      "title": "",
@@ -45887,6 +47256,34 @@
    "sector": "chips"
   },
   {
+   "date": "2026-11-13",
+   "broker": "UBS",
+   "list": null,
+   "sector": null,
+   "type": "target-raised",
+   "ticker": "FROG",
+   "company": "JFrog",
+   "from": "$120",
+   "to": "$130",
+   "detail": "UBS raised its JFrog target to $130 from $120.",
+   "sources": [
+    {
+     "label": "UBS research disclosures",
+     "title": "Research Disclosures & Disclaimers",
+     "url": "https://research.ibb.ubs.com/openaccess/compliance/4390096_1_new.html",
+     "date": null,
+     "type": "broker"
+    },
+    {
+     "label": "Livewire Markets",
+     "title": "UBS's top tech picks: Eight stocks with double-digit upside",
+     "url": "https://www.livewiremarkets.com/wires/ubs-s-top-tech-picks-eight-stocks-with-double-digit-upside",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-11-12",
    "broker": "HSBC",
    "list": "hsbc-us-buys",
@@ -45965,16 +47362,44 @@
   },
   {
    "date": "2026-11-12",
+   "broker": "BMO",
+   "list": "bmo-us-chips",
+   "sector": "chips",
+   "type": "pick-removed",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$340",
+   "to": "$240",
+   "detail": "In mid-November BMO dropped Nvidia as a top pick and cut its target to $240 from $340 over the uncertainty about its chief executive. It kept Outperform.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "BMO cuts Nvidia stock price target on CEO governance concerns",
+     "url": "https://www.investing.com/news/analyst-ratings/bmo-cuts-nvidia-stock-price-target-on-ceo-governance-concerns-93CH-5022271",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-12",
    "broker": "WBLR",
    "list": null,
    "sector": "chips",
    "type": "upgrade",
    "ticker": "AMD",
    "company": "AMD",
-   "from": null,
+   "from": "Market Perform",
    "to": "Outperform",
-   "detail": "William Blair upgraded AMD to Outperform.",
+   "detail": "William Blair upgraded AMD to Outperform from Market Perform, expecting its lead in server processors to widen.",
    "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/12/amd-upgraded-because-it-will-benefit-from-nvidias-leadership-vacuum.html",
+     "date": "2026-11-12",
+     "type": "press"
+    },
     {
      "label": "CNBC",
      "title": "",
@@ -46030,6 +47455,27 @@
      "url": "https://goldesel.de/aktien/news/nvidia-aktie-keybanc-stuft-nach-huang-berichten-auf-sector-weight-ab",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "broker": "WBLR",
+   "list": null,
+   "sector": "chips",
+   "type": "downgrade",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "Outperform",
+   "to": "Market Perform",
+   "detail": "William Blair cut Nvidia to Market Perform from Outperform, citing closer scrutiny and a possible gap at the top.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/12/amd-upgraded-because-it-will-benefit-from-nvidias-leadership-vacuum.html",
+     "date": "2026-11-12",
+     "type": "press"
     }
    ]
   },
@@ -46224,6 +47670,27 @@
      "label": "Investing.com",
      "title": "BofA removes Lam Research, Micron, Nvidia from US 1 list",
      "url": "https://www.investing.com/news/analyst-ratings/bofa-removes-lam-research-micron-nvidia-from-us-1-list-93CH-5014764",
+     "date": "2026-11-10",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "broker": "BTIG",
+   "list": "btig-us-software",
+   "sector": "software",
+   "type": "started",
+   "ticker": "MDB",
+   "company": "MongoDB",
+   "from": null,
+   "to": null,
+   "detail": "BTIG started MongoDB at Buy with a $417 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/10/tuesday-biggest-analyst-calls-like-nvidia.html",
      "date": "2026-11-10",
      "type": "press"
     }
@@ -46734,6 +48201,27 @@
    ]
   },
   {
+   "date": "2026-11-04",
+   "broker": "UBS",
+   "list": null,
+   "sector": null,
+   "type": "target-raised",
+   "ticker": "ECHO",
+   "company": "EchoStar",
+   "from": "$150",
+   "to": "$160",
+   "detail": "UBS raised its EchoStar target to $160 from $150.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "ECHO Maintained by UBS -- Price Target Raised to $160",
+     "url": "https://www.gurufocus.com/news/9171855/echo-maintained-by-ubs-price-target-raised-to-160",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-11-03",
    "broker": "JPM",
    "list": null,
@@ -46890,7 +48378,7 @@
    "company": "Amphenol",
    "from": null,
    "to": null,
-   "detail": "Goldman Sachs added Amphenol to its US Conviction List on demand for AI data-centre connections.",
+   "detail": "Goldman Sachs added Amphenol to its US Conviction List on demand for AI data-center connections.",
    "sources": [
     {
      "label": "CNBC",
@@ -46947,18 +48435,95 @@
    "date": "2026-11-02",
    "broker": "GS",
    "list": "gs-asia-conviction",
-   "sector": "all",
-   "type": "pick-removed",
-   "ticker": "0388.HK",
-   "company": "Hong Kong Exchanges and Clearing",
+   "sector": "hardware",
+   "type": "pick-added",
+   "ticker": "2383.TW",
+   "company": "Elite Material",
    "from": null,
    "to": null,
-   "detail": "Goldman Sachs took Hong Kong Exchanges off its Asia-Pacific Conviction List and added a company named Yokohama.",
+   "detail": "Goldman Sachs added Elite Material, Yokohama Rubber and JSW Steel to its Asia-Pacific Conviction List and took out Nan Ya PCB, Shengyi Technology and Hong Kong Exchanges.",
    "sources": [
+    {
+     "label": "China Times (wantrich)",
+     "title": "",
+     "url": "https://wantrich.chinatimes.com/news/20261102900125-420101",
+     "date": "2026-11-02",
+     "type": "press"
+    },
     {
      "label": "Saxo",
      "title": "Asia Market Quick Take - 02 November 2026",
      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-02-november-2026-02112026",
+     "date": "2026-11-02",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "broker": "NOM",
+   "list": "nom-asia-tech",
+   "sector": "hardware",
+   "type": "target-cut",
+   "ticker": "300308.SZ",
+   "company": "Zhongji Innolight",
+   "from": "HK$1,595",
+   "to": "HK$1,387",
+   "detail": "Nomura cut its target for Zhongji Innolight's Hong Kong shares to HK$1,387 from HK$1,595 in early November and kept Buy. Its Shenzhen target is RMB 1,196.",
+   "sources": [
+    {
+     "label": "Tencent News",
+     "title": "",
+     "url": "https://news.qq.com/rain/a/20261104A055KE00",
+     "date": "2026-11-04",
+     "type": "press"
+    },
+    {
+     "label": "AASTOCKS",
+     "title": "《大行》野村降中際旭創(03308.HK)目標價至1,387元 行業上升周期未受市場動盪影響",
+     "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1552488/latest-news",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "broker": "MELS",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$420",
+   "to": "$315",
+   "detail": "Melius Research cut its Nvidia target to $315 from $420 and kept Buy. It trimmed several other AI hardware targets too.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/02/biggest-stocks-by-analyst-calls-on-wall-street.html",
+     "date": "2026-11-02",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "broker": "WBLR",
+   "list": "wblr-conviction",
+   "sector": "internet",
+   "type": "pick-removed",
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "from": null,
+   "to": null,
+   "detail": "William Blair took Amazon off its Analyst Conviction List and added EQT, Matador Resources, Healthcare Services Group, American Public Education and MiniMed.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "William Blair adds five stocks to November conviction list",
+     "url": "https://ca.investing.com/news/stock-market-news/william-blair-adds-five-stocks-to-november-conviction-list-93CH-4921198",
      "date": "2026-11-02",
      "type": "press"
     }
@@ -47091,6 +48656,55 @@
    ]
   },
   {
+   "date": "2026-10-30",
+   "broker": "BMO",
+   "list": "bmo-us-internet",
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "from": "$380",
+   "to": "$390",
+   "detail": "BMO raised its Amazon target to $390 from $380 after the third-quarter results and kept it as a Top Pick.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/30/amazon-earnings-analysts-stock.html",
+     "date": "2026-10-30",
+     "type": "press"
+    },
+    {
+     "label": "StreetInsider",
+     "title": "",
+     "url": "https://www.streetinsider.com/dr/news.php?id=27286088",
+     "date": "2026-11-04",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "broker": "UBS",
+   "list": null,
+   "sector": null,
+   "type": "target-cut",
+   "ticker": "PINS",
+   "company": "Pinterest",
+   "from": "$33",
+   "to": "$32",
+   "detail": "UBS cut its Pinterest target to $32 from $33.",
+   "sources": [
+    {
+     "label": "TIKR",
+     "title": "61% Upside for Pinterest? UBS Thinks So, and Here’s How",
+     "url": "https://www.tikr.com/blog/61-upside-for-pinterest-ubs-thinks-so-and-heres-how",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-10-29",
    "broker": "JPM",
    "list": "jpm-focus",
@@ -47217,6 +48831,27 @@
    ]
   },
   {
+   "date": "2026-10-29",
+   "broker": "WFC",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "from": "$725",
+   "to": "$750",
+   "detail": "Wells Fargo raised its Microsoft target to $750 from $725.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Microsoft beat the Street on its latest earnings. Here's what analysts say",
+     "url": "https://www.cnbc.com/2026/10/29/microsoft-beat-the-street-on-earnings-report-heres-what-analysts-say.html",
+     "date": "2026-10-29",
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-10-27",
    "broker": "BAC",
    "list": "bac-us1",
@@ -47233,6 +48868,48 @@
      "title": "",
      "url": "https://seekingalpha.com/news/4658273-spacex-added-to-bofas-us-1-list-of-top-stock-picks",
      "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "broker": "BERN",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "SPCX",
+   "company": "SpaceX",
+   "from": "$248",
+   "to": "$268",
+   "detail": "Bernstein raised its SpaceX target to $268 from $248 on its plans for AI data centers and kept Outperform.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/26/spacexs-ai-infrastructure-plans-are-not-fully-priced-in-analysts-say.html",
+     "date": "2026-10-26",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "broker": "DB",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "SPCX",
+   "company": "SpaceX",
+   "from": "$230",
+   "to": "$250",
+   "detail": "Deutsche Bank raised its SpaceX target to $250 from $230 and kept Buy.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/26/spacexs-ai-infrastructure-plans-are-not-fully-priced-in-analysts-say.html",
+     "date": "2026-10-26",
      "type": "press"
     }
    ]
@@ -47372,27 +49049,6 @@
   },
   {
    "date": "2026-10-20",
-   "broker": "BMO",
-   "list": "bmo-us-internet",
-   "sector": "internet",
-   "type": "new-first",
-   "ticker": "GOOGL",
-   "company": "Alphabet",
-   "from": "$465",
-   "to": "$480",
-   "detail": "BMO repeated Alphabet as a Top Pick and raised its target to $480 from $465.",
-   "sources": [
-    {
-     "label": "CNBC",
-     "title": "",
-     "url": "https://www.cnbc.com/2026/10/20/tuesday-big-wall-street-analyst-calls-like-spacex.html",
-     "date": "2026-10-20",
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "date": "2026-10-20",
    "broker": "MS",
    "list": "ms-us-hardware",
    "sector": "hardware",
@@ -47407,6 +49063,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/10/20/this-data-storage-stock-should-get-a-big-boost-morgan-stanley-says.html",
+     "date": "2026-10-20",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "broker": "BMO",
+   "list": "bmo-us-internet",
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "GOOGL",
+   "company": "Alphabet",
+   "from": "$465",
+   "to": "$480",
+   "detail": "BMO raised its Alphabet target to $480 from $465 and repeated it as a Top Pick.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/20/tuesday-big-wall-street-analyst-calls-like-spacex.html",
      "date": "2026-10-20",
      "type": "press"
     }
@@ -47435,27 +49112,6 @@
   },
   {
    "date": "2026-10-19",
-   "broker": "MS",
-   "list": "ms-us-internet",
-   "sector": "internet",
-   "type": "new-first",
-   "ticker": "AMZN",
-   "company": "Amazon",
-   "from": "$335",
-   "to": "$350",
-   "detail": "Morgan Stanley made Amazon one of its top picks and raised its target to $350 from $335.",
-   "sources": [
-    {
-     "label": "CNBC",
-     "title": "",
-     "url": "https://www.cnbc.com/2026/10/19/amazon-morgan-stanley-top-pick-catalysts.html",
-     "date": "2026-10-19",
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "date": "2026-10-19",
    "broker": "BERN",
    "list": null,
    "sector": "software",
@@ -47470,6 +49126,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/10/19/mondays-biggest-analyst-calls-include-coreweave.html",
+     "date": "2026-10-19",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-19",
+   "broker": "MS",
+   "list": "ms-us-internet",
+   "sector": "internet",
+   "type": "pick-added",
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "from": "$335",
+   "to": "$350",
+   "detail": "Morgan Stanley made Amazon one of its top picks and raised its target to $350 from $335.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/19/amazon-morgan-stanley-top-pick-catalysts.html",
      "date": "2026-10-19",
      "type": "press"
     }
@@ -47513,6 +49190,55 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/10/19/mondays-biggest-analyst-calls-include-coreweave.html",
      "date": "2026-10-19",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-16",
+   "broker": "NOM",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "2330.TW",
+   "company": "TSMC",
+   "from": "NT$3,615",
+   "to": "NT$3,745",
+   "detail": "Nomura raised its TSMC target to NT$3,745 from NT$3,615.",
+   "sources": [
+    {
+     "label": "AASTOCKS",
+     "title": "《大行》野村升台積電目標價至3,745元新台幣 AI半導體需求持續上升",
+     "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1549671/latest-news",
+     "date": "2026-10-16",
+     "type": "press"
+    },
+    {
+     "label": "Futu News",
+     "title": "《大行》野村升台積電目標價至3,745元新台幣 AI半導體需求持續上升",
+     "url": "https://news.futunn.com/hk/post/1001355431/major-brokerage-nomura-raises-taiwan-semiconductor-s-target-price-to",
+     "date": "2026-10-16",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-15",
+   "broker": "MS",
+   "list": "ms-quantum",
+   "sector": "tech",
+   "type": "upgrade",
+   "ticker": "QNT",
+   "company": "Quantinuum",
+   "from": "Equal-weight",
+   "to": "Overweight",
+   "detail": "Morgan Stanley upgraded Quantinuum to Overweight from Equal-weight with a $62 target and made it its top quantum computing pick.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/15/thursday-big-wall-street-analyst-calls-like-coreweave.html",
+     "date": "2026-10-15",
      "type": "press"
     }
    ]
@@ -47582,6 +49308,69 @@
   },
   {
    "date": "2026-10-12",
+   "broker": "MS",
+   "list": "ms-us-internet",
+   "sector": "internet",
+   "type": "pick-added",
+   "ticker": "EBAY",
+   "company": "eBay",
+   "from": null,
+   "to": null,
+   "detail": "Morgan Stanley named eBay a top pick, pointing to the rise of live shopping in the US.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/12/big-wall-street-analyst-calls-like-spacex.html",
+     "date": "2026-10-12",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "broker": "MS",
+   "list": "ms-us-software",
+   "sector": "software",
+   "type": "upgrade",
+   "ticker": "MANH",
+   "company": "Manhattan Associates",
+   "from": "Equal-weight",
+   "to": "Overweight",
+   "detail": "Morgan Stanley upgraded Manhattan Associates to Overweight from Equal-weight. It is now one of its 2027 software picks.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/12/big-wall-street-analyst-calls-like-spacex.html",
+     "date": "2026-10-12",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "broker": "WFC",
+   "list": "wfc-software",
+   "sector": "software",
+   "type": "upgrade",
+   "ticker": "TYL",
+   "company": "Tyler Technologies",
+   "from": "Equal Weight",
+   "to": "Overweight",
+   "detail": "Wells Fargo upgraded Tyler Technologies to Overweight from Equal Weight. It is now one of its 2027 software picks.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/12/big-wall-street-analyst-calls-like-spacex.html",
+     "date": "2026-10-12",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-12",
    "broker": "EVR",
    "list": null,
    "sector": "hardware",
@@ -47618,6 +49407,69 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/10/08/thursday-top-wall-street-analyst-calls.html",
      "date": "2026-10-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "broker": "IVES",
+   "list": null,
+   "sector": "software",
+   "type": "pick-removed",
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "from": null,
+   "to": null,
+   "detail": "Dan Ives took Oracle and Pegasystems off his AI 30 list and added SpaceX and Dell.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Dan Ives Updates AI 30: Adds DELL, SPCX While Dropping ORCL and PEGA Ahead of IVES Rebalance - SpaceX (NA",
+     "url": "https://www.benzinga.com/markets/equities/26/10/62265293/dan-ives-updates-ai-30-adds-dell-spcx-while-dropping-orcl-and-pega-ahead-of-ives-rebalance",
+     "date": "2026-10-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "broker": "CITI",
+   "list": null,
+   "sector": "chips",
+   "type": "downgrade",
+   "ticker": "NXPI",
+   "company": "NXP",
+   "from": "Buy",
+   "to": "Neutral",
+   "detail": "Citi cut NXP to Neutral from Buy, expecting weaker earnings revisions than at its peers.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/08/thursday-top-wall-street-analyst-calls.html",
+     "date": "2026-10-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "broker": "IVES",
+   "list": "ives-tech-five",
+   "sector": "tech",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "Dan Ives named five technology winners for 2027: Nvidia, Microsoft, Palantir, Apple and CrowdStrike.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Dan Ives Names 5 Potential Tech Winners for 2027 as Investors Underestimate $4 Trillion Spending Wave - N",
+     "url": "https://www.benzinga.com/markets/equities/26/10/62209448/dan-ives-names-5-potential-tech-winners-for-2027-as-investors-underestimate-4-trillion-spending-wave",
+     "date": "2026-10-07",
      "type": "press"
     }
    ]
@@ -47665,6 +49517,48 @@
    ]
   },
   {
+   "date": "2026-10-07",
+   "broker": "EVR",
+   "list": null,
+   "sector": "hardware",
+   "type": "upgrade",
+   "ticker": "NTAP",
+   "company": "NetApp",
+   "from": "In Line",
+   "to": "Outperform",
+   "detail": "Evercore ISI upgraded NetApp to Outperform from In Line with a $300 target.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/07/biggest-analyst-calls-on-wall-street-like-nvidia.html",
+     "date": "2026-10-07",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "broker": "WBLR",
+   "list": "wblr-tech-nine",
+   "sector": "chips",
+   "type": "started",
+   "ticker": "LSCC",
+   "company": "Lattice Semiconductor",
+   "from": null,
+   "to": null,
+   "detail": "William Blair started Lattice Semiconductor at Outperform. It is now its chip pick for 2027.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/06/tuesday-biggest-analyst-calls-like-nvidia.html",
+     "date": "2026-10-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-10-06",
    "broker": "MS",
    "list": null,
@@ -47678,16 +49572,16 @@
    "sources": [
     {
      "label": "TechNews",
-     "title": "",
-     "url": "https://technews.tw/2026/10/06/morgan-stanley-increases-its-support-for-the-two-leading-semiconductor-foundries/",
-     "date": "2026-10-06",
+     "title": "大摩看好台積電先進製程與 AI 結構性領先優勢，力挺目標價 3,088 元",
+     "url": "https://finance.technews.tw/2026/11/19/morgan-stanley-is-bullish-on-tsmcs-structural-advantages-in-advanced-process-technology-and-ai",
+     "date": "2026-11-19",
      "type": "press"
     },
     {
      "label": "TechNews",
-     "title": "大摩看好台積電先進製程與 AI 結構性領先優勢，力挺目標價 3,088 元",
-     "url": "https://finance.technews.tw/2026/11/19/morgan-stanley-is-bullish-on-tsmcs-structural-advantages-in-advanced-process-technology-and-ai",
-     "date": "2026-11-19",
+     "title": "",
+     "url": "https://technews.tw/2026/10/06/morgan-stanley-increases-its-support-for-the-two-leading-semiconductor-foundries/",
+     "date": "2026-10-06",
      "type": "press"
     }
    ]
@@ -47708,6 +49602,48 @@
      "label": "AASTOCKS",
      "title": "",
      "url": "https://www.aastocks.com/en/stocks/news/aafn-con/now.1547678/latest-news",
+     "date": "2026-10-05",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "broker": "MELS",
+   "list": "mels-tech",
+   "sector": "software",
+   "type": "upgrade",
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "from": "Hold",
+   "to": "Buy",
+   "detail": "Melius Research upgraded Microsoft to Buy from Hold and said to buy on weakness.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/05/monday-biggest-analyst-calls-on-wall-street.html",
+     "date": "2026-10-05",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "broker": "DAIW",
+   "list": null,
+   "sector": null,
+   "type": "target-raised",
+   "ticker": "2308.TW",
+   "company": "Delta Electronics",
+   "from": "NT$2,988",
+   "to": "NT$3,088",
+   "detail": "Daiwa raised its Delta Electronics target to NT$3,088 from NT$2,988.",
+   "sources": [
+    {
+     "label": "China Times (wantrich)",
+     "title": "",
+     "url": "https://wantrich.chinatimes.com/news/20261005900121-420101",
      "date": "2026-10-05",
      "type": "press"
     }
@@ -47756,6 +49692,27 @@
    ]
   },
   {
+   "date": "2026-10-02",
+   "broker": "DAIW",
+   "list": null,
+   "sector": "hardware",
+   "type": "upgrade",
+   "ticker": "HPE",
+   "company": "Hewlett Packard Enterprise",
+   "from": "Neutral",
+   "to": "Outperform",
+   "detail": "Daiwa upgraded HPE to Outperform from Neutral on its networking business.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/02/biggest-wall-street-calls-on-friday-include-nvidia-spacex.html",
+     "date": "2026-10-02",
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-10-01",
    "broker": "DB",
    "list": "db-fresh-money",
@@ -47793,6 +49750,48 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/10/02/goldman-sachs-list-of-top-picks-for-october.html",
      "date": "2026-10-02",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "broker": "UBS",
+   "list": null,
+   "sector": "chips",
+   "type": "pick-added",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": null,
+   "to": null,
+   "detail": "UBS called Nvidia a top idea for the fourth quarter and kept Buy. It is not among its 2027 top picks.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/01/thursdays-biggest-analyst-calls-on-wall-street.html",
+     "date": "2026-10-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "broker": "WFC",
+   "list": null,
+   "sector": "software",
+   "type": "pick-added",
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "from": "$700",
+   "to": "$725",
+   "detail": "Wells Fargo put Microsoft on its fourth-quarter tactical buy list and raised the target to $725 from $700.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/01/thursdays-biggest-analyst-calls-on-wall-street.html",
+     "date": "2026-10-01",
      "type": "press"
     }
    ]
