@@ -203,6 +203,13 @@
    "checkedAt": "2026-12-29"
   },
   {
+   "id": "RJF",
+   "name": "Raymond James",
+   "short": "Raymond James",
+   "aliases": [],
+   "checkedAt": "2026-12-29"
+  },
+  {
    "id": "NEED",
    "name": "Needham",
    "short": "Needham",
@@ -2223,17 +2230,24 @@
      "ticker": "JCI",
      "company": "Johnson Controls",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 191,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "targetDate": "2026-10-02",
+     "analyst": "Joe Ritchie",
+     "reason": "Data-center cooling: orders have grown more than 30% for three quarters in a row, taking the backlog to a record $21bn.",
      "sources": [
       {
        "label": "CNBC",
        "title": "This hyperscaler made Goldman Sachs' list of top picks for October",
        "url": "https://www.cnbc.com/2026/10/02/goldman-sachs-list-of-top-picks-for-october.html",
+       "date": "2026-10-02",
+       "type": "press"
+      },
+      {
+       "label": "24/7 Wall St.",
+       "title": "Amazon Just Joined Goldman Sachs' Conviction List: 5 New Top Stock Picks With Massive Upside - 24/7 Wall St.",
+       "url": "https://247wallst.com/investing/2026/10/02/amazon-just-joined-goldman-sachs-conviction-list-5-new-top-stock-picks-with-massive-upside/",
        "date": "2026-10-02",
        "type": "press"
       },
@@ -2244,7 +2258,8 @@
        "date": "2026-12-01",
        "type": "press"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -2391,13 +2406,20 @@
      "ticker": "NXT",
      "company": "Nextpower",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
-     "analyst": null,
-     "reason": null,
+     "target": 111,
+     "currency": "USD",
+     "previousTarget": 127,
+     "targetDate": "2026-12-17",
+     "analyst": "Brian Lee",
+     "reason": "Steady growth that is easy to forecast, and lower valuations. The new Congress could help solar and storage.",
      "sources": [
+      {
+       "label": "CNBC",
+       "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+       "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+       "date": "2026-12-21",
+       "type": "press"
+      },
       {
        "label": "Investing.com",
        "title": "Goldmans Topliste im Check: Nur 12 von 20 Werten schlagen den S&P 500",
@@ -2406,11 +2428,11 @@
        "type": "press"
       },
       {
-       "label": "Investing.com",
-       "title": "Goldman Sachs adds Estee Lauder stock to US conviction list",
-       "url": "https://ca.investing.com/news/stock-market-news/goldman-sachs-adds-estee-lauder-stock-to-us-conviction-list-93CH-4715550",
+       "label": "Nexural",
+       "title": "NXT (Nextpower Inc.) Stock Price, News, SEC Filings & Nexural Desk Take",
+       "url": "https://www.nexural.io/ticker/NXT",
        "date": null,
-       "type": "press"
+       "type": "aggregator"
       }
      ]
     },
@@ -2928,13 +2950,20 @@
      "ticker": "6981.T",
      "company": "Murata Manufacturing",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 12900,
+     "currency": "JPY",
+     "previousTarget": 12600,
+     "targetDate": "2026-08-03",
      "analyst": null,
      "reason": null,
      "sources": [
+      {
+       "label": "Kabutan",
+       "title": "前日に動いた銘柄 part1 レーザーテック、東京エレクトロン、アドバンテストなど",
+       "url": "https://kabutan.jp/stock/news?code=6981&b=n202608030945",
+       "date": "2026-08-03",
+       "type": "press"
+      },
       {
        "label": "AASTOCKS",
        "title": "<Research>G Sachs Adds PHARMARON to APAC Conviction List, Removes GUMING/ Hon Hai/ NTES",
@@ -2949,10 +2978,10 @@
      "ticker": "6752.T",
      "company": "Panasonic",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 6300,
+     "currency": "JPY",
+     "previousTarget": 5100,
+     "targetDate": "2026-09-24",
      "analyst": null,
      "reason": null,
      "sources": [
@@ -2962,6 +2991,13 @@
        "url": "https://www.aastocks.com/en/stocks/news/aafn-con/now.1557682/latest-news",
        "date": "2026-12-02",
        "type": "press"
+      },
+      {
+       "label": "Kabuka (rating table)",
+       "title": "パナソニック ホールディングス (6752)",
+       "url": "https://www.kabuka.jp.net/rating/6752.html",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -6058,16 +6094,18 @@
    "sector": "software",
    "region": "Europe",
    "kind": "sector",
-   "order": "none",
-   "orderNote": null,
-   "analysts": [],
+   "order": "first",
+   "orderNote": "SAP is the top pick. Upside to its December 2028 targets, as reported in early December: SAP 41%, Amadeus 31%, Sage 19%, Temenos 17%. Computacenter is its preferred reseller.",
+   "analysts": [
+    "Toby Ogg"
+   ],
    "date": "2026-12-01",
    "dateBasis": "article",
    "view": "The AI-driven software sell-off has not shown up in company results, and many names are expected to grow earnings per share more than 10%.",
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "Some reports list SAP, Amadeus, Sage and Temenos, others Sage and Computacenter. Only one calls SAP the top pick, so no rank is shown. The outlook's author is not named; Toby Ogg wrote the SAP upgrade. The Sage target comes from one source.",
+   "conflict": "Some reports list SAP, Amadeus, Sage and Temenos, others Sage and Computacenter. No December target for Amadeus was reported, so August's is shown. The Sage target comes from one source.",
    "sources": [
     {
      "label": "CNBC",
@@ -6077,30 +6115,30 @@
      "type": "press"
     },
     {
+     "label": "finanzen.net",
+     "title": "Aktien von SAP und Co.: JPMorgan nennt Top-Picks für 2027 und sieht Potenzial im Software-Sektor",
+     "url": "https://www.finanzen.net/nachricht/aktien/katalysator-im-januar-aktien-von-sap-und-co-als-jpmorgan-favorit-traegt-die-erholung-den-software-sektor-00-16109326",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Proactive Investors",
+     "title": "JPMorgan backs Sage and SAP as software sector eyes stronger growth in 2027",
+     "url": "https://www.proactiveinvestors.com/companies/news/1102717/jpmorgan-backs-sage-and-sap-as-software-sector-eyes-stronger-growth-in-2027-1102717.html",
+     "date": null,
+     "type": "press"
+    },
+    {
      "label": "Yahoo Finance",
      "title": "J.P. Morgan names top European software picks as 'SaaSpocalypse' theme fades",
      "url": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-names-top-114735479.html",
-     "date": null,
-     "type": "press"
-    },
-    {
-     "label": "Investing.com",
-     "title": "JPMorgan's Top EU Software & IT Stocks for 2027",
-     "url": "https://www.investing.com/news/stock-market-news/jpmorgans-top-eu-software--it-stocks-for-2027-5062304",
-     "date": null,
-     "type": "press"
-    },
-    {
-     "label": "The Market Reporter",
-     "title": "Sage and Computacenter among JPMorgan's software picks as it sees light at the end of the tunnel",
-     "url": "https://www.themarketreporter.co.uk/a/6f84c15a/sage-and-computacenter-among-jpmorgans-software-picks-as-it-sees-light-a",
      "date": null,
      "type": "press"
     }
    ],
    "picks": [
     {
-     "rank": null,
+     "rank": 1,
      "ticker": "SAP.DE",
      "company": "SAP",
      "rating": "Overweight",
@@ -6119,16 +6157,16 @@
        "type": "press"
       },
       {
-       "label": "Yahoo Finance",
-       "title": "J.P. Morgan names top European software picks as 'SaaSpocalypse' theme fades",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-names-top-114735479.html",
+       "label": "finanzen.net",
+       "title": "Aktien von SAP und Co.: JPMorgan nennt Top-Picks für 2027 und sieht Potenzial im Software-Sektor",
+       "url": "https://www.finanzen.net/nachricht/aktien/katalysator-im-januar-aktien-von-sap-und-co-als-jpmorgan-favorit-traegt-die-erholung-den-software-sektor-00-16109326",
        "date": null,
        "type": "press"
       },
       {
-       "label": "Investing.com",
-       "title": "SAP gains after JPMorgan upgrades stock as 'AI moves from pilot to production'",
-       "url": "https://uk.investing.com/news/stock-market-news/sap-gains-after-jpmorgan-upgrades-stock-as-ai-moves-from-pilot-to-production-4967199",
+       "label": "Yahoo Finance",
+       "title": "J.P. Morgan names top European software picks as 'SaaSpocalypse' theme fades",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-names-top-114735479.html",
        "date": null,
        "type": "press"
       }
@@ -6139,12 +6177,12 @@
      "ticker": "AMS.MC",
      "company": "Amadeus IT Group",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 70,
+     "currency": "EUR",
+     "previousTarget": 61,
+     "targetDate": "2026-08-11",
      "analyst": null,
-     "reason": null,
+     "reason": "Revenue growth is expected to pick up to about 9% in 2027 at constant exchange rates, helped by a possible recovery in air travel.",
      "sources": [
       {
        "label": "Yahoo Finance",
@@ -6152,6 +6190,13 @@
        "url": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-names-top-114735479.html",
        "date": null,
        "type": "press"
+      },
+      {
+       "label": "ad-hoc-news",
+       "title": "Amadeus IT Group stock gains on higher analyst targets",
+       "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/amadeus-it-group-stock-gains-on-higher-analyst-targets/69982452",
+       "date": null,
+       "type": "aggregator"
       }
      ]
     },
@@ -6195,13 +6240,20 @@
      "ticker": "TEMN.SW",
      "company": "Temenos",
      "rating": "Overweight",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 93,
+     "currency": "CHF",
+     "previousTarget": 90,
+     "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": null,
+     "reason": "Growing earnings and free cash flow, and little threat from AI. Sales need watching after recent quarterly shortfalls.",
      "sources": [
+      {
+       "label": "cash.ch",
+       "title": "US-Investmentbank sieht 20 Prozent Aufwärtspotenzial für Genfer Softwarefirma: Aktie sinkt trotzdem",
+       "url": "https://www.cash.ch/news/top-news/us-investmentbank-sieht-20-prozent-aufwartspotenzial-fur-genfer-softwarefirma-aktie-sinkt-trotzdem-989445",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "Yahoo Finance",
        "title": "J.P. Morgan names top European software picks as 'SaaSpocalypse' theme fades",
@@ -6209,7 +6261,8 @@
        "date": null,
        "type": "press"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -15687,14 +15740,21 @@
      "rank": null,
      "ticker": "SAP",
      "company": "SAP",
-     "rating": null,
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "rating": "Overweight",
+     "target": 235,
+     "currency": "EUR",
+     "previousTarget": 215,
+     "targetDate": "2026-12-27",
      "analyst": null,
      "reason": "One of few application software names the bank favors. It is very selective there because buyers may push such spending back.",
      "sources": [
+      {
+       "label": "Investing.com",
+       "title": "AI掀起軟件股大分化，年內漲跌幅相差91個百分點! 大摩揭示2027年軟件股投資策略風向 作者 智通財經",
+       "url": "https://hk.investing.com/news/stock-market-news/article-1820314",
+       "date": null,
+       "type": "press"
+      },
       {
        "label": "FX168",
        "title": "大摩-北美软件2027年展望：微软升为大型股首选，偏好网络安全与基础设施软件、应用宜精选",
@@ -18618,6 +18678,1009 @@
     }
    ],
    "minor": true
+  },
+  {
+   "region": "Europe",
+   "kind": "sector",
+   "order": "none",
+   "orderNote": "The five names it rates Overweight, with no order given.",
+   "analysts": [],
+   "dateBasis": "note",
+   "view": "Neutral on the sector. Data, infrastructure and security software rose about 68% in 2026 while application software and IT services fell about 23%. At about 16.8 times forward earnings, some 15% below average, good companies have room to recover.",
+   "partial": false,
+   "size": null,
+   "conflict": "All reports trace back to one newswire summary, which gives a reason only for SAP.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "AI掀起軟件股大分化，年內漲跌幅相差91個百分點! 大摩揭示2027年軟件股投資策略風向 作者 智通財經",
+     "url": "https://hk.investing.com/news/stock-market-news/article-1820314",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Longbridge",
+     "title": "AI 掀起软件股大分化，年内涨跌幅相差 91 个百分点！ 大摩揭示 2027 年软件股投资策略风向",
+     "url": "https://longbridge.com/en/news/309852765",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Futu News",
+     "title": "AI Drives Major Divergence in Software Stocks, with a 91-Percentage-Point Gap in Year-to-Date Performance! Morgan Stanley Reveals Investment Strategy Trends for Software Stocks Through 2027",
+     "url": "https://news.futunn.com/en/post/1008366641/ai-drives-major-divergence-in-software-stocks-with-a-91",
+     "date": null,
+     "type": "aggregator"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "SAP.DE",
+     "company": "SAP",
+     "rating": "Overweight",
+     "target": 235,
+     "currency": "EUR",
+     "previousTarget": 215,
+     "targetDate": "2026-12-27",
+     "analyst": null,
+     "reason": "Buying AI companies such as Pigment to win a bigger part in how businesses make decisions. Sales growth should speed up in 2027, with costs growing only 80% to 90% as fast.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "AMS.MC",
+     "company": "Amadeus IT Group",
+     "rating": "Overweight",
+     "target": 80,
+     "currency": "EUR",
+     "previousTarget": null,
+     "targetDate": "2026-12-27",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "INF.L",
+     "company": "Informa",
+     "rating": "Overweight",
+     "target": 11.1,
+     "currency": "GBP",
+     "previousTarget": null,
+     "targetDate": "2026-12-27",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "SGE.L",
+     "company": "Sage Group",
+     "rating": "Overweight",
+     "target": 12.95,
+     "currency": "GBP",
+     "previousTarget": null,
+     "targetDate": "2026-12-27",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "IOS.DE",
+     "company": "IONOS",
+     "rating": "Overweight",
+     "target": 40,
+     "currency": "EUR",
+     "previousTarget": 38.75,
+     "targetDate": "2026-12-27",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "AI掀起軟件股大分化，年內漲跌幅相差91個百分點! 大摩揭示2027年軟件股投資策略風向 作者 智通財經",
+       "url": "https://hk.investing.com/news/stock-market-news/article-1820314",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "MarketScreener",
+       "title": "Ionos Group: Morgan Stanley hält an seiner Overweight-Empfehlung fest und erhöht das Kursziel von 38,75 EUR auf 40 EUR.",
+       "url": "https://ch.marketscreener.com/boerse-nachrichten/ionos-group-morgan-stanley-haelt-an-seiner-overweight-empfehlung-fest-und-erhoeht-das-kursziel-von-38-ce785ed9dc8fff2d",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    }
+   ],
+   "leftOut": [],
+   "id": "ms-europe-software",
+   "broker": "MS",
+   "title": "European software and services",
+   "sector": "software",
+   "minor": true,
+   "strength": "single",
+   "date": "2026-12-27"
+  },
+  {
+   "region": "Global",
+   "kind": "house",
+   "order": "none",
+   "orderNote": "Grouped by theme, not ranked. Reasons are for the theme, not the company, and no targets come with it; those shown are from other notes.",
+   "analysts": [
+    "Nick Savone"
+   ],
+   "dateBasis": "note",
+   "view": "AI stays the main driver, held back by power shortages, funding needs and unclear returns. Its one overall trade is cyclical stocks over defensive ones, with the S&P 500 seen at 8,700.",
+   "partial": true,
+   "size": 47,
+   "conflict": "The names come from two write-ups of the 89-page note. Sent on 24 December by most accounts, 27 December by others. The 47th name, Hanwha, is left out because the listed company was not specified.",
+   "sources": [
+    {
+     "label": "Wallstreetcn",
+     "title": "大摩2027年度展望：11大主题与1个交易 - 华尔街见闻",
+     "url": "https://wallstreetcn.com/articles/3788985",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "大摩 2027 展望：AI 供電缺口催生 38 吉瓦新機遇 作者 智通財經",
+     "url": "https://hk.investing.com/news/stock-market-news/article-1820309",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TechFlow",
+     "title": "Unpacking Morgan Stanley’s 2027 Investment Outlook: 11 Major Investment Themes, Opportunities and Risks for 61 Stocks",
+     "url": "https://www.techflowpost.com/en-US/article/36437/morgan-stanley-2027-outlook-11-themes-61-stocks",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Futu News",
+     "title": "Deconstructing Morgan Stanley's 2027 Investment Outlook: 11 Major Investment Themes, Opportunities and Risks Across 61 Stocks",
+     "url": "https://news.futunn.com/en/post/1008379068/deconstructing-morgan-stanley-s-2027-investment-outlook-11-major-investment",
+     "date": null,
+     "type": "aggregator"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "BE",
+     "company": "Bloom Energy",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Data-center power, both for grid-starved sites and made on site, a market seen at about $240bn by 2029.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "SEI",
+     "company": "Solaris Energy Infrastructure",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Supplies power to data centers; the US could be 38 to 56 gigawatts short.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "RIOT",
+     "company": "Riot Platforms",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Data-center power: bitcoin miners already hold much of the powered land that AI data centers need.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "HUT",
+     "company": "Hut 8",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Data-center power: bitcoin miners already hold much of the powered land that AI data centers need.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "WULF",
+     "company": "TeraWulf",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Data-center power: bitcoin miners already hold much of the powered land that AI data centers need.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "CIFR",
+     "company": "Cipher Digital",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Data-center power: bitcoin miners already hold much of the powered land that AI data centers need.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "BWA",
+     "company": "BorgWarner",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "On-site power for data centers that cannot wait for the grid, a market seen at about $240bn by 2029.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "BKR",
+     "company": "Baker Hughes",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "On-site power for data centers that cannot wait for the grid, a market seen at about $240bn by 2029.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "INIO",
+     "company": "INNIO",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "On-site power for data centers that cannot wait for the grid, a market seen at about $240bn by 2029.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "FTAI",
+     "company": "FTAI Aviation",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Turns aircraft engines into generators for data centers that cannot wait for the grid.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "NVDA",
+     "company": "Nvidia",
+     "rating": "Overweight",
+     "target": 260,
+     "currency": "USD",
+     "previousTarget": 267,
+     "targetDate": "2026-11-18",
+     "analyst": "Joseph Moore",
+     "reason": "Among the places AI spending reaches first: chips.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Morgan Stanley just picked this AI chip stock over Nvidia as its new Top Pick",
+       "url": "https://www.investing.com/news/stock-market-news/morgan-stanley-just-picked-this-ai-chip-stock-over-nvidia-as-its-new-top-pick-5055390",
+       "date": "2026-11-30",
+       "type": "press"
+      },
+      {
+       "label": "TechFlow",
+       "title": "Unpacking Morgan Stanley’s 2027 Investment Outlook: 11 Major Investment Themes, Opportunities and Risks for 61 Stocks",
+       "url": "https://www.techflowpost.com/en-US/article/36437/morgan-stanley-2027-outlook-11-themes-61-stocks",
+       "date": null,
+       "type": "aggregator"
+      },
+      {
+       "label": "BigGo Finance",
+       "title": "Morgan Stanley Goes Against the Grain, Urges Buying Semiconductor Stocks; Sees Nvidia, Broadcom at Just 9x 2028 P/E",
+       "url": "https://finance.biggo.com/news/3db729b3-bb6b-4ff8-8407-a1a6685eb86b",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "AVGO",
+     "company": "Broadcom",
+     "rating": "Overweight",
+     "target": 470,
+     "currency": "USD",
+     "previousTarget": 505,
+     "targetDate": "2026-12-10",
+     "analyst": "Joseph Moore",
+     "reason": "Among the places AI spending reaches first: chips.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
+       "date": "2026-11-30",
+       "type": "press"
+      },
+      {
+       "label": "Futu News",
+       "title": "",
+       "url": "https://news.futunn.com/en/post/1007008522/morgan-stanley-lowers-broadcom-s-avgous-price-target-to-470",
+       "date": "2026-12-10",
+       "type": "aggregator"
+      },
+      {
+       "label": "TechFlow",
+       "title": "Unpacking Morgan Stanley’s 2027 Investment Outlook: 11 Major Investment Themes, Opportunities and Risks for 61 Stocks",
+       "url": "https://www.techflowpost.com/en-US/article/36437/morgan-stanley-2027-outlook-11-themes-61-stocks",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "SNPS",
+     "company": "Synopsys",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Among the places AI spending reaches first: chip-design tools.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "CDNS",
+     "company": "Cadence",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Among the places AI spending reaches first: chip-design tools.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "GEV",
+     "company": "GE Vernova",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Among the places AI spending reaches first: power equipment.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "VRT",
+     "company": "Vertiv",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Among the places AI spending reaches first: cooling.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "MSFT",
+     "company": "Microsoft",
+     "rating": "Overweight",
+     "target": 650,
+     "currency": "USD",
+     "previousTarget": 600,
+     "targetDate": "2026-12-17",
+     "analyst": null,
+     "reason": "Companies adopting AI need cloud, data and security; only 13% of those surveyed plan to buy it ready-made.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/10/29/microsoft-beat-the-street-on-earnings-report-heres-what-analysts-say.html",
+       "date": "2026-10-29",
+       "type": "press"
+      },
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/12/17/thursdays-top-analyst-calls-on-wall-street-include-spacex-nvidia.html",
+       "date": "2026-12-17",
+       "type": "press"
+      },
+      {
+       "label": "TechFlow",
+       "title": "Unpacking Morgan Stanley’s 2027 Investment Outlook: 11 Major Investment Themes, Opportunities and Risks for 61 Stocks",
+       "url": "https://www.techflowpost.com/en-US/article/36437/morgan-stanley-2027-outlook-11-themes-61-stocks",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "GOOGL",
+     "company": "Alphabet",
+     "rating": "Overweight",
+     "target": 375,
+     "currency": "USD",
+     "previousTarget": 400,
+     "targetDate": "2026-10-29",
+     "analyst": "Brian Nowak",
+     "reason": "Companies adopting AI need cloud, data and security; only 13% of those surveyed plan to buy it ready-made.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "Morgan Stanley's top picks list trounced the S&P 500 the last 12 months. Here are the new members",
+       "url": "https://www.cnbc.com/2026/09/21/morgan-stanleys-top-picks-list-beat-the-sp-500-the-last-12-months.html",
+       "date": "2026-09-21",
+       "type": "press"
+      },
+      {
+       "label": "TechFlow",
+       "title": "Unpacking Morgan Stanley’s 2027 Investment Outlook: 11 Major Investment Themes, Opportunities and Risks for 61 Stocks",
+       "url": "https://www.techflowpost.com/en-US/article/36437/morgan-stanley-2027-outlook-11-themes-61-stocks",
+       "date": null,
+       "type": "aggregator"
+      },
+      {
+       "label": "Stocktwits",
+       "title": "Here Are Morgan Stanley's New Top Stock Picks For The Next 12-Months",
+       "url": "https://stocktwits.com/news-articles/markets/equity/here-are-morgan-stanley-s-new-top-stock-picks-for-the-next-12-months/cZMRDYdRBIV",
+       "date": null,
+       "type": "social"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "AMZN",
+     "company": "Amazon",
+     "rating": "Overweight",
+     "target": 335,
+     "currency": "USD",
+     "previousTarget": 350,
+     "targetDate": "2026-10-30",
+     "analyst": "Brian Nowak",
+     "reason": "Companies adopting AI need cloud, data and security; only 13% of those surveyed plan to buy it ready-made.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "Morgan Stanley's top picks list trounced the S&P 500 the last 12 months. Here are the new members",
+       "url": "https://www.cnbc.com/2026/09/21/morgan-stanleys-top-picks-list-beat-the-sp-500-the-last-12-months.html",
+       "date": "2026-09-21",
+       "type": "press"
+      },
+      {
+       "label": "TechFlow",
+       "title": "Unpacking Morgan Stanley’s 2027 Investment Outlook: 11 Major Investment Themes, Opportunities and Risks for 61 Stocks",
+       "url": "https://www.techflowpost.com/en-US/article/36437/morgan-stanley-2027-outlook-11-themes-61-stocks",
+       "date": null,
+       "type": "aggregator"
+      },
+      {
+       "label": "Stocktwits",
+       "title": "Here Are Morgan Stanley's New Top Stock Picks For The Next 12-Months",
+       "url": "https://stocktwits.com/news-articles/markets/equity/here-are-morgan-stanley-s-new-top-stock-picks-for-the-next-12-months/cZMRDYdRBIV",
+       "date": null,
+       "type": "social"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "SNOW",
+     "company": "Snowflake",
+     "rating": "Overweight",
+     "target": 435,
+     "currency": "USD",
+     "previousTarget": 470,
+     "targetDate": "2026-12-03",
+     "analyst": null,
+     "reason": "Companies adopting AI need cloud, data and security; only 13% of those surveyed plan to buy it ready-made.",
+     "sources": [
+      {
+       "label": "TechFlow",
+       "title": "Unpacking Morgan Stanley’s 2027 Investment Outlook: 11 Major Investment Themes, Opportunities and Risks for 61 Stocks",
+       "url": "https://www.techflowpost.com/en-US/article/36437/morgan-stanley-2027-outlook-11-themes-61-stocks",
+       "date": null,
+       "type": "aggregator"
+      },
+      {
+       "label": "Futu News",
+       "title": "Morgan Stanley: North American software 2027 outlook, Microsoft upgraded to large-cap top pick",
+       "url": "https://news.futunn.com/en/post/1007899270/morgan-stanley-north-american-software-2027-outlook-microsoft-upgraded-to",
+       "date": null,
+       "type": "aggregator"
+      },
+      {
+       "label": "moomoo",
+       "title": "大摩-北美軟件2027年展望：微軟升爲大型股首選，偏好網絡安全與基礎設施軟件、應用宜精選",
+       "url": "https://www.moomoo.com/hant/news/post/1008151224",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "PANW",
+     "company": "Palo Alto Networks",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Companies adopting AI need cloud, data and security; only 13% of those surveyed plan to buy it ready-made.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "EQIX",
+     "company": "Equinix",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Companies adopting AI need cloud, data and security; only 13% of those surveyed plan to buy it ready-made.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "CRWD",
+     "company": "CrowdStrike",
+     "rating": "Overweight",
+     "target": 254,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-17",
+     "analyst": null,
+     "reason": "On the favored side of the split in software: infrastructure and security over applications.",
+     "sources": [
+      {
+       "label": "TechFlow",
+       "title": "Unpacking Morgan Stanley’s 2027 Investment Outlook: 11 Major Investment Themes, Opportunities and Risks for 61 Stocks",
+       "url": "https://www.techflowpost.com/en-US/article/36437/morgan-stanley-2027-outlook-11-themes-61-stocks",
+       "date": null,
+       "type": "aggregator"
+      },
+      {
+       "label": "Futu News",
+       "title": "Morgan Stanley: North American software 2027 outlook, Microsoft upgraded to large-cap top pick",
+       "url": "https://news.futunn.com/en/post/1007899270/morgan-stanley-north-american-software-2027-outlook-microsoft-upgraded-to",
+       "date": null,
+       "type": "aggregator"
+      },
+      {
+       "label": "moomoo",
+       "title": "大摩-北美軟件2027年展望：微軟升爲大型股首選，偏好網絡安全與基礎設施軟件、應用宜精選",
+       "url": "https://www.moomoo.com/hant/news/post/1008151224",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "DDOG",
+     "company": "Datadog",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "On the favored side of the split in software: infrastructure and security over applications.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "DOCN",
+     "company": "DigitalOcean",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "On the favored side of the split in software: infrastructure and security over applications.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "META",
+     "company": "Meta",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Better placed as AI agents start to shop for people, which could affect about $30tn of yearly spending.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "SHOP",
+     "company": "Shopify",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Better placed as AI agents start to shop for people, which could affect about $30tn of yearly spending.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "W",
+     "company": "Wayfair",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Better placed as AI agents start to shop for people, which could affect about $30tn of yearly spending.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "ONON",
+     "company": "On Holding",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Better placed as AI agents start to shop for people, which could affect about $30tn of yearly spending.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "HLT",
+     "company": "Hilton",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "The more content turns digital, the more experiences that cannot be copied are worth.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "H",
+     "company": "Hyatt Hotels",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "The more content turns digital, the more experiences that cannot be copied are worth.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "LYV",
+     "company": "Live Nation Entertainment",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "The more content turns digital, the more experiences that cannot be copied are worth.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "FWONK",
+     "company": "Liberty Formula One",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "The more content turns digital, the more experiences that cannot be copied are worth.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "TKO",
+     "company": "TKO Group",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "The more content turns digital, the more experiences that cannot be copied are worth.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "DIS",
+     "company": "Walt Disney",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "The more content turns digital, the more experiences that cannot be copied are worth.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "CCL",
+     "company": "Carnival",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "The more content turns digital, the more experiences that cannot be copied are worth.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "NDAQ",
+     "company": "Nasdaq",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Prefers the exchanges and platforms behind digital assets. Tokenized assets grew from about $5bn to $34bn in under two years.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "LSEG.L",
+     "company": "London Stock Exchange Group",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Prefers the exchanges and platforms behind digital assets. Tokenized assets grew from about $5bn to $34bn in under two years.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "HOOD",
+     "company": "Robinhood",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Prefers the exchanges and platforms behind digital assets. Tokenized assets grew from about $5bn to $34bn in under two years.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "WFC",
+     "company": "Wells Fargo",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Deals and share sales should pick up, with about $6.6tn of global deals expected in 2027.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "GLE.PA",
+     "company": "Société Générale",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Deals and share sales should pick up, with about $6.6tn of global deals expected in 2027.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "CABK.MC",
+     "company": "CaixaBank",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Deals and share sales should pick up, with about $6.6tn of global deals expected in 2027.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "LDO.MI",
+     "company": "Leonardo",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Defense is one of the outlook's few themes that do not depend on AI.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "RTX",
+     "company": "RTX",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Defense is one of the outlook's few themes that do not depend on AI.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "NOC",
+     "company": "Northrop Grumman",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Defense is one of the outlook's few themes that do not depend on AI.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "7011.T",
+     "company": "Mitsubishi Heavy Industries",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Defense is one of the outlook's few themes that do not depend on AI.",
+     "sources": []
+    }
+   ],
+   "leftOut": [
+    {
+     "ticker": "WDAY",
+     "company": "Workday",
+     "note": "Careful: application software, on the weaker side of the split."
+    },
+    {
+     "ticker": "ADBE",
+     "company": "Adobe",
+     "note": "Careful: application software, on the weaker side of the split."
+    },
+    {
+     "ticker": "CRM",
+     "company": "Salesforce",
+     "note": "Careful: application software, on the weaker side of the split."
+    },
+    {
+     "ticker": "INTU",
+     "company": "Intuit",
+     "note": "Careful: application software, on the weaker side of the split."
+    },
+    {
+     "ticker": "HUBS",
+     "company": "HubSpot",
+     "note": "Careful: application software, on the weaker side of the split."
+    },
+    {
+     "ticker": "PLNT",
+     "company": "Planet Fitness",
+     "note": "Careful: exposed if AI agents end habits such as unused subscriptions and dealer visits."
+    },
+    {
+     "ticker": "GPI",
+     "company": "Group 1 Automotive",
+     "note": "Careful: exposed if AI agents end habits such as unused subscriptions and dealer visits."
+    },
+    {
+     "ticker": "MC.PA",
+     "company": "LVMH",
+     "note": "Careful: experiences are preferred to luxury goods."
+    },
+    {
+     "ticker": "RMS.PA",
+     "company": "Hermès",
+     "note": "Careful: experiences are preferred to luxury goods."
+    },
+    {
+     "ticker": "CRCL",
+     "company": "Circle",
+     "note": "Careful, within digital assets."
+    },
+    {
+     "ticker": "BAC",
+     "company": "Bank of America",
+     "note": "Careful, among the banks."
+    },
+    {
+     "ticker": "TFC",
+     "company": "Truist",
+     "note": "Careful, among the banks."
+    },
+    {
+     "ticker": "GD",
+     "company": "General Dynamics",
+     "note": "Careful, within defense."
+    },
+    {
+     "ticker": "TXT",
+     "company": "Textron",
+     "note": "Careful, within defense."
+    }
+   ],
+   "id": "ms-outlook-2027",
+   "broker": "MS",
+   "title": "2027 outlook: 11 themes",
+   "sector": "all",
+   "minor": true,
+   "strength": "single",
+   "date": "2026-12-24",
+   "about": true
   },
   {
    "region": "US",
@@ -26842,10 +27905,10 @@
      "ticker": "NVDA",
      "company": "Nvidia",
      "rating": "Outperform",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 230,
+     "currency": "USD",
+     "previousTarget": 330,
+     "targetDate": "2026-11-18",
      "analyst": "Srini Pajjuri",
      "reason": "Owns NVLink, the main standard for linking AI chips, and demand is well ahead of supply.",
      "sources": [
@@ -26858,15 +27921,15 @@
       },
       {
        "label": "BigGo Finance",
-       "title": "RBC Says AI's Next Big Constraint Is Data Movement, Taps Nvidia, Marvell and Astera Labs",
-       "url": "https://finance.biggo.com/news/afca7b1f-bbdc-412a-a9b0-59ad3ea76972",
+       "title": "RBC's Pajjuri Sees Micron Doubling From Here, Keeps Nvidia Outperform With $230 Target",
+       "url": "https://finance.biggo.com/news/0c888f6e-ebf2-4eee-88e2-b089adb42b23",
        "date": null,
        "type": "aggregator"
       },
       {
-       "label": "BigGo Finance",
-       "title": "RBC's Pajjuri Sees Micron Doubling From Here, Keeps Nvidia Outperform With $230 Target",
-       "url": "https://finance.biggo.com/news/0c888f6e-ebf2-4eee-88e2-b089adb42b23",
+       "label": "Goldesel",
+       "title": "NVIDIA Aktie: KeyBanc stuft nach Huang-Berichten auf Sector Weight ab",
+       "url": "https://goldesel.de/aktien/news/nvidia-aktie-keybanc-stuft-nach-huang-berichten-auf-sector-weight-ab",
        "date": null,
        "type": "aggregator"
       }
@@ -36177,6 +37240,33 @@
   {
    "ticker": "AMD",
    "company": "AMD",
+   "broker": "BERN",
+   "analyst": "Stacy Rasgon",
+   "rating": "Outperform",
+   "target": 650,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "label": "TechFlow",
+     "title": "Bernstein Research Report: Top 30 Hottest Semiconductor Research Pieces of 2026 — Implied Upside to Target Prices for A…",
+     "url": "https://www.techflowpost.com/en-US/article/36327/bernstein-2026-top-30-semiconductor-notes-equipment-upside",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Price Target",
+     "title": "AMD Stock Forecast 2027: $650 Price Target, 30 Analysts",
+     "url": "https://price-target.com/semiconductors/amd/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "company": "AMD",
    "broker": "MS",
    "analyst": "Joseph Moore",
    "rating": "Equal-weight",
@@ -36191,6 +37281,53 @@
      "url": "https://www.cnbc.com/2026/11/04/amd-earnings-analysts-ai-growth.html",
      "date": "2026-11-04",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "company": "AMD",
+   "broker": "JEF",
+   "analyst": "Blayne Curtis",
+   "rating": "Buy",
+   "target": 650,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-04",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "AMD Stock Forecast 2027: $650 Price Target, 30 Analysts",
+     "url": "https://price-target.com/semiconductors/amd/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "company": "AMD",
+   "broker": "RBC",
+   "analyst": "Srini Pajjuri",
+   "rating": "Sector Perform",
+   "target": 540,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-12",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "AMD Sets the Bar High for 2027, Analysts Say It Can Clear It - Advanced Micro Devices (NASDAQ:AMD)",
+     "url": "https://www.benzinga.com/markets/tech/26/11/62883713/amd-sets-the-bar-high-for-2027-analysts-say-it-can-clear-it",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "AMD Stock Forecast 2027: $650 Price Target, 30 Analysts",
+     "url": "https://price-target.com/semiconductors/amd/",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -36217,6 +37354,107 @@
   {
    "ticker": "AMD",
    "company": "AMD",
+   "broker": "KEY",
+   "analyst": "John Vinh",
+   "rating": "Overweight",
+   "target": 725,
+   "currency": "USD",
+   "previousTarget": 530,
+   "date": "2026-11-04",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Advanced Micro Devices (AMD) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/AMD/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "This Five-Star KeyBanc Analyst Turns More Bullish on Chip Stocks, Lifts Targets for AMD, NVDA, MRVL, MU, and ARM - TipRanks.com",
+     "url": "https://www.tipranks.com/news/this-five-star-keybanc-analyst-turns-more-bullish-on-chip-stocks-lifts-targets-for-amd-nvda-mrvl-mu-and-arm",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "company": "AMD",
+   "broker": "WED",
+   "analyst": "Matt Bryson",
+   "rating": "Outperform",
+   "target": 600,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-04",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "AMD Sets the Bar High for 2027, Analysts Say It Can Clear It - Advanced Micro Devices (NASDAQ:AMD)",
+     "url": "https://www.benzinga.com/markets/tech/26/11/62883713/amd-sets-the-bar-high-for-2027-analysts-say-it-can-clear-it",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "AMD Stock Forecast 2027: $650 Price Target, 30 Analysts",
+     "url": "https://price-target.com/semiconductors/amd/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "company": "AMD",
+   "broker": "PIPR",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 650,
+   "currency": "USD",
+   "previousTarget": 600,
+   "date": "2026-11-04",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "AMD Stock Forecast 2027: $650 Price Target, 30 Analysts",
+     "url": "https://price-target.com/semiconductors/amd/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "company": "AMD",
+   "broker": "STIF",
+   "analyst": "Ruben Roy",
+   "rating": "Buy",
+   "target": 725,
+   "currency": "USD",
+   "previousTarget": 700,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Advanced Micro Devices (AMD) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/AMD/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Advanced Micro Devices (AMD) Stock Forecast & Analyst Price Targets",
+     "url": "https://www.tipranks.com/stocks/amd/forecast",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "company": "AMD",
    "broker": "OPCO",
    "analyst": "Rick Schafer",
    "rating": "Outperform",
@@ -36231,6 +37469,26 @@
      "url": "https://www.cnbc.com/2026/11/09/amd-oppenheimer-upgrade-outperform.html",
      "date": "2026-11-09",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "company": "AMD",
+   "broker": "TRST",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 605,
+   "currency": "USD",
+   "previousTarget": 594,
+   "date": "2026-11-04",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "AMD Stock Forecast 2027: $650 Price Target, 30 Analysts",
+     "url": "https://price-target.com/semiconductors/amd/",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -37346,6 +38604,33 @@
   {
    "ticker": "AAPL",
    "company": "Apple",
+   "broker": "UBS",
+   "analyst": null,
+   "rating": "Neutral",
+   "target": 340,
+   "currency": "USD",
+   "previousTarget": 296,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "UBS raises Apple stock price target to $340 on iPhone strength",
+     "url": "https://www.investing.com/news/analyst-ratings/ubs-raises-apple-stock-price-target-to-340-on-iphone-strength-93CH-4993918",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "aktiencheck.de",
+     "title": "Apple Aktienanalyse: 479 Milliarden Dollar Umsatz, 136 Milliarden Cashflow",
+     "url": "https://aktiencheck.de/artikel/apple-aktienanalyse-iphone-duo-bewertung-konsens-21-12-2026",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AAPL",
+   "company": "Apple",
    "broker": "BARC",
    "analyst": null,
    "rating": "Underweight",
@@ -37366,6 +38651,93 @@
   {
    "ticker": "AAPL",
    "company": "Apple",
+   "broker": "KEY",
+   "analyst": "Brandon Nispel",
+   "rating": "Underweight",
+   "target": 250,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "Apple Stock Forecast 2027: 22 Price Targets up to $425",
+     "url": "https://aktiencheck.de/en/artikel/apple-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AAPL",
+   "company": "Apple",
+   "broker": "COWN",
+   "analyst": "Krish Sankar",
+   "rating": "Buy",
+   "target": 390,
+   "currency": "USD",
+   "previousTarget": 400,
+   "date": "2026-11-03",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "Apple Stock Forecast 2027: 22 Price Targets up to $425",
+     "url": "https://aktiencheck.de/en/artikel/apple-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AAPL",
+   "company": "Apple",
+   "broker": "ROSE",
+   "analyst": "Barton Crockett",
+   "rating": "Neutral",
+   "target": 303,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-03",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "Apple Stock Forecast 2027: 22 Price Targets up to $425",
+     "url": "https://aktiencheck.de/en/artikel/apple-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AAPL",
+   "company": "Apple",
+   "broker": "BAIRD",
+   "analyst": "William Power",
+   "rating": "Outperform",
+   "target": 340,
+   "currency": "USD",
+   "previousTarget": 330,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Baird raises Apple stock price target to $340 on solid results",
+     "url": "https://www.investing.com/news/analyst-ratings/baird-raises-apple-stock-price-target-to-340-on-solid-results-93CH-4993912",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "aktiencheck.de",
+     "title": "Apple Stock Forecast 2027: 22 Price Targets up to $425",
+     "url": "https://aktiencheck.de/en/artikel/apple-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AAPL",
+   "company": "Apple",
    "broker": "DAIW",
    "analyst": "Louis Miscioscia",
    "rating": "Outperform",
@@ -37374,6 +38746,13 @@
    "previousTarget": 335,
    "date": "2026-11-05",
    "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/06/biggest-friday-wall-street-analyst-calls-like-nvidia.html",
+     "date": "2026-11-06",
+     "type": "press"
+    },
     {
      "label": "CNBC",
      "title": "",
@@ -37466,6 +38845,33 @@
   {
    "ticker": "AVGO",
    "company": "Broadcom",
+   "broker": "RBC",
+   "analyst": "Srini Pajjuri",
+   "rating": "Sector Perform",
+   "target": 350,
+   "currency": "USD",
+   "previousTarget": 400,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Broadcom (AVGO) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/avgo/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Broadcom (AVGO) Stock Forecast 2027: $473 Price Target",
+     "url": "https://price-target.com/semiconductors/broadcom/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
    "broker": "MIZ",
    "analyst": null,
    "rating": "Outperform",
@@ -37480,6 +38886,87 @@
      "url": "https://www.cnbc.com/2026/12/02/big-wednesday-analyst-calls-like-spacex.html",
      "date": "2026-12-02",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "broker": "KEY",
+   "analyst": "John Vinh",
+   "rating": "Overweight",
+   "target": 490,
+   "currency": "USD",
+   "previousTarget": 575,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Broadcom price target lowered to $490 from $575 at KeyBanc - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/broadcom-price-target-lowered-to-490-from-575-at-keybanc-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Price Target",
+     "title": "Broadcom (AVGO) Stock Forecast 2027: $473 Price Target",
+     "url": "https://price-target.com/semiconductors/broadcom/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "broker": "COWN",
+   "analyst": "Joshua Buchalter",
+   "rating": "Buy",
+   "target": 375,
+   "currency": "USD",
+   "previousTarget": 425,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Broadcom (AVGO) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/avgo/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Broadcom (AVGO) Stock Forecast 2027: $473 Price Target",
+     "url": "https://price-target.com/semiconductors/broadcom/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "broker": "RJF",
+   "analyst": null,
+   "rating": "Outperform",
+   "target": 453,
+   "currency": "USD",
+   "previousTarget": 475,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Broadcom (AVGO) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/avgo/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Broadcom (AVGO) Stock Forecast 2027: $473 Price Target",
+     "url": "https://price-target.com/semiconductors/broadcom/",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -37526,6 +39013,53 @@
      "title": "Broadcom Stock Hits Highest Level Since November as AI Boom Keeps Buyers Coming: What's Going On?",
      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64087721/broadcom-stock-hits-highest-level-since-november-as-ai-boom-keeps-buyers-coming-whats-going-on",
      "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "broker": "TRST",
+   "analyst": "William Stein",
+   "rating": "Buy",
+   "target": 490,
+   "currency": "USD",
+   "previousTarget": 520,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Broadcom (AVGO) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/avgo/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Broadcom (AVGO) Stock Forecast 2027: $473 Price Target",
+     "url": "https://price-target.com/semiconductors/broadcom/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "CCL",
+   "company": "Carnival",
+   "broker": "GS",
+   "analyst": null,
+   "rating": null,
+   "target": 40,
+   "currency": "USD",
+   "previousTarget": 35.0,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+     "date": "2026-12-26",
      "type": "press"
     }
    ]
@@ -38171,6 +39705,289 @@
    ]
   },
   {
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "broker": "UBS",
+   "analyst": "Timothy Arcuri",
+   "rating": "Buy",
+   "target": 210,
+   "currency": "USD",
+   "previousTarget": 200,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "MRVL Maintained Buy by UBS, Price Target Raised to $210",
+     "url": "https://www.gurufocus.com/news/9235414/mrvl-maintained-buy-by-ubs-price-target-raised-to-210",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Price Target",
+     "title": "UBS Lifts Marvell Price Target to $210",
+     "url": "https://price-target.com/2026/12/02/180434/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "broker": "BARC",
+   "analyst": "Tom O'Malley",
+   "rating": null,
+   "target": 320,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+     "date": "2026-12-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "broker": "JEF",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 250,
+   "currency": "USD",
+   "previousTarget": 450,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "vlsi.kr",
+     "title": "Marvell Prints Record Earnings, Wall Street Cuts Targets Anyway: Jefferies USD 450 to USD 250 (Marvell, ASIC)",
+     "url": "https://www.vlsi.kr/en/marvell-target-wave-en/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "broker": "WFC",
+   "analyst": "Joe Quatrochi",
+   "rating": "Overweight",
+   "target": 220,
+   "currency": "USD",
+   "previousTarget": 285,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Analysts Slash Their Forecasts Following Q3 Results - Marvell Technology (NASDAQ:MRVL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787176/marvell-analysts-slash-their-forecasts-following-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Wells Fargo Lowers Marvell Price Target to $220",
+     "url": "https://price-target.com/2026/12/02/180425/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "broker": "KEY",
+   "analyst": "John Vinh",
+   "rating": "Overweight",
+   "target": 350,
+   "currency": "USD",
+   "previousTarget": 400,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Analysts Slash Their Forecasts Following Q3 Results - Marvell Technology (NASDAQ:MRVL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787176/marvell-analysts-slash-their-forecasts-following-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Marvell (MRVL) Stock Forecast 2027: $250 Price Target",
+     "url": "https://price-target.com/semiconductors/marvell/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "broker": "COWN",
+   "analyst": null,
+   "rating": null,
+   "target": 145,
+   "currency": "USD",
+   "previousTarget": 175,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "TD Cowen Reduces Marvell Price Target to $145",
+     "url": "https://price-target.com/2026/12/02/180430/",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Marvell (MRVL) Stock Forecast & Analyst Price Targets",
+     "url": "https://www.tipranks.com/stocks/mrvl/forecast",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "broker": "PIPR",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 245,
+   "currency": "USD",
+   "previousTarget": 400,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Analysts Slash Their Forecasts Following Q3 Results - Marvell Technology (NASDAQ:MRVL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787176/marvell-analysts-slash-their-forecasts-following-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Marvell (MRVL) Stock Forecast 2027: $250 Price Target",
+     "url": "https://price-target.com/semiconductors/marvell/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "broker": "NEED",
+   "analyst": "N. Quinn Bolton",
+   "rating": "Buy",
+   "target": 215,
+   "currency": "USD",
+   "previousTarget": 300,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Analysts Slash Their Forecasts Following Q3 Results - Marvell Technology (NASDAQ:MRVL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787176/marvell-analysts-slash-their-forecasts-following-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Needham Lowers Marvell Price Target to $215",
+     "url": "https://price-target.com/2026/12/02/180426/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "broker": "ROSE",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 250,
+   "currency": "USD",
+   "previousTarget": 300,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "Rosenblatt Trims Marvell Price Target to $250",
+     "url": "https://price-target.com/2026/12/02/180433/",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "MRVL Maintained Buy by Rosenblatt, Price Target Cut to $250",
+     "url": "https://www.gurufocus.com/news/9234938/mrvl-maintained-buy-by-rosenblatt-price-target-cut-to-250",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "broker": "STIF",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 240,
+   "currency": "USD",
+   "previousTarget": 280,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Analysts Slash Their Forecasts Following Q3 Results - Marvell Technology (NASDAQ:MRVL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787176/marvell-analysts-slash-their-forecasts-following-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Marvell (MRVL) Stock Forecast 2027: $250 Price Target",
+     "url": "https://price-target.com/semiconductors/marvell/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "broker": "OPCO",
+   "analyst": "Rick Schafer",
+   "rating": "Outperform",
+   "target": 325,
+   "currency": "USD",
+   "previousTarget": 425,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "label": "Seeking Alpha via TradingView",
+     "title": "",
+     "url": "https://www.tradingview.com/news/tradingview:18b851818dd01:0-oppenheimer-maintains-marvell-technology-at-outperform-lowers-price-target-to-325-from-425/",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Marvell (MRVL) Stock Forecast & Analyst Price Targets",
+     "url": "https://www.tipranks.com/stocks/mrvl/forecast",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "ticker": "2454.TW",
    "company": "MediaTek",
    "broker": "JPM",
@@ -38513,6 +40330,26 @@
   {
    "ticker": "MSFT",
    "company": "Microsoft",
+   "broker": "UBS",
+   "analyst": "Karl Keirstead",
+   "rating": "Buy",
+   "target": 700,
+   "currency": "USD",
+   "previousTarget": 675,
+   "date": "2026-10-29",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "Microsoft Stock Forecast 2027: 36 Price Targets up to $750",
+     "url": "https://aktiencheck.de/en/artikel/microsoft-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
    "broker": "BARC",
    "analyst": null,
    "rating": "Overweight",
@@ -38527,6 +40364,53 @@
      "url": "https://www.cnbc.com/2026/10/29/microsoft-beat-the-street-on-earnings-report-heres-what-analysts-say.html",
      "date": "2026-10-29",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "broker": "DB",
+   "analyst": "Brad Zelnick",
+   "rating": "Buy",
+   "target": 600,
+   "currency": "USD",
+   "previousTarget": 550,
+   "date": "2026-10-29",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/29/microsoft-beat-the-street-on-earnings-report-heres-what-analysts-say.html",
+     "date": "2026-10-29",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "broker": "JEF",
+   "analyst": "Brent Thill",
+   "rating": "Buy",
+   "target": 650,
+   "currency": "USD",
+   "previousTarget": 575,
+   "date": "2026-11-19",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "Microsoft Stock Forecast 2027: 36 Price Targets up to $750",
+     "url": "https://aktiencheck.de/en/artikel/microsoft-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "MSFT Maintains Buy Rating by Jefferies -- Price Target Raised to $650",
+     "url": "https://www.gurufocus.com/news/9126124/msft-maintains-buy-rating-by-jefferies-price-target-raised-to-650",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -38549,6 +40433,168 @@
      "type": "press"
     }
    ]
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "broker": "MIZ",
+   "analyst": "Gregg Moskowitz",
+   "rating": "Outperform",
+   "target": 625,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-18",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "Microsoft Stock Forecast 2027: 36 Price Targets up to $750",
+     "url": "https://aktiencheck.de/en/artikel/microsoft-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "broker": "KEY",
+   "analyst": "Jackson Ader",
+   "rating": "Overweight",
+   "target": 630,
+   "currency": "USD",
+   "previousTarget": 600,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Microsoft (MSFT) Stock Forecast & Analyst Price Targets",
+     "url": "https://www.tipranks.com/stocks/msft/forecast",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "broker": "COWN",
+   "analyst": "Derrick Wood",
+   "rating": "Buy",
+   "target": 650,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-18",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "Microsoft Stock Forecast 2027: 36 Price Targets up to $750",
+     "url": "https://aktiencheck.de/en/artikel/microsoft-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "broker": "CANT",
+   "analyst": "Thomas Blakey",
+   "rating": null,
+   "target": 630,
+   "currency": "USD",
+   "previousTarget": 608,
+   "date": "2026-10-28",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",
+     "date": "2026-10-29",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "broker": "PIPR",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 650,
+   "currency": "USD",
+   "previousTarget": 610,
+   "date": "2026-11-18",
+   "sources": [
+    {
+     "label": "Stocktwits",
+     "title": "",
+     "url": "https://stocktwits.com/news-articles/markets/equity/microsoft-q1-results-wall-street-bullish-on-azure/cZUQl90R9bn",
+     "date": null,
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "broker": "RJF",
+   "analyst": null,
+   "rating": "Outperform",
+   "target": 650,
+   "currency": "USD",
+   "previousTarget": 630,
+   "date": "2026-10-29",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Raymond James raises Microsoft stock price target on Azure growth",
+     "url": "https://www.investing.com/news/analyst-ratings/raymond-james-raises-microsoft-stock-price-target-on-azure-growth-93CH-4982048",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "about": true
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "broker": "STIF",
+   "analyst": "Brad Reback",
+   "rating": "Buy",
+   "target": 650,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Microsoft (MSFT) Stock Forecast & Analyst Price Targets",
+     "url": "https://www.tipranks.com/stocks/msft/forecast",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "broker": "GUGG",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 595,
+   "currency": "USD",
+   "previousTarget": 586,
+   "date": "2026-10-29",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Guggenheim raises Microsoft stock price target to $595 on Azure growth",
+     "url": "https://www.investing.com/news/analyst-ratings/guggenheim-raises-microsoft-stock-price-target-to-595-on-azure-growth-93CH-4982435",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "about": true
   },
   {
    "ticker": "NVDA",
@@ -38594,19 +40640,26 @@
    "ticker": "NVDA",
    "company": "Nvidia",
    "broker": "CITI",
-   "analyst": null,
+   "analyst": "Atif Malik",
    "rating": "Buy",
-   "target": 240,
+   "target": 190,
    "currency": "USD",
-   "previousTarget": 225,
-   "date": "2026-11-23",
+   "previousTarget": 240,
+   "date": "2026-12-10",
    "sources": [
     {
-     "label": "CNBC",
-     "title": "Wall Street analysts scramble to upgrade Nvidia's stock after Huang's return",
-     "url": "https://www.cnbc.com/2026/11/23/nvidia-has-reinstated-ceo-jensen-huang-analysts-upgraded-the-stock.html",
-     "date": "2026-11-23",
+     "label": "Benzinga",
+     "title": "NVIDIA (NVDA) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NVDA/price-targets",
+     "date": null,
      "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "NVIDIA (NVDA) Stock Forecast 2027: $210 Price Target, 37 Analysts",
+     "url": "https://price-target.com/ai/nvidia/",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -38773,6 +40826,154 @@
   {
    "ticker": "NVDA",
    "company": "Nvidia",
+   "broker": "CANT",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 250,
+   "currency": "USD",
+   "previousTarget": 350,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "NVIDIA (NVDA) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NVDA/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Cantor Reiterates Overweight on NVIDIA, $250 Price Target",
+     "url": "https://price-target.com/2026/12/10/180666/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "broker": "PIPR",
+   "analyst": "David O'Connor",
+   "rating": "Overweight",
+   "target": 230,
+   "currency": "USD",
+   "previousTarget": 300,
+   "date": "2026-11-24",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "David O'Connor (Piper Sandler) Price Targets & Track Record",
+     "url": "https://price-target.com/analyst/david-oconnor/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "broker": "RJF",
+   "analyst": "Simon Leopold",
+   "rating": "Strong Buy",
+   "target": 350,
+   "currency": "USD",
+   "previousTarget": 515,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Motley Fool",
+     "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+     "url": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Raymond James Reiterates Strong Buy on NVIDIA, $350 Price Target",
+     "url": "https://price-target.com/2026/12/10/180657/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "broker": "NEED",
+   "analyst": "N. Quinn Bolton",
+   "rating": "Buy",
+   "target": 200,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-23",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Needham reiterates Buy on Nvidia stock, keeps $200 target on demand",
+     "url": "https://www.investing.com/news/analyst-ratings/needham-reiterates-buy-on-nvidia-stock-keeps-200-target-on-demand-93CH-5035392",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Benzinga",
+     "title": "NVIDIA (NVDA) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NVDA/price-targets",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "broker": "ROSE",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 250,
+   "currency": "USD",
+   "previousTarget": 300,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "NVIDIA (NVDA) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NVDA/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Rosenblatt Lowers NVIDIA Price Target to $250",
+     "url": "https://price-target.com/2026/12/10/180653/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "broker": "STIF",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 205,
+   "currency": "USD",
+   "previousTarget": 282,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "Stifel Keeps Buy on NVIDIA, $205 Price Target",
+     "url": "https://price-target.com/2026/12/10/180658/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "Nvidia",
    "broker": "OPCO",
    "analyst": "Rick Schafer",
    "rating": "Outperform",
@@ -38843,7 +41044,7 @@
    "sources": [
     {
      "label": "CNBC",
-     "title": "",
+     "title": "Here are Thursday's biggest analyst calls: Nvidia, Anthropic, SpaceX, Apple, Abbott Labs, Box, Strategy & more",
      "url": "https://www.cnbc.com/2026/11/19/thursday-biggest-analyst-calls-like-anthropic.html",
      "date": "2026-11-19",
      "type": "press"
@@ -38856,24 +41057,37 @@
    "broker": "MELS",
    "analyst": "Ben Reitzes",
    "rating": "Buy",
-   "target": 220,
+   "target": 210,
    "currency": "USD",
-   "previousTarget": 185,
-   "date": "2026-11-23",
+   "previousTarget": 220,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "Melius Reaffirms Buy on NVIDIA, $210 Price Target",
+     "url": "https://price-target.com/2026/12/10/180659/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "broker": "TRST",
+   "analyst": null,
+   "rating": "Hold",
+   "target": 174,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-18",
    "sources": [
     {
      "label": "CNBC",
      "title": "",
-     "url": "https://www.cnbc.com/2026/11/23/nvidia-has-reinstated-ceo-jensen-huang-analysts-upgraded-the-stock.html",
-     "date": "2026-11-23",
+     "url": "https://www.cnbc.com/2026/11/18/analysts-react-to-nvidias-first-earnings-without-ceo-jensen-huang.html",
+     "date": "2026-11-18",
      "type": "press"
-    },
-    {
-     "label": "ROIC.ai",
-     "title": "",
-     "url": "https://www.roic.ai/news/melius-downgrades-nvidia-to-hold-citing-leadership-crisis-and-valuation-concerns-11-12-2026",
-     "date": "2026-11-12",
-     "type": "aggregator"
     }
    ]
   },
@@ -39061,6 +41275,173 @@
      "url": "https://www.cnbc.com/investingclub/2026/12/09/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
      "date": "2026-12-09",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "broker": "RBC",
+   "analyst": "Rishi Jaluria",
+   "rating": "Sector Perform",
+   "target": 100,
+   "currency": "USD",
+   "previousTarget": 165,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Oracle stock price target held at $100 by RBC Capital after strong F2Q results",
+     "url": "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-held-at-100-by-rbc-capital-after-strong-f2q-results-93CH-5087576",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "broker": "KEY",
+   "analyst": "Jackson Ader",
+   "rating": "Overweight",
+   "target": 165,
+   "currency": "USD",
+   "previousTarget": 300,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Analyst Sticks With Oracle Despite the Risks, Sees Big Upside in 2027 - Oracle (NYSE:ORCL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64221143/analyst-sticks-with-oracle-despite-the-risks-sees-big-upside-in-2027",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "ORCL Maintained by KeyBanc, Price Target Lowered to $165",
+     "url": "https://www.gurufocus.com/news/9258916/orcl-maintained-by-keybanc-price-target-lowered-to-165",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "broker": "COWN",
+   "analyst": "Derrick Wood",
+   "rating": "Buy",
+   "target": 180,
+   "currency": "USD",
+   "previousTarget": 240,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "ORCL Maintained Buy by TD Cowen, Price Target Lowered to $180",
+     "url": "https://www.gurufocus.com/news/9250675/orcl-maintained-buy-by-td-cowen-price-target-lowered-to-180",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "broker": "CANT",
+   "analyst": "Thomas Blakey",
+   "rating": "Overweight",
+   "target": 207,
+   "currency": "USD",
+   "previousTarget": 284,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "ORCL Overweight Maintained by Cantor Fitzgerald, PT Cut to $207",
+     "url": "https://www.gurufocus.com/news/9242042/orcl-overweight-maintained-by-cantor-fitzgerald-pt-cut-to-207",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "broker": "PIPR",
+   "analyst": "Billy Fitzsimmons",
+   "rating": "Overweight",
+   "target": 175,
+   "currency": "USD",
+   "previousTarget": 225,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Oracle stock price target cut to $175 by Piper Sandler on margin pressure outlook",
+     "url": "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-175-by-piper-sandler-on-margin-pressure-outlook-93CH-5087555",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "broker": "STIF",
+   "analyst": "Brad Reback",
+   "rating": "Buy",
+   "target": 160,
+   "currency": "USD",
+   "previousTarget": 200,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "These Analysts Cut Their Forecasts On Oracle Following Q2 Results - Oracle (NYSE:ORCL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64157170/these-analysts-cut-their-forecasts-on-oracle-following-q2-results",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "broker": "BAIRD",
+   "analyst": null,
+   "rating": "Outperform",
+   "target": 150,
+   "currency": "USD",
+   "previousTarget": 215,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "FourWeekMBA",
+     "title": "6 Banks Cut Oracle Targets After Earnings; Median Falls 26%",
+     "url": "https://fourweekmba.com/ai-6-banks-cut-oracle-targets-after-earnings-median-falls-26/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "broker": "BMO",
+   "analyst": null,
+   "rating": "Outperform",
+   "target": 135,
+   "currency": "USD",
+   "previousTarget": 195,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Oracle price target lowered to $135 from $195 at BMO Capital - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/oracle-price-target-lowered-to-135-from-195-at-bmo-capital-thefly-news",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -40679,6 +43060,26 @@
    ]
   },
   {
+   "ticker": "2330.TW",
+   "company": "TSMC",
+   "broker": "BNP",
+   "analyst": null,
+   "rating": null,
+   "target": 3090,
+   "currency": "TWD",
+   "previousTarget": null,
+   "date": "2026-10-16",
+   "sources": [
+    {
+     "label": "United Daily News",
+     "title": "法說會後外資力挺 台積目標價5,000元創內外資最高價位",
+     "url": "https://udn.com/news/story/7251/9820087",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
    "ticker": "0700.HK",
    "company": "Tencent",
    "broker": "GS",
@@ -41259,6 +43660,34 @@
    ]
   },
   {
+   "date": "2026-12-27",
+   "broker": "MS",
+   "list": "ms-europe-software",
+   "sector": "software",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "Morgan Stanley set out its European software views for 2027. It is neutral on the sector and rates SAP, Amadeus, Informa, Sage and IONOS Overweight.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "AI掀起軟件股大分化，年內漲跌幅相差91個百分點! 大摩揭示2027年軟件股投資策略風向 作者 智通財經",
+     "url": "https://hk.investing.com/news/stock-market-news/article-1820314",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Futu News",
+     "title": "AI Drives Major Divergence in Software Stocks, with a 91-Percentage-Point Gap in Year-to-Date Performance! Morgan Stanley Reveals Investment Strategy Trends for Software Stocks Through 2027",
+     "url": "https://news.futunn.com/en/post/1008366641/ai-drives-major-divergence-in-software-stocks-with-a-91",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "broker": "GS",
    "list": "gs-us-conviction",
@@ -41332,6 +43761,34 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-picks-bloom-energy-single-223622195.html",
      "date": null,
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "broker": "MS",
+   "list": "ms-outlook-2027",
+   "sector": "all",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "Morgan Stanley's 2027 outlook grouped 47 companies it likes and 14 it is careful with under 11 themes, seven of them about AI.",
+   "sources": [
+    {
+     "label": "Wallstreetcn",
+     "title": "大摩2027年度展望：11大主题与1个交易 - 华尔街见闻",
+     "url": "https://wallstreetcn.com/articles/3788985",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TechFlow",
+     "title": "Unpacking Morgan Stanley’s 2027 Investment Outlook: 11 Major Investment Themes, Opportunities and Risks for 61 Stocks",
+     "url": "https://www.techflowpost.com/en-US/article/36437/morgan-stanley-2027-outlook-11-themes-61-stocks",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -42617,6 +45074,34 @@
    ]
   },
   {
+   "date": "2026-12-17",
+   "broker": "GS",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "NXT",
+   "company": "Nextpower",
+   "from": "$127",
+   "to": "$111",
+   "detail": "Goldman Sachs cut its Nextpower target to $111 from $127.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+     "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+     "date": "2026-12-21",
+     "type": "press"
+    },
+    {
+     "label": "Nexural",
+     "title": "NXT (Nextpower Inc.) Stock Price, News, SEC Filings & Nexural Desk Take",
+     "url": "https://www.nexural.io/ticker/NXT",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "broker": "JPM",
    "list": "jpm-security",
@@ -43584,6 +46069,118 @@
      "label": "GuruFocus",
      "title": "NOW Maintained Outperform by Baird, Price Target Cut to $120",
      "url": "https://www.gurufocus.com/news/9257249/now-maintained-outperform-by-baird-price-target-cut-to-120",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "broker": "KEY",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "from": "$300",
+   "to": "$165",
+   "detail": "KeyBanc cut its Oracle target to $165 from $300.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Analyst Sticks With Oracle Despite the Risks, Sees Big Upside in 2027 - Oracle (NYSE:ORCL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64221143/analyst-sticks-with-oracle-despite-the-risks-sees-big-upside-in-2027",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "ORCL Maintained by KeyBanc, Price Target Lowered to $165",
+     "url": "https://www.gurufocus.com/news/9258916/orcl-maintained-by-keybanc-price-target-lowered-to-165",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "broker": "PIPR",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "from": "$225",
+   "to": "$175",
+   "detail": "Piper Sandler cut its Oracle target to $175 from $225.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Oracle stock price target cut to $175 by Piper Sandler on margin pressure outlook",
+     "url": "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-175-by-piper-sandler-on-margin-pressure-outlook-93CH-5087555",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "broker": "STIF",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "from": "$200",
+   "to": "$160",
+   "detail": "Stifel cut its Oracle target to $160 from $200.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "These Analysts Cut Their Forecasts On Oracle Following Q2 Results - Oracle (NYSE:ORCL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64157170/these-analysts-cut-their-forecasts-on-oracle-following-q2-results",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "broker": "BAIRD",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "from": "$215",
+   "to": "$150",
+   "detail": "Baird cut its Oracle target to $150 from $215.",
+   "sources": [
+    {
+     "label": "FourWeekMBA",
+     "title": "6 Banks Cut Oracle Targets After Earnings; Median Falls 26%",
+     "url": "https://fourweekmba.com/ai-6-banks-cut-oracle-targets-after-earnings-median-falls-26/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "broker": "BMO",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "from": "$195",
+   "to": "$135",
+   "detail": "BMO Capital Markets cut its Oracle target to $135 from $195.",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Oracle price target lowered to $135 from $195 at BMO Capital - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/oracle-price-target-lowered-to-135-from-195-at-bmo-capital-thefly-news",
      "date": null,
      "type": "aggregator"
     }
@@ -45802,6 +48399,265 @@
    ]
   },
   {
+   "date": "2026-12-10",
+   "broker": "COWN",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "from": "$240",
+   "to": "$180",
+   "detail": "TD Cowen cut its Oracle target to $180 from $240.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "ORCL Maintained Buy by TD Cowen, Price Target Lowered to $180",
+     "url": "https://www.gurufocus.com/news/9250675/orcl-maintained-buy-by-td-cowen-price-target-lowered-to-180",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "RBC",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "from": "$400",
+   "to": "$350",
+   "detail": "RBC Capital Markets cut its Broadcom target to $350 from $400.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Broadcom (AVGO) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/avgo/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Broadcom (AVGO) Stock Forecast 2027: $473 Price Target",
+     "url": "https://price-target.com/semiconductors/broadcom/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "KEY",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "from": "$575",
+   "to": "$490",
+   "detail": "KeyBanc cut its Broadcom target to $490 from $575.",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Broadcom price target lowered to $490 from $575 at KeyBanc - TipRanks.com",
+     "url": "https://www.tipranks.com/news/the-fly/broadcom-price-target-lowered-to-490-from-575-at-keybanc-thefly-news",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Price Target",
+     "title": "Broadcom (AVGO) Stock Forecast 2027: $473 Price Target",
+     "url": "https://price-target.com/semiconductors/broadcom/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "COWN",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "from": "$425",
+   "to": "$375",
+   "detail": "TD Cowen cut its Broadcom target to $375 from $425.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Broadcom (AVGO) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/avgo/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Broadcom (AVGO) Stock Forecast 2027: $473 Price Target",
+     "url": "https://price-target.com/semiconductors/broadcom/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "TRST",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "from": "$520",
+   "to": "$490",
+   "detail": "Truist Securities cut its Broadcom target to $490 from $520.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Broadcom (AVGO) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/avgo/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Broadcom (AVGO) Stock Forecast 2027: $473 Price Target",
+     "url": "https://price-target.com/semiconductors/broadcom/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "RJF",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "from": "$475",
+   "to": "$453",
+   "detail": "Raymond James cut its Broadcom target to $453 from $475.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Broadcom (AVGO) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/avgo/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Broadcom (AVGO) Stock Forecast 2027: $473 Price Target",
+     "url": "https://price-target.com/semiconductors/broadcom/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "MELS",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$220",
+   "to": "$210",
+   "detail": "Melius Research cut its Nvidia target to $210 from $220.",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "Melius Reaffirms Buy on NVIDIA, $210 Price Target",
+     "url": "https://price-target.com/2026/12/10/180659/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "CANT",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$350",
+   "to": "$250",
+   "detail": "Cantor Fitzgerald cut its Nvidia target to $250 from $350.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "NVIDIA (NVDA) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NVDA/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Cantor Reiterates Overweight on NVIDIA, $250 Price Target",
+     "url": "https://price-target.com/2026/12/10/180666/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "ROSE",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$300",
+   "to": "$250",
+   "detail": "Rosenblatt cut its Nvidia target to $250 from $300.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "NVIDIA (NVDA) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NVDA/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Rosenblatt Lowers NVIDIA Price Target to $250",
+     "url": "https://price-target.com/2026/12/10/180653/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "broker": "STIF",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$282",
+   "to": "$205",
+   "detail": "Stifel cut its Nvidia target to $205 from $282.",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "Stifel Keeps Buy on NVIDIA, $205 Price Target",
+     "url": "https://price-target.com/2026/12/10/180658/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "broker": "BNP",
    "list": null,
@@ -46118,6 +48974,27 @@
      "label": "Investing.com via Yahoo Finance",
      "title": "Mizuho Names Top Software Picks for 2027 as Sector Eyes Rebound",
      "url": "https://finance.yahoo.com/technology/articles/mizuho-names-top-software-picks-192253582.html",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "broker": "RBC",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "from": "$165",
+   "to": "$100",
+   "detail": "RBC Capital Markets cut its Oracle target to $100 from $165.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Oracle stock price target held at $100 by RBC Capital after strong F2Q results",
+     "url": "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-held-at-100-by-rbc-capital-after-strong-f2q-results-93CH-5087576",
      "date": null,
      "type": "press"
     }
@@ -46671,6 +49548,55 @@
      "label": "Finimize",
      "title": "BofA Puts Siemens Energy On Its “25 Stocks For 2027” List",
      "url": "https://finimize.com/content/bofa-puts-siemens-energy-on-its-25-stocks-for-2027-list",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "broker": "CANT",
+   "list": null,
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "from": "$284",
+   "to": "$207",
+   "detail": "Cantor Fitzgerald cut its Oracle target to $207 from $284.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "ORCL Overweight Maintained by Cantor Fitzgerald, PT Cut to $207",
+     "url": "https://www.gurufocus.com/news/9242042/orcl-overweight-maintained-by-cantor-fitzgerald-pt-cut-to-207",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "broker": "CITI",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$240",
+   "to": "$190",
+   "detail": "Citi cut its Nvidia target to $190 from $240.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "NVIDIA (NVDA) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/NVDA/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "NVIDIA (NVDA) Stock Forecast 2027: $210 Price Target, 37 Analysts",
+     "url": "https://price-target.com/ai/nvidia/",
      "date": null,
      "type": "aggregator"
     }
@@ -47804,6 +50730,244 @@
    ]
   },
   {
+   "date": "2026-12-02",
+   "broker": "JEF",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "from": "$450",
+   "to": "$250",
+   "detail": "Jefferies cut its Marvell target to $250 from $450.",
+   "sources": [
+    {
+     "label": "vlsi.kr",
+     "title": "Marvell Prints Record Earnings, Wall Street Cuts Targets Anyway: Jefferies USD 450 to USD 250 (Marvell, ASIC)",
+     "url": "https://www.vlsi.kr/en/marvell-target-wave-en/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "broker": "UBS",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "from": "$200",
+   "to": "$210",
+   "detail": "UBS raised its Marvell target to $210 from $200.",
+   "sources": [
+    {
+     "label": "GuruFocus",
+     "title": "MRVL Maintained Buy by UBS, Price Target Raised to $210",
+     "url": "https://www.gurufocus.com/news/9235414/mrvl-maintained-buy-by-ubs-price-target-raised-to-210",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Price Target",
+     "title": "UBS Lifts Marvell Price Target to $210",
+     "url": "https://price-target.com/2026/12/02/180434/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "broker": "WFC",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "from": "$285",
+   "to": "$220",
+   "detail": "Wells Fargo cut its Marvell target to $220 from $285.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Analysts Slash Their Forecasts Following Q3 Results - Marvell Technology (NASDAQ:MRVL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787176/marvell-analysts-slash-their-forecasts-following-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Wells Fargo Lowers Marvell Price Target to $220",
+     "url": "https://price-target.com/2026/12/02/180425/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "broker": "KEY",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "from": "$400",
+   "to": "$350",
+   "detail": "KeyBanc cut its Marvell target to $350 from $400.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Analysts Slash Their Forecasts Following Q3 Results - Marvell Technology (NASDAQ:MRVL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787176/marvell-analysts-slash-their-forecasts-following-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Marvell (MRVL) Stock Forecast 2027: $250 Price Target",
+     "url": "https://price-target.com/semiconductors/marvell/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "broker": "COWN",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "from": "$175",
+   "to": "$145",
+   "detail": "TD Cowen cut its Marvell target to $145 from $175.",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "TD Cowen Reduces Marvell Price Target to $145",
+     "url": "https://price-target.com/2026/12/02/180430/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "broker": "ROSE",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "from": "$300",
+   "to": "$250",
+   "detail": "Rosenblatt cut its Marvell target to $250 from $300.",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "Rosenblatt Trims Marvell Price Target to $250",
+     "url": "https://price-target.com/2026/12/02/180433/",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "MRVL Maintained Buy by Rosenblatt, Price Target Cut to $250",
+     "url": "https://www.gurufocus.com/news/9234938/mrvl-maintained-buy-by-rosenblatt-price-target-cut-to-250",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "broker": "NEED",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "from": "$300",
+   "to": "$215",
+   "detail": "Needham cut its Marvell target to $215 from $300.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Analysts Slash Their Forecasts Following Q3 Results - Marvell Technology (NASDAQ:MRVL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787176/marvell-analysts-slash-their-forecasts-following-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Needham Lowers Marvell Price Target to $215",
+     "url": "https://price-target.com/2026/12/02/180426/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "broker": "PIPR",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "from": "$400",
+   "to": "$245",
+   "detail": "Piper Sandler cut its Marvell target to $245 from $400.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Analysts Slash Their Forecasts Following Q3 Results - Marvell Technology (NASDAQ:MRVL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787176/marvell-analysts-slash-their-forecasts-following-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Marvell (MRVL) Stock Forecast 2027: $250 Price Target",
+     "url": "https://price-target.com/semiconductors/marvell/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "broker": "STIF",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "from": "$280",
+   "to": "$240",
+   "detail": "Stifel cut its Marvell target to $240 from $280.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Marvell Analysts Slash Their Forecasts Following Q3 Results - Marvell Technology (NASDAQ:MRVL)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787176/marvell-analysts-slash-their-forecasts-following-q3-results",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Marvell (MRVL) Stock Forecast 2027: $250 Price Target",
+     "url": "https://price-target.com/semiconductors/marvell/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "broker": "NOM",
    "list": "nom-india-it",
@@ -47828,6 +50992,34 @@
      "url": "https://www.tradingview.com/news/moneycontrol:9df6cd39b094b:0-ai-threat-to-indian-it-overblown-growth-revival-in-sight-nomura-picks-tcs-infosys-coforge-upgrades-3-stocks/",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "broker": "JPM",
+   "list": "jpm-europe-software",
+   "sector": "software",
+   "type": "new-first",
+   "ticker": "SAP.DE",
+   "company": "SAP",
+   "from": null,
+   "to": null,
+   "detail": "JPMorgan named SAP its top pick in European software for 2027, ahead of Amadeus, Sage and Temenos.",
+   "sources": [
+    {
+     "label": "finanzen.net",
+     "title": "Aktien von SAP und Co.: JPMorgan nennt Top-Picks für 2027 und sieht Potenzial im Software-Sektor",
+     "url": "https://www.finanzen.net/nachricht/aktien/katalysator-im-januar-aktien-von-sap-und-co-als-jpmorgan-favorit-traegt-die-erholung-den-software-sektor-00-16109326",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "JPMorgan's Top EU Software & IT Stocks for 2027",
+     "url": "https://www.investing.com/news/stock-market-news/jpmorgans-top-eu-software--it-stocks-for-2027-5062304",
+     "date": null,
+     "type": "press"
     }
    ]
   },
@@ -47981,6 +51173,27 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
      "date": "2026-12-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "broker": "JPM",
+   "list": "jpm-europe-software",
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "TEMN.SW",
+   "company": "Temenos",
+   "from": "CHF 90",
+   "to": "CHF 93",
+   "detail": "JPMorgan raised its Temenos target to CHF 93 from CHF 90 and kept Overweight.",
+   "sources": [
+    {
+     "label": "cash.ch",
+     "title": "US-Investmentbank sieht 20 Prozent Aufwärtspotenzial für Genfer Softwarefirma: Aktie sinkt trotzdem",
+     "url": "https://www.cash.ch/news/top-news/us-investmentbank-sieht-20-prozent-aufwartspotenzial-fur-genfer-softwarefirma-aktie-sinkt-trotzdem-989445",
+     "date": null,
      "type": "press"
     }
    ]
@@ -48763,6 +51976,34 @@
    ]
   },
   {
+   "date": "2026-11-24",
+   "broker": "OPCO",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "MRVL",
+   "company": "Marvell",
+   "from": "$425",
+   "to": "$325",
+   "detail": "Oppenheimer cut its Marvell target to $325 from $425.",
+   "sources": [
+    {
+     "label": "TipRanks",
+     "title": "Marvell (MRVL) Stock Forecast & Analyst Price Targets",
+     "url": "https://www.tipranks.com/stocks/mrvl/forecast",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Seeking Alpha via TradingView",
+     "title": "",
+     "url": "https://www.tradingview.com/news/tradingview:18b851818dd01:0-oppenheimer-maintains-marvell-technology-at-outperform-lowers-price-target-to-325-from-425/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-11-23",
    "broker": "MIZ",
    "list": "miz-space",
@@ -49039,6 +52280,27 @@
    "date": "2026-11-23",
    "broker": "CITI",
    "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$225",
+   "to": "$240",
+   "detail": "Citi raised its Nvidia target to $240 from $225.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Wall Street analysts scramble to upgrade Nvidia's stock after Huang's return",
+     "url": "https://www.cnbc.com/2026/11/23/nvidia-has-reinstated-ceo-jensen-huang-analysts-upgraded-the-stock.html",
+     "date": "2026-11-23",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "broker": "CITI",
+   "list": null,
    "type": "target-cut",
    "ticker": "005930.KS",
    "company": "Samsung Electronics",
@@ -49097,27 +52359,6 @@
     }
    ],
    "sector": "internet"
-  },
-  {
-   "date": "2026-11-23",
-   "broker": "CITI",
-   "list": null,
-   "sector": "chips",
-   "type": "target-raised",
-   "ticker": "NVDA",
-   "company": "Nvidia",
-   "from": "$225",
-   "to": "$240",
-   "detail": "Citi raised its Nvidia target to $240 from $225.",
-   "sources": [
-    {
-     "label": "CNBC",
-     "title": "Wall Street analysts scramble to upgrade Nvidia's stock after Huang's return",
-     "url": "https://www.cnbc.com/2026/11/23/nvidia-has-reinstated-ceo-jensen-huang-analysts-upgraded-the-stock.html",
-     "date": "2026-11-23",
-     "type": "press"
-    }
-   ]
   },
   {
    "date": "2026-11-23",
@@ -49560,7 +52801,7 @@
    "sources": [
     {
      "label": "CNBC",
-     "title": "",
+     "title": "Here are Thursday's biggest analyst calls: Nvidia, Anthropic, SpaceX, Apple, Abbott Labs, Box, Strategy & more",
      "url": "https://www.cnbc.com/2026/11/19/thursday-biggest-analyst-calls-like-anthropic.html",
      "date": "2026-11-19",
      "type": "press"
@@ -49732,6 +52973,83 @@
      "url": "https://www.cnbc.com/2026/11/18/analysts-react-to-nvidias-first-earnings-without-ceo-jensen-huang.html",
      "date": "2026-11-18",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "broker": "RJF",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$515",
+   "to": "$350",
+   "detail": "Raymond James cut its Nvidia target to $350 from $515.",
+   "sources": [
+    {
+     "label": "Motley Fool",
+     "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+     "url": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Price Target",
+     "title": "Raymond James Reiterates Strong Buy on NVIDIA, $350 Price Target",
+     "url": "https://price-target.com/2026/12/10/180657/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "broker": "PIPR",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$300",
+   "to": "$230",
+   "detail": "Piper Sandler cut its Nvidia target to $230 from $300.",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "David O'Connor (Piper Sandler) Price Targets & Track Record",
+     "url": "https://price-target.com/analyst/david-oconnor/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "broker": "RBC",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "from": "$330",
+   "to": "$230",
+   "detail": "RBC Capital Markets cut its Nvidia target to $230 from $330.",
+   "sources": [
+    {
+     "label": "BigGo Finance",
+     "title": "RBC's Pajjuri Sees Micron Doubling From Here, Keeps Nvidia Outperform With $230 Target",
+     "url": "https://finance.biggo.com/news/0c888f6e-ebf2-4eee-88e2-b089adb42b23",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Goldesel",
+     "title": "NVIDIA Aktie: KeyBanc stuft nach Huang-Berichten auf Sector Weight ab",
+     "url": "https://goldesel.de/aktien/news/nvidia-aktie-keybanc-stuft-nach-huang-berichten-auf-sector-weight-ab",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -51024,6 +54342,13 @@
     {
      "label": "CNBC",
      "title": "",
+     "url": "https://www.cnbc.com/2026/11/06/biggest-friday-wall-street-analyst-calls-like-nvidia.html",
+     "date": "2026-11-06",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "",
      "url": "https://www.cnbc.com/2026/11/06/apple-is-on-a-tear-but-it-wont-be-for-long-per-daiwa-capital-markets.html",
      "date": "2026-11-06",
      "type": "press"
@@ -51269,6 +54594,76 @@
    ]
   },
   {
+   "date": "2026-11-04",
+   "broker": "STIF",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "AMD",
+   "company": "AMD",
+   "from": "$700",
+   "to": "$725",
+   "detail": "Stifel raised its AMD target to $725 from $700.",
+   "sources": [
+    {
+     "label": "Benzinga",
+     "title": "Advanced Micro Devices (AMD) Stock Price Target 2026 & Analyst Forecast",
+     "url": "https://www.benzinga.com/quote/AMD/price-targets",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Advanced Micro Devices (AMD) Stock Forecast & Analyst Price Targets",
+     "url": "https://www.tipranks.com/stocks/amd/forecast",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "broker": "PIPR",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "AMD",
+   "company": "AMD",
+   "from": "$600",
+   "to": "$650",
+   "detail": "Piper Sandler raised its AMD target to $650 from $600.",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "AMD Stock Forecast 2027: $650 Price Target, 30 Analysts",
+     "url": "https://price-target.com/semiconductors/amd/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "broker": "TRST",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "AMD",
+   "company": "AMD",
+   "from": "$594",
+   "to": "$605",
+   "detail": "Truist Securities raised its AMD target to $605 from $594.",
+   "sources": [
+    {
+     "label": "Price Target",
+     "title": "AMD Stock Forecast 2027: $650 Price Target, 30 Analysts",
+     "url": "https://price-target.com/semiconductors/amd/",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-11-03",
    "broker": "JPM",
    "list": null,
@@ -51412,6 +54807,76 @@
      "url": "https://www.cnbc.com/2026/11/03/palantir-stock-q3-earnings-analyst-ratings.html",
      "date": "2026-11-03",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "broker": "UBS",
+   "list": null,
+   "sector": "hardware",
+   "type": "target-raised",
+   "ticker": "AAPL",
+   "company": "Apple",
+   "from": "$296",
+   "to": "$340",
+   "detail": "UBS raised its Apple target to $340 from $296.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "UBS raises Apple stock price target to $340 on iPhone strength",
+     "url": "https://www.investing.com/news/analyst-ratings/ubs-raises-apple-stock-price-target-to-340-on-iphone-strength-93CH-4993918",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "broker": "BAIRD",
+   "list": null,
+   "sector": "hardware",
+   "type": "target-raised",
+   "ticker": "AAPL",
+   "company": "Apple",
+   "from": "$330",
+   "to": "$340",
+   "detail": "Baird raised its Apple target to $340 from $330.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Baird raises Apple stock price target to $340 on solid results",
+     "url": "https://www.investing.com/news/analyst-ratings/baird-raises-apple-stock-price-target-to-340-on-solid-results-93CH-4993912",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "aktiencheck.de",
+     "title": "Apple Stock Forecast 2027: 22 Price Targets up to $425",
+     "url": "https://aktiencheck.de/en/artikel/apple-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "broker": "COWN",
+   "list": null,
+   "sector": "hardware",
+   "type": "target-cut",
+   "ticker": "AAPL",
+   "company": "Apple",
+   "from": "$400",
+   "to": "$390",
+   "detail": "TD Cowen cut its Apple target to $390 from $400.",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "Apple Stock Forecast 2027: 22 Price Targets up to $425",
+     "url": "https://aktiencheck.de/en/artikel/apple-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },
@@ -52466,6 +55931,48 @@
    ]
   },
   {
+   "date": "2026-10-29",
+   "broker": "UBS",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "from": "$675",
+   "to": "$700",
+   "detail": "UBS raised its Microsoft target to $700 from $675.",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "Microsoft Stock Forecast 2027: 36 Price Targets up to $750",
+     "url": "https://aktiencheck.de/en/artikel/microsoft-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "PIPR",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "from": "$610",
+   "to": "$650",
+   "detail": "Piper Sandler raised its Microsoft target to $650 from $610.",
+   "sources": [
+    {
+     "label": "Stocktwits",
+     "title": "",
+     "url": "https://stocktwits.com/news-articles/markets/equity/microsoft-q1-results-wall-street-bullish-on-azure/cZUQl90R9bn",
+     "date": null,
+     "type": "social"
+    }
+   ]
+  },
+  {
    "date": "2026-10-28",
    "broker": "DAIW",
    "list": null,
@@ -52482,6 +55989,27 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/10/28/big-wall-street-stocks-covered-on-analyst-calls-include-spacex-boeing.html",
      "date": "2026-10-28",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "broker": "CANT",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "from": "$608",
+   "to": "$630",
+   "detail": "Cantor Fitzgerald raised its Microsoft target to $630 from $608.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",
+     "date": "2026-10-29",
      "type": "press"
     }
    ]
@@ -53273,6 +56801,34 @@
      "title": "Arista Networks stock: BNP Paribas raises target for Arista Networks stock to USD 290.00",
      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/arista-networks-stock-bnp-paribas-raises-target-for-arista-networks-stock-to-usd-290-00/70374948",
      "date": "2026-10-14",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-14",
+   "broker": "JEF",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "from": "$575",
+   "to": "$650",
+   "detail": "Jefferies raised its Microsoft target to $650 from $575.",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "Microsoft Stock Forecast 2027: 36 Price Targets up to $750",
+     "url": "https://aktiencheck.de/en/artikel/microsoft-aktie-prognose-2027",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "GuruFocus",
+     "title": "MSFT Maintains Buy Rating by Jefferies -- Price Target Raised to $650",
+     "url": "https://www.gurufocus.com/news/9126124/msft-maintains-buy-rating-by-jefferies-price-target-raised-to-650",
+     "date": null,
      "type": "aggregator"
     }
    ]
