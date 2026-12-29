@@ -45431,6 +45431,27 @@
    "broker": "CANT",
    "list": null,
    "sector": "tech",
+   "type": "target-cut",
+   "ticker": "HUT",
+   "company": "Hut 8",
+   "from": "$143",
+   "to": "$112",
+   "detail": "Cantor Fitzgerald cut its targets on Hut 8 to $112 from $143, Riot to $33 from $36, TeraWulf to $20 from $28 and Core Scientific to $21 from $27, and kept all four among its top picks.",
+   "sources": [
+    {
+     "label": "TokenPost",
+     "title": "Cantor Fitzgerald Names Riot, Hut 8 Among Top 2027 AI Stock Picks",
+     "url": "https://www.tokenpost.com/news/investing/80366",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "broker": "CANT",
+   "list": null,
+   "sector": "tech",
    "type": "target-raised",
    "ticker": "CRWV",
    "company": "CoreWeave",
@@ -45701,6 +45722,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
+     "date": "2026-12-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "broker": "GS",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "0981.HK",
+   "company": "SMIC",
+   "from": "HK$156",
+   "to": "HK$157",
+   "detail": "Goldman Sachs raised its SMIC target to HK$157 from HK$156.",
+   "sources": [
+    {
+     "label": "AASTOCKS",
+     "title": "《大行》高盛微升中芯(00981.HK)目標價至157元 AI需求支撐先進及成熟製程",
+     "url": "https://www.aastocks.com/tc/stocks/news/aafn-news/NOW.1560369/1",
      "date": "2026-12-18",
      "type": "press"
     }
@@ -49138,6 +49180,27 @@
   },
   {
    "date": "2026-12-10",
+   "broker": "MELS",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "from": "$400",
+   "to": "$420",
+   "detail": "Melius raised its Broadcom target to $420 from $400 after the results.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Broadcom stock price target raised to $420 by Melius on AI demand",
+     "url": "https://www.investing.com/news/analyst-ratings/broadcom-stock-price-target-raised-to-420-by-melius-on-ai-demand-93CH-5078869",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
    "broker": "CITI",
    "list": null,
    "type": "target-cut",
@@ -51448,6 +51511,27 @@
   },
   {
    "date": "2026-12-04",
+   "broker": "COWN",
+   "list": null,
+   "sector": "all",
+   "type": "target-raised",
+   "ticker": "HD",
+   "company": "Home Depot",
+   "from": "$410",
+   "to": "$420",
+   "detail": "TD Cowen raised its Home Depot target to $420 from $410 and named it a best idea for 2027.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Home Depot stock price target raised to $420 by TD Cowen on share gains",
+     "url": "https://www.investing.com/news/analyst-ratings/home-depot-stock-price-target-raised-to-420-by-td-cowen-on-share-gains-93CH-5066704",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
    "broker": "DB",
    "list": null,
    "type": "target-cut",
@@ -52407,6 +52491,27 @@
   },
   {
    "date": "2026-12-02",
+   "broker": "BAIRD",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "GOOGL",
+   "company": "Alphabet",
+   "from": "$380",
+   "to": "$383",
+   "detail": "Baird raised its Alphabet target to $383 from $380.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/02/big-wednesday-analyst-calls-like-spacex.html",
+     "date": "2026-12-02",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
    "broker": "CITI",
    "list": null,
    "type": "target-cut",
@@ -53240,6 +53345,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
+     "date": "2026-11-30",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "broker": "CITI",
+   "list": null,
+   "sector": "internet",
+   "type": "target-raised",
+   "ticker": "3690.HK",
+   "company": "Meituan",
+   "from": "HK$120",
+   "to": "HK$121",
+   "detail": "Citi raised its Meituan target to HK$121 from HK$120 after the third-quarter results.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "花旗：維持美團-W(03690)“買入/高風險”評級 目標價121港元 作者 智通財經",
+     "url": "https://hk.investing.com/news/stock-market-news/article-1781394",
      "date": "2026-11-30",
      "type": "press"
     }
@@ -54318,6 +54444,27 @@
   },
   {
    "date": "2026-11-23",
+   "broker": "MS",
+   "list": null,
+   "sector": "memory",
+   "type": "target-cut",
+   "ticker": "SNDK",
+   "company": "Sandisk",
+   "from": "$218.75",
+   "to": "$218",
+   "detail": "Morgan Stanley trimmed its Sandisk target to $218 from $218.75.",
+   "sources": [
+    {
+     "label": "MarketScreener",
+     "title": "Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75",
+     "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-sandisk-to-218-from-218-75-ce7851dad88ff227",
+     "date": "2026-11-23",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
    "broker": "CITI",
    "list": null,
    "type": "target-cut",
@@ -55026,6 +55173,27 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/11/18/top-wednesday-stocks-by-analyst-calls-like-nvidia.html",
      "date": "2026-11-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "broker": "OPCO",
+   "list": null,
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "SMWB",
+   "company": "Similarweb",
+   "from": "$10",
+   "to": "$11",
+   "detail": "Oppenheimer raised its Similarweb target to $11 from $10 and called it its top small software pick.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Oppenheimer names AI-driven software company its top small-cap stock pick",
+     "url": "https://www.investing.com/news/stock-market-news/oppenheimer-names-aidriven-software-company-its-top-smallcap-stock-pick-5037613",
+     "date": null,
      "type": "press"
     }
    ]
@@ -57769,6 +57937,27 @@
   },
   {
    "date": "2026-10-30",
+   "broker": "CITI",
+   "list": null,
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "0522.HK",
+   "company": "ASMPT",
+   "from": "HK$250",
+   "to": "HK$190",
+   "detail": "Citi cut its ASMPT target to HK$190 from HK$250 because shares in the sector are worth a lower multiple of profit.",
+   "sources": [
+    {
+     "label": "Gelonghui",
+     "title": "",
+     "url": "https://m.gelonghui.com/live/2737817",
+     "date": "2026-10-30",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
    "broker": "UBS",
    "list": null,
    "sector": "internet",
@@ -58121,6 +58310,48 @@
      "url": "https://www.tradingview.com/news/tradingview:08300a25b7cfe:0-morgan-stanley-initiates-coverage-of-rubrik-at-overweight-sets-price-target-at-155/",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "HSBC",
+   "list": null,
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "VRT",
+   "company": "Vertiv",
+   "from": "$365",
+   "to": "$336",
+   "detail": "HSBC cut its Vertiv target to $336 from $365.",
+   "sources": [
+    {
+     "label": "Rallies",
+     "title": "HSBC cuts Vertiv Holdings target price to $336 from $365 - VRT News",
+     "url": "https://rallies.ai/news/hsbc-cuts-vertiv-holdings-target-price-to-336-from-365-56ef5647e2ea4051",
+     "date": "2026-10-29",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "broker": "HSBC",
+   "list": null,
+   "sector": "internet",
+   "type": "target-cut",
+   "ticker": "GOOGL",
+   "company": "Alphabet",
+   "from": "$420",
+   "to": "$360",
+   "detail": "HSBC cut its Alphabet target to $360 from $420.",
+   "sources": [
+    {
+     "label": "MarketScreener",
+     "title": "Alphabet Inc.: Target Price Consensus and Analysts Recommendations",
+     "url": "https://www.marketscreener.com/quote/stock/ALPHABET-INC-27547965/consensus/",
+     "date": null,
+     "type": "press"
     }
    ]
   },
@@ -60779,6 +61010,27 @@
      "label": "CNBC",
      "title": "",
      "url": "https://www.cnbc.com/2026/10/01/thursdays-biggest-analyst-calls-on-wall-street.html",
+     "date": "2026-10-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "broker": "BAC",
+   "list": null,
+   "sector": "chips",
+   "type": "target-raised",
+   "ticker": "SNPS",
+   "company": "Synopsys",
+   "from": "$500",
+   "to": "$600",
+   "detail": "BofA raised its Synopsys target to $600 from $500 after the company's investor day.",
+   "sources": [
+    {
+     "label": "24/7 Wall St.",
+     "title": "Synopsys Investor Day Impresses BofA and KeyBanc, Driving Higher Price Targets and Stronger Growth Outlook - 24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/10/01/synopsys-investor-day-impresses-bofa-and-keybanc-driving-higher-price-targets-and-stronger-growth-outlook/",
      "date": "2026-10-01",
      "type": "press"
     }
