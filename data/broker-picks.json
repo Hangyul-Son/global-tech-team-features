@@ -20927,7 +20927,7 @@
    "view": "Deutsche says simply buying the biggest names or general chip exposure no longer captures the AI trade. It favors hardware bottlenecks and software companies that are turning AI agents into revenue.",
    "partial": true,
    "size": null,
-   "strength": "single",
+   "strength": "strong",
    "conflict": "Marvell agreed in November to buy Lumentum in an all-stock deal, so Deutsche's $1,200 target for Lumentum may be stale.",
    "sources": [
     {
@@ -20945,17 +20945,17 @@
      "type": "press"
     },
     {
-     "label": "CNBC",
-     "title": "Marvell Technology could plunge on latest multibillion-dollar acquisition",
-     "url": "https://www.cnbc.com/2026/11/03/acquisition-marvell-lumentum-acquisition-bofa-downgrade.html",
-     "date": "2026-11-03",
+     "label": "cnyes",
+     "title": "德銀點名9大科技股 將領軍下一波AI投資熱潮",
+     "url": "https://news.cnyes.com/news/id/6619912",
+     "date": null,
      "type": "press"
     },
     {
-     "label": "CNBC",
-     "title": "Wednesday's biggest analyst calls: Nvidia, SpaceX, Tesla, CoreWeave, Dell, Hilton, Intel & more",
-     "url": "https://www.cnbc.com/2026/08/12/wednesdays-biggest-analyst-calls-like-nvidia.html",
-     "date": "2026-08-12",
+     "label": "Oninvest",
+     "title": "Meta, ServiceNow, Shopify: Deutsche Bank Recommended Nine IT Stocks for the Fourth Quarter",
+     "url": "https://en.oninvest.com/article/meta-servicenow-shopify-deutsche-bank-recommended-nine-it-stocks-for-the-fourth-quarter",
+     "date": null,
      "type": "press"
     }
    ],
@@ -21452,7 +21452,7 @@
      "previousTarget": 18,
      "targetDate": "2026-12-04",
      "analyst": "Robert Sanders",
-     "reason": null,
+     "reason": "Deutsche Bank sees the company's work with Samsung Display on microLED, a technology built on tiny light-emitting diodes, as an extra source of growth.",
      "sources": [
       {
        "label": "Investing.com",
@@ -21462,17 +21462,17 @@
        "type": "press"
       },
       {
+       "label": "Goldesel",
+       "title": "ams-OSRAM Aktie: Deutsche Bank hebt auf Kaufen an und erhöht Kursziel",
+       "url": "https://goldesel.de/aktien/news/ams-osram-aktie-deutsche-bank-hebt-auf-kaufen-an-und-erhoht-kursziel",
+       "date": "2026-12-04",
+       "type": "aggregator"
+      },
+      {
        "label": "Futu News",
        "title": "Deutsche Bank—2027 Outlook for European Semiconductor Technology Hardware: A Year of \"Clearing Backlogs\"",
        "url": "https://news.futunn.com/en/post/1006620320/deutsche-bank-2027-outlook-for-european-semiconductor-technology-hardware-a",
        "date": "2026-12-07",
-       "type": "aggregator"
-      },
-      {
-       "label": "Longbridge",
-       "title": "Deutsche Bank Cuts Price Targets for Eight European Semiconductor Stocks",
-       "url": "https://longbridge.com/en/news/307751159",
-       "date": null,
        "type": "aggregator"
       }
      ]
@@ -27509,7 +27509,7 @@
      "previousTarget": 3615,
      "targetDate": "2026-10-16",
      "analyst": null,
-     "reason": null,
+     "reason": "Nomura thinks TSMC may raise its chip-making prices again in mid-2027, and sees its AI chip revenue growing 70% in 2027 and 46% in 2028.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -27520,9 +27520,9 @@
       },
       {
        "label": "Commercial Times",
-       "title": "迎戰2027 野村喊買14檔科技股",
-       "url": "https://www.ctee.com.tw/news/20261202700084-430201",
-       "date": "2026-12-02",
+       "title": "台積2027年有望二度調漲代工費 野村：明後年AI半導體營收皆呈雙位數年增",
+       "url": "https://www.ctee.com.tw/news/20261207700053-430201",
+       "date": "2026-12-07",
        "type": "press"
       },
       {
@@ -27982,7 +27982,7 @@
      "previousTarget": 3615,
      "targetDate": "2026-10-16",
      "analyst": null,
-     "reason": null,
+     "reason": "Nomura thinks TSMC may raise its chip-making prices again in mid-2027, and sees its AI chip revenue growing 70% in 2027 and 46% in 2028.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -27992,10 +27992,10 @@
        "type": "press"
       },
       {
-       "label": "Sina Finance",
-       "title": "野村：2027财年亚洲AI供应链维持中性立场，波动加剧下主张更均衡配置",
-       "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-04/doc-inkayizm5725449.shtml",
-       "date": "2026-12-04",
+       "label": "Commercial Times",
+       "title": "台積2027年有望二度調漲代工費 野村：明後年AI半導體營收皆呈雙位數年增",
+       "url": "https://www.ctee.com.tw/news/20261207700053-430201",
+       "date": "2026-12-07",
        "type": "press"
       },
       {
@@ -28753,7 +28753,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-02",
      "analyst": null,
-     "reason": null,
+     "reason": "Nomura raised its 2026 to 2028 sales forecasts by 7-11%, expecting faster, higher-end optical modules, the parts that send data as light, to contribute more.",
      "sources": [
       {
        "label": "Tencent News",
@@ -28965,8 +28965,15 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": null,
+     "reason": "Nomura calculated that Infosys was trading about 37% below its own five-year average valuation, measured as share price against forecast earnings.",
      "sources": [
+      {
+       "label": "Equentis",
+       "title": "IT Stocks in Focus: Nomura Raises Targets on 8 Shares, Including TCS, Infosys and HCLTech; Sees Up to 106% Upside - Best Stock Market Blogs & Investment Insights",
+       "url": "https://www.equentis.com/blog/it-stocks-in-focus-nomura-raises-targets-on-8-shares-including-tcs-infosys-and-hcltech-sees-up-to-106-upside/",
+       "date": "2026-11-30",
+       "type": "press"
+      },
       {
        "label": "Sina Finance",
        "title": "野村：2027财年亚洲AI供应链维持中性立场，波动加剧下主张更均衡配置",
@@ -28980,13 +28987,6 @@
        "url": "https://www.indiaipo.in/news/detail/tcs-infy-to-sagility-nomura-lists-11-it-stocks-with-12-to-42-upside-potential",
        "date": null,
        "type": "press"
-      },
-      {
-       "label": "Futu News",
-       "title": "Nomura maintains a neutral stance on the Asian AI supply chain for fiscal year 2027, advocating for more balanced allocation amid heightened volatility.",
-       "url": "https://news.futunn.com/en/post/1006500009/nomura-maintains-a-neutral-stance-on-the-asian-ai-supply",
-       "date": "2026-12-04",
-       "type": "aggregator"
       }
      ],
      "targetAbout": true
@@ -29235,8 +29235,30 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": null,
-     "sources": [],
+     "reason": "Nomura calculated that TCS was trading about 37% below its own five-year average valuation, measured as share price against forecast earnings.",
+     "sources": [
+      {
+       "label": "Equentis",
+       "title": "IT Stocks in Focus: Nomura Raises Targets on 8 Shares, Including TCS, Infosys and HCLTech; Sees Up to 106% Upside - Best Stock Market Blogs & Investment Insights",
+       "url": "https://www.equentis.com/blog/it-stocks-in-focus-nomura-raises-targets-on-8-shares-including-tcs-infosys-and-hcltech-sees-up-to-106-upside/",
+       "date": "2026-11-30",
+       "type": "press"
+      },
+      {
+       "label": "IndiaIPO",
+       "title": "TCS, Infy to Sagility: Nomura lists 11 IT stocks with 12% to 42% upside potential",
+       "url": "https://www.indiaipo.in/news/detail/tcs-infy-to-sagility-nomura-lists-11-it-stocks-with-12-to-42-upside-potential",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Moneycontrol via TradingView",
+       "title": "AI threat to Indian IT overblown, growth revival in sight; Nomura picks TCS, Infosys, Coforge, upgrades 3 stocks",
+       "url": "https://www.tradingview.com/news/moneycontrol:9df6cd39b094b:0-ai-threat-to-indian-it-overblown-growth-revival-in-sight-nomura-picks-tcs-infosys-coforge-upgrades-3-stocks/",
+       "date": null,
+       "type": "aggregator"
+      }
+     ],
      "targetAbout": true
     },
     {
@@ -29249,8 +29271,30 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": null,
-     "sources": [],
+     "reason": "Nomura calculated that Infosys was trading about 37% below its own five-year average valuation, measured as share price against forecast earnings.",
+     "sources": [
+      {
+       "label": "Equentis",
+       "title": "IT Stocks in Focus: Nomura Raises Targets on 8 Shares, Including TCS, Infosys and HCLTech; Sees Up to 106% Upside - Best Stock Market Blogs & Investment Insights",
+       "url": "https://www.equentis.com/blog/it-stocks-in-focus-nomura-raises-targets-on-8-shares-including-tcs-infosys-and-hcltech-sees-up-to-106-upside/",
+       "date": "2026-11-30",
+       "type": "press"
+      },
+      {
+       "label": "IndiaIPO",
+       "title": "TCS, Infy to Sagility: Nomura lists 11 IT stocks with 12% to 42% upside potential",
+       "url": "https://www.indiaipo.in/news/detail/tcs-infy-to-sagility-nomura-lists-11-it-stocks-with-12-to-42-upside-potential",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Moneycontrol via TradingView",
+       "title": "AI threat to Indian IT overblown, growth revival in sight; Nomura picks TCS, Infosys, Coforge, upgrades 3 stocks",
+       "url": "https://www.tradingview.com/news/moneycontrol:9df6cd39b094b:0-ai-threat-to-indian-it-overblown-growth-revival-in-sight-nomura-picks-tcs-infosys-coforge-upgrades-3-stocks/",
+       "date": null,
+       "type": "aggregator"
+      }
+     ],
      "targetAbout": true
     },
     {
@@ -29303,7 +29347,7 @@
    "title": "Indian IT services",
    "sector": "tech",
    "minor": true,
-   "strength": "single",
+   "strength": "strong",
    "date": "2026-12-01",
    "about": true
   },
@@ -29354,13 +29398,20 @@
      "previousTarget": null,
      "targetDate": "2026-11-02",
      "analyst": null,
-     "reason": null,
+     "reason": "Nomura raised its 2026 to 2028 sales forecasts by 7-11%, expecting faster, higher-end optical modules, the parts that send data as light, to contribute more.",
      "sources": [
       {
        "label": "Tencent News",
        "title": "",
        "url": "https://news.qq.com/rain/a/20261104A055KE00",
        "date": "2026-11-04",
+       "type": "press"
+      },
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》野村降中際旭創(03308.HK)目標價至1,387元 行業上升周期未受市場動盪影響",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1552488/latest-news",
+       "date": null,
        "type": "press"
       },
       {

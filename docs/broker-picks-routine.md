@@ -17,10 +17,10 @@ The rule the owner set: **the lists stay as they are until a broker changes some
 3. **Reasons.** The broker's own argument for that stock, in our words, in one or two short sentences. How the target is worked out, how far the shares fell, or "it is the top pick" is not a reason. Nor is one line that would fit every name on the list: put that in `view`. No reason reported: leave it empty.
 4. **Sources.** Every list needs at least one public `https` link that shows it. Types: `broker` (the broker's own page), `press`, `aggregator`, `social`.
 5. **Strength.** `strong`: the broker itself, a major outlet, or two separate press reports. `single`: one credible report. The same article on two sites is one report: label the copy "Seeking Alpha via TradingView", so the check command can tell. `weak`: only blogs or social posts; the page draws a dotted border. The check command refuses a label the sources do not support.
-6. **Disagreements** go in `conflict`, in one sentence. Prefer the newer report, then the one closest to the broker's note.
+6. **Disagreements** go in `conflict`, in one or two sentences. The page prints them after "Note:", so the field also holds any other caveat a reader needs before quoting the list. Prefer the newer report, then the one closest to the broker's note.
 7. **What is missing stays missing.** An empty field is shown as "Not reported". Nothing is guessed, and a list known only in part is marked `partial`, with `size` when the broker gave the full number.
 8. **Days.** Use the day the broker acted, not the day an article appeared (see the note on CNBC dates below). If no report shows the exact day, give the best estimate and mark it: `"about": true` on a list or a further target, `"targetAbout": true` on a pick. The page then prints "about 20 Oct".
-9. **A repeat is not a change.** Round-ups restate old calls. Log a change only when a report says the rating, target or list moved, and on the day it moved.
+9. **A repeat is not a change.** Round-ups restate old calls. Log a change only when a report says the rating, target or list moved, and on the day it moved. Give each broker's move its own entry: when three or more brokers move one stock's target on one day, the page folds them into one row by itself.
 
 **Optional fields.** On a list: `minor` (true: shown closed, under "smaller lists"; use it for European, older, one-stock and thinly sourced lists), `about`, `analysts`, `view`, `conflict`, `leftOut` (names a reader would expect, with the reason they are missing). On a pick: `firstIn`, `since` (the day it was named, when that differs from the list's), `targetAbout`, `previousTarget`, `analyst`, `sources`. On a log entry: `sector`, which is required when the entry belongs to no list.
 
@@ -29,6 +29,8 @@ The rule the owner set: **the lists stay as they are until a broker changes some
 **Analysts.** A list's `analysts` are the people who wrote the list. A pick's `analyst` is filled only when a report ties that person to the stock, often because the target came from a separate note. The page never lends one to the other.
 
 **Further targets** (`targets`) hold a broker's newest target on a stock that is not on one of its lists, for the starred coverage companies and for stocks another broker has on a list. A number that is on a list stays there; the check command refuses a second copy.
+
+**One company, two codes.** A stock listed twice (TSMC in Taipei and New York, say) goes into `SAME_COMPANY` in both `js/broker-picks-core.js` and `scripts/broker_picks.py`, so that By stock shows it once. A test checks that the two agree.
 
 **Not used:** broker PDFs that were not published, paid terminal data, and sites whose terms forbid automated collection (Stock Analysis is blocked by the check command). x.com is never opened; its posts are read only as far as a search engine shows them.
 
