@@ -9640,7 +9640,7 @@
      "target": 630,
      "currency": "USD",
      "previousTarget": 600,
-     "targetDate": "2026-10-29",
+     "targetDate": "2026-11-20",
      "analyst": "Tal Liani",
      "reason": "Its integrated AI products for companies give it the best chance to earn money from AI.",
      "sources": [
@@ -9649,6 +9649,13 @@
        "title": "",
        "url": "https://www.cnbc.com/2026/10/29/thursday-biggest-analyst-calls-like-anthropic.html",
        "date": "2026-10-29",
+       "type": "press"
+      },
+      {
+       "label": "Proactive Investors",
+       "title": "",
+       "url": "https://proactiveinvestors.com/companies/news/1102206",
+       "date": "2026-11-20",
        "type": "press"
       }
      ]
@@ -52118,6 +52125,13 @@
      "title": "",
      "url": "https://www.cnbc.com/2026/10/29/thursday-biggest-analyst-calls-like-anthropic.html",
      "date": "2026-10-29",
+     "type": "press"
+    },
+    {
+     "label": "Proactive Investors",
+     "title": "",
+     "url": "https://proactiveinvestors.com/companies/news/1102206",
+     "date": "2026-11-20",
      "type": "press"
     }
    ]
