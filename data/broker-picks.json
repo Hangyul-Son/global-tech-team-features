@@ -1361,7 +1361,7 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "No order was given.",
+   "orderNote": "Most reports give no order. BigGo Finance says Dell is the top choice overall.",
    "analysts": [],
    "date": "2026-08-13",
    "dateBasis": "article",
@@ -7257,10 +7257,10 @@
    "date": "2026-12-14",
    "dateBasis": "note",
    "view": "A barbell for 2027: growth through AI supply-chain and healthcare innovation names, defense through high-dividend stocks.",
-   "partial": true,
+   "partial": false,
    "size": 10,
    "strength": "strong",
-   "conflict": "The tenth name is Hengli Heavy Industry; no stock code was reported. Reports date the update 14 or 15 December, and most targets were not reported.",
+   "conflict": "Reports date the update 14 or 15 December, and most targets were not reported.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -7478,7 +7478,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-25",
      "analyst": null,
-     "reason": "Seen building the next growth cycle in life insurance.",
+     "reason": "Seen building the next growth cycle in life insurance. Management expects sales growth to return to 24% in 2027, and the dividend yield is about 8%.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -7514,7 +7514,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "A leader in targeted cancer drugs (ADCs) in mainland China. JPMorgan sees sales growing 71% a year and profit 127% a year from 2026 to 2028.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -7584,7 +7584,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": null,
+     "reason": "Higher power prices, wider use of price-guarantee contracts and new units should support 2027 earnings.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -7608,6 +7608,27 @@
        "type": "aggregator"
       }
      ]
+    },
+    {
+     "rank": null,
+     "ticker": "603268.SS",
+     "company": "Hengli Heavy Industry (Songfa)",
+     "rating": "Overweight",
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》摩通更新2027年高度確信10大中國選股 新增宏發科技(600885.SH) 剔除建行(00939.HK)",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1559660/latest-news",
+       "date": null,
+       "type": "press"
+      }
+     ]
     }
    ],
    "leftOut": [
@@ -7615,6 +7636,56 @@
      "ticker": "0939.HK",
      "company": "China Construction Bank",
      "note": "Dropped on 14 December to make room for Hongfa."
+    },
+    {
+     "ticker": "1658.HK",
+     "company": "Postal Savings Bank of China",
+     "note": "Added to the ten least favored names on 14 December for weaker profit growth than other state banks."
+    },
+    {
+     "ticker": "300124.SZ",
+     "company": "Shenzhen Inovance",
+     "note": "Added to the ten least favored names on 14 December as factory-automation orders slow and cash flow worsens."
+    },
+    {
+     "ticker": "1211.HK",
+     "company": "BYD",
+     "note": "Among JPMorgan's ten least favored China names."
+    },
+    {
+     "ticker": "300782.SZ",
+     "company": "Maxscend",
+     "note": "Among JPMorgan's ten least favored China names."
+    },
+    {
+     "ticker": "603486.SS",
+     "company": "Ecovacs",
+     "note": "Among JPMorgan's ten least favored China names."
+    },
+    {
+     "ticker": "601012.SS",
+     "company": "LONGi",
+     "note": "Among JPMorgan's ten least favored China names."
+    },
+    {
+     "ticker": "1876.HK",
+     "company": "Budweiser APAC",
+     "note": "Among JPMorgan's ten least favored China names."
+    },
+    {
+     "ticker": "0358.HK",
+     "company": "Jiangxi Copper",
+     "note": "Among JPMorgan's ten least favored China names."
+    },
+    {
+     "ticker": "9696.HK",
+     "company": "Tianqi Lithium",
+     "note": "Among JPMorgan's ten least favored China names."
+    },
+    {
+     "ticker": "2202.HK",
+     "company": "China Vanke",
+     "note": "Among JPMorgan's ten least favored China names."
     }
    ],
    "minor": true
@@ -15272,7 +15343,7 @@
      "rating": "Outperform",
      "target": 225,
      "currency": "USD",
-     "previousTarget": null,
+     "previousTarget": 250,
      "targetDate": "2026-12-21",
      "analyst": "Stacy Rasgon",
      "reason": "Easy year-on-year comparisons should help its growth.",
@@ -15285,10 +15356,10 @@
        "type": "press"
       },
       {
-       "label": "10jqka",
-       "title": "半导体设备支出周期还没完！伯恩斯坦上调2026-2028年WFE预测，预计2029年继续增长",
-       "url": "https://news.10jqka.com.cn/20261117/c681924256.shtml",
-       "date": "2026-11-17",
+       "label": "BigGo Finance",
+       "title": "Bernstein Lifts Wafer-Fab Equipment Forecast to $279 Billion for 2028, Names Top Chip-Tool Picks",
+       "url": "https://finance.biggo.com/news/09340d1a-944e-450f-8202-c68817285624",
+       "date": null,
        "type": "aggregator"
       },
       {
@@ -21619,10 +21690,10 @@
    "date": "2026-11-24",
    "dateBasis": "article",
    "view": "Prefers mainland A-shares to Hong Kong-listed Chinese stocks, and homegrown technology to internet companies, a sector it cut to Underweight.",
-   "partial": true,
+   "partial": false,
    "size": 14,
    "strength": "single",
-   "conflict": "Reports do not say which share class applies for Bank of China, Sinopec and China Shenhua, so Hong Kong codes are shown. Zijin could belong to the bank's separate A-share list. Cambricon's target rests on one report; the note is dated 3 December.",
+   "conflict": "Zijin could belong to the bank's separate A-share list. Cambricon's target rests on one report; the note is dated 3 December.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -21840,7 +21911,7 @@
     },
     {
      "rank": null,
-     "ticker": "600276.SS",
+     "ticker": "1276.HK",
      "company": "Hengrui Pharmaceuticals",
      "rating": "Overweight",
      "target": null,
@@ -22042,6 +22113,27 @@
       }
      ],
      "targetAbout": true
+    },
+    {
+     "rank": null,
+     "ticker": "1972.HK",
+     "company": "Swire Properties",
+     "rating": "Overweight",
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》大摩：維持內地科技自主「增持」看法 中港焦點股名單加入寒武紀(688256.SH)剔出阿里(BABA.US)",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1556243/latest-news",
+       "date": "2026-11-24",
+       "type": "press"
+      }
+     ]
     }
    ],
    "leftOut": [
@@ -24939,10 +25031,10 @@
    "date": "2026-11-23",
    "dateBasis": "article",
    "view": "UBS sees better risk and reward for Chinese shares in 2027 after an 18% fall in MSCI China this year. It pairs AI hardware with banks and selected internet stocks, and likes carmakers and consumer names least.",
-   "partial": true,
+   "partial": false,
    "size": 16,
    "strength": "single",
-   "conflict": "Only 12 of the 16 names were reported. A mid-November table still showed CATL at RMB 520 and Tencent at HK$742.60; tables from late November show RMB 400 and about HK$660. The Shengyi target is from a mid-November report.",
+   "conflict": "The 23 November table still showed Tencent at HK$742.60, although UBS had cut it to HK$660 four days earlier. The newer number is shown.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -25095,11 +25187,18 @@
      "rating": "Buy",
      "target": 400,
      "currency": "CNY",
-     "previousTarget": null,
-     "targetDate": "2026-11-23",
+     "previousTarget": 520,
+     "targetDate": "2026-11-30",
      "analyst": null,
      "reason": "The world leader in car batteries, with clear advantages in its expansion abroad.",
      "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》瑞銀：中國股市2027年風險回報改善 維持杠鈴策略看好AI硬件及銀行股 恒指明年底目標26,000點",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1554996/latest-news",
+       "date": "2026-11-23",
+       "type": "press"
+      },
       {
        "label": "moomoo",
        "title": "《大行》瑞銀：國務院強化國家隊穩定市場角色 偏好A股、國產算力及科創50",
@@ -25111,13 +25210,6 @@
        "label": "Futu News",
        "title": "2027 Outlook: Improved Risk-Reward Profile Following Share Price Reset",
        "url": "https://news.futunn.com/en/post/1005582909/2027-outlook-improved-risk-reward-profile-following-share-price-reset",
-       "date": null,
-       "type": "aggregator"
-      },
-      {
-       "label": "Futu News",
-       "title": "Major Brokerage: UBS Group, risk-reward profile of Chinese equities",
-       "url": "https://news.futunn.com/en/post/1004710323/major-brokerage-ubs-group-risk-reward-profile-of-chinese-equities",
        "date": null,
        "type": "aggregator"
       }
@@ -25132,10 +25224,17 @@
      "target": 209,
      "currency": "CNY",
      "previousTarget": null,
-     "targetDate": "2026-11-17",
+     "targetDate": "2026-11-23",
      "analyst": null,
      "reason": "Demand for the materials used in AI hardware is growing fast.",
      "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》瑞銀：中國股市2027年風險回報改善 維持杠鈴策略看好AI硬件及銀行股 恒指明年底目標26,000點",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1554996/latest-news",
+       "date": "2026-11-23",
+       "type": "press"
+      },
       {
        "label": "Futu News",
        "title": "2027 Outlook: Improved Risk-Reward Profile Following Share Price Reset",
@@ -25150,8 +25249,7 @@
        "date": null,
        "type": "aggregator"
       }
-     ],
-     "targetAbout": true
+     ]
     },
     {
      "rank": null,
@@ -25242,14 +25340,21 @@
      "rank": null,
      "ticker": "600919.SS",
      "company": "Bank of Jiangsu",
-     "rating": null,
-     "target": null,
-     "currency": null,
+     "rating": "Buy",
+     "target": 14,
+     "currency": "CNY",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-11-23",
      "analyst": null,
      "reason": "Banks are the defensive half of UBS's strategy.",
      "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》瑞銀：中國股市2027年風險回報改善 維持杠鈴策略看好AI硬件及銀行股 恒指明年底目標26,000點",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1554996/latest-news",
+       "date": "2026-11-23",
+       "type": "press"
+      },
       {
        "label": "Futu News",
        "title": "2027 Outlook: Improved Risk-Reward Profile Following Share Price Reset",
@@ -25261,13 +25366,13 @@
     },
     {
      "rank": null,
-     "ticker": "6160.HK",
+     "ticker": "ONC",
      "company": "BeOne Medicines (formerly BeiGene)",
-     "rating": null,
-     "target": null,
-     "currency": null,
+     "rating": "Buy",
+     "target": 529,
+     "currency": "USD",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-11-23",
      "analyst": null,
      "reason": "Its innovative drugs are winning markets abroad.",
      "sources": [
@@ -25315,6 +25420,90 @@
       }
      ],
      "targetAbout": true
+    },
+    {
+     "rank": null,
+     "ticker": "688825.SS",
+     "company": "Changxin Memory (CXMT)",
+     "rating": "Buy",
+     "target": 76,
+     "currency": "CNY",
+     "previousTarget": 70,
+     "targetDate": "2026-11-23",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》瑞銀：中國股市2027年風險回報改善 維持杠鈴策略看好AI硬件及銀行股 恒指明年底目標26,000點",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1554996/latest-news",
+       "date": "2026-11-23",
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "0883.HK",
+     "company": "CNOOC",
+     "rating": "Buy",
+     "target": 34.3,
+     "currency": "HKD",
+     "previousTarget": null,
+     "targetDate": "2026-11-23",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》瑞銀：中國股市2027年風險回報改善 維持杠鈴策略看好AI硬件及銀行股 恒指明年底目標26,000點",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1554996/latest-news",
+       "date": "2026-11-23",
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "2259.HK",
+     "company": "Zijin Gold International",
+     "rating": "Buy",
+     "target": 195.9,
+     "currency": "HKD",
+     "previousTarget": null,
+     "targetDate": "2026-11-23",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》瑞銀：中國股市2027年風險回報改善 維持杠鈴策略看好AI硬件及銀行股 恒指明年底目標26,000點",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1554996/latest-news",
+       "date": "2026-11-23",
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "002850.SZ",
+     "company": "Kedali",
+     "rating": "Buy",
+     "target": 255,
+     "currency": "CNY",
+     "previousTarget": null,
+     "targetDate": "2026-11-23",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》瑞銀：中國股市2027年風險回報改善 維持杠鈴策略看好AI硬件及銀行股 恒指明年底目標26,000點",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1554996/latest-news",
+       "date": "2026-11-23",
+       "type": "press"
+      }
+     ]
     }
    ],
    "leftOut": [
@@ -29049,10 +29238,10 @@
    "date": "2026-11-30",
    "dateBasis": "article",
    "view": "HSBC expects mainland shares to bottom and rebound in 2027, with end-2027 targets of 4,000 for the Shanghai Composite and 4,600 for the CSI 300. It raised financials to Overweight and cut IT to Neutral.",
-   "partial": true,
-   "size": null,
+   "partial": false,
+   "size": 12,
    "strength": "single",
-   "conflict": "Reports show only part of the list. It came out in the week of 30 November; the exact day was not given.",
+   "conflict": "It came out in the week of 30 November; the exact day was not given.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -29167,13 +29356,126 @@
      "ticker": "601838.SS",
      "company": "Bank of Chengdu",
      "rating": "Buy",
-     "target": null,
-     "currency": null,
+     "target": 24.4,
+     "currency": "CNY",
      "previousTarget": null,
-     "targetDate": null,
+     "targetDate": "2026-11-30",
+     "analyst": null,
+     "reason": "HSBC prefers Chinese banks and raised financials to Overweight.",
+     "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》滙研：明年中國股市有望見底回升 指數目標有15%至24%上行空間",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1557199/latest-news",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "000429.SZ",
+     "company": "Guangdong Provincial Expressway",
+     "rating": "Buy",
+     "target": 15.5,
+     "currency": "CNY",
+     "previousTarget": null,
+     "targetDate": "2026-11-30",
+     "analyst": null,
+     "reason": "Expressways are one of the sectors HSBC prefers.",
+     "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》滙研：明年中國股市有望見底回升 指數目標有15%至24%上行空間",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1557199/latest-news",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "2269.HK",
+     "company": "WuXi Biologics",
+     "rating": "Buy",
+     "target": 64.6,
+     "currency": "HKD",
+     "previousTarget": null,
+     "targetDate": "2026-11-30",
      "analyst": null,
      "reason": null,
-     "sources": []
+     "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》滙研：明年中國股市有望見底回升 指數目標有15%至24%上行空間",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1557199/latest-news",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "603268.SS",
+     "company": "Hengli Heavy Industry (Songfa)",
+     "rating": "Buy",
+     "target": 274,
+     "currency": "CNY",
+     "previousTarget": null,
+     "targetDate": "2026-11-30",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》滙研：明年中國股市有望見底回升 指數目標有15%至24%上行空間",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1557199/latest-news",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "002714.SZ",
+     "company": "Muyuan Foods",
+     "rating": "Buy",
+     "target": 53.3,
+     "currency": "CNY",
+     "previousTarget": null,
+     "targetDate": "2026-11-30",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》滙研：明年中國股市有望見底回升 指數目標有15%至24%上行空間",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1557199/latest-news",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "600096.SS",
+     "company": "Yuntianhua",
+     "rating": "Buy",
+     "target": 43.9,
+     "currency": "CNY",
+     "previousTarget": null,
+     "targetDate": "2026-11-30",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "AASTOCKS",
+       "title": "《大行》滙研：明年中國股市有望見底回升 指數目標有15%至24%上行空間",
+       "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1557199/latest-news",
+       "date": null,
+       "type": "press"
+      }
+     ]
     }
    ],
    "leftOut": [],
@@ -45886,26 +46188,6 @@
   {
    "ticker": "688825.SS",
    "company": "Changxin Memory (CXMT)",
-   "broker": "UBS",
-   "analyst": null,
-   "rating": "Buy",
-   "target": 70,
-   "currency": "CNY",
-   "previousTarget": null,
-   "date": "2026-08-07",
-   "sources": [
-    {
-     "label": "Wallstreetcn",
-     "title": "目标价70元!瑞银首次覆盖长鑫科技:超级周期+本土刚需,利润率有望迎来“戴维斯双击”",
-     "url": "https://wallstreetcn.com/articles/3778957",
-     "date": "2026-08-07",
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "ticker": "688825.SS",
-   "company": "Changxin Memory (CXMT)",
    "broker": "HSBC",
    "analyst": null,
    "rating": "Buy",
@@ -61216,6 +61498,34 @@
    ]
   },
   {
+   "date": "2026-11-30",
+   "broker": "UBS",
+   "list": "ubs-china-portfolio",
+   "sector": "all",
+   "type": "target-cut",
+   "ticker": "300750.SZ",
+   "company": "CATL",
+   "from": "RMB 520",
+   "to": "RMB 400",
+   "detail": "UBS showed CATL at RMB 400 in its 30 November table, down from RMB 520 a week earlier, and kept Buy.",
+   "sources": [
+    {
+     "label": "AASTOCKS",
+     "title": "《大行》瑞銀：中國股市2027年風險回報改善 維持杠鈴策略看好AI硬件及銀行股 恒指明年底目標26,000點",
+     "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1554996/latest-news",
+     "date": "2026-11-23",
+     "type": "press"
+    },
+    {
+     "label": "moomoo",
+     "title": "《大行》瑞銀：國務院強化國家隊穩定市場角色 偏好A股、國產算力及科創50",
+     "url": "https://www.moomoo.com/hant/news/post/1006125262",
+     "date": "2026-11-30",
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "broker": "MS",
    "list": "ms-japan-components",
@@ -63704,6 +64014,27 @@
      "url": "https://www.cnbc.com/2026/10/29/alphabet-q3-earnings-analyst-reaction.html",
      "date": "2026-10-29",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "broker": "BERN",
+   "list": "bern-us-equipment",
+   "sector": "equipment",
+   "type": "target-cut",
+   "ticker": "KLAC",
+   "company": "KLA",
+   "from": "$250",
+   "to": "$225",
+   "detail": "Bernstein cut its KLA target to $225 from $250 and kept Outperform.",
+   "sources": [
+    {
+     "label": "BigGo Finance",
+     "title": "Bernstein Lifts Wafer-Fab Equipment Forecast to $279 Billion for 2028, Names Top Chip-Tool Picks",
+     "url": "https://finance.biggo.com/news/09340d1a-944e-450f-8202-c68817285624",
+     "date": null,
+     "type": "aggregator"
     }
    ]
   },

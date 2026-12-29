@@ -45,7 +45,10 @@ Search results lead to most changes. These pages gather many of them in one plac
 
 **CNBC dates.** A page named `stock-market-today-live-updates` carries the evening before the trading day it covers: the one filed under 13 December is about Monday 14 December. The daily analyst-call pages and `stocks-moving-the-most-today` carry the day itself.
 
-The sources below gave the most this year. Most of them refuse automated reads, so reach them through search results (`site:` or the name in the query) unless the page opens normally.
+The sources below gave the most this year. Search results shorten what an article says, and full tables often hold names and targets the summary left out, so open the article itself where the site allows it.
+
+- **These open from the cloud:** Commercial Times, Economic Daily News (`money.udn.com`), Anue (`news.cnyes.com`), TechNews, AASTOCKS, BigGo Finance and `www.hansbiz.co.kr`. Read single articles, one at a time per site, after checking the site's `robots.txt`. If the page reader cannot reach one of them, fetch the article with `curl`.
+- **These refuse automated reads:** Investing.com, Yahoo Finance, Futu, moomoo, Longbridge and aktiencheck.de. Reach them through search results (`site:` or the name in the query), and do not try to get around a refusal.
 
 | Market | Source | Good for |
 | --- | --- | --- |

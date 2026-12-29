@@ -37,7 +37,8 @@ SYMBOL = {'USD': '$', 'TWD': 'NT$', 'KRW': '₩', 'HKD': 'HK$', 'JPY': '¥', 'EU
 # One company, several listings. Keep in step with SAME_COMPANY in js/broker-picks-core.js.
 SAME_COMPANY = {
     '2330.TW': 'TSM', 'GOOG': 'GOOGL', '9988.HK': 'BABA', '9888.HK': 'BIDU', '9961.HK': 'TCOM',
-    'TCEHY': '0700.HK', 'NTES': '9999.HK', 'ASML.AS': 'ASML', 'SAP.DE': 'SAP', '3308.HK': '300308.SZ', 'FOX': 'FOXA',
+    'TCEHY': '0700.HK', 'NTES': '9999.HK', 'ASML.AS': 'ASML', 'SAP.DE': 'SAP', '3308.HK': '300308.SZ', '3750.HK': '300750.SZ',
+    'FOX': 'FOXA',
 }
 # Outlets whose own report is enough on its own to call a list well sourced.
 MAJOR_HOSTS = ('cnbc.com', 'reuters.com', 'bloomberg.com', 'barrons.com', 'marketwatch.com', 'wsj.com', 'ft.com', 'nikkei.com', 'yna.co.kr', 'businessinsider.com')
