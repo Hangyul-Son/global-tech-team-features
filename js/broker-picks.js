@@ -7,11 +7,13 @@
   const VIEWS = ['brokers', 'stocks', 'changes'];
   const TITLES = { brokers: 'By broker', stocks: 'By stock', changes: 'Changes' };
   const NOTES = {
-    brokers: 'Numbers show the order the broker itself gave. Click a stock to see every broker’s view of it. Dotted border: only blogs or social posts so far.',
+    brokers: 'Numbers show the order the broker itself gave. Click a stock to see every broker’s view of it, or Reasons for the broker’s argument and the source.',
     stocks: 'Sorted by how many brokers prefer the stock. Targets are each broker’s newest, and include brokers that rate the stock without preferring it.',
     changes: 'Every change since tracking began, newest first. The oldest entries were collected when the page was set up.',
   };
   const RECENT_DAYS = 14;
+  const LONG_LIST = 12; // a list with more names than this shows the first ten and a button for the rest
+  const FIRST_ROWS = 60; // long tables start with this many rows and a button for the rest
   const remember = {
     get(key) { try { return localStorage.getItem(key); } catch { return null; } },
     set(key, value) { try { localStorage.setItem(key, value); } catch { /* private mode: works for this visit only */ } },
@@ -20,6 +22,7 @@
   let data = null;
   let view = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'brokers';
   let openReasons = remember.get('globalTech.picks.reasons') === 'open';
+  const fullTables = new Set(); // views whose long table has been opened in full
 
   // ---- small pieces ----
   const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -43,6 +46,8 @@
     return `<b class="target">${escape(Core.money(target, currency))}</b>${moved ? `<small class="${target > previous ? 'up' : 'down'}">from ${escape(Core.money(previous, currency))}</small>` : ''}`;
   }
   const rankMark = pick => (pick.rank ? `<span class="rank" title="Number ${pick.rank} in the broker's order">${pick.rank}</span>` : '');
+  const firstRows = (rows, name) => (fullTables.has(name) ? rows : rows.slice(0, FIRST_ROWS));
+  const showAllButton = (rows, name) => (firstRows(rows, name).length < rows.length ? `<button type="button" class="show-all" data-show-all="${name}">Show all ${rows.length}</button>` : '');
   const filters = () => ({ sector: $('filter-sector').value, broker: $('filter-broker').value, coverage: $('filter-stocks').value === 'coverage', query: $('search').value });
 
   // ---- by broker ----
@@ -53,6 +58,13 @@
     const label = `${pick.rank ? `Number ${pick.rank}: ` : ''}${pick.company}${pick.firstIn ? `, first choice in ${pick.firstIn}` : ''}${covered ? ', our coverage' : ''}${target ? `, target ${target}` : ''}. See every broker's view.`;
     return `<li><button type="button" class="pick${Core.isFirst(pick) ? ' first' : ''}${covered ? ' covered' : ''}${dim ? ' dim' : ''}" data-stock="${escape(Core.companyKey(pick.ticker))}" title="${escape(pick.company)}" aria-label="${escape(label)}">${rankMark(pick)}<span class="pick-name">${escape(shortName(pick))}</span>${covered ? '<span class="event-star" aria-hidden="true">★</span>' : ''}${target ? `<span class="pick-target">${escape(target)}</span>` : ''}${pick.firstIn ? `<span class="pick-role">first in ${escape(pick.firstIn)}</span>` : ''}</button></li>`;
   }
+  // A long list starts with its first names; a search or filter shows all of them, so no match stays hidden.
+  function chips(picks, list, hits) {
+    const all = picks.map(p => chip(p, list, hits));
+    if (hits || all.length <= LONG_LIST) return all.join('');
+    const rest = all.slice(LONG_LIST - 2).map(html => html.replace('<li>', '<li class="rest" hidden>'));
+    return `${all.slice(0, LONG_LIST - 2).join('')}${rest.join('')}<li><button type="button" class="pick more-picks">+${rest.length} more</button></li>`;
+  }
   function reasonsTable(list, picks) {
     const rows = picks.map(pick => {
       const covered = Core.isCovered(data, pick.ticker);
@@ -61,33 +73,41 @@
     }).join('');
     return `<div class="table-scroll"><table class="data-table reasons-table"><thead><tr><th scope="col">Order</th><th scope="col">Stock</th><th scope="col">Target</th><th scope="col">Rating</th><th scope="col">Why</th><th scope="col">Source</th></tr></thead><tbody>${rows}</tbody></table></div>`;
   }
-  function listCard({ list, picks, hits }) {
+  function listRow({ list, picks, hits }, brokerName) {
     const [first, joint] = Core.firsts(list);
     const recent = Core.daysBetween(list.date, data.checkedAt) <= RECENT_DAYS;
-    const meta = [list.analysts?.length ? list.analysts.join(', ') : null, day(list.date, list.about)].filter(Boolean).map(escape).join(' · ');
-    const partial = list.partial ? `<span class="tag" title="The broker's list has more names than were made public">Part of the list${list.size ? ` (${picks.length} of ${list.size})` : ''}</span>` : '';
-    const why = first?.reason && !joint;
-    const lead = why ? `<p class="lead repeated"><b>Why ${escape(shortName(first))} first:</b> ${escape(first.reason)}</p>` : list.view ? `<p class="lead">${escape(list.view)}</p>` : '';
+    const meta = [
+      ...(list.analysts || []),
+      day(list.date, list.about),
+      list.order === 'none' && picks.length > 1 ? 'no order given' : null,
+      list.partial ? (list.size ? `${picks.length} of ${list.size} names known` : 'part of a longer list') : null,
+    ].filter(Boolean).map(escape).join(' · ');
+    const why = first?.reason && !joint ? `<b>Why ${escape(shortName(first))} first:</b> ${escape(first.reason)}` : escape(list.view);
     const left = (list.leftOut || []).map(l => `<li><b>${escape(isUsTicker(l.ticker) ? l.ticker : l.company)}</b> ${escape(l.note)}</li>`).join('');
     const notes = [
-      why && list.view ? `<p><b>Sector view:</b> ${escape(list.view)}</p>` : '',
-      list.orderNote ? `<p><b>Order:</b> ${escape(list.orderNote)}</p>` : '',
+      list.view ? `<p><b>Sector view:</b> ${escape(list.view)}</p>` : '',
+      picks.length > 1 || list.orderNote ? `<p><b>Order:</b> ${escape(list.orderNote || `${Core.orderNote(list)}.`)}</p>` : '',
       left ? `<div><b>Left out or dropped:</b><ul>${left}</ul></div>` : '',
+      `<p><b>Evidence:</b> ${escape(Core.STRENGTH_LABEL[list.strength])}.</p>`,
       list.conflict ? `<p class="conflict-note"><b>Reports differ:</b> ${escape(list.conflict)}</p>` : '',
     ].join('');
-    return `<article class="pick-list ${escape(list.strength)}" id="list-${escape(list.id)}">
-      <div class="list-head"><h4>${escape(list.title)}${recent ? ' <span class="tag new">New</span>' : ''}</h4><p class="list-meta">${meta}</p><p class="list-tags"><span class="tag order-${escape(list.order)}" title="${escape(Core.orderNote(list))}">${escape(Core.orderLabel(list))}</span>${partial}${list.strength === 'weak' ? '<span class="tag weak">Blogs or social posts only</span>' : ''}</p></div>
-      <div class="list-body"><ol class="picks">${picks.map(p => chip(p, list, hits)).join('')}</ol>${lead}
-      <details class="reasons"${openReasons ? ' open' : ''}><summary>${picks.length === 1 ? 'Reason and source' : `Reasons and sources for all ${picks.length}`}</summary>${reasonsTable(list, picks)}${notes ? `<div class="list-notes">${notes}</div>` : ''}</details></div>
+    const id = escape(list.id);
+    return `<article class="pick-list ${escape(list.strength)}" id="list-${id}">
+      <div class="list-head"><h4>${escape(list.title)}${recent ? ' <span class="tag new">New</span>' : ''}</h4><p class="list-meta">${meta}</p>${list.strength === 'weak' ? '<span class="tag weak">Blogs or social posts only</span>' : ''}</div>
+      <ol class="picks">${chips(picks, list, hits)}</ol>
+      ${why ? `<p class="lead">${why}</p>` : ''}
+      <button type="button" class="why" aria-expanded="${openReasons}" aria-controls="why-${id}" aria-label="${escape(`${picks.length === 1 ? 'Reason' : 'Reasons'} and source: ${brokerName}, ${list.title}`)}">${picks.length === 1 ? 'Reason' : 'Reasons'}</button>
+      <div class="why-panel" id="why-${id}"${openReasons ? '' : ' hidden'}>${reasonsTable(list, picks)}<div class="list-notes">${notes}</div></div>
     </article>`;
   }
-  function listCards(lists) {
+  function brokerLists(lists, broker) {
+    const row = entry => listRow(entry, broker.name);
     const main = lists.filter(l => !l.list.minor);
     const minor = lists.filter(l => l.list.minor);
-    if (!main.length || !minor.length) return lists.map(listCard).join('');
+    if (!main.length || !minor.length) return lists.map(row).join('');
     const open = minor.some(l => l.hits) ? ' open' : '';
     const names = minor.map(l => l.list.title).join(', ');
-    return `${main.map(listCard).join('')}<details class="more-lists"${open}><summary>${plural(minor.length, 'smaller list')}<span>: ${escape(names)}</span></summary>${minor.map(listCard).join('')}</details>`;
+    return `${main.map(row).join('')}<details class="more-lists"${open}><summary>${plural(minor.length, 'smaller list')}<span>: ${escape(names)}</span></summary>${minor.map(row).join('')}</details>`;
   }
   function renderBrokers() {
     const groups = Core.byBroker(data, filters());
@@ -95,14 +115,16 @@
     $('results-count').textContent = `${plural(groups.length, 'broker')} · ${plural(listCount, 'list')}`;
     $('brokers-panel').innerHTML = groups.length ? groups.map(({ broker, lists }) => {
       const changed = Core.lastChange(data, broker.id);
-      return `<section class="broker" id="broker-${escape(broker.id)}" aria-label="${escape(broker.name)}"><header class="broker-head"><h3>${escape(broker.name)}</h3><p>${changed ? `Last change ${escape(day(changed))}` : 'No change since tracking began'}${broker.checkedAt && broker.checkedAt !== data.checkedAt ? ` · last checked ${escape(day(broker.checkedAt))}` : ''}</p></header>${listCards(lists)}</section>`;
+      return `<section class="broker" id="broker-${escape(broker.id)}" aria-label="${escape(broker.name)}"><header class="broker-head"><h3>${escape(broker.name)}</h3><p>${changed ? `Last change ${escape(day(changed))}` : 'No change since tracking began'}${broker.checkedAt && broker.checkedAt !== data.checkedAt ? ` · last checked ${escape(day(broker.checkedAt))}` : ''}</p></header><div class="broker-lists">${brokerLists(lists, broker)}</div></section>`;
     }).join('') : '<p class="empty">No lists match these filters. Try another search or reset the filters.</p>';
   }
   function renderLatest() {
     // House lists span every sector, so technology goes first here; "All changes" has the rest.
-    const recent = sector => Core.changeLog(data, { sector }).filter(c => Core.daysBetween(c.date, data.checkedAt) <= RECENT_DAYS);
+    // Target moves count here only for our coverage.
+    const matters = c => !c.type.startsWith('target-') || (c.ticker && Core.isCovered(data, c.ticker));
+    const recent = sector => Core.changeLog(data, { sector }).filter(c => matters(c) && Core.daysBetween(c.date, data.checkedAt) <= RECENT_DAYS);
     const tech = recent('technology');
-    const latest = (tech.length ? tech : recent('any')).slice(0, 4);
+    const latest = (tech.length ? tech : recent('any')).slice(0, 3);
     $('latest').hidden = view !== 'brokers' || !latest.length;
     $('latest').innerHTML = latest.length ? `<h3>Latest changes${tech.length ? ' in tech' : ''}</h3><ul>${latest.map(c => `<li><time datetime="${escape(c.date)}">${escape(day(c.date))}</time><span>${escape(c.detail)}</span></li>`).join('')}</ul><button type="button" class="text-button" data-view="changes">All changes</button>` : '';
   }
@@ -124,11 +146,11 @@
   function renderStocks() {
     const rows = Core.byStock(data, filters());
     $('results-count').textContent = `${plural(rows.length, 'stock')}`;
-    $('stocks-panel').innerHTML = rows.length ? `<div class="table-scroll"><table class="data-table stocks-table"><thead><tr><th scope="col">Stock</th><th scope="col">Brokers that prefer it</th><th scope="col">Target prices</th></tr></thead><tbody>${rows.map(row => {
+    $('stocks-panel').innerHTML = rows.length ? `<div class="table-scroll"><table class="data-table stocks-table"><thead><tr><th scope="col">Stock</th><th scope="col">Brokers that prefer it</th><th scope="col">Target prices</th></tr></thead><tbody>${firstRows(rows, 'stocks').map(row => {
       const chips = preferredBy(row).map(p => `<span class="broker-chip${Core.isFirst(p.pick) ? ' first' : ''}" title="${escape(`${p.broker.name}: ${p.list.title}${p.pick.rank ? `, number ${p.pick.rank}` : p.pick.firstIn ? `, first choice in ${p.pick.firstIn}` : ', no order given'}`)}">${rankMark(p.pick)}${escape(p.broker.short)}</span>`).join('');
       const local = [...row.tickers].find(isUsTicker) || row.key;
       return `<tr><th scope="row"><button type="button" class="row-title" data-stock="${escape(row.key)}"><b>${escape(row.company)}</b>${row.covered ? `&nbsp;${star}` : ''}</button><small>${escape(local)}</small></th><td><span class="cell-count${row.brokerCount ? '' : ' zero'}">${row.brokerCount}</span> <span class="chip-row">${chips || '<span class="blank">No tracked broker lists it</span>'}</span></td><td class="cell-range">${Core.targetRange(row.targets).map(rangeText).join('') || '<span class="blank">None found</span>'}</td></tr>`;
-    }).join('')}</tbody></table></div>` : '<p class="empty">No stocks match these filters. Try another search or reset the filters.</p>';
+    }).join('')}</tbody></table></div>${showAllButton(rows, 'stocks')}` : '<p class="empty">No stocks match these filters. Try another search or reset the filters.</p>';
   }
   function showStock(key) {
     const row = Core.byStock(data, {}).find(r => r.key === key);
@@ -160,10 +182,10 @@
     const rows = Core.changeLog(data, filters());
     const brokers = new Map(data.brokers.map(b => [b.id, b]));
     $('results-count').textContent = plural(rows.length, 'change');
-    $('changes-panel').innerHTML = rows.length ? `<div class="table-scroll"><table class="data-table changes-table"><thead><tr><th scope="col">Date</th><th scope="col">Broker</th><th scope="col">Stock</th><th scope="col">What changed</th><th scope="col">Source</th></tr></thead><tbody>${rows.map(c => {
+    $('changes-panel').innerHTML = rows.length ? `<div class="table-scroll"><table class="data-table changes-table"><thead><tr><th scope="col">Date</th><th scope="col">Broker</th><th scope="col">Stock</th><th scope="col">What changed</th><th scope="col">Source</th></tr></thead><tbody>${firstRows(rows, 'changes').map(c => {
       const covered = c.ticker && Core.isCovered(data, c.ticker);
       return `<tr><td class="cell-date"><time datetime="${escape(c.date)}">${escape(day(c.date))}</time></td><th scope="row">${escape(brokers.get(c.broker).name)}</th><td class="cell-stock">${c.ticker ? `<button type="button" class="row-title" data-stock="${escape(Core.companyKey(c.ticker))}"><b>${escape(isUsTicker(c.ticker) ? c.ticker : c.company)}</b>${covered ? `&nbsp;${star}` : ''}</button>` : '<span class="blank">List</span>'}</td><td class="cell-change"><span class="tag change-${escape(c.type)}">${escape(Core.CHANGE_LABEL[c.type] || c.type)}</span> ${escape(c.detail)}</td><td class="cell-source">${sourceLinks(c.sources)}</td></tr>`;
-    }).join('')}</tbody></table></div>` : '<p class="empty">No changes match these filters.</p>';
+    }).join('')}</tbody></table></div>${showAllButton(rows, 'changes')}` : '<p class="empty">No changes match these filters.</p>';
   }
 
   // ---- page ----
@@ -202,6 +224,29 @@
     if (stock) { showStock(stock.dataset.stock); return; }
     const go = event.target.closest('[data-view]');
     if (go) { setView(go.dataset.view); return; }
+    const more = event.target.closest('.more-picks');
+    if (more) {
+      const rest = [...more.closest('.picks').querySelectorAll('.rest')];
+      rest.forEach(item => { item.hidden = false; });
+      more.closest('li').remove();
+      rest[0].firstElementChild.focus({ preventScroll: true });
+      return;
+    }
+    const why = event.target.closest('.why');
+    if (why) {
+      const open = why.getAttribute('aria-expanded') !== 'true';
+      why.setAttribute('aria-expanded', String(open));
+      $(why.getAttribute('aria-controls')).hidden = !open;
+      return;
+    }
+    const showAll = event.target.closest('[data-show-all]');
+    if (showAll) {
+      fullTables.add(showAll.dataset.showAll);
+      render();
+      // The button is gone, so the keyboard carries on from the first row it opened.
+      document.querySelector(`#${view}-panel tbody tr:nth-child(${FIRST_ROWS + 1}) :is(button, a)`)?.focus({ preventScroll: true });
+      return;
+    }
     const broker = event.target.closest('#broker-list [data-broker]');
     if (broker) {
       $('filter-broker').value = $('filter-broker').value === broker.dataset.broker ? 'all' : broker.dataset.broker;

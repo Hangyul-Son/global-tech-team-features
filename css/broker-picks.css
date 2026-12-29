@@ -29,42 +29,39 @@
 .broker-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:9px}
 .broker-head h3{margin:0;font-size:17px;font-weight:650;letter-spacing:-.2px}
 .broker-head p{margin:0;font-size:12px;color:#6c7c91}
-.pick-list{display:grid;grid-template-columns:220px minmax(0,1fr);gap:6px 20px;margin-bottom:9px;padding:12px 14px;border:1px solid var(--line);border-radius:7px;background:#fff}
-.pick-list.weak{border:2px dotted #899bb3}
+.broker-lists{border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.pick-list{display:grid;grid-template-columns:225px minmax(0,1fr) auto;grid-template-areas:"head picks why" "head lead lead" "panel panel panel";column-gap:18px;align-items:start;padding:10px 14px}
+.pick-list+.pick-list,.pick-list+.more-lists,.more-lists .pick-list{border-top:1px solid var(--line)}
+.pick-list.weak{margin:3px;border:2px dotted #899bb3;border-radius:5px}
+.list-head{grid-area:head}.picks{grid-area:picks}.lead{grid-area:lead}.why{grid-area:why}.why-panel{grid-area:panel}
 .list-head h4{margin:0;font-size:14px;font-weight:600;line-height:1.4;color:#263e5d;overflow-wrap:anywhere}
-.list-meta{margin:2px 0 7px;font-size:12px;line-height:1.5;color:#6c7c91}
-.list-tags{display:flex;flex-wrap:wrap;gap:5px;margin:0}
+.list-meta{margin:1px 0 0;font-size:12px;line-height:1.5;color:#6c7c91}
 .tag{display:inline-block;padding:1px 6px;border:1px solid #d9e0e9;border-radius:4px;background:#f7f9fb;color:#53657b;font-size:11px;font-weight:400;line-height:1.55}
-.tag.order-stated,.tag.order-first{border-color:var(--first-border);background:var(--first-bg);color:var(--first)}
 .tag.new{border-color:#e5d6ab;background:#fffaf0;color:#7d5c10;vertical-align:1px}
-.tag.weak{border:1px dotted #899bb3;background:#fff}
+.tag.weak{margin-top:4px;border:1px dotted #899bb3;background:#fff}
 .picks{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
 .pick{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 10px 4px 8px;border:1px solid #cfd8e3;border-radius:6px;background:#fff;color:var(--ink);font-size:13px;line-height:1.2}
 .pick:hover{border-color:#9fb8e3;background:#f5f8fd}
 .pick.first{border-color:var(--first-border);background:var(--first-bg)}
 .pick.dim{opacity:.45}
+.more-picks{border-style:dashed;padding-inline:10px;color:var(--accent)}
 .pick-name{font-weight:650}
 .pick-target{color:#53657b;font-variant-numeric:tabular-nums}
 .pick .event-star{font-size:11px}
 .pick-role{padding-left:6px;border-left:1px solid var(--first-border);font-size:11px;color:var(--first)}
 .data-table small.role{color:var(--first)}
 .rank{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:19px;height:19px;padding:0 4px;border-radius:10px;background:var(--first);color:#fff;font-size:11px;font-weight:650;line-height:1;font-variant-numeric:tabular-nums}
-.more-lists{margin-bottom:9px}
-.more-lists>summary{padding:4px 2px;font-size:12px;color:var(--accent);cursor:pointer}
+.more-lists>summary{padding:9px 14px;font-size:12px;color:var(--accent);cursor:pointer}
 .more-lists>summary span{color:#6c7c91}
-.more-lists>summary:focus-visible{outline:3px solid #6695f7;outline-offset:3px}
-.more-lists[open]>summary{margin-bottom:6px}
-.lead{margin:9px 0 0;font-size:13px;line-height:1.6;color:#3d5270;max-width:110ch}
+.more-lists>summary:focus-visible{outline:3px solid #6695f7;outline-offset:-3px}
+.lead{margin:6px 0 0;font-size:13px;line-height:1.5;color:#3d5270;max-width:120ch}
 .lead b{color:#263e5d;font-weight:600}
-.list-body:has(.reasons[open]) .lead.repeated{display:none} /* the table below repeats it */
-.reasons{margin-top:7px}
-.reasons summary{display:inline-block;padding:3px 0;font-size:12px;color:var(--accent);cursor:pointer}
-.reasons summary:hover{text-decoration:underline}
-.reasons summary:focus-visible{outline:3px solid #6695f7;outline-offset:3px}
-.reasons summary::before{content:"▸ "}
-.reasons[open] summary::before{content:"▾ "}
-.reasons summary::-webkit-details-marker{display:none}
-.reasons .table-scroll{margin-top:7px}
+.pick-list:has(.why[aria-expanded=true]) .lead{display:none} /* the open panel says it in full */
+.why{min-height:32px;padding:4px 2px 4px 8px;border:0;background:none;color:var(--accent);font-size:12px;white-space:nowrap}
+.why:hover{text-decoration:underline}
+.why::before{content:"▸ "}
+.why[aria-expanded=true]::before{content:"▾ "}
+.why-panel{margin-top:9px}
 .list-notes{margin-top:9px;font-size:12px;line-height:1.6;color:#53657b}
 .list-notes p{margin:0 0 5px}
 .list-notes ul{margin:2px 0 5px;padding-left:17px}
@@ -92,6 +89,8 @@
 .cell-count{display:inline-block;min-width:20px;font-weight:700;font-variant-numeric:tabular-nums}
 .cell-count.zero{font-weight:400;color:#7a889c}
 #stocks-panel,#changes-panel{padding:0 16px 16px}
+.show-all{display:block;width:100%;min-height:38px;margin-top:10px;border:1px solid #cfd8e3;border-radius:6px;background:#fff;color:var(--accent);font-size:13px}
+.show-all:hover{border-color:#9fb8e3;background:#f5f8fd}
 .stocks-table tbody th{width:22%}
 .stocks-table td:nth-child(2){width:50%}
 .chip-row{display:inline-flex;flex-wrap:wrap;gap:5px;vertical-align:top;max-width:calc(100% - 30px)}
@@ -118,15 +117,19 @@
 .change-log time{font-size:12px;color:#6c7c91}
 #help-dialog{width:640px}
 
-@media(max-width:1000px){.pick-list{grid-template-columns:minmax(0,1fr)}.list-tags{margin-bottom:3px}.list-meta{margin-bottom:5px}}
-@media(max-width:800px){.pick{min-height:38px}.broker-row{min-height:38px}.picks-page .sidebar:not(.open){box-shadow:none}}
+@media(max-width:1000px){.pick-list{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"head why" "picks picks" "lead lead" "panel panel"}.picks{margin-top:7px}}
+@media(max-width:800px){.pick,.why,.broker-row{min-height:38px}.picks-page .sidebar:not(.open){box-shadow:none}}
 /* Phone: tables become stacked rows, so nothing scrolls sideways. */
 @media(max-width:640px){
 .picks-page .topbar h1{white-space:nowrap}
 #brokers-panel,#stocks-panel,#changes-panel{padding-inline:9px}
 .latest{grid-template-columns:minmax(0,1fr) auto;margin:0 9px 10px;padding:10px 11px}
 .latest h3{grid-area:1/1}.latest .text-button{grid-area:1/2}.latest ul{grid-area:2/1/auto/-1}
-.pick-list{padding:11px}
+.pick-list{padding:9px 11px}
+.picks .pick{min-height:34px;gap:5px;padding:4px 8px 4px 7px;font-size:12.5px}
+.picks .rank{min-width:17px;height:17px;padding:0 3px}
+.pick-list .lead{display:none} /* one tap away, under Reasons */
+.more-lists>summary{padding-inline:11px}
 .picks-page .filters .export-actions{flex:1;margin-left:0}
 .picks-page .filters .export-actions button{width:100%;padding:8px}
 .picks-page .filters #clear-filters{padding:8px 10px 8px 0}

@@ -81,11 +81,16 @@ test('a first choice in one part of a list counts as a first choice, and smaller
 
 test('one first choice, joint first choices and a full order are told apart', () => {
   const entry = (order, ranks) => list('x', 'AAA', 'chips', '2026-12-28', ranks.map((rank, i) => pick(`T${i}`, `Stock ${i}`, rank)), { order });
-  assert.equal(Core.orderLabel(entry('first', [1, null])), 'First choice named');
-  assert.equal(Core.orderLabel(entry('first', [1, 1, null])), 'Joint first choices');
-  assert.equal(Core.orderLabel(entry('stated', [1, 2])), 'Order given by the broker');
-  assert.equal(Core.orderLabel(entry('none', [null])), 'No order given');
-  assert.match(Core.orderNote(entry('first', [1, 1])), /together/);
+  assert.match(Core.orderNote(entry('first', [1, null])), /named its first choice/);
+  assert.match(Core.orderNote(entry('first', [1, 1, null])), /these first choices together/);
+  assert.match(Core.orderNote(entry('stated', [1, 2])), /in this order/);
+  assert.match(Core.orderNote(entry('none', [null])), /did not rank/);
+});
+
+test('a house list without an order starts with our coverage, then other technology names', () => {
+  const house = list('b-house', 'BBB', 'all', '2026-12-28', [pick('XOM', 'Exxon'), pick('CRM', 'Salesforce'), pick('TSM', 'TSMC'), pick('JNJ', 'Johnson & Johnson'), pick('KO', 'Coca-Cola', 1)]);
+  const data = { ...DATA, coverage: ['TSM'], lists: [...DATA.lists, house, list('b-soft', 'BBB', 'software', '2026-12-01', [pick('CRM', 'Salesforce')])] };
+  assert.deepEqual(Core.orderedPicks(house, data).map(p => p.ticker), ['KO', 'TSM', 'CRM', 'XOM', 'JNJ']); // the broker's own number always leads
 });
 
 test('the range uses each broker once, with its newest target', () => {
@@ -139,7 +144,7 @@ test('every label the dataset uses exists on the page', () => {
   const data = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/broker-picks.json'), 'utf8'));
   for (const entry of data.lists) {
     assert.ok(Core.SECTOR_LABEL[entry.sector], entry.id);
-    assert.ok(Core.ORDER_LABEL[entry.order], entry.id);
+    assert.ok(Core.ORDER_NOTE[entry.order], entry.id);
     assert.ok(Core.STRENGTH_LABEL[entry.strength], entry.id);
   }
   for (const change of data.changes) assert.ok(Core.CHANGE_LABEL[change.type], change.type);

@@ -23,12 +23,9 @@
   const SECTOR_LABEL = Object.fromEntries(SECTORS.map(s => [s.id, s.label]));
   const SECTOR_ORDER = Object.fromEntries(SECTORS.map((s, i) => [s.id, i]));
   const isTech = sector => sector !== 'all';
+  const REGIONS = ['US', 'Global', 'Asia', 'Taiwan', 'Korea', 'Japan', 'Greater China', 'Europe'];
+  const regionPlace = region => (REGIONS.includes(region) ? REGIONS.indexOf(region) : REGIONS.length);
 
-  const ORDER_LABEL = {
-    stated: 'Order given by the broker',
-    first: 'First choice named',
-    none: 'No order given',
-  };
   const ORDER_NOTE = {
     stated: 'The broker put these stocks in this order',
     first: 'The broker named its first choice and gave no order for the rest',
@@ -36,7 +33,6 @@
   };
   // A broker can name joint first choices: each carries a 1, and none is ahead of the other.
   const firsts = list => list.picks.filter(p => p.rank === 1);
-  const orderLabel = list => (list.order === 'first' && firsts(list).length > 1 ? 'Joint first choices' : ORDER_LABEL[list.order]);
   const orderNote = list => (list.order === 'first' && firsts(list).length > 1 ? 'The broker named these first choices together and gave no order for the rest' : ORDER_NOTE[list.order]);
   const STRENGTH_LABEL = {
     strong: 'Two or more reports agree, or a major outlet or the broker itself',
@@ -115,10 +111,13 @@
   // First choice of the whole list, or of one part of it (`firstIn`: "compute", "analog"…).
   const isFirst = pick => pick.rank === 1 || Boolean(pick.firstIn);
 
-  // Ranked picks first in the broker's order, then the rest in the order published.
-  function orderedPicks(list) {
-    return list.picks.map((pick, i) => ({ pick, i }))
-      .sort((a, b) => (a.pick.rank ?? Infinity) - (b.pick.rank ?? Infinity) || a.i - b.i)
+  /* Ranked picks first in the broker's order, then the rest in the order published. A house list spans every
+     sector and its names carry no order, so there our coverage and other technology names come before the rest. */
+  function orderedPicks(list, data) {
+    const tech = data && !isTech(list.sector) ? techStocks(data) : null;
+    const place = pick => (!tech ? 0 : isCovered(data, pick.ticker) ? 0 : tech.has(companyKey(pick.ticker)) ? 1 : 2);
+    return list.picks.map((pick, i) => ({ pick, i, place: place(pick) }))
+      .sort((a, b) => (a.pick.rank ?? Infinity) - (b.pick.rank ?? Infinity) || a.place - b.place || a.i - b.i)
       .map(entry => entry.pick);
   }
 
@@ -132,13 +131,13 @@
       const broker = brokers.get(list.broker);
       if (!broker || (filters.broker && filters.broker !== 'all' && filters.broker !== broker.id)) continue;
       if (!sectorMatches(list, filters.sector)) continue;
-      const picks = orderedPicks(list);
+      const picks = orderedPicks(list, data);
       const hits = new Set(picks.filter(p => pickMatches(p, list, broker, filters, covered)).map(p => p.ticker));
       if (narrowed && !hits.size) continue;
       groups.get(broker.id).lists.push({ list, picks, hits: narrowed ? hits : null });
     }
     for (const group of groups.values()) {
-      group.lists.sort((a, b) => Number(Boolean(a.list.minor)) - Number(Boolean(b.list.minor)) || SECTOR_ORDER[a.list.sector] - SECTOR_ORDER[b.list.sector] || b.list.date.localeCompare(a.list.date));
+      group.lists.sort((a, b) => Number(Boolean(a.list.minor)) - Number(Boolean(b.list.minor)) || SECTOR_ORDER[a.list.sector] - SECTOR_ORDER[b.list.sector] || regionPlace(a.list.region) - regionPlace(b.list.region) || b.list.date.localeCompare(a.list.date));
     }
     return [...groups.values()].filter(g => g.lists.length);
   }
@@ -232,7 +231,7 @@
   }
 
   return {
-    SECTORS, SECTOR_LABEL, ORDER_LABEL, ORDER_NOTE, firsts, orderLabel, orderNote, STRENGTH_LABEL, CHANGE_LABEL, SAME_COMPANY,
+    SECTORS, SECTOR_LABEL, ORDER_NOTE, firsts, orderNote, STRENGTH_LABEL, CHANGE_LABEL, SAME_COMPANY,
     companyKey, money, day, daysBetween, isCovered, isTech, isFirst, orderedPicks, byBroker, byStock, targetRange, changeLog, lastChange,
   };
 });

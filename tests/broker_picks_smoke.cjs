@@ -101,14 +101,14 @@ const noSidewaysScroll = page => page.evaluate(() => document.documentElement.sc
     assert.deepEqual(await texts(page, '.broker h3'), ['Alpha Securities', 'Beta Bank', 'Gamma Research']);
     assert.deepEqual(await texts(page, '#list-aaa-chips .pick'), ['1AVGO★$470', '2NVDA★$280', '3AMDfirst in processors']);
     assert.deepEqual(await texts(page, '#list-bbb-asia .pick'), ['1Samsung Electronics₩230,000', 'TSMC★NT$3,300']);
-    assert.match(await page.locator('#list-aaa-house .list-tags').textContent(), /No order given.*Part of the list \(2 of 25\)/);
+    assert.equal(await page.locator('#list-aaa-house .list-meta').textContent(), '17 Dec · no order given · 2 of 25 names known');
     assert.equal(await page.locator('#list-aaa-small').isVisible(), false); // smaller lists fold away…
     assert.match(await page.locator('#broker-AAA .more-lists > summary').textContent(), /^1 smaller list: European software$/);
     await page.locator('#search').fill('sap');
     assert.equal(await page.locator('#list-aaa-small').isVisible(), true); // …and open when a search leads there
     await page.locator('#search').fill('');
     assert.equal(await page.locator('#list-ccc-chips .rank').count(), 0);
-    assert.match(await page.locator('#list-ccc-chips .list-tags').textContent(), /No order given.*Blogs or social posts only/);
+    assert.match(await page.locator('#list-ccc-chips .list-head').textContent(), /Blogs or social posts only/);
     assert.match(await page.locator('#list-aaa-chips .lead').textContent(), /^Why AVGO first: Custom chips for <b>AI<\/b> & networking/);
     assert.equal(await page.locator('#results-count').textContent(), '3 brokers · 5 lists');
     assert.equal(await page.locator('#checked-label').textContent(), 'Checked 29 Dec');
@@ -125,18 +125,19 @@ const noSidewaysScroll = page => page.evaluate(() => document.documentElement.sc
   });
   await check('reasons open one by one or all together, and the choice is remembered', async () => {
     assert.equal(await page.locator('#list-aaa-chips .reasons-table').isVisible(), false);
-    await page.locator('#list-aaa-chips summary').click();
+    await page.getByRole('button', { name: 'Reasons and source: Alpha Securities, US chips' }).click();
+    assert.equal(await page.locator('#list-aaa-chips .lead').isVisible(), false); // the open table says it already
     assert.match(await page.locator('#list-aaa-chips .reasons-table').textContent(), /from \$505/);
     assert.match(await page.locator('#list-aaa-chips .reasons-table').textContent(), /First choice in processorsNamed 30 Nov/);
-    assert.match(await page.locator('#list-aaa-chips .list-notes').textContent(), /Left out or dropped:MU dropped from the list\.Reports differ: One report/);
+    assert.match(await page.locator('#list-aaa-chips .list-notes').textContent(), /Sector view: Prefers suppliers.*Order: Order given in the note\.Left out or dropped:MU dropped from the list\.Evidence: Two or more reports agree.*Reports differ: One report/);
     await page.locator('#toggle-reasons').click();
-    assert.equal(await page.locator('.reasons[open]').count(), 5);
-    assert.equal(await page.locator('.lead').first().isVisible(), false); // the open table says it already
+    assert.equal(await page.locator('.why-panel:not([hidden])').count(), 5);
     await page.reload();
-    await page.waitForSelector('.reasons[open]');
-    assert.equal(await page.locator('.reasons[open]').count(), 5);
+    await page.waitForSelector('.why[aria-expanded=true]');
+    assert.equal(await page.locator('.why-panel:not([hidden])').count(), 5);
     await page.locator('#toggle-reasons').click();
-    assert.equal(await page.locator('.reasons[open]').count(), 0);
+    assert.equal(await page.locator('.why-panel:not([hidden])').count(), 0);
+    assert.equal(await page.locator('.why[aria-expanded=true]').count(), 0);
   });
   await check('text from the dataset is never run as code', async () => {
     await page.locator('#toggle-reasons').click();
@@ -189,6 +190,38 @@ const noSidewaysScroll = page => page.evaluate(() => document.documentElement.sc
     const other = await open({}, `${base}#stocks`);
     assert.equal(await other.locator('.stocks-table').isVisible(), true);
     await other.context().close();
+  });
+  await check('a long list starts with ten names; a search opens it', async () => {
+    const many = Array.from({ length: 25 }, (_, i) => pick(`T${String.fromCharCode(65 + i)}`, `Stock ${i + 1}`, null, 100 + i));
+    dataset = JSON.stringify({ ...DATASET, lists: [list('aaa-house', 'AAA', 'Best ideas', 'all', 'none', many)] });
+    const long = await open();
+    const shown = long.locator('.pick:not(.more-picks)');
+    assert.equal(await shown.evaluateAll(nodes => nodes.filter(n => n.offsetParent).length), 10);
+    await long.locator('.more-picks', { hasText: '+15 more' }).click();
+    assert.equal(await shown.evaluateAll(nodes => nodes.filter(n => n.offsetParent).length), 25);
+    assert.equal(await long.evaluate(() => document.activeElement.dataset.stock), 'TK');
+    await long.locator('#search').fill('stock 24');
+    assert.equal(await long.locator('.more-picks').count(), 0);
+    assert.equal(await long.locator('.pick:not(.dim)').isVisible(), true);
+    await long.context().close();
+    dataset = JSON.stringify(DATASET);
+  });
+  await check('a long change log starts with its newest 60 rows and opens in full', async () => {
+    const entry = DATASET.changes[1];
+    dataset = JSON.stringify({ ...DATASET, changes: Array.from({ length: 75 }, (_, i) => ({ ...entry, detail: `Entry ${i + 1}.` })) });
+    const long = await open({}, `${base}#changes`);
+    const rows = long.locator('.changes-table tbody tr');
+    assert.equal(await rows.count(), 60);
+    assert.equal(await long.locator('#results-count').textContent(), '75 changes'); // the count is never cut short
+    await long.locator('.show-all', { hasText: 'Show all 75' }).click();
+    assert.equal(await rows.count(), 75);
+    assert.equal(await long.locator('.show-all').count(), 0);
+    assert.match(await rows.last().textContent(), /Entry 75\./);
+    assert.equal(await long.evaluate(() => document.activeElement.closest('tr')?.rowIndex), 61); // the keyboard goes on from the first new row
+    await long.locator('#view-stocks').click();
+    assert.equal(await long.locator('.show-all').count(), 0); // short tables have no button
+    await long.context().close();
+    dataset = JSON.stringify(DATASET);
   });
   await check('phone: stacked rows, a broker drawer and no sideways scrolling', async () => {
     const phone = await open({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
