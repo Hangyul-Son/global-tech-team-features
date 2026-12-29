@@ -1,0 +1,267 @@
+'use strict';
+/* Broker picks page: by broker, by stock and the change log, on top of BrokerPicks (broker-picks-core.js). */
+(() => {
+  const Core = BrokerPicks;
+  const $ = id => document.getElementById(id);
+  const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const VIEWS = ['brokers', 'stocks', 'changes'];
+  const TITLES = { brokers: 'By broker', stocks: 'By stock', changes: 'Changes' };
+  const NOTES = {
+    brokers: 'Numbers show the order the broker itself gave. Click a stock to see every broker’s view of it. Dotted border: only blogs or social posts so far.',
+    stocks: 'Sorted by how many brokers prefer the stock. Targets are each broker’s newest, and include brokers that rate the stock without preferring it.',
+    changes: 'Every change since tracking began, newest first. The oldest entries were collected when the page was set up.',
+  };
+  const RECENT_DAYS = 14;
+  const remember = {
+    get(key) { try { return localStorage.getItem(key); } catch { return null; } },
+    set(key, value) { try { localStorage.setItem(key, value); } catch { /* private mode: works for this visit only */ } },
+  };
+
+  let data = null;
+  let view = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'brokers';
+  let openReasons = remember.get('globalTech.picks.reasons') === 'open';
+
+  // ---- small pieces ----
+  const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+  const day = iso => Core.day(iso, data.checkedAt);
+  const isUsTicker = ticker => /^[A-Z]{1,5}(\.[AB])?$/.test(ticker);
+  const shortName = pick => (isUsTicker(pick.ticker) ? pick.ticker : pick.company);
+  const star = '<b class="event-star" title="Our coverage" aria-label="Our coverage">★</b>';
+  const sourceUrl = url => { try { const u = new URL(url); return u.protocol === 'https:' ? u.href : null; } catch { return null; } };
+  function sourceLinks(sources) {
+    const seen = new Set();
+    return (sources || []).map(s => {
+      const href = sourceUrl(s.url);
+      if (!href || seen.has(href)) return '';
+      seen.add(href);
+      return `<a href="${escape(href)}" target="_blank" rel="noopener noreferrer" title="${escape(s.title || s.label)}">${escape(s.label)}${s.date ? `, ${escape(day(s.date))}` : ''} ↗</a>`;
+    }).join('');
+  }
+  function targetText(target, currency, previous) {
+    if (target === null || target === undefined) return '<span class="blank">Not reported</span>';
+    const moved = previous !== null && previous !== undefined && previous !== target;
+    return `<b class="target">${escape(Core.money(target, currency))}</b>${moved ? `<small class="${target > previous ? 'up' : 'down'}">from ${escape(Core.money(previous, currency))}</small>` : ''}`;
+  }
+  const rankMark = pick => (pick.rank ? `<span class="rank" title="Number ${pick.rank} in the broker's order">${pick.rank}</span>` : '');
+  const filters = () => ({ sector: $('filter-sector').value, broker: $('filter-broker').value, coverage: $('filter-stocks').value === 'coverage', query: $('search').value });
+
+  // ---- by broker ----
+  function chip(pick, list, hits) {
+    const covered = Core.isCovered(data, pick.ticker);
+    const target = Core.money(pick.target, pick.currency);
+    const dim = hits && !hits.has(pick.ticker);
+    const label = `${pick.rank ? `Number ${pick.rank}: ` : ''}${pick.company}${pick.firstIn ? `, first choice in ${pick.firstIn}` : ''}${covered ? ', our coverage' : ''}${target ? `, target ${target}` : ''}. See every broker's view.`;
+    return `<li><button type="button" class="pick${Core.isFirst(pick) ? ' first' : ''}${covered ? ' covered' : ''}${dim ? ' dim' : ''}" data-stock="${escape(Core.companyKey(pick.ticker))}" title="${escape(pick.company)}" aria-label="${escape(label)}">${rankMark(pick)}<span class="pick-name">${escape(shortName(pick))}</span>${covered ? '<span class="event-star" aria-hidden="true">★</span>' : ''}${target ? `<span class="pick-target">${escape(target)}</span>` : ''}${pick.firstIn ? `<span class="pick-role">first in ${escape(pick.firstIn)}</span>` : ''}</button></li>`;
+  }
+  function reasonsTable(list, picks) {
+    const rows = picks.map(pick => {
+      const covered = Core.isCovered(data, pick.ticker);
+      const when = pick.targetDate && pick.target !== null ? `<small>${escape(day(pick.targetDate))}</small>` : '';
+      return `<tr><td class="cell-rank">${rankMark(pick) || '<span class="blank" aria-label="No order given">·</span>'}</td><th scope="row"><button type="button" class="row-title" data-stock="${escape(Core.companyKey(pick.ticker))}"><b>${escape(shortName(pick))}</b>${covered ? `&nbsp;${star}` : ''}</button><small>${escape(isUsTicker(pick.ticker) ? pick.company : pick.ticker)}${pick.analyst ? ` · ${escape(pick.analyst)}` : ''}</small>${pick.firstIn ? `<small class="role">First choice in ${escape(pick.firstIn)}</small>` : ''}${pick.since ? `<small>Named ${escape(day(pick.since))}</small>` : ''}</th><td class="cell-target">${targetText(pick.target, pick.currency, pick.previousTarget)}${when}</td><td class="cell-rating">${pick.rating ? escape(pick.rating) : '<span class="blank">Not reported</span>'}</td><td class="cell-reason">${pick.reason ? escape(pick.reason) : '<span class="blank">No reason reported</span>'}</td><td class="cell-source">${sourceLinks(pick.sources?.length ? pick.sources : list.sources)}</td></tr>`;
+    }).join('');
+    return `<div class="table-scroll"><table class="data-table reasons-table"><thead><tr><th scope="col">Order</th><th scope="col">Stock</th><th scope="col">Target</th><th scope="col">Rating</th><th scope="col">Why</th><th scope="col">Source</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  }
+  function listCard({ list, picks, hits }) {
+    const first = picks.find(p => p.rank === 1);
+    const recent = Core.daysBetween(list.date, data.checkedAt) <= RECENT_DAYS;
+    const meta = [list.analysts?.length ? list.analysts.join(', ') : null, day(list.date)].filter(Boolean).map(escape).join(' · ');
+    const partial = list.partial ? `<span class="tag" title="The broker's list has more names than were made public">Part of the list${list.size ? ` (${picks.length} of ${list.size})` : ''}</span>` : '';
+    const lead = first?.reason ? `<p class="lead repeated"><b>Why ${escape(shortName(first))} first:</b> ${escape(first.reason)}</p>` : list.view ? `<p class="lead">${escape(list.view)}</p>` : '';
+    const left = (list.leftOut || []).map(l => `<li><b>${escape(isUsTicker(l.ticker) ? l.ticker : l.company)}</b> ${escape(l.note)}</li>`).join('');
+    const notes = [
+      first?.reason && list.view ? `<p><b>Sector view:</b> ${escape(list.view)}</p>` : '',
+      list.orderNote ? `<p><b>Order:</b> ${escape(list.orderNote)}</p>` : '',
+      left ? `<div><b>Left out or dropped:</b><ul>${left}</ul></div>` : '',
+      list.conflict ? `<p class="conflict-note"><b>Reports differ:</b> ${escape(list.conflict)}</p>` : '',
+    ].join('');
+    return `<article class="pick-list ${escape(list.strength)}" id="list-${escape(list.id)}">
+      <div class="list-head"><h4>${escape(list.title)}${recent ? ' <span class="tag new">New</span>' : ''}</h4><p class="list-meta">${meta}</p><p class="list-tags"><span class="tag order-${escape(list.order)}" title="${escape(Core.ORDER_NOTE[list.order])}">${escape(Core.ORDER_LABEL[list.order])}</span>${partial}${list.strength === 'weak' ? '<span class="tag weak">Blogs or social posts only</span>' : ''}</p></div>
+      <div class="list-body"><ol class="picks">${picks.map(p => chip(p, list, hits)).join('')}</ol>${lead}
+      <details class="reasons"${openReasons ? ' open' : ''}><summary>${picks.length === 1 ? 'Reason and source' : `Reasons and sources for all ${picks.length}`}</summary>${reasonsTable(list, picks)}${notes ? `<div class="list-notes">${notes}</div>` : ''}</details></div>
+    </article>`;
+  }
+  function listCards(lists) {
+    const main = lists.filter(l => !l.list.minor);
+    const minor = lists.filter(l => l.list.minor);
+    if (!main.length || !minor.length) return lists.map(listCard).join('');
+    const open = minor.some(l => l.hits) ? ' open' : '';
+    const names = minor.map(l => l.list.title).join(', ');
+    return `${main.map(listCard).join('')}<details class="more-lists"${open}><summary>${plural(minor.length, 'smaller list')}<span>: ${escape(names)}</span></summary>${minor.map(listCard).join('')}</details>`;
+  }
+  function renderBrokers() {
+    const groups = Core.byBroker(data, filters());
+    const listCount = groups.reduce((n, g) => n + g.lists.length, 0);
+    $('results-count').textContent = `${plural(groups.length, 'broker')} · ${plural(listCount, 'list')}`;
+    $('brokers-panel').innerHTML = groups.length ? groups.map(({ broker, lists }) => {
+      const changed = Core.lastChange(data, broker.id);
+      return `<section class="broker" id="broker-${escape(broker.id)}" aria-label="${escape(broker.name)}"><header class="broker-head"><h3>${escape(broker.name)}</h3><p>${changed ? `Last change ${escape(day(changed))}` : 'No change since tracking began'}${broker.checkedAt && broker.checkedAt !== data.checkedAt ? ` · last checked ${escape(day(broker.checkedAt))}` : ''}</p></header>${listCards(lists)}</section>`;
+    }).join('') : '<p class="empty">No lists match these filters. Try another search or reset the filters.</p>';
+  }
+  function renderLatest() {
+    const latest = Core.changeLog(data, {}).filter(c => Core.daysBetween(c.date, data.checkedAt) <= RECENT_DAYS).slice(0, 3);
+    $('latest').hidden = view !== 'brokers' || !latest.length;
+    $('latest').innerHTML = latest.length ? `<h3>Latest changes</h3><ul>${latest.map(c => `<li><time datetime="${escape(c.date)}">${escape(day(c.date))}</time><span>${escape(c.detail)}</span></li>`).join('')}</ul><button type="button" class="text-button" data-view="changes">All changes</button>` : '';
+  }
+
+  // ---- by stock ----
+  const rangeText = range => (range.count === 1
+    ? `<b class="target">${escape(Core.money(range.low, range.currency))}</b><small>1 broker</small>`
+    : `<b class="target">${escape(Core.money(range.low, range.currency))} – ${escape(Core.money(range.high, range.currency))}</b><small>average ${escape(Core.money(range.average, range.currency))}, ${range.count} brokers</small>`);
+  // One line per broker: the list where the stock stands highest.
+  const place = p => p.pick.rank ?? (p.pick.firstIn ? 1.5 : Infinity);
+  function preferredBy(row) {
+    const best = new Map();
+    for (const p of row.picks) {
+      const seen = best.get(p.broker.id);
+      if (!seen || place(p) < place(seen)) best.set(p.broker.id, p);
+    }
+    return [...best.values()].sort((a, b) => place(a) - place(b) || a.broker.name.localeCompare(b.broker.name));
+  }
+  function renderStocks() {
+    const rows = Core.byStock(data, filters());
+    $('results-count').textContent = `${plural(rows.length, 'stock')}`;
+    $('stocks-panel').innerHTML = rows.length ? `<div class="table-scroll"><table class="data-table stocks-table"><thead><tr><th scope="col">Stock</th><th scope="col">Brokers that prefer it</th><th scope="col">Target prices</th></tr></thead><tbody>${rows.map(row => {
+      const chips = preferredBy(row).map(p => `<span class="broker-chip${Core.isFirst(p.pick) ? ' first' : ''}" title="${escape(`${p.broker.name}: ${p.list.title}${p.pick.rank ? `, number ${p.pick.rank}` : p.pick.firstIn ? `, first choice in ${p.pick.firstIn}` : ', no order given'}`)}">${rankMark(p.pick)}${escape(p.broker.short)}</span>`).join('');
+      const local = [...row.tickers].find(isUsTicker) || row.key;
+      return `<tr><th scope="row"><button type="button" class="row-title" data-stock="${escape(row.key)}"><b>${escape(row.company)}</b>${row.covered ? `&nbsp;${star}` : ''}</button><small>${escape(local)}</small></th><td><span class="cell-count${row.brokerCount ? '' : ' zero'}">${row.brokerCount}</span> <span class="chip-row">${chips || '<span class="blank">No tracked broker lists it</span>'}</span></td><td class="cell-range">${Core.targetRange(row.targets).map(rangeText).join('') || '<span class="blank">None found</span>'}</td></tr>`;
+    }).join('')}</tbody></table></div>` : '<p class="empty">No stocks match these filters. Try another search or reset the filters.</p>';
+  }
+  function showStock(key) {
+    const row = Core.byStock(data, {}).find(r => r.key === key);
+    if (!row) return;
+    const lines = new Map();
+    for (const p of preferredBy(row)) lines.set(p.broker.id, { broker: p.broker, pick: p.pick, list: p.list });
+    for (const t of row.targets) {
+      const line = lines.get(t.broker.id) || { broker: t.broker };
+      line.targets = [...(line.targets || []), t];
+      lines.set(t.broker.id, line);
+    }
+    const table = [...lines.values()].map(({ broker, pick, list, targets }) => {
+      const newest = targets?.[0];
+      const sources = [...(pick ? (pick.sources?.length ? pick.sources : list.sources) : []), ...(targets || []).flatMap(t => t.sources || [])];
+      return `<tr><th scope="row">${escape(broker.name)}<small>${escape(newest?.analyst || pick?.analyst || list?.analysts?.[0] || '')}</small></th><td>${pick ? `${pick.rank ? `${rankMark(pick)} ` : ''}<span class="where">${escape(list.title)}</span>${pick.firstIn ? `<small class="role">First choice in ${escape(pick.firstIn)}</small>` : ''}${pick.since ? `<small>Named ${escape(day(pick.since))}</small>` : ''}` : '<span class="blank">Not on a list</span>'}</td><td class="cell-target">${(targets || []).map(t => `<div>${targetText(t.target, t.currency, t.previous)}<small>${escape([t.rating, t.date ? day(t.date) : null].filter(Boolean).join(' · '))}</small></div>`).join('') || (pick?.rating ? `<small>${escape(pick.rating)}</small>` : '<span class="blank">Not reported</span>')}</td><td class="cell-reason">${pick?.reason ? escape(pick.reason) : '<span class="blank">No reason reported</span>'}</td><td class="cell-source">${sourceLinks(sources)}</td></tr>`;
+    }).join('');
+    const changes = Core.changeLog(data, {}).filter(c => c.ticker && Core.companyKey(c.ticker) === key);
+    const ranges = Core.targetRange(row.targets).map(r => (r.count === 1 ? Core.money(r.low, r.currency) : `${Core.money(r.low, r.currency)} to ${Core.money(r.high, r.currency)}, average ${Core.money(r.average, r.currency)}`)).join('; ');
+    $('stock-detail').innerHTML = `<h2 id="stock-title">${escape(row.company)} <span class="model-id">${escape([...row.tickers].join(' · '))}</span>${row.covered ? ` ${star}` : ''}</h2>
+      <p>${row.brokerCount ? `Preferred by ${plural(row.brokerCount, 'broker')}${row.firstCount ? `, first choice at ${row.firstCount}` : ''}.` : 'No tracked broker has it on a list.'}${ranges ? ` Targets: ${escape(ranges)}.` : ''}</p>
+      <div class="table-scroll"><table class="data-table stock-table"><thead><tr><th scope="col">Broker</th><th scope="col">List</th><th scope="col">Target</th><th scope="col">Why</th><th scope="col">Source</th></tr></thead><tbody>${table}</tbody></table></div>
+      ${changes.length ? `<h3>Changes</h3><ul class="change-log">${changes.map(c => `<li><time datetime="${escape(c.date)}">${escape(day(c.date))}</time><span>${escape(c.detail)}</span></li>`).join('')}</ul>` : ''}`;
+    if (!$('stock-dialog').open) $('stock-dialog').showModal();
+    $('stock-dialog').scrollTop = 0;
+  }
+
+  // ---- changes ----
+  function renderChanges() {
+    const rows = Core.changeLog(data, filters());
+    const brokers = new Map(data.brokers.map(b => [b.id, b]));
+    $('results-count').textContent = plural(rows.length, 'change');
+    $('changes-panel').innerHTML = rows.length ? `<div class="table-scroll"><table class="data-table changes-table"><thead><tr><th scope="col">Date</th><th scope="col">Broker</th><th scope="col">Stock</th><th scope="col">What changed</th><th scope="col">Source</th></tr></thead><tbody>${rows.map(c => {
+      const covered = c.ticker && Core.isCovered(data, c.ticker);
+      return `<tr><td class="cell-date"><time datetime="${escape(c.date)}">${escape(day(c.date))}</time></td><th scope="row">${escape(brokers.get(c.broker).name)}</th><td class="cell-stock">${c.ticker ? `<button type="button" class="row-title" data-stock="${escape(Core.companyKey(c.ticker))}"><b>${escape(isUsTicker(c.ticker) ? c.ticker : c.company)}</b>${covered ? `&nbsp;${star}` : ''}</button>` : '<span class="blank">List</span>'}</td><td class="cell-change"><span class="tag change-${escape(c.type)}">${escape(Core.CHANGE_LABEL[c.type] || c.type)}</span> ${escape(c.detail)}</td><td class="cell-source">${sourceLinks(c.sources)}</td></tr>`;
+    }).join('')}</tbody></table></div>` : '<p class="empty">No changes match these filters.</p>';
+  }
+
+  // ---- page ----
+  function render() {
+    if (!data) return;
+    for (const name of VIEWS) {
+      $(`view-${name}`).setAttribute('aria-pressed', String(name === view));
+      $(`${name}-panel`).hidden = name !== view;
+    }
+    $('view-title').textContent = TITLES[view];
+    $('view-note').textContent = NOTES[view];
+    $('toggle-reasons').hidden = view !== 'brokers';
+    $('toggle-reasons').textContent = openReasons ? 'Hide reasons' : 'Show all reasons';
+    $('toggle-reasons').setAttribute('aria-pressed', String(openReasons));
+    renderLatest();
+    ({ brokers: renderBrokers, stocks: renderStocks, changes: renderChanges })[view]();
+    const chosen = $('filter-broker').value;
+    document.querySelectorAll('#broker-list [data-broker]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.broker === chosen)));
+  }
+  function setView(next, { push = true } = {}) {
+    view = VIEWS.includes(next) ? next : 'brokers';
+    if (push && location.hash.slice(1) !== view) history.replaceState(null, '', `#${view}`);
+    render();
+  }
+  const mobile = window.matchMedia('(max-width: 800px)');
+  function setDrawer(open, returnFocus = false) {
+    $('sidebar').classList.toggle('open', open);
+    $('sidebar').inert = mobile.matches && !open;
+    $('open-universe').setAttribute('aria-expanded', String(open));
+    if (open) $('close-universe').focus();
+    else if (returnFocus) $('open-universe').focus();
+  }
+
+  document.addEventListener('click', event => {
+    const stock = event.target.closest('[data-stock]');
+    if (stock) { showStock(stock.dataset.stock); return; }
+    const go = event.target.closest('[data-view]');
+    if (go) { setView(go.dataset.view); return; }
+    const broker = event.target.closest('#broker-list [data-broker]');
+    if (broker) {
+      $('filter-broker').value = $('filter-broker').value === broker.dataset.broker ? 'all' : broker.dataset.broker;
+      if (view === 'changes') render(); else setView('brokers');
+      if (mobile.matches) setDrawer(false, true);
+      return;
+    }
+    if (event.target.closest('.close-dialog') || event.target.matches('dialog')) { event.target.closest('dialog').close(); return; }
+    if (mobile.matches && !event.target.closest('#sidebar, #open-universe') && $('sidebar').classList.contains('open')) setDrawer(false);
+  });
+  for (const name of VIEWS) $(`view-${name}`).addEventListener('click', () => setView(name));
+  for (const id of ['filter-sector', 'filter-broker', 'filter-stocks']) $(id).addEventListener('change', render);
+  $('search').addEventListener('input', render);
+  $('clear-filters').addEventListener('click', () => {
+    $('search').value = '';
+    $('filter-sector').value = 'any';
+    $('filter-broker').value = 'all';
+    $('filter-stocks').value = 'all';
+    render();
+  });
+  $('toggle-reasons').addEventListener('click', () => {
+    openReasons = !openReasons;
+    remember.set('globalTech.picks.reasons', openReasons ? 'open' : 'closed');
+    render();
+  });
+  for (const id of ['help-button', 'footer-help']) $(id).addEventListener('click', () => $('help-dialog').showModal());
+  $('open-universe').addEventListener('click', () => setDrawer(true));
+  $('close-universe').addEventListener('click', () => setDrawer(false, true));
+  document.addEventListener('keydown', event => { if (event.key === 'Escape' && $('sidebar').classList.contains('open')) setDrawer(false, true); });
+  mobile.addEventListener('change', () => setDrawer(false));
+  window.addEventListener('hashchange', () => { const name = location.hash.slice(1); if (VIEWS.includes(name) && name !== view) setView(name, { push: false }); });
+  setDrawer(false);
+
+  function fillControls() {
+    const used = new Set(data.lists.map(l => l.sector));
+    $('filter-sector').innerHTML = `<option value="any">All lists</option><option value="technology">Technology only</option>${Core.SECTORS.filter(s => used.has(s.id)).map(s => `<option value="${s.id}">${escape(s.id === 'all' ? 'House lists' : s.label)}</option>`).join('')}`;
+    const counts = new Map(data.brokers.map(b => [b.id, new Set()]));
+    for (const list of data.lists) for (const pick of list.picks) counts.get(list.broker)?.add(Core.companyKey(pick.ticker));
+    const listed = data.brokers.filter(b => counts.get(b.id).size);
+    $('filter-broker').innerHTML = `<option value="all">All brokers</option>${listed.map(b => `<option value="${escape(b.id)}">${escape(b.name)}</option>`).join('')}`;
+    $('broker-count').textContent = listed.length;
+    $('broker-list').innerHTML = listed.map(b => `<button type="button" class="broker-row" data-broker="${escape(b.id)}" aria-pressed="false"><span>${escape(b.name)}</span><span class="broker-total">${counts.get(b.id).size}</span></button>`).join('');
+    $('year-label').textContent = data.year;
+    $('checked-label').textContent = `Checked ${day(data.checkedAt)}`;
+    $('checked-label').title = 'Last full check of every broker, Hong Kong date';
+    const changed = data.changes.reduce((latest, c) => (c.date > latest ? c.date : latest), '');
+    $('freshness').textContent = `Last full check ${Core.day(data.checkedAt)} (Hong Kong).${changed ? ` Last change by a broker ${Core.day(changed)}.` : ''} Lists stay as they are until a broker changes them.`;
+  }
+  async function init() {
+    try {
+      const embedded = $('broker-picks-data'); // the standalone copy carries its data inside the page
+      if (embedded) data = JSON.parse(embedded.textContent);
+      else {
+        const response = await fetch('data/broker-picks.json', { cache: 'no-cache' });
+        if (!response.ok) throw new Error('Dataset could not be loaded.');
+        data = await response.json();
+      }
+      fillControls();
+      render();
+    } catch (error) {
+      $('brokers-panel').innerHTML = '<p class="loading-error">The broker picks could not be loaded. Reload the page, or open the public dataset below.</p>';
+      $('freshness').textContent = 'Data unavailable.';
+      console.error(error);
+    }
+  }
+  init();
+})();

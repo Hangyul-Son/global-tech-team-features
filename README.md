@@ -4,6 +4,8 @@ A public, read-only research calendar for semiconductor, software and AI infrast
 
 A second page, **Model updates** (`models.html`), tracks which earnings models need updating, who is doing each one and when it was done and published. It is the only part of the site that saves anything, and only for teammates who hold the team key; see [Model updates](#model-updates).
 
+A third page, **Broker picks** (`broker-picks.html`), lists each major broker's top picks for the year in the order the broker gave, with its target prices, its reasons and dated changes; see [Broker picks](#broker-picks).
+
 ## Run locally
 
 Use the existing checkout. Cloud tasks are already isolated; do not create a worktree for setup.
@@ -20,7 +22,9 @@ python3 -m unittest discover -s tests -v
 node --check js/calendar-utils.js
 node --check js/events.js
 node --check js/model-tracker.js && node --check js/github-store.js && node --check js/models.js
-node --test tests/calendar-utils.test.cjs tests/model-tracker.test.cjs tests/github-store.test.cjs tests/model-tracker-script.test.cjs
+node --check js/broker-picks-core.js && node --check js/broker-picks.js
+node --test tests/calendar-utils.test.cjs tests/model-tracker.test.cjs tests/github-store.test.cjs tests/model-tracker-script.test.cjs tests/broker-picks.test.cjs
+python3 scripts/broker_picks.py check
 python3 scripts/build_site.py
 ```
 
@@ -42,6 +46,8 @@ node tests/models_smoke.cjs
 ```
 
 It drives the page against an in-memory stand-in for GitHub (`tests/fake-github.cjs`): view-only mode, unlocking, assign → done → published with undo, planning, keyboard use, two people saving at once, a lost connection, a key that stops working, earlier quarters added by hand, the Lag view (order, bars, tooltips, quarters covered by a later update), the daily snapshot fallback and the phone layout. Nothing is sent to the real GitHub.
+
+The Broker picks page has one as well (`node tests/broker_picks_smoke.cjs`, 12 checks on a desktop and a phone screen); add `--shots DIR` to save screenshots.
 
 ## Coverage
 
@@ -177,6 +183,18 @@ Nothing is deleted by the page, so the data can always be put back.
   ```
 
 After putting back an earlier version, teammates reload the page (a page that had already loaded newer data refuses to save over an older file), and the next snapshot run needs `--replace-snapshot` once to accept it.
+
+## Broker picks
+
+`broker-picks.html` answers: **which stocks does each major broker like best this year, in what order, at what target price, and why?** It has three views over one reviewed file, `data/broker-picks.json`:
+
+- **By broker:** each broker's lists (US chips, Asia memory, software, its house list…), with the stocks in the broker's order. Open a list for the target, rating, reason and source of every stock.
+- **By stock:** how many brokers prefer each stock, which of them put it first, and the range of their targets.
+- **Changes:** every dated change: a new first choice, a stock added or dropped, a target moved.
+
+A number appears next to a stock only when the broker itself stated an order or named a first choice. A plain Buy rating is not a pick. Each target carries its date, each list its public sources, and a list known only from blogs or social posts has a dotted border. Missing details say "Not reported". The information comes from public reports of the brokers' notes; there is no terminal feed and no broker PDF behind it, so a list can be incomplete or late. CLSA's own picks are left out.
+
+Lists stay as they are until a broker changes them. `python3 scripts/broker_picks.py check` tests the dataset against these rules, `… log` compares it with the last commit and writes the changes into the change log, and `… standalone --out FILE` builds the page as a single file. The full rules and the scheduled check are in [docs/broker-picks-routine.md](docs/broker-picks-routine.md).
 
 ## Daily 3 a.m. routine and email brief
 

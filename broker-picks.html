@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="description" content="Each major broker's top stock picks for 2027 in the order the broker gave, with its target price, its reason and the source.">
+<title>Broker picks · Global Tech</title>
+<link rel="stylesheet" href="css/events.css?v=20261229a">
+<link rel="stylesheet" href="css/broker-picks.css?v=20261229a">
+<script src="js/broker-picks-core.js?v=20261229a" defer></script>
+<script src="js/broker-picks.js?v=20261229a" defer></script>
+</head>
+<body class="picks-page">
+<a class="skip-link" href="#main">Skip to broker picks</a>
+<aside class="sidebar" id="sidebar" aria-label="Brokers">
+  <div class="sidebar-head"><a class="brand" href="index.html">Global Tech</a><button id="close-universe" class="icon-button" type="button" aria-label="Close broker list">×</button></div>
+  <nav class="side-nav" aria-label="Pages"><a href="index.html">Earnings &amp; events</a><a href="models.html">Model updates</a><a href="broker-picks.html" aria-current="page">Broker picks</a></nav>
+  <section class="sidebar-section"><div class="section-label">BROKERS <span id="broker-count"></span></div><div id="broker-list"></div></section>
+  <div class="side-bottom">Number = stocks on its lists<br>★ Our coverage</div>
+</aside>
+<div class="app">
+<header class="topbar">
+  <div><button id="open-universe" class="icon-button" type="button" aria-label="Open broker list" aria-expanded="false" aria-controls="sidebar">☰</button><h1>Broker picks <span id="year-label"></span></h1></div>
+  <div><span id="checked-label"></span><button id="help-button" class="text-button" type="button">How it works</button></div>
+</header>
+<main id="main">
+<section class="event-workspace" aria-label="Broker picks">
+  <div class="toolbar">
+    <div class="view-switch" role="group" aria-label="View"><button id="view-brokers" type="button" aria-pressed="true">By broker</button><button id="view-stocks" type="button" aria-pressed="false">By stock</button><button id="view-changes" type="button" aria-pressed="false">Changes</button></div>
+    <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search stocks, brokers or analysts…" aria-label="Search stocks, brokers or analysts"></label>
+  </div>
+  <div class="filters">
+    <label>Sector<select id="filter-sector"></select></label>
+    <label>Broker<select id="filter-broker"><option value="all">All brokers</option></select></label>
+    <label>Stocks<select id="filter-stocks"><option value="all">All stocks</option><option value="coverage">★ Our coverage</option></select></label>
+    <button id="clear-filters" class="text-button" type="button">Reset</button>
+    <div class="export-actions"><button id="toggle-reasons" type="button" aria-pressed="false">Show all reasons</button></div>
+  </div>
+  <div class="month-toolbar"><div class="month-navigation"><h2 id="view-title">By broker</h2></div><span id="results-count" role="status" aria-live="polite"></span></div>
+  <div id="latest" class="latest" hidden></div>
+  <div id="brokers-panel"><p class="empty">Loading broker picks…</p></div>
+  <div id="stocks-panel" hidden></div>
+  <div id="changes-panel" hidden></div>
+</section>
+<p class="data-note" id="view-note"></p>
+<footer><p id="freshness">Loading…</p><div><a href="data/broker-picks.json">Public dataset ↗</a><button id="footer-help" class="text-button" type="button">How it works</button></div></footer>
+<noscript><p class="data-note">Enable JavaScript to browse broker picks, or <a href="data/broker-picks.json">read the public dataset</a>.</p></noscript>
+</main></div>
+
+<dialog id="stock-dialog" aria-labelledby="stock-title"><div class="dialog-top"><span class="eyebrow">ALL BROKERS ON THIS STOCK</span><button class="close-dialog" type="button" aria-label="Close stock details">×</button></div><div id="stock-detail"></div></dialog>
+
+<dialog id="help-dialog" aria-labelledby="help-title"><div class="dialog-top"><span class="eyebrow">ABOUT THIS PAGE</span><button class="close-dialog" type="button" aria-label="Close help">×</button></div>
+  <h2 id="help-title">Who likes what, and in what order.</h2>
+  <p><strong>What is here.</strong> The stocks each broker calls a top pick, best idea or preferred name for the year, with its own target price and its reason. A plain Buy rating does not count. CLSA's own picks are left out.</p>
+  <p><strong>The numbers 1, 2, 3.</strong> A number appears only when the broker stated an order or named a first choice. “No order given” means the broker published the names without ranking them, so the order on screen means nothing.</p>
+  <p><strong>Target prices.</strong> The newest one we found from that broker, with its date. “From $505” is the target before it. Averages in By stock use each broker's newest target once.</p>
+  <p><strong>Where it comes from.</strong> Public reports of the brokers' notes: news outlets, the brokers' own public pages, and posts on X and Telegram that a search engine shows. No broker PDFs and no paid terminal data. A list with a dotted border rests only on blogs or social posts so far. “Part of the list” means the broker's list has more names than were made public.</p>
+  <p><strong>Updates.</strong> A list stays as it is until the broker changes it. Every change is dated and kept under Changes.</p>
+  <p>This page repeats what brokers published. It is not a recommendation.</p>
+</dialog>
+</body>
+</html>

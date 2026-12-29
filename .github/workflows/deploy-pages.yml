@@ -89,8 +89,10 @@ jobs:
           node --check js/model-tracker.js
           node --check js/github-store.js
           node --check js/models.js
+          node --check js/broker-picks-core.js
+          node --check js/broker-picks.js
           node --check scripts/model_tracker.cjs
-          node --test tests/calendar-utils.test.cjs tests/model-tracker.test.cjs tests/github-store.test.cjs tests/model-tracker-script.test.cjs
+          node --test tests/calendar-utils.test.cjs tests/model-tracker.test.cjs tests/github-store.test.cjs tests/model-tracker-script.test.cjs tests/broker-picks.test.cjs
           for script in hong-kong-property/*.js; do
             node --check "$script"
           done
