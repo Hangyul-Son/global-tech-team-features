@@ -99,9 +99,12 @@
     }).join('') : '<p class="empty">No lists match these filters. Try another search or reset the filters.</p>';
   }
   function renderLatest() {
-    const latest = Core.changeLog(data, {}).filter(c => Core.daysBetween(c.date, data.checkedAt) <= RECENT_DAYS).slice(0, 3);
+    // House lists span every sector, so technology goes first here; "All changes" has the rest.
+    const recent = sector => Core.changeLog(data, { sector }).filter(c => Core.daysBetween(c.date, data.checkedAt) <= RECENT_DAYS);
+    const tech = recent('technology');
+    const latest = (tech.length ? tech : recent('any')).slice(0, 4);
     $('latest').hidden = view !== 'brokers' || !latest.length;
-    $('latest').innerHTML = latest.length ? `<h3>Latest changes</h3><ul>${latest.map(c => `<li><time datetime="${escape(c.date)}">${escape(day(c.date))}</time><span>${escape(c.detail)}</span></li>`).join('')}</ul><button type="button" class="text-button" data-view="changes">All changes</button>` : '';
+    $('latest').innerHTML = latest.length ? `<h3>Latest changes${tech.length ? ' in tech' : ''}</h3><ul>${latest.map(c => `<li><time datetime="${escape(c.date)}">${escape(day(c.date))}</time><span>${escape(c.detail)}</span></li>`).join('')}</ul><button type="button" class="text-button" data-view="changes">All changes</button>` : '';
   }
 
   // ---- by stock ----

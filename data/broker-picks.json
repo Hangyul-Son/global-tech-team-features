@@ -196,6 +196,13 @@
    "checkedAt": "2026-12-29"
   },
   {
+   "id": "NEED",
+   "name": "Needham",
+   "short": "Needham",
+   "aliases": [],
+   "checkedAt": "2026-12-29"
+  },
+  {
    "id": "ROSE",
    "name": "Rosenblatt",
    "short": "Rosenblatt",
@@ -10780,7 +10787,7 @@
      "rating": "Outperform",
      "target": 200,
      "currency": "USD",
-     "previousTarget": null,
+     "previousTarget": 400.0,
      "targetDate": "2026-12-15",
      "analyst": "Stacy Rasgon",
      "reason": "Restored to Outperform when Jensen Huang returned. He thinks investors should own it alongside Broadcom.",
@@ -10790,6 +10797,13 @@
        "title": "",
        "url": "https://www.cnbc.com/2026/12/15/big-tuesday-wall-street-calls-like-nvidia.html",
        "date": "2026-12-15",
+       "type": "press"
+      },
+      {
+       "label": "Bloomberg",
+       "title": "",
+       "url": "https://www.bloomberg.com/news/videos/2026-11-12/why-bernstein-downgraded-nvidia-stock-video",
+       "date": null,
        "type": "press"
       }
      ]
@@ -24127,6 +24141,2816 @@
    "sector": "tech",
    "strength": "strong",
    "date": "2026-10-14"
+  },
+  {
+   "id": "miz-us-software",
+   "broker": "MIZ",
+   "title": "US software",
+   "sector": "software",
+   "region": "US",
+   "kind": "sector",
+   "order": "none",
+   "orderNote": "Six names, three from each analyst. No order was reported.",
+   "analysts": [
+    "Gregg Moskowitz",
+    "Siti Panigrahi"
+   ],
+   "date": "2026-12-16",
+   "dateBasis": "note",
+   "view": "Sees a good chance that software outperforms again in 2027 because growth forecasts look conservative; models median revenue growth of about 12%.",
+   "partial": false,
+   "size": 6,
+   "strength": "strong",
+   "conflict": "No current targets were found for ServiceNow and Twilio. The Synopsys target is from September.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Mizuho's top large-cap software stock",
+     "url": "https://www.investing.com/news/stock-market-news/mizuhos-top-largecap-software-stock-5074443",
+     "date": "2026-12-08",
+     "type": "press"
+    },
+    {
+     "label": "Yahoo Finance (Investing.com)",
+     "title": "Mizuho Names Top Software Picks for 2027 as Sector Eyes Rebound",
+     "url": "https://finance.yahoo.com/technology/articles/mizuho-names-top-software-picks-192253582.html",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "6 software stocks to buy for 2027: Mizuho",
+     "url": "https://www.investing.com/news/stock-market-news/6-software-stocks-to-buy-for-2027-mizuho-5089597",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Goldesel",
+     "title": "Synopsys-Aktie: Mizuho sieht Investor Day als Katalysator und bestätigt 550-Dollar-Kursziel",
+     "url": "https://goldesel.de/aktien/news/synopsys-aktie-mizuho-sieht-investor-day-als-katalysator-und-bestatigt-550-dollar-kursziel",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "SNOW",
+     "company": "Snowflake",
+     "rating": null,
+     "target": 460,
+     "currency": "USD",
+     "previousTarget": 425,
+     "targetDate": "2026-12-08",
+     "analyst": "Gregg Moskowitz",
+     "reason": "Product revenue rose 45% to $1.68 billion in the fiscal third quarter, and demand for its newer AI products is building.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Mizuho's top large-cap software stock",
+       "url": "https://www.investing.com/news/stock-market-news/mizuhos-top-largecap-software-stock-5074443",
+       "date": "2026-12-08",
+       "type": "press"
+      },
+      {
+       "label": "Yahoo Finance (Investing.com)",
+       "title": "Mizuho Names Top Software Picks for 2027 as Sector Eyes Rebound",
+       "url": "https://finance.yahoo.com/technology/articles/mizuho-names-top-software-picks-192253582.html",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "6 software stocks to buy for 2027: Mizuho",
+       "url": "https://www.investing.com/news/stock-market-news/6-software-stocks-to-buy-for-2027-mizuho-5089597",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "NOW",
+     "company": "ServiceNow",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "Gregg Moskowitz",
+     "reason": "Seen as badly oversold. Mizuho thinks its security products strengthen its place among the AI winners.",
+     "sources": [
+      {
+       "label": "Yahoo Finance (Investing.com)",
+       "title": "Mizuho Names Top Software Picks for 2027 as Sector Eyes Rebound",
+       "url": "https://finance.yahoo.com/technology/articles/mizuho-names-top-software-picks-192253582.html",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "6 software stocks to buy for 2027: Mizuho",
+       "url": "https://www.investing.com/news/stock-market-news/6-software-stocks-to-buy-for-2027-mizuho-5089597",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "GuruFocus",
+       "title": "Oracle, ServiceNow and Snowflake Among Mizuho's Top Software Stock Picks for 2027",
+       "url": "https://www.gurufocus.com/news/9261161/oracle-servicenow-and-snowflake-among-mizuhos-top-software-stock-picks-for-2027",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "DDOG",
+     "company": "Datadog",
+     "rating": "Outperform",
+     "target": 275,
+     "currency": "USD",
+     "previousTarget": 310,
+     "targetDate": "2026-12-16",
+     "analyst": "Gregg Moskowitz",
+     "reason": null,
+     "sources": [
+      {
+       "label": "TIKR",
+       "title": "Datadog Is Still Down 31% From Its High: Why Mizuho Sees 37% Upside",
+       "url": "https://www.tikr.com/blog/datadog-is-still-down-31-from-its-high-why-mizuho-sees-37-upside",
+       "date": "2026-12-18",
+       "type": "press"
+      },
+      {
+       "label": "Yahoo Finance (Investing.com)",
+       "title": "Mizuho Names Top Software Picks for 2027 as Sector Eyes Rebound",
+       "url": "https://finance.yahoo.com/technology/articles/mizuho-names-top-software-picks-192253582.html",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "6 software stocks to buy for 2027: Mizuho",
+       "url": "https://www.investing.com/news/stock-market-news/6-software-stocks-to-buy-for-2027-mizuho-5089597",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "SNPS",
+     "company": "Synopsys",
+     "rating": "Outperform",
+     "target": 550,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-09-08",
+     "analyst": "Siti Panigrahi",
+     "reason": null,
+     "sources": [
+      {
+       "label": "Yahoo Finance (Investing.com)",
+       "title": "Mizuho Names Top Software Picks for 2027 as Sector Eyes Rebound",
+       "url": "https://finance.yahoo.com/technology/articles/mizuho-names-top-software-picks-192253582.html",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "6 software stocks to buy for 2027: Mizuho",
+       "url": "https://www.investing.com/news/stock-market-news/6-software-stocks-to-buy-for-2027-mizuho-5089597",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Goldesel",
+       "title": "Synopsys-Aktie: Mizuho sieht Investor Day als Katalysator und bestätigt 550-Dollar-Kursziel",
+       "url": "https://goldesel.de/aktien/news/synopsys-aktie-mizuho-sieht-investor-day-als-katalysator-und-bestatigt-550-dollar-kursziel",
+       "date": null,
+       "type": "press"
+      }
+     ],
+     "targetAbout": true
+    },
+    {
+     "rank": null,
+     "ticker": "ORCL",
+     "company": "Oracle",
+     "rating": "Outperform",
+     "target": 250,
+     "currency": "USD",
+     "previousTarget": 320,
+     "targetDate": "2026-12-11",
+     "analyst": "Siti Panigrahi",
+     "reason": null,
+     "sources": [
+      {
+       "label": "Yahoo Finance (Investing.com)",
+       "title": "Mizuho Names Top Software Picks for 2027 as Sector Eyes Rebound",
+       "url": "https://finance.yahoo.com/technology/articles/mizuho-names-top-software-picks-192253582.html",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "6 software stocks to buy for 2027: Mizuho",
+       "url": "https://www.investing.com/news/stock-market-news/6-software-stocks-to-buy-for-2027-mizuho-5089597",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TIKR",
+       "title": "Mizuho Cut Its Oracle Target to $250 From $320. It Still Sees 158% Upside",
+       "url": "https://www.tikr.com/blog/mizuho-cut-its-oracle-target-to-250-from-320-it-still-sees-158-upside",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "TWLO",
+     "company": "Twilio",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "Siti Panigrahi",
+     "reason": null,
+     "sources": [
+      {
+       "label": "Yahoo Finance (Investing.com)",
+       "title": "Mizuho Names Top Software Picks for 2027 as Sector Eyes Rebound",
+       "url": "https://finance.yahoo.com/technology/articles/mizuho-names-top-software-picks-192253582.html",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "6 software stocks to buy for 2027: Mizuho",
+       "url": "https://www.investing.com/news/stock-market-news/6-software-stocks-to-buy-for-2027-mizuho-5089597",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    }
+   ],
+   "leftOut": [
+    {
+     "ticker": "ADBE",
+     "company": "Adobe",
+     "note": "Named as one of Mizuho's least favoured software stocks for 2027."
+    },
+    {
+     "ticker": "FTNT",
+     "company": "Fortinet",
+     "note": "Named as one of Mizuho's least favoured software stocks for 2027."
+    }
+   ]
+  },
+  {
+   "id": "miz-desk-tech",
+   "broker": "MIZ",
+   "title": "Tech best ideas (trading desk)",
+   "sector": "tech",
+   "region": "US",
+   "kind": "sector",
+   "order": "first",
+   "orderNote": "The views of Mizuho's trading-desk specialist, not its research analysts, so there are no ratings or targets. Bloom Energy is the best idea; Broadcom comes before TSMC, and Semtech before Tower.",
+   "analysts": [
+    "Jordan Klein"
+   ],
+   "date": "2026-12-24",
+   "dateBasis": "note",
+   "view": "Expects tech to stay volatile into early 2027 and advises being selective; more than 40 stocks look stuck for at least the first quarter.",
+   "partial": true,
+   "size": null,
+   "strength": "strong",
+   "conflict": "One report says Palo Alto, CrowdStrike and Okta are also favourites. We could not confirm it.",
+   "sources": [
+    {
+     "label": "24/7 Wall St.",
+     "title": "Mizuho's Jordan Klein Named Bloom Energy His Top Long Idea for 2027. The Stock Has Already Surged 142% This Year - 24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/28/mizuhos-jordan-klein-named-bloom-energy-his-top-long-idea-for-2027-the-stock-has-already-surged-142-this-year/",
+     "date": "2026-12-28",
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "Mizuho's Jordan Klein shares his top tech stock picks and avoids for 2027",
+     "url": "https://ca.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5029432",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Yahoo Finance",
+     "title": "This Analyst Picks Bloom Energy As His 'Single Best Idea' For 2027, Broadcom 'Safest' Bet",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-picks-bloom-energy-single-223622195.html",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "Mizuho TMT specialist favors these 3 chip stocks over Nvidia",
+     "url": "https://www.investing.com/news/stock-market-news/mizuho-tmt-specialist-favors-these-3-chip-stocks-over-nvidia-5100468",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": 1,
+     "ticker": "BE",
+     "company": "Bloom Energy",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "Jordan Klein",
+     "reason": "Seen as having the most upside: a strong order book, no reported cancellations, and a gauge of AI power demand.",
+     "sources": [
+      {
+       "label": "24/7 Wall St.",
+       "title": "Mizuho's Jordan Klein Named Bloom Energy His Top Long Idea for 2027. The Stock Has Already Surged 142% This Year - 24/7 Wall St.",
+       "url": "https://247wallst.com/investing/2026/12/28/mizuhos-jordan-klein-named-bloom-energy-his-top-long-idea-for-2027-the-stock-has-already-surged-142-this-year/",
+       "date": "2026-12-28",
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "Mizuho's Jordan Klein shares his top tech stock picks and avoids for 2027",
+       "url": "https://ca.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5029432",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Yahoo Finance",
+       "title": "This Analyst Picks Bloom Energy As His 'Single Best Idea' For 2027, Broadcom 'Safest' Bet",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-picks-bloom-energy-single-223622195.html",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "AVGO",
+     "company": "Broadcom",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "Jordan Klein",
+     "reason": "Seen as the lowest-risk holding among the largest chip stocks.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Mizuho's Jordan Klein shares his top tech stock picks and avoids for 2027",
+       "url": "https://ca.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5029432",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Yahoo Finance",
+       "title": "This Analyst Picks Bloom Energy As His 'Single Best Idea' For 2027, Broadcom 'Safest' Bet",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-picks-bloom-energy-single-223622195.html",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Binance News via TradingView",
+       "title": "Mizuho Expects Choppy Start to 2027, Names Bloom Energy Top Pick and Favors Broadcom",
+       "url": "https://www.tradingview.com/news/binance_news:f7a513061094b:0-mizuho-expects-choppy-start-to-2027-names-bloom-energy-top-pick-and-favors-broadcom/",
+       "date": null,
+       "type": "aggregator"
+      }
+     ],
+     "firstIn": "large chips"
+    },
+    {
+     "rank": null,
+     "ticker": "TSM",
+     "company": "TSMC",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "Jordan Klein",
+     "reason": null,
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Mizuho's Jordan Klein shares his top tech stock picks and avoids for 2027",
+       "url": "https://ca.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5029432",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "AMD",
+     "company": "AMD",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "Jordan Klein",
+     "reason": null,
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Mizuho's Jordan Klein shares his top tech stock picks and avoids for 2027",
+       "url": "https://ca.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5029432",
+       "date": null,
+       "type": "press"
+      }
+     ],
+     "firstIn": "compute"
+    },
+    {
+     "rank": null,
+     "ticker": "SMTC",
+     "company": "Semtech",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "Jordan Klein",
+     "reason": "He thinks the shares could double at some point.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Mizuho's Jordan Klein shares his top tech stock picks and avoids for 2027",
+       "url": "https://ca.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5029432",
+       "date": null,
+       "type": "press"
+      }
+     ],
+     "firstIn": "smaller chips"
+    },
+    {
+     "rank": null,
+     "ticker": "TSEM",
+     "company": "Tower Semiconductor",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "Jordan Klein",
+     "reason": "He thinks the shares could double at some point.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Mizuho's Jordan Klein shares his top tech stock picks and avoids for 2027",
+       "url": "https://ca.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5029432",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "TTWO",
+     "company": "Take-Two Interactive",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "Jordan Klein",
+     "reason": null,
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Mizuho's Jordan Klein shares his top tech stock picks and avoids for 2027",
+       "url": "https://ca.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5029432",
+       "date": null,
+       "type": "press"
+      }
+     ],
+     "firstIn": "outside AI"
+    },
+    {
+     "rank": null,
+     "ticker": "STX",
+     "company": "Seagate",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "Jordan Klein",
+     "reason": null,
+     "sources": [
+      {
+       "label": "24/7 Wall St.",
+       "title": "Mizuho's Jordan Klein Named Bloom Energy His Top Long Idea for 2027. The Stock Has Already Surged 142% This Year - 24/7 Wall St.",
+       "url": "https://247wallst.com/investing/2026/12/28/mizuhos-jordan-klein-named-bloom-energy-his-top-long-idea-for-2027-the-stock-has-already-surged-142-this-year/",
+       "date": "2026-12-28",
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "Mizuho's Jordan Klein shares his top tech stock picks and avoids for 2027",
+       "url": "https://ca.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5029432",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    }
+   ],
+   "leftOut": [
+    {
+     "ticker": "NVDA",
+     "company": "Nvidia",
+     "note": "On his list of stocks likely to lag in the first quarter."
+    },
+    {
+     "ticker": "MU",
+     "company": "Micron",
+     "note": "On his list of stocks likely to lag in the first quarter."
+    },
+    {
+     "ticker": "INTC",
+     "company": "Intel",
+     "note": "On his list of stocks likely to lag in the first quarter."
+    },
+    {
+     "ticker": "MRVL",
+     "company": "Marvell",
+     "note": "On his list of stocks likely to lag in the first quarter."
+    },
+    {
+     "ticker": "AAPL",
+     "company": "Apple",
+     "note": "Flagged as likely to lag early in 2027."
+    },
+    {
+     "ticker": "ORCL",
+     "company": "Oracle",
+     "note": "Flagged as likely to lag; Mizuho's research analysts, by contrast, have it as a 2027 top pick."
+    }
+   ]
+  },
+  {
+   "id": "miz-space",
+   "broker": "MIZ",
+   "title": "Space",
+   "sector": "tech",
+   "region": "US",
+   "kind": "single",
+   "order": "first",
+   "orderNote": null,
+   "analysts": [],
+   "date": "2026-11-24",
+   "dateBasis": "article",
+   "view": null,
+   "partial": false,
+   "size": 1,
+   "strength": "strong",
+   "conflict": null,
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Tuesday's big analyst calls: Anthropic, SpaceX, Nvidia, Boeing, JetBlue & more",
+     "url": "https://www.cnbc.com/2026/11/24/tuesday-wall-street-calls-like-nvidia-anthropic.html",
+     "date": "2026-11-24",
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": 1,
+     "ticker": "SPCX",
+     "company": "SpaceX",
+     "rating": "Outperform",
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "The clearest vertical integration in the group: it is the leading launch provider and uses that to build out Starlink.",
+     "sources": []
+    }
+   ],
+   "leftOut": [],
+   "minor": true
+  },
+  {
+   "id": "miz-americas",
+   "broker": "MIZ",
+   "title": "Americas Top Picks",
+   "sector": "all",
+   "region": "US",
+   "kind": "house",
+   "order": "none",
+   "orderNote": null,
+   "analysts": [],
+   "date": "2026-12-11",
+   "dateBasis": "article",
+   "view": "A house list across all sectors. None of the ten names reported is a technology company.",
+   "partial": true,
+   "size": null,
+   "strength": "single",
+   "conflict": "The report shows ten names and does not say whether the list is longer.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Mizuho's Americas top picks: 10 stocks to watch across key sectors",
+     "url": "https://www.investing.com/news/stock-market-news/mizuhos-americas-top-picks-10-stocks-to-watch-across-key-sectors-5079966",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Yahoo Finance (Investing.com)",
+     "title": "Mizuho's Americas top picks: 10 stocks to watch across key sectors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-americas-top-picks-10-170135219.html",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "H",
+     "company": "Hyatt Hotels",
+     "rating": "Outperform",
+     "target": 226,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-11",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "FIVE",
+     "company": "Five Below",
+     "rating": "Outperform",
+     "target": 305,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-11",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "WMT",
+     "company": "Walmart",
+     "rating": "Outperform",
+     "target": 135,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-11",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "WING",
+     "company": "Wingstop",
+     "rating": "Outperform",
+     "target": 200,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-11",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "DVN",
+     "company": "Devon Energy",
+     "rating": "Outperform",
+     "target": 65,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-11",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "ET",
+     "company": "Energy Transfer",
+     "rating": "Outperform",
+     "target": 26,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-11",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "FSLR",
+     "company": "First Solar",
+     "rating": "Outperform",
+     "target": 267,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-11",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "AEE",
+     "company": "Ameren",
+     "rating": "Outperform",
+     "target": 123,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-11",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "AXS",
+     "company": "Axis Capital",
+     "rating": "Outperform",
+     "target": 129,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-11",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "KKR",
+     "company": "KKR",
+     "rating": "Outperform",
+     "target": 116,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-11",
+     "analyst": null,
+     "reason": null,
+     "sources": []
+    }
+   ],
+   "leftOut": [],
+   "minor": true
+  },
+  {
+   "id": "key-us-software",
+   "broker": "KEY",
+   "title": "US software",
+   "sector": "software",
+   "region": "US",
+   "kind": "sector",
+   "order": "none",
+   "orderNote": null,
+   "analysts": [],
+   "date": "2026-12-15",
+   "dateBasis": "note",
+   "view": "Expects a year for picking individual stocks, not a sector-wide rerating: IT budgets look steady and AI still adds little revenue at most companies.",
+   "partial": false,
+   "size": 4,
+   "strength": "single",
+   "conflict": "The press report ran on 19 December. The list date is that of the ServiceNow cut made in the same outlook.",
+   "sources": [
+    {
+     "label": "Seeking Alpha",
+     "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog (PCOR)",
+     "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TheFly via TipRanks",
+     "title": "ServiceNow price target lowered to $70 from $80 at KeyBanc",
+     "url": "https://www.tipranks.com/news/the-fly/servicenow-price-target-lowered-to-70-from-80-at-keybanc-thefly-news",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Seeking Alpha via TradingView",
+     "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog",
+     "url": "https://www.tradingview.com/news/seekingalpha:5f971c90f094b:0-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog/",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TokenPost",
+     "title": "KeyBanc Sees 2027 as a Stock Pickers' Market for Software Shares",
+     "url": "https://www.tokenpost.com/news/insights/78817",
+     "date": "2026-12-19",
+     "type": "aggregator"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "PCOR",
+     "company": "Procore",
+     "rating": "Overweight",
+     "target": 95,
+     "currency": "USD",
+     "previousTarget": 89,
+     "targetDate": "2026-12-15",
+     "analyst": null,
+     "reason": "Growth could speed up in the near term; KeyBanc values the shares at $110 in its best case and $60 in its worst.",
+     "sources": [
+      {
+       "label": "Seeking Alpha",
+       "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog (PCOR)",
+       "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Seeking Alpha via TradingView",
+       "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog",
+       "url": "https://www.tradingview.com/news/seekingalpha:5f971c90f094b:0-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog/",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TokenPost",
+       "title": "KeyBanc Sees 2027 as a Stock Pickers' Market for Software Shares",
+       "url": "https://www.tokenpost.com/news/insights/78817",
+       "date": "2026-12-19",
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "BSY",
+     "company": "Bentley Systems",
+     "rating": null,
+     "target": 55,
+     "currency": "USD",
+     "previousTarget": 54,
+     "targetDate": "2026-12-15",
+     "analyst": null,
+     "reason": "Underlying performance is improving, and faster US infrastructure permitting would help.",
+     "sources": [
+      {
+       "label": "Seeking Alpha",
+       "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog (PCOR)",
+       "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TokenPost",
+       "title": "KeyBanc Sees 2027 as a Stock Pickers' Market for Software Shares",
+       "url": "https://www.tokenpost.com/news/insights/78817",
+       "date": "2026-12-19",
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "FROG",
+     "company": "JFrog",
+     "rating": "Overweight",
+     "target": 130,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-15",
+     "analyst": null,
+     "reason": "Seen as the cleanest story in developer software: security demand and AI coding tools are pushing up code volumes.",
+     "sources": [
+      {
+       "label": "Seeking Alpha",
+       "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog (PCOR)",
+       "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TokenPost",
+       "title": "KeyBanc Sees 2027 as a Stock Pickers' Market for Software Shares",
+       "url": "https://www.tokenpost.com/news/insights/78817",
+       "date": "2026-12-19",
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "CDNS",
+     "company": "Cadence",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Could start earning revenue from its AI agents.",
+     "sources": [
+      {
+       "label": "Seeking Alpha",
+       "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog (PCOR)",
+       "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TokenPost",
+       "title": "KeyBanc Sees 2027 as a Stock Pickers' Market for Software Shares",
+       "url": "https://www.tokenpost.com/news/insights/78817",
+       "date": "2026-12-19",
+       "type": "aggregator"
+      }
+     ]
+    }
+   ],
+   "leftOut": [
+    {
+     "ticker": "NOW",
+     "company": "ServiceNow",
+     "note": "Rated Underweight, with the target cut to $70 from $80 in the same outlook."
+    }
+   ]
+  },
+  {
+   "id": "cown-best-ideas",
+   "broker": "COWN",
+   "title": "Best Ideas 2027",
+   "sector": "all",
+   "region": "US",
+   "kind": "house",
+   "order": "none",
+   "orderNote": "There is no single first choice. Several articles each call a different stock the top pick because each analyst has one.",
+   "analysts": [],
+   "date": "2026-12-21",
+   "dateBasis": "article",
+   "view": "Every TD Cowen analyst names one stock, about 70 in all. Those shown are the ones made public.",
+   "partial": true,
+   "size": 70,
+   "strength": "single",
+   "conflict": "Cloudflare and Arista closed above these targets on 21 December.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Monday's biggest analyst calls: Nvidia, Apple, Micron, Roblox, Amazon",
+     "url": "https://www.cnbc.com/2026/12/07/big-monday-analyst-calls-like-micron-nvidia.html",
+     "date": "2026-12-07",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "Stocks making the biggest moves Tuesday: Nvidia, CoreWeave, Nebius & more",
+     "url": "https://www.cnbc.com/2026/11/17/stocks-moving-the-most-today-live-updates.html",
+     "date": "2026-11-17",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "Stocks making the biggest moves Friday: Nvidia, Anthropic, Micron, General Mills, UnitedHealth, Strategy & more",
+     "url": "https://www.cnbc.com/2026/11/20/stocks-moving-the-most-today-live-updates.html",
+     "date": "2026-11-20",
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "TD Cowen names top infrastructure software stock for 2027",
+     "url": "https://www.investing.com/news/stock-market-news/td-cowen-names-top-infrastructure-software-stock-for-2027-5046256",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "AMZN",
+     "company": "Amazon",
+     "rating": null,
+     "target": 360,
+     "currency": "USD",
+     "previousTarget": 340,
+     "targetDate": "2026-12-07",
+     "analyst": "John Blackledge",
+     "reason": "Cloud revenue growth should speed up to the low 40s percent in 2027, while margins widen on higher AWS profitability and advertising.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "Monday's biggest analyst calls: Nvidia, Apple, Micron, Roblox, Amazon",
+       "url": "https://www.cnbc.com/2026/12/07/big-monday-analyst-calls-like-micron-nvidia.html",
+       "date": "2026-12-07",
+       "type": "press"
+      },
+      {
+       "label": "aktiencheck.de",
+       "title": "The Best AI Stock Picks for 2027: Seven Firms Favor Broadcom",
+       "url": "https://aktiencheck.de/en/artikel/beste-ki-aktientipps-2027",
+       "date": null,
+       "type": "aggregator"
+      }
+     ],
+     "since": "2026-12-07"
+    },
+    {
+     "rank": null,
+     "ticker": "SNOW",
+     "company": "Snowflake",
+     "rating": "Buy",
+     "target": 450,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-21",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "TD Cowen reiterates Snowflake stock Buy rating, names it Best Idea for 2027",
+       "url": "https://za.investing.com/news/stock-market-news/td-cowen-reiterates-snowflake-stock-buy-rating-names-it-best-idea-for-2027-93CH-4618944",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "aktiencheck.de",
+       "title": "The Best AI Stock Picks for 2027: Seven Firms Favor Broadcom",
+       "url": "https://aktiencheck.de/en/artikel/beste-ki-aktientipps-2027",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "NET",
+     "company": "Cloudflare",
+     "rating": "Buy",
+     "target": 375,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-21",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "TD Cowen names top infrastructure software stock for 2027",
+       "url": "https://www.investing.com/news/stock-market-news/td-cowen-names-top-infrastructure-software-stock-for-2027-5046256",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TokenPost",
+       "title": "Three TD Cowen Best-Idea Stocks Close Above Their Price Targets",
+       "url": "https://www.tokenpost.com/news/investing/80747",
+       "date": "2026-12-21",
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "NAVN",
+     "company": "Navan",
+     "rating": "Buy",
+     "target": 32,
+     "currency": "USD",
+     "previousTarget": 30,
+     "targetDate": "2026-12-21",
+     "analyst": null,
+     "reason": "Valued below other fast-growing software companies, with growth expected to speed up.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "TD Cowen names this software stock its 2027 best idea, sees growth accelerating",
+       "url": "https://ca.investing.com/news/stock-market-news/td-cowen-names-this-software-stock-its-2027-best-idea-sees-growth-accelerating-4978944",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "AMAT",
+     "company": "Applied Materials",
+     "rating": "Buy",
+     "target": 500,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-21",
+     "analyst": null,
+     "reason": "Shares trade on a compressed multiple, which TD Cowen treats as a buying opportunity.",
+     "sources": [
+      {
+       "label": "Stocktwits",
+       "title": "AMAT, ANET, EQIX Stocks Make TD Cowen's 2027 Best Ideas List On AI Infrastructure Bets",
+       "url": "https://stocktwits.com/news-articles/markets/equity/amat-anet-eqix-stocks-make-td-cowen-2027-best-ideas-list-on-ai-infrastructure-bets/cN50MvTR9Hk",
+       "date": null,
+       "type": "social"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "ANET",
+     "company": "Arista",
+     "rating": "Buy",
+     "target": 225,
+     "currency": "USD",
+     "previousTarget": 205,
+     "targetDate": "2026-12-21",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "TokenPost",
+       "title": "Three TD Cowen Best-Idea Stocks Close Above Their Price Targets",
+       "url": "https://www.tokenpost.com/news/investing/80747",
+       "date": "2026-12-21",
+       "type": "aggregator"
+      },
+      {
+       "label": "Stocktwits",
+       "title": "AMAT, ANET, EQIX Stocks Make TD Cowen's 2027 Best Ideas List On AI Infrastructure Bets",
+       "url": "https://stocktwits.com/news-articles/markets/equity/amat-anet-eqix-stocks-make-td-cowen-2027-best-ideas-list-on-ai-infrastructure-bets/cN50MvTR9Hk",
+       "date": null,
+       "type": "social"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "EQIX",
+     "company": "Equinix",
+     "rating": "Buy",
+     "target": 1117,
+     "currency": "USD",
+     "previousTarget": 1210,
+     "targetDate": "2026-12-08",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "aktiencheck.de",
+       "title": "The Best AI Stock Picks for 2027: Seven Firms Favor Broadcom",
+       "url": "https://aktiencheck.de/en/artikel/beste-ki-aktientipps-2027",
+       "date": null,
+       "type": "aggregator"
+      },
+      {
+       "label": "Stocktwits",
+       "title": "AMAT, ANET, EQIX Stocks Make TD Cowen's 2027 Best Ideas List On AI Infrastructure Bets",
+       "url": "https://stocktwits.com/news-articles/markets/equity/amat-anet-eqix-stocks-make-td-cowen-2027-best-ideas-list-on-ai-infrastructure-bets/cN50MvTR9Hk",
+       "date": null,
+       "type": "social"
+      }
+     ],
+     "since": "2026-12-08"
+    },
+    {
+     "rank": null,
+     "ticker": "FROG",
+     "company": "JFrog",
+     "rating": "Buy",
+     "target": 135,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-21",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "Yahoo Finance",
+       "title": "This software stock 'is firing on all cylinders heading into 2027': TD Cowen",
+       "url": "https://ca.finance.yahoo.com/news/software-stock-firing-cylinders-heading-144359716.html",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "SHOP",
+     "company": "Shopify",
+     "rating": "Buy",
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "TokenPost",
+       "title": "Three TD Cowen Best-Idea Stocks Close Above Their Price Targets",
+       "url": "https://www.tokenpost.com/news/investing/80747",
+       "date": "2026-12-21",
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "ADI",
+     "company": "Analog Devices",
+     "rating": "Buy",
+     "target": 410,
+     "currency": "USD",
+     "previousTarget": 375,
+     "targetDate": "2026-12-10",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "TokenPost",
+       "title": "Three TD Cowen Best-Idea Stocks Close Above Their Price Targets",
+       "url": "https://www.tokenpost.com/news/investing/80747",
+       "date": "2026-12-21",
+       "type": "aggregator"
+      },
+      {
+       "label": "price-target.com",
+       "title": "TD Cowen Raises Analog Devices Price Target to $410",
+       "url": "https://price-target.com/2026/12/10/180676/",
+       "date": "2026-12-10",
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "KO",
+     "company": "Coca-Cola",
+     "rating": null,
+     "target": 112,
+     "currency": "USD",
+     "previousTarget": 104,
+     "targetDate": "2026-11-17",
+     "analyst": "Robert Moskow",
+     "reason": null,
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "Stocks making the biggest moves Tuesday: Nvidia, CoreWeave, Nebius & more",
+       "url": "https://www.cnbc.com/2026/11/17/stocks-moving-the-most-today-live-updates.html",
+       "date": "2026-11-17",
+       "type": "press"
+      }
+     ],
+     "since": "2026-11-17"
+    },
+    {
+     "rank": null,
+     "ticker": "UNH",
+     "company": "UnitedHealth",
+     "rating": "Buy",
+     "target": 455,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-11-20",
+     "analyst": "Ryan Langston",
+     "reason": "TD Cowen sees a believable path to annual earnings growth in the mid to high teens through 2028.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "Stocks making the biggest moves Friday: Nvidia, Anthropic, Micron, General Mills, UnitedHealth, Strategy & more",
+       "url": "https://www.cnbc.com/2026/11/20/stocks-moving-the-most-today-live-updates.html",
+       "date": "2026-11-20",
+       "type": "press"
+      }
+     ],
+     "since": "2026-11-20"
+    },
+    {
+     "rank": null,
+     "ticker": "HD",
+     "company": "Home Depot",
+     "rating": "Buy",
+     "target": 420,
+     "currency": "USD",
+     "previousTarget": 410,
+     "targetDate": "2026-12-21",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "Yahoo Finance (Investing.com)",
+       "title": "TD Cowen's best ideas 2027",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-best-ideas-2027-171816707.html",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "ITT",
+     "company": "ITT",
+     "rating": "Buy",
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Seen as a steady compounder whose growth does not depend on AI spending.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "TD Cowen names industrial stock as a top pick beyond the AI trade for 2027",
+       "url": "https://www.investing.com/news/stock-market-news/td-cowen-names-industrial-stock-as-a-top-pick-beyond-the-ai-trade-for-2027-5057385",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "CAVA",
+     "company": "CAVA Group",
+     "rating": "Buy",
+     "target": 76,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-01",
+     "analyst": null,
+     "reason": "Seen as a buy after a hard 2026 for the restaurant chain.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/12/01/cava-stock-td-cowen-best-idea-2027.html",
+       "date": "2026-12-01",
+       "type": "press"
+      },
+      {
+       "label": "Yahoo Finance (Investing.com)",
+       "title": "TD Cowen names this restaurant stock its best idea for 2027",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-names-restaurant-stock-134702984.html",
+       "date": null,
+       "type": "press"
+      }
+     ],
+     "since": "2026-12-01"
+    },
+    {
+     "rank": null,
+     "ticker": "DOL.TO",
+     "company": "Dollarama",
+     "rating": "Buy",
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "This discount retailer is among TD Cowen's 'best ideas' for 2027",
+       "url": "https://ca.investing.com/news/stock-market-news/this-discount-retailer-is-among-td-cowens-best-ideas-for-2027-4971450",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    }
+   ],
+   "leftOut": []
+  },
+  {
+   "id": "wed-security",
+   "broker": "WED",
+   "title": "US cybersecurity",
+   "sector": "software",
+   "region": "US",
+   "kind": "sector",
+   "order": "none",
+   "orderNote": null,
+   "analysts": [
+    "Steven Wahrhaftig"
+   ],
+   "date": "2026-12-18",
+   "dateBasis": "article",
+   "view": "Customers are moving spending to fewer, broader security vendors, while AI agents add attacks and make identity protection more pressing.",
+   "partial": false,
+   "size": 3,
+   "strength": "strong",
+   "conflict": "Most reports date the target increases to 7 December. One data site shows CrowdStrike at Neutral with a $285 target, which the others contradict.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Stocks moving the most today: Live updates",
+     "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+     "date": "2026-12-08",
+     "type": "press"
+    },
+    {
+     "label": "Invezz",
+     "title": "CrowdStrike stock falls 7%: why is this analyst bullish on the stock?",
+     "url": "https://invezz.com/ng/news/2026/12/07/crowdstrike-stock-falls-7percent-why-is-this-analyst-bullish-on-the-stock/",
+     "date": "2026-12-07",
+     "type": "press"
+    },
+    {
+     "label": "Seeking Alpha",
+     "title": "Palo Alto, CrowdStrike, Rubrik rank as Wedbush's top security picks for 2027",
+     "url": "https://seekingalpha.com/news/4684393-palo-alto-crowdstrike-rubrik-rank-as-wedbushs-top-security-picks-for-2027",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TIKR",
+     "title": "Wedbush Raises Its Palo Alto Networks Target to $525. Is It Still Too Low?",
+     "url": "https://www.tikr.com/blog/wedbush-raises-its-palo-alto-networks-target-to-525-is-it-still-too-low",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "PANW",
+     "company": "Palo Alto Networks",
+     "rating": "Outperform",
+     "target": 525,
+     "currency": "USD",
+     "previousTarget": 400,
+     "targetDate": "2026-12-07",
+     "analyst": "Steven Wahrhaftig",
+     "reason": "Gains as customers consolidate vendors, and should benefit when networks are upgraded for post-quantum encryption.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "Stocks moving the most today: Live updates",
+       "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+       "date": "2026-12-08",
+       "type": "press"
+      },
+      {
+       "label": "Seeking Alpha",
+       "title": "Palo Alto, CrowdStrike, Rubrik rank as Wedbush's top security picks for 2027",
+       "url": "https://seekingalpha.com/news/4684393-palo-alto-crowdstrike-rubrik-rank-as-wedbushs-top-security-picks-for-2027",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TIKR",
+       "title": "Wedbush Raises Its Palo Alto Networks Target to $525. Is It Still Too Low?",
+       "url": "https://www.tikr.com/blog/wedbush-raises-its-palo-alto-networks-target-to-525-is-it-still-too-low",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "CRWD",
+     "company": "CrowdStrike",
+     "rating": "Outperform",
+     "target": 300,
+     "currency": "USD",
+     "previousTarget": 250,
+     "targetDate": "2026-12-07",
+     "analyst": "Steven Wahrhaftig",
+     "reason": "A broad platform that wins as buyers cut the number of vendors, with AI agents raising the need for protection.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "Stocks moving the most today: Live updates",
+       "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+       "date": "2026-12-08",
+       "type": "press"
+      },
+      {
+       "label": "Invezz",
+       "title": "CrowdStrike stock falls 7%: why is this analyst bullish on the stock?",
+       "url": "https://invezz.com/ng/news/2026/12/07/crowdstrike-stock-falls-7percent-why-is-this-analyst-bullish-on-the-stock/",
+       "date": "2026-12-07",
+       "type": "press"
+      },
+      {
+       "label": "Seeking Alpha",
+       "title": "Palo Alto, CrowdStrike, Rubrik rank as Wedbush's top security picks for 2027",
+       "url": "https://seekingalpha.com/news/4684393-palo-alto-crowdstrike-rubrik-rank-as-wedbushs-top-security-picks-for-2027",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "RBRK",
+     "company": "Rubrik",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "Steven Wahrhaftig",
+     "reason": "Companies are spending more on recovering quickly from attacks, which is its main business.",
+     "sources": [
+      {
+       "label": "Seeking Alpha",
+       "title": "Palo Alto, CrowdStrike, Rubrik rank as Wedbush's top security picks for 2027",
+       "url": "https://seekingalpha.com/news/4684393-palo-alto-crowdstrike-rubrik-rank-as-wedbushs-top-security-picks-for-2027",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    }
+   ],
+   "leftOut": [
+    {
+     "ticker": "S",
+     "company": "SentinelOne",
+     "note": "Rated Outperform but not among the three top picks."
+    },
+    {
+     "ticker": "DDOG",
+     "company": "Datadog",
+     "note": "Rated Outperform but not among the three top picks."
+    },
+    {
+     "ticker": "ESTC",
+     "company": "Elastic",
+     "note": "Rated Outperform but not among the three top picks."
+    }
+   ]
+  },
+  {
+   "id": "cant-us-chips",
+   "broker": "CANT",
+   "title": "US chips and storage",
+   "sector": "chips",
+   "region": "US",
+   "kind": "sector",
+   "order": "none",
+   "orderNote": "Several headlines call AMD, Broadcom and Micron the top three, but no report we saw shows that Cantor ordered its nine names.",
+   "analysts": [
+    "C.J. Muse"
+   ],
+   "date": "2026-12-16",
+   "dateBasis": "note",
+   "view": "Reads the sell-off as a mid-cycle correction in which shares already discount a deep fall in 2028 earnings; expects a recovery from the second quarter of 2027.",
+   "partial": false,
+   "size": 9,
+   "strength": "strong",
+   "conflict": null,
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM & more",
+     "url": "https://www.cnbc.com/2026/12/16/wall-street-stocks-by-analyst-calls-like-nvidia.html",
+     "date": "2026-12-16",
+     "type": "press"
+    },
+    {
+     "label": "Motley Fool",
+     "title": "Cantor Fitzgerald's Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I'd Dump",
+     "url": "https://www.fool.com/investing/2026/12/21/cantor-fitzgerald-s-top-3-chip-stocks-for-2027-and-the-1-stock-on-the-list-i-d-dump/",
+     "date": "2026-12-21",
+     "type": "press"
+    },
+    {
+     "label": "Seeking Alpha via TradingView",
+     "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+     "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Benzinga",
+     "title": "AMD Sets the Bar High for 2027, Analysts Say It Can Clear It - Advanced Micro Devices (NASDAQ:AMD)",
+     "url": "https://www.benzinga.com/markets/tech/26/11/62883713/amd-sets-the-bar-high-for-2027-analysts-say-it-can-clear-it",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "AMD",
+     "company": "AMD",
+     "rating": "Overweight",
+     "target": 700,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-16",
+     "analyst": "C.J. Muse",
+     "reason": "The target rests on about 25 times forecast 2028 earnings of $28 a share.",
+     "sources": [
+      {
+       "label": "Motley Fool",
+       "title": "Cantor Fitzgerald's Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I'd Dump",
+       "url": "https://www.fool.com/investing/2026/12/21/cantor-fitzgerald-s-top-3-chip-stocks-for-2027-and-the-1-stock-on-the-list-i-d-dump/",
+       "date": "2026-12-21",
+       "type": "press"
+      },
+      {
+       "label": "Seeking Alpha via TradingView",
+       "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+       "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Benzinga",
+       "title": "AMD Sets the Bar High for 2027, Analysts Say It Can Clear It - Advanced Micro Devices (NASDAQ:AMD)",
+       "url": "https://www.benzinga.com/markets/tech/26/11/62883713/amd-sets-the-bar-high-for-2027-analysts-say-it-can-clear-it",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "AVGO",
+     "company": "Broadcom",
+     "rating": "Overweight",
+     "target": 600,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-10",
+     "analyst": "C.J. Muse",
+     "reason": "Google's in-house AI processors, which Broadcom helps build, could overtake Nvidia's in unit volume.",
+     "sources": [
+      {
+       "label": "Motley Fool",
+       "title": "Cantor Fitzgerald's Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I'd Dump",
+       "url": "https://www.fool.com/investing/2026/12/21/cantor-fitzgerald-s-top-3-chip-stocks-for-2027-and-the-1-stock-on-the-list-i-d-dump/",
+       "date": "2026-12-21",
+       "type": "press"
+      },
+      {
+       "label": "Seeking Alpha via TradingView",
+       "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+       "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Yahoo Finance",
+       "title": "Why Cantor Fitzgerald Says Broadcom (AVGO) \"Told Us a Completely Opposite Story\"",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/why-cantor-fitzgerald-says-broadcom-172100337.html",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "MU",
+     "company": "Micron",
+     "rating": "Overweight",
+     "target": 1500,
+     "currency": "USD",
+     "previousTarget": 2000,
+     "targetDate": "2026-12-18",
+     "analyst": "C.J. Muse",
+     "reason": "Memory should stay tight through 2027; Cantor models earnings of about $200 a share for the year.",
+     "sources": [
+      {
+       "label": "Motley Fool",
+       "title": "Cantor Fitzgerald's Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I'd Dump",
+       "url": "https://www.fool.com/investing/2026/12/21/cantor-fitzgerald-s-top-3-chip-stocks-for-2027-and-the-1-stock-on-the-list-i-d-dump/",
+       "date": "2026-12-21",
+       "type": "press"
+      },
+      {
+       "label": "Seeking Alpha via TradingView",
+       "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+       "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TipRanks",
+       "title": "Cantor Fitzgerald Names Top '3 Chip Stocks' for 2027 amid 'Mid-Cycle' Sell-Off",
+       "url": "https://www.tipranks.com/news/cantor-fitzgerald-names-top-3-chip-stocks-for-2027-amid-mid-cycle-sell-off",
+       "date": null,
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "ASML",
+     "company": "ASML",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "C.J. Muse",
+     "reason": null,
+     "sources": [
+      {
+       "label": "Seeking Alpha via TradingView",
+       "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+       "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "MKSI",
+     "company": "MKS",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "C.J. Muse",
+     "reason": null,
+     "sources": [
+      {
+       "label": "Seeking Alpha via TradingView",
+       "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+       "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "NXPI",
+     "company": "NXP",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "C.J. Muse",
+     "reason": null,
+     "sources": [
+      {
+       "label": "Seeking Alpha via TradingView",
+       "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+       "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "STX",
+     "company": "Seagate",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "C.J. Muse",
+     "reason": null,
+     "sources": [
+      {
+       "label": "Seeking Alpha via TradingView",
+       "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+       "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "TER",
+     "company": "Teradyne",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "C.J. Muse",
+     "reason": "Would gain if Google's in-house AI processors overtake Nvidia's in unit volume.",
+     "sources": [
+      {
+       "label": "Seeking Alpha via TradingView",
+       "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+       "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "WDC",
+     "company": "Western Digital",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": "C.J. Muse",
+     "reason": null,
+     "sources": [
+      {
+       "label": "Seeking Alpha via TradingView",
+       "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+       "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    }
+   ],
+   "leftOut": [
+    {
+     "ticker": "NVDA",
+     "company": "Nvidia",
+     "note": "Not on the 2027 list but still rated Overweight; Cantor expects its problems in Washington to pass."
+    }
+   ]
+  },
+  {
+   "id": "cant-ai-infra",
+   "broker": "CANT",
+   "title": "AI infrastructure",
+   "sector": "tech",
+   "region": "US",
+   "kind": "sector",
+   "order": "none",
+   "orderNote": null,
+   "analysts": [
+    "Brett Knoblauch"
+   ],
+   "date": "2026-12-21",
+   "dateBasis": "article",
+   "view": "The fall since June offers a good entry point. Funding costs, not demand, are the problem: data-center capacity may run short and compute prices should stay high.",
+   "partial": false,
+   "size": 5,
+   "strength": "strong",
+   "conflict": null,
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Stocks making the biggest moves Monday: Anthropic, Viking Therapeutics, X-Energy, CoreWeave & more",
+     "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+     "date": "2026-12-21",
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Cantor Fitzgerald Names Top '5 AI Infrastructure Stocks' for 2027, Sees Capacity Shortage Ahead",
+     "url": "https://tipranks.com/news/cantor-fitzgerald-names-top-5-ai-infrastructure-stocks?amp=",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "BigGo Finance",
+     "title": "Cantor Fitzgerald Bets on CoreWeave, Riot and Hut 8 as 2027's Top AI Infrastructure Trades",
+     "url": "https://finance.biggo.com/news/5e6840e7-c5fc-43f9-abe0-0eb8d9bdc35d",
+     "date": null,
+     "type": "aggregator"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "CRWV",
+     "company": "CoreWeave",
+     "rating": "Overweight",
+     "target": 104,
+     "currency": "USD",
+     "previousTarget": 96,
+     "targetDate": "2026-12-21",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+       "date": "2026-12-21",
+       "type": "press"
+      },
+      {
+       "label": "Blockonomi",
+       "title": "Cantor Fitzgerald Picks CoreWeave, Riot and Hut 8 Among Top 2027 AI Stocks",
+       "url": "https://blockonomi.com/cantor-fitzgerald-picks-coreweave-riot-and-hut-8-among-top-2027-ai-stocks/",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "GuruFocus",
+       "title": "CRWV Maintained by Cantor Fitzgerald, PT Raised to $104",
+       "url": "https://www.gurufocus.com/news/9265598/crwv-maintained-by-cantor-fitzgerald-pt-raised-to-104",
+       "date": "2026-12-21",
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "RIOT",
+     "company": "Riot Platforms",
+     "rating": "Overweight",
+     "target": 33,
+     "currency": "USD",
+     "previousTarget": 36,
+     "targetDate": "2026-12-21",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+       "date": "2026-12-21",
+       "type": "press"
+      },
+      {
+       "label": "Blockonomi",
+       "title": "Cantor Fitzgerald Picks CoreWeave, Riot and Hut 8 Among Top 2027 AI Stocks",
+       "url": "https://blockonomi.com/cantor-fitzgerald-picks-coreweave-riot-and-hut-8-among-top-2027-ai-stocks/",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TokenPost",
+       "title": "Cantor Fitzgerald Names Riot, Hut 8 Among Top 2027 AI Stock Picks",
+       "url": "https://www.tokenpost.com/news/investing/80366",
+       "date": "2026-12-21",
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "HUT",
+     "company": "Hut 8",
+     "rating": "Overweight",
+     "target": 112,
+     "currency": "USD",
+     "previousTarget": 143,
+     "targetDate": "2026-12-21",
+     "analyst": null,
+     "reason": "Cantor wants it to prove that it can deliver capacity on time.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+       "date": "2026-12-21",
+       "type": "press"
+      },
+      {
+       "label": "Blockonomi",
+       "title": "Cantor Fitzgerald Picks CoreWeave, Riot and Hut 8 Among Top 2027 AI Stocks",
+       "url": "https://blockonomi.com/cantor-fitzgerald-picks-coreweave-riot-and-hut-8-among-top-2027-ai-stocks/",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TokenPost",
+       "title": "Cantor Fitzgerald Names Riot, Hut 8 Among Top 2027 AI Stock Picks",
+       "url": "https://www.tokenpost.com/news/investing/80366",
+       "date": "2026-12-21",
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "WULF",
+     "company": "TeraWulf",
+     "rating": "Overweight",
+     "target": 20,
+     "currency": "USD",
+     "previousTarget": 28,
+     "targetDate": "2026-12-21",
+     "analyst": null,
+     "reason": "Its funding is already secured.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+       "date": "2026-12-21",
+       "type": "press"
+      },
+      {
+       "label": "Blockonomi",
+       "title": "Cantor Fitzgerald Picks CoreWeave, Riot and Hut 8 Among Top 2027 AI Stocks",
+       "url": "https://blockonomi.com/cantor-fitzgerald-picks-coreweave-riot-and-hut-8-among-top-2027-ai-stocks/",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TokenPost",
+       "title": "Cantor Fitzgerald Names Riot, Hut 8 Among Top 2027 AI Stock Picks",
+       "url": "https://www.tokenpost.com/news/investing/80366",
+       "date": "2026-12-21",
+       "type": "aggregator"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "CORZ",
+     "company": "Core Scientific",
+     "rating": "Overweight",
+     "target": 21,
+     "currency": "USD",
+     "previousTarget": 27,
+     "targetDate": "2026-12-21",
+     "analyst": null,
+     "reason": null,
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+       "date": "2026-12-21",
+       "type": "press"
+      },
+      {
+       "label": "Blockonomi",
+       "title": "Cantor Fitzgerald Picks CoreWeave, Riot and Hut 8 Among Top 2027 AI Stocks",
+       "url": "https://blockonomi.com/cantor-fitzgerald-picks-coreweave-riot-and-hut-8-among-top-2027-ai-stocks/",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TokenPost",
+       "title": "Cantor Fitzgerald Names Riot, Hut 8 Among Top 2027 AI Stock Picks",
+       "url": "https://www.tokenpost.com/news/investing/80366",
+       "date": "2026-12-21",
+       "type": "aggregator"
+      }
+     ]
+    }
+   ],
+   "leftOut": [
+    {
+     "ticker": "NBIS",
+     "company": "Nebius",
+     "note": "Cut to Neutral from Overweight in the same note because of capacity problems."
+    },
+    {
+     "ticker": "WYFI",
+     "company": "WhiteFiber",
+     "note": "Cut to Neutral from Overweight in the same note."
+    },
+    {
+     "ticker": "MARA",
+     "company": "MARA Holdings",
+     "note": "Cut to Neutral from Overweight in the same note."
+    },
+    {
+     "ticker": "BTDR",
+     "company": "Bitdeer",
+     "note": "Cut to Neutral from Overweight in the same note."
+    }
+   ]
+  },
+  {
+   "id": "pipr-ai-chips",
+   "broker": "PIPR",
+   "title": "AI chips",
+   "sector": "chips",
+   "region": "US",
+   "kind": "sector",
+   "order": "none",
+   "orderNote": null,
+   "analysts": [
+    "David O'Connor"
+   ],
+   "date": "2026-10-27",
+   "dateBasis": "article",
+   "view": "Demand is visible for more than two years, supply stays tight through 2028 and prices keep rising.",
+   "partial": false,
+   "size": 2,
+   "strength": "strong",
+   "conflict": null,
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "These 2 Chip Stocks Are Piper Sandler's Top Picks Into 2027",
+     "url": "https://www.investing.com/news/stock-market-news/these-2-chip-stocks-are-piper-sandlers-top-picks-into-2027-4976062",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Yahoo Finance (Investing.com)",
+     "title": "These 2 Chip Stocks Are Piper Sandler's Top Picks Into 2027",
+     "url": "https://finance.yahoo.com/technology/articles/2-chip-stocks-piper-sandler-144408499.html",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Yahoo Finance",
+     "title": "Arm Holdings Has Tumbled Since June: Why Piper Sandler Still Sees 77% Upside",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-tumbled-since-june-132429861.html",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "Broadcom stock price target held at $460 by Piper Sandler on strong results",
+     "url": "https://www.investing.com/news/analyst-ratings/broadcom-stock-price-target-held-at-460-by-piper-sandler-on-strong-results-93CH-5079696",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "ARM",
+     "company": "Arm",
+     "rating": "Overweight",
+     "target": 270,
+     "currency": "USD",
+     "previousTarget": 320,
+     "targetDate": "2026-11-12",
+     "analyst": "David O'Connor",
+     "reason": "Its new line of own-brand AI server chips could lift sales in 2027 and 2028 if it secures enough supply.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "These 2 Chip Stocks Are Piper Sandler's Top Picks Into 2027",
+       "url": "https://www.investing.com/news/stock-market-news/these-2-chip-stocks-are-piper-sandlers-top-picks-into-2027-4976062",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Yahoo Finance (Investing.com)",
+       "title": "These 2 Chip Stocks Are Piper Sandler's Top Picks Into 2027",
+       "url": "https://finance.yahoo.com/technology/articles/2-chip-stocks-piper-sandler-144408499.html",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Yahoo Finance",
+       "title": "Arm Holdings Has Tumbled Since June: Why Piper Sandler Still Sees 77% Upside",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-tumbled-since-june-132429861.html",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "AVGO",
+     "company": "Broadcom",
+     "rating": "Overweight",
+     "target": 460,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-10",
+     "analyst": "David O'Connor",
+     "reason": "Piper credits it with about 75% of custom chips for AI inference; clearer 2027 margin guidance would remove the main worry.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "These 2 Chip Stocks Are Piper Sandler's Top Picks Into 2027",
+       "url": "https://www.investing.com/news/stock-market-news/these-2-chip-stocks-are-piper-sandlers-top-picks-into-2027-4976062",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Yahoo Finance (Investing.com)",
+       "title": "These 2 Chip Stocks Are Piper Sandler's Top Picks Into 2027",
+       "url": "https://finance.yahoo.com/technology/articles/2-chip-stocks-piper-sandler-144408499.html",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "Broadcom stock price target held at $460 by Piper Sandler on strong results",
+       "url": "https://www.investing.com/news/analyst-ratings/broadcom-stock-price-target-held-at-460-by-piper-sandler-on-strong-results-93CH-5079696",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    }
+   ],
+   "leftOut": []
+  },
+  {
+   "id": "need-media",
+   "broker": "NEED",
+   "title": "US media",
+   "sector": "internet",
+   "region": "US",
+   "kind": "single",
+   "order": "first",
+   "orderNote": null,
+   "analysts": [
+    "Laura Martin"
+   ],
+   "date": "2026-12-23",
+   "dateBasis": "note",
+   "view": null,
+   "partial": false,
+   "size": 1,
+   "strength": "strong",
+   "conflict": null,
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Three analysts just raised their price targets on Disney heading into 2027. Here's why",
+     "url": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
+     "date": "2026-12-23",
+     "type": "press"
+    },
+    {
+     "label": "Benzinga",
+     "title": "What's Going On With Walt Disney Stock Wednesday? - Walt Disney (NYSE:DIS)",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64400192/needham-crowns-disney-its-top-stock-pick-for-2027",
+     "date": "2026-12-23",
+     "type": "press"
+    },
+    {
+     "label": "Seeking Alpha",
+     "title": "Disney is a top pick at Needham as live sports and the IP library set it apart (DIS)",
+     "url": "https://seekingalpha.com/news/4686065-disney-is-a-top-pick-at-needham-as-live-sports-and-the-ip-library-set-it-apart?feed_item_type=news",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": 1,
+     "ticker": "DIS",
+     "company": "Walt Disney",
+     "rating": "Buy",
+     "target": 160,
+     "currency": "USD",
+     "previousTarget": 135,
+     "targetDate": "2026-12-23",
+     "analyst": "Laura Martin",
+     "reason": "Exclusive live sports and multi-generation film brands draw large human audiences, which advertisers should pay more for as AI content spreads.",
+     "sources": []
+    }
+   ],
+   "leftOut": []
+  },
+  {
+   "region": "US",
+   "kind": "sector",
+   "order": "none",
+   "orderNote": "Two separate calls: AMD going into third-quarter results on 27 October, then SiTime on 6 November. Neither was labelled a pick for 2027.",
+   "analysts": [],
+   "dateBasis": "article",
+   "view": "Chip stocks with large data-center sales had fallen about 25% in a month, yet supplier results still pointed to firm demand.",
+   "partial": false,
+   "size": null,
+   "conflict": null,
+   "sources": [
+    {
+     "label": "Yahoo Finance (Investing.com)",
+     "title": "Rosenblatt names top semiconductor stock",
+     "url": "https://au.finance.yahoo.com/news/rosenblatt-names-top-semiconductor-stock-194012978.html",
+     "date": "2026-11-06",
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "Rosenblatt names top semiconductor picks amid data-center strength",
+     "url": "https://www.investing.com/news/stock-market-news/rosenblatt-names-top-semiconductor-picks-amid-datacenter-strength-4976599",
+     "date": "2026-10-27",
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "Rosenblatt reiterates SiTime stock rating citing strong growth",
+     "url": "https://www.investing.com/news/analyst-ratings/rosenblatt-reiterates-sitime-stock-rating-citing-strong-growth-93CH-5003464",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "SITM",
+     "company": "SiTime",
+     "rating": "Buy",
+     "target": 900,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-11-06",
+     "analyst": null,
+     "reason": "Demand outstrips supply in both the core timing-chip business and the timing unit bought from Renesas; target is 37 times 2028 earnings of $24.01.",
+     "sources": [
+      {
+       "label": "Yahoo Finance (Investing.com)",
+       "title": "Rosenblatt names top semiconductor stock",
+       "url": "https://au.finance.yahoo.com/news/rosenblatt-names-top-semiconductor-stock-194012978.html",
+       "date": "2026-11-06",
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "Rosenblatt reiterates SiTime stock rating citing strong growth",
+       "url": "https://www.investing.com/news/analyst-ratings/rosenblatt-reiterates-sitime-stock-rating-citing-strong-growth-93CH-5003464",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TheFly via TipRanks",
+       "title": "SiTime remains top pick idea at Rosenblatt",
+       "url": "https://www.tipranks.com/news/the-fly/sitime-remains-top-pick-idea-at-rosenblatt-thefly-news",
+       "date": null,
+       "type": "press"
+      }
+     ],
+     "since": "2026-11-06"
+    },
+    {
+     "rank": null,
+     "ticker": "AMD",
+     "company": "AMD",
+     "rating": "Buy",
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Secured TSMC capacity and the Venice server processor ramp; AMD now sizes the 2030 server CPU market at $220 billion, up from $120 billion.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "Rosenblatt names top semiconductor picks amid data-center strength",
+       "url": "https://www.investing.com/news/stock-market-news/rosenblatt-names-top-semiconductor-picks-amid-datacenter-strength-4976599",
+       "date": "2026-10-27",
+       "type": "press"
+      },
+      {
+       "label": "Yahoo Finance (Investing.com)",
+       "title": "Rosenblatt names top semiconductor picks amid data-center strength",
+       "url": "https://finance.yahoo.com/technology/articles/rosenblatt-names-top-semiconductor-picks-184254049.html",
+       "date": "2026-10-27",
+       "type": "press"
+      }
+     ],
+     "since": "2026-10-27"
+    }
+   ],
+   "leftOut": [],
+   "id": "rose-us-chips",
+   "broker": "ROSE",
+   "title": "US chips",
+   "sector": "chips",
+   "date": "2026-11-06",
+   "strength": "strong"
+  },
+  {
+   "id": "wolf-us-internet",
+   "broker": "WOLF",
+   "title": "US internet",
+   "sector": "internet",
+   "region": "US",
+   "kind": "sector",
+   "order": "first",
+   "orderNote": "Alphabet was called the top pick for 2027. Amazon and DoorDash complete the three names it preferred for the next 12 months.",
+   "analysts": [
+    "Shweta Khajuria"
+   ],
+   "date": "2026-08-27",
+   "dateBasis": "note",
+   "view": null,
+   "partial": false,
+   "size": 3,
+   "strength": "strong",
+   "conflict": "The note dates from August and no newer Wolfe list was found. Reports differ on the target before it ($430 or $360).",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "This is Wolfe's top pick for 2027",
+     "url": "https://www.investing.com/news/stock-market-news/this-is-wolfes-top-pick-for-2027-93CH-4879823",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "These Are Wolfe Research's Top Stock Picks For The Next 12 Months",
+     "url": "https://m.investing.com/news/stock-market-news/these-are-wolfe-researchs-top-stock-picks-for-the-next-12-months-93CH-4870008?ampMode=1",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "price-target.com",
+     "title": "Wolfe Research Keeps Outperform on Alphabet, $460 PT (Aug 27, 2026)",
+     "url": "https://price-target.com/2026/08/27/173650/",
+     "date": "2026-08-27",
+     "type": "aggregator"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Alphabet Is a 'Top 2027 Stock Pick,' Says Wolfe Research Analyst. Here's Why",
+     "url": "https://www.tipranks.com/news/alphabet-is-a-top-2027-stock-pick-says-wolfe-research-analyst-heres-why",
+     "date": null,
+     "type": "aggregator"
+    }
+   ],
+   "picks": [
+    {
+     "rank": 1,
+     "ticker": "GOOGL",
+     "company": "Alphabet",
+     "rating": "Outperform",
+     "target": 460,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-08-27",
+     "analyst": "Shweta Khajuria",
+     "reason": "Google Cloud should beat forecasts, helped by sales of its own TPU chips in 2027 and 2028; 2027 earnings forecast raised 6% to $15.89 a share.",
+     "sources": []
+    },
+    {
+     "rank": null,
+     "ticker": "AMZN",
+     "company": "Amazon",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Cloud growth was expected to speed up through 2026, reaching at least the mid 40s percent in the fourth quarter.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "These Are Wolfe Research's Top Stock Picks For The Next 12 Months",
+       "url": "https://m.investing.com/news/stock-market-news/these-are-wolfe-researchs-top-stock-picks-for-the-next-12-months-93CH-4870008?ampMode=1",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "DASH",
+     "company": "DoorDash",
+     "rating": null,
+     "target": null,
+     "currency": null,
+     "previousTarget": null,
+     "targetDate": null,
+     "analyst": null,
+     "reason": "Revenue growth and 2027 operating profit could beat forecasts thanks to new products and steady customer demand.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "These Are Wolfe Research's Top Stock Picks For The Next 12 Months",
+       "url": "https://m.investing.com/news/stock-market-news/these-are-wolfe-researchs-top-stock-picks-for-the-next-12-months-93CH-4870008?ampMode=1",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    }
+   ],
+   "leftOut": []
+  },
+  {
+   "id": "stif-us-internet",
+   "broker": "STIF",
+   "title": "US internet",
+   "sector": "internet",
+   "region": "US",
+   "kind": "sector",
+   "order": "none",
+   "orderNote": "The four top picks among 15 stocks it started covering on 7 December. No order was reported.",
+   "analysts": [
+    "Cory Carpenter"
+   ],
+   "date": "2026-12-07",
+   "dateBasis": "note",
+   "view": "Prefers large platforms able to earn from AI, plus a few names with little AI disruption risk and their own growth drivers.",
+   "partial": false,
+   "size": 4,
+   "strength": "strong",
+   "conflict": null,
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Amazon has withstood the tech wreckage. Stifel says buy it",
+     "url": "https://www.cnbc.com/2026/12/08/amazon-has-withstood-the-tech-wreckage-stifel-says-buy-it.html",
+     "date": "2026-12-08",
+     "type": "press"
+    },
+    {
+     "label": "CNBC",
+     "title": "Tuesday's biggest analyst calls: Nvidia, SpaceX, Tesla, Apple, Amazon",
+     "url": "https://www.cnbc.com/2026/12/08/big-tuesday-analyst-calls-on-wall-street.html",
+     "date": "2026-12-08",
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
+     "url": "https://www.investing.com/news/stock-market-news/15-internet-stocks-9t-market-cap-the-4-top-picks-stifel-says-to-buy-now-5073199",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TIKR",
+     "title": "Stifel's $550 Target Says AppLovin's Selloff Went Too Far",
+     "url": "https://www.tikr.com/blog/stifels-550-target-says-applovins-selloff-went-too-far",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "AMZN",
+     "company": "Amazon",
+     "rating": "Buy",
+     "target": 325,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-07",
+     "analyst": "Cory Carpenter",
+     "reason": "AWS growth is modelled at 42% in 2027 against 37% in 2026, and Amazon can fund its spending until free cash flow breaks even.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "Amazon has withstood the tech wreckage. Stifel says buy it",
+       "url": "https://www.cnbc.com/2026/12/08/amazon-has-withstood-the-tech-wreckage-stifel-says-buy-it.html",
+       "date": "2026-12-08",
+       "type": "press"
+      },
+      {
+       "label": "CNBC",
+       "title": "Tuesday's biggest analyst calls: Nvidia, SpaceX, Tesla, Apple, Amazon",
+       "url": "https://www.cnbc.com/2026/12/08/big-tuesday-analyst-calls-on-wall-street.html",
+       "date": "2026-12-08",
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
+       "url": "https://www.investing.com/news/stock-market-news/15-internet-stocks-9t-market-cap-the-4-top-picks-stifel-says-to-buy-now-5073199",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "META",
+     "company": "Meta",
+     "rating": "Buy",
+     "target": 765,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-07",
+     "analyst": "Cory Carpenter",
+     "reason": "Stifel sees it as the best placed company in consumer AI agents.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "Tuesday's biggest analyst calls: Nvidia, SpaceX, Tesla, Apple, Amazon",
+       "url": "https://www.cnbc.com/2026/12/08/big-tuesday-analyst-calls-on-wall-street.html",
+       "date": "2026-12-08",
+       "type": "press"
+      },
+      {
+       "label": "TIKR",
+       "title": "Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?",
+       "url": "https://www.tikr.com/blog/could-meta-actually-climb-16-or-is-stifel-totally-wrong",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "Investing.com",
+       "title": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
+       "url": "https://www.investing.com/news/stock-market-news/15-internet-stocks-9t-market-cap-the-4-top-picks-stifel-says-to-buy-now-5073199",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "APP",
+     "company": "AppLovin",
+     "rating": "Buy",
+     "target": 550,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-08",
+     "analyst": "Cory Carpenter",
+     "reason": "The sell-off left the shares below their usual valuation; the target is about 22 times 2028 earnings, under the five-year average.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
+       "url": "https://www.investing.com/news/stock-market-news/15-internet-stocks-9t-market-cap-the-4-top-picks-stifel-says-to-buy-now-5073199",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TIKR",
+       "title": "Stifel's $550 Target Says AppLovin's Selloff Went Too Far",
+       "url": "https://www.tikr.com/blog/stifels-550-target-says-applovins-selloff-went-too-far",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TIKR",
+       "title": "AppLovin Soars 10% on Stifel Top-Pick Call as CEO Touts Model Update: \"A New Period of Prosperity\"",
+       "url": "https://www.tikr.com/blog/applovin-soars-10-on-stifel-top-pick-call-as-ceo-touts-model-update-a-new-period-of-prosperity",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "SPOT",
+     "company": "Spotify",
+     "rating": "Buy",
+     "target": 750,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-07",
+     "analyst": "Cory Carpenter",
+     "reason": "Growth does not hinge on how AI develops, and slower spending growth should lift profit; the target is about 38 times 2028 earnings.",
+     "sources": [
+      {
+       "label": "Investing.com",
+       "title": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
+       "url": "https://www.investing.com/news/stock-market-news/15-internet-stocks-9t-market-cap-the-4-top-picks-stifel-says-to-buy-now-5073199",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TIKR",
+       "title": "Spotify Is Near Its High. Stifel Sees Another 16%",
+       "url": "https://www.tikr.com/blog/spotify-is-near-its-high-stifel-sees-another-16",
+       "date": null,
+       "type": "press"
+      },
+      {
+       "label": "TIKR",
+       "title": "Stifel Calls Spotify a \"Clean, AI-Agnostic Story.\" Its 16% Upside Starts With Slower Spending",
+       "url": "https://www.tikr.com/blog/stifel-calls-spotify-a-clean-ai-agnostic-story-its-16-upside-starts-with-slower-spending",
+       "date": null,
+       "type": "press"
+      }
+     ]
+    }
+   ],
+   "leftOut": [
+    {
+     "ticker": "RDDT",
+     "company": "Reddit",
+     "note": "Coverage started at Hold in the same launch."
+    },
+    {
+     "ticker": "PINS",
+     "company": "Pinterest",
+     "note": "Coverage started at Hold in the same launch."
+    },
+    {
+     "ticker": "SNAP",
+     "company": "Snap",
+     "note": "Coverage started at Hold in the same launch."
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "kind": "house",
+   "order": "none",
+   "orderNote": null,
+   "analysts": [],
+   "dateBasis": "article",
+   "view": "69 ideas from more than 700 stocks covered. Sees room for AI build-out stocks to run in 2027, and value in beaten-down consumer names.",
+   "partial": true,
+   "size": 69,
+   "conflict": null,
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
+     "date": "2026-12-22",
+     "type": "press"
+    }
+   ],
+   "picks": [
+    {
+     "rank": null,
+     "ticker": "GFS",
+     "company": "GlobalFoundries",
+     "rating": "Outperform",
+     "target": 140,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-22",
+     "analyst": "Tristan Gerra",
+     "reason": "Optical chip capacity for 2027 is sold out and 2028 is filling fast; supply for 2029 is already being discussed.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
+       "date": "2026-12-22",
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "STX",
+     "company": "Seagate",
+     "rating": "Outperform",
+     "target": 1350,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-22",
+     "analyst": "Tristan Gerra",
+     "reason": "Much of its capacity is allocated through 2028, some of it to 2030. Gross margin should pass 70% going into 2028.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
+       "date": "2026-12-22",
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "GOOGL",
+     "company": "Alphabet",
+     "rating": "Outperform",
+     "target": 383,
+     "currency": "USD",
+     "previousTarget": 380,
+     "targetDate": "2026-12-02",
+     "analyst": "Colin Sebastian",
+     "reason": "TPU chips sold to outside customers give the cloud business a second engine, about $75bn in 2027; AI search should lift ad growth.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
+       "date": "2026-12-22",
+       "type": "press"
+      },
+      {
+       "label": "CNBC",
+       "title": "Wednesday's big analyst calls: SpaceX, Broadcom, Amgen, Phillips 66, Alphabet",
+       "url": "https://www.cnbc.com/2026/12/02/big-wednesday-analyst-calls-like-spacex.html",
+       "date": "2026-12-02",
+       "type": "press"
+      }
+     ]
+    },
+    {
+     "rank": null,
+     "ticker": "BURL",
+     "company": "Burlington",
+     "rating": "Outperform",
+     "target": 330,
+     "currency": "USD",
+     "previousTarget": null,
+     "targetDate": "2026-12-22",
+     "analyst": "Mark Altschwager",
+     "reason": "Trades at about 17 times forward earnings against a five-year average near 26, while shoppers keep hunting for value.",
+     "sources": [
+      {
+       "label": "CNBC",
+       "title": "",
+       "url": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
+       "date": "2026-12-22",
+       "type": "press"
+      }
+     ]
+    }
+   ],
+   "leftOut": [],
+   "id": "baird-best-ideas",
+   "broker": "BAIRD",
+   "title": "Best ideas for 2027",
+   "sector": "all",
+   "date": "2026-12-22",
+   "strength": "strong"
   }
  ],
  "targets": [
@@ -24413,26 +27237,6 @@
   {
    "ticker": "GOOGL",
    "company": "Alphabet",
-   "broker": "BAIRD",
-   "analyst": null,
-   "rating": "Outperform",
-   "target": 383,
-   "currency": "USD",
-   "previousTarget": 380,
-   "date": "2026-12-02",
-   "sources": [
-    {
-     "label": "CNBC",
-     "title": "Wednesday's big analyst calls: SpaceX, Broadcom, Amgen, Phillips 66, Alphabet",
-     "url": "https://www.cnbc.com/2026/12/02/big-wednesday-analyst-calls-like-spacex.html",
-     "date": "2026-12-02",
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "ticker": "GOOGL",
-   "company": "Alphabet",
    "broker": "BMO",
    "analyst": null,
    "rating": "Outperform",
@@ -24573,26 +27377,6 @@
   {
    "ticker": "AMZN",
    "company": "Amazon",
-   "broker": "COWN",
-   "analyst": null,
-   "rating": null,
-   "target": 360,
-   "currency": "USD",
-   "previousTarget": 340,
-   "date": "2026-12-07",
-   "sources": [
-    {
-     "label": "CNBC",
-     "title": "Monday's biggest analyst calls: Nvidia, Apple, Micron, Roblox, Amazon",
-     "url": "https://www.cnbc.com/2026/12/07/big-monday-analyst-calls-like-micron-nvidia.html",
-     "date": "2026-12-07",
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "ticker": "AMZN",
-   "company": "Amazon",
    "broker": "STIF",
    "analyst": "Cory Carpenter",
    "rating": "Buy",
@@ -24647,26 +27431,6 @@
      "url": "https://www.cnbc.com/2026/10/30/amazon-earnings-analysts-stock.html",
      "date": "2026-10-30",
      "type": "press"
-    }
-   ]
-  },
-  {
-   "ticker": "ADI",
-   "company": "Analog Devices",
-   "broker": "COWN",
-   "analyst": null,
-   "rating": "Buy",
-   "target": 410,
-   "currency": "USD",
-   "previousTarget": 375,
-   "date": "2026-12-10",
-   "sources": [
-    {
-     "label": "price-target.com",
-     "title": "TD Cowen Raises Analog Devices Price Target to $410",
-     "url": "https://price-target.com/2026/12/10/180676/",
-     "date": "2026-12-10",
-     "type": "aggregator"
     }
    ]
   },
@@ -25153,26 +27917,6 @@
   {
    "ticker": "AVGO",
    "company": "Broadcom",
-   "broker": "PIPR",
-   "analyst": null,
-   "rating": "Overweight",
-   "target": 460,
-   "currency": "USD",
-   "previousTarget": null,
-   "date": "2026-12-10",
-   "sources": [
-    {
-     "label": "Investing.com",
-     "title": "",
-     "url": "https://ca.investing.com/news/stock-market-news/broadcom-stock-price-target-held-at-460-by-piper-sandler-on-strong-results-93CH-5007301",
-     "date": null,
-     "type": "press"
-    }
-   ]
-  },
-  {
-   "ticker": "AVGO",
-   "company": "Broadcom",
    "broker": "ROSE",
    "analyst": null,
    "rating": null,
@@ -25206,6 +27950,206 @@
      "title": "Broadcom Stock Hits Highest Level Since November as AI Boom Keeps Buyers Coming: What's Going On?",
      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64087721/broadcom-stock-hits-highest-level-since-november-as-ai-boom-keeps-buyers-coming-whats-going-on",
      "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "broker": "GS",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 101,
+   "currency": "USD",
+   "previousTarget": 106,
+   "date": "2026-11-16",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Monday's big analyst calls: Nvidia, SpaceX, CoreWeave, Viking, Nucor, Eli Lilly",
+     "url": "https://www.cnbc.com/2026/11/16/big-monday-wall-street-calls-like-nvidia-spacex.html",
+     "date": "2026-11-16",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "broker": "JPM",
+   "analyst": null,
+   "rating": "Overweight",
+   "target": 125,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-11",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "CoreWeave's earnings signal a turnaround for stock's sentiment, analysts say",
+     "url": "https://www.cnbc.com/2026/11/11/coreweave-q3-earnings-stock-analysts.html",
+     "date": "2026-11-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "broker": "BAC",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 140,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-11",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "CoreWeave's earnings signal a turnaround for stock's sentiment, analysts say",
+     "url": "https://www.cnbc.com/2026/11/11/coreweave-q3-earnings-stock-analysts.html",
+     "date": "2026-11-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "broker": "CITI",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 128,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-11",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "CoreWeave's earnings signal a turnaround for stock's sentiment, analysts say",
+     "url": "https://www.cnbc.com/2026/11/11/coreweave-q3-earnings-stock-analysts.html",
+     "date": "2026-11-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "broker": "BERN",
+   "analyst": "Madison Rezaei",
+   "rating": "Underperform",
+   "target": 54,
+   "currency": "USD",
+   "previousTarget": 51,
+   "date": "2026-11-11",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "CoreWeave's earnings signal a turnaround for stock's sentiment, analysts say",
+     "url": "https://www.cnbc.com/2026/11/11/coreweave-q3-earnings-stock-analysts.html",
+     "date": "2026-11-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "broker": "MS",
+   "analyst": null,
+   "rating": "Equal-weight",
+   "target": 70,
+   "currency": "USD",
+   "previousTarget": 99,
+   "date": "2026-11-11",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "CoreWeave's earnings signal a turnaround for stock's sentiment, analysts say",
+     "url": "https://www.cnbc.com/2026/11/11/coreweave-q3-earnings-stock-analysts.html",
+     "date": "2026-11-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "broker": "UBS",
+   "analyst": "Karl Keirstead",
+   "rating": "Buy",
+   "target": 105,
+   "currency": "USD",
+   "previousTarget": 120,
+   "date": "2026-11-11",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "CoreWeave's earnings signal a turnaround for stock's sentiment, analysts say",
+     "url": "https://www.cnbc.com/2026/11/11/coreweave-q3-earnings-stock-analysts.html",
+     "date": "2026-11-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "broker": "BARC",
+   "analyst": "Raimo Lenschow",
+   "rating": "Equal Weight",
+   "target": 105,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-11-11",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "CoreWeave's earnings signal a turnaround for stock's sentiment, analysts say",
+     "url": "https://www.cnbc.com/2026/11/11/coreweave-q3-earnings-stock-analysts.html",
+     "date": "2026-11-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "broker": "DB",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 125,
+   "currency": "USD",
+   "previousTarget": 150,
+   "date": "2026-11-11",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "CoreWeave's earnings signal a turnaround for stock's sentiment, analysts say",
+     "url": "https://www.cnbc.com/2026/11/11/coreweave-q3-earnings-stock-analysts.html",
+     "date": "2026-11-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "broker": "HSBC",
+   "analyst": "Abhishek Shukla",
+   "rating": "Reduce",
+   "target": 39,
+   "currency": "USD",
+   "previousTarget": null,
+   "date": "2026-10-20",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "HSBC says CoreWeave shares to drop because of 'structural concerns for neoclouds'",
+     "url": "https://www.cnbc.com/2026/10/20/coreweave-hsbc-debt-risks.html",
+     "date": "2026-10-20",
      "type": "press"
     }
    ]
@@ -25859,26 +28803,6 @@
    "target": 1200,
    "currency": "USD",
    "previousTarget": null,
-   "date": "2026-12-18",
-   "sources": [
-    {
-     "label": "price-target.com",
-     "title": "Micron (MU) Stock Forecast 2027: $1,500 Price Target, 28 Analysts",
-     "url": "https://price-target.com/semiconductors/micron/",
-     "date": null,
-     "type": "aggregator"
-    }
-   ]
-  },
-  {
-   "ticker": "MU",
-   "company": "Micron",
-   "broker": "CANT",
-   "analyst": null,
-   "rating": "Overweight",
-   "target": 1500,
-   "currency": "USD",
-   "previousTarget": 2000,
    "date": "2026-12-18",
    "sources": [
     {
@@ -26751,21 +29675,21 @@
    ]
   },
   {
-   "ticker": "STX",
-   "company": "Seagate Technology",
-   "broker": "BAIRD",
-   "analyst": "Tristan Gerra",
-   "rating": "Outperform",
-   "target": 1350,
+   "ticker": "SMTC",
+   "company": "Semtech",
+   "broker": "ROSE",
+   "analyst": null,
+   "rating": "Buy",
+   "target": 175,
    "currency": "USD",
    "previousTarget": null,
-   "date": "2026-12-22",
+   "date": "2026-12-18",
    "sources": [
     {
      "label": "CNBC",
-     "title": "Baird's favorite stocks for 2027 include chip and data center plays that could more than double",
-     "url": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
-     "date": "2026-12-22",
+     "title": "Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more",
+     "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
+     "date": "2026-12-18",
      "type": "press"
     }
    ]
@@ -27464,6 +30388,34 @@
   },
   {
    "date": "2026-12-24",
+   "broker": "MIZ",
+   "list": "miz-desk-tech",
+   "sector": "tech",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "Mizuho's trading desk named Bloom Energy its best tech idea for 2027 and Broadcom the safest large chip stock.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Mizuho's Jordan Klein shares his top tech stock picks and avoids for 2027",
+     "url": "https://ca.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5029432",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Yahoo Finance",
+     "title": "This Analyst Picks Bloom Energy As His 'Single Best Idea' For 2027, Broadcom 'Safest' Bet",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-picks-bloom-energy-single-223622195.html",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
    "broker": "CITI",
    "list": "citi-media",
    "sector": "internet",
@@ -27506,6 +30458,27 @@
   },
   {
    "date": "2026-12-23",
+   "broker": "NEED",
+   "list": "need-media",
+   "sector": "internet",
+   "type": "new-first",
+   "ticker": "DIS",
+   "company": "Walt Disney",
+   "from": null,
+   "to": null,
+   "detail": "Needham made Disney its top stock pick for 2027 and raised its target to $160 from $135.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
+     "date": "2026-12-23",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
    "broker": "UBS",
    "list": "ubs-us-chips",
    "sector": "chips",
@@ -27542,6 +30515,27 @@
      "title": "SpaceX just made a historic double catch. Here's what analysts are saying",
      "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
      "date": "2026-12-23",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "broker": "BAIRD",
+   "list": "baird-best-ideas",
+   "sector": "all",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "Baird published 69 best ideas for 2027. GlobalFoundries, Seagate, Alphabet and Burlington are among them; Nvidia is not among the 15 names reported.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
+     "date": "2026-12-22",
      "type": "press"
     }
    ]
@@ -27653,6 +30647,62 @@
      "label": "Yahoo Finance",
      "title": "Mizuho Cut Its Lam Research Target to $275 From $360. It Still Sees 53% Upside",
      "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-cut-lam-research-target-200851542.html",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "broker": "CANT",
+   "list": "cant-ai-infra",
+   "sector": "tech",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "Cantor Fitzgerald named five AI infrastructure picks for 2027: CoreWeave, Riot Platforms, Hut 8, TeraWulf and Core Scientific. It cut the targets of all but CoreWeave.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+     "date": "2026-12-21",
+     "type": "press"
+    },
+    {
+     "label": "Blockonomi",
+     "title": "Cantor Fitzgerald Picks CoreWeave, Riot and Hut 8 Among Top 2027 AI Stocks",
+     "url": "https://blockonomi.com/cantor-fitzgerald-picks-coreweave-riot-and-hut-8-among-top-2027-ai-stocks/",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "broker": "CANT",
+   "list": null,
+   "sector": null,
+   "type": "target-raised",
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "from": "$96",
+   "to": "$104",
+   "detail": "Cantor Fitzgerald raised its CoreWeave target to $104 from $96.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+     "date": "2026-12-21",
+     "type": "press"
+    },
+    {
+     "label": "Blockonomi",
+     "title": "Cantor Fitzgerald Picks CoreWeave, Riot and Hut 8 Among Top 2027 AI Stocks",
+     "url": "https://blockonomi.com/cantor-fitzgerald-picks-coreweave-riot-and-hut-8-among-top-2027-ai-stocks/",
      "date": null,
      "type": "press"
     }
@@ -27902,11 +30952,18 @@
    "detail": "Cantor Fitzgerald cut its Micron target to $1,500 from $2,000.",
    "sources": [
     {
-     "label": "price-target.com",
-     "title": "Micron (MU) Stock Forecast 2027: $1,500 Price Target, 28 Analysts",
-     "url": "https://price-target.com/semiconductors/micron/",
+     "label": "Motley Fool",
+     "title": "Cantor Fitzgerald's Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I'd Dump",
+     "url": "https://www.fool.com/investing/2026/12/21/cantor-fitzgerald-s-top-3-chip-stocks-for-2027-and-the-1-stock-on-the-list-i-d-dump/",
+     "date": "2026-12-21",
+     "type": "press"
+    },
+    {
+     "label": "Seeking Alpha via TradingView",
+     "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+     "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
      "date": null,
-     "type": "aggregator"
+     "type": "press"
     }
    ]
   },
@@ -28297,6 +31354,62 @@
   },
   {
    "date": "2026-12-16",
+   "broker": "CANT",
+   "list": "cant-us-chips",
+   "sector": "chips",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "Cantor Fitzgerald published nine chip and storage picks for 2027, including AMD, Broadcom and Micron. Nvidia is not among them.",
+   "sources": [
+    {
+     "label": "Seeking Alpha via TradingView",
+     "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+     "url": "https://www.tradingview.com/news/seekingalpha:1f732689d094b:0-amd-broadcom-micron-among-cantor-s-top-semiconductor-stocks-for-2027/",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TipRanks",
+     "title": "Cantor Fitzgerald Names Top '3 Chip Stocks' for 2027 amid 'Mid-Cycle' Sell-Off",
+     "url": "https://www.tipranks.com/news/cantor-fitzgerald-names-top-3-chip-stocks-for-2027-amid-mid-cycle-sell-off",
+     "date": null,
+     "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "broker": "MIZ",
+   "list": "miz-us-software",
+   "sector": "software",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "Mizuho named six software picks for 2027: Snowflake, ServiceNow, Datadog, Synopsys, Oracle and Twilio.",
+   "sources": [
+    {
+     "label": "Yahoo Finance (Investing.com)",
+     "title": "Mizuho Names Top Software Picks for 2027 as Sector Eyes Rebound",
+     "url": "https://finance.yahoo.com/technology/articles/mizuho-names-top-software-picks-192253582.html",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "6 software stocks to buy for 2027: Mizuho",
+     "url": "https://www.investing.com/news/stock-market-news/6-software-stocks-to-buy-for-2027-mizuho-5089597",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
    "broker": "BAC",
    "list": "bac-us1",
    "sector": "all",
@@ -28402,6 +31515,34 @@
   },
   {
    "date": "2026-12-16",
+   "broker": "MIZ",
+   "list": null,
+   "sector": null,
+   "type": "target-cut",
+   "ticker": "DDOG",
+   "company": "Datadog",
+   "from": "$310",
+   "to": "$275",
+   "detail": "Mizuho cut its Datadog target to $275 from $310.",
+   "sources": [
+    {
+     "label": "TIKR",
+     "title": "Datadog Is Still Down 31% From Its High: Why Mizuho Sees 37% Upside",
+     "url": "https://www.tikr.com/blog/datadog-is-still-down-31-from-its-high-why-mizuho-sees-37-upside",
+     "date": "2026-12-18",
+     "type": "press"
+    },
+    {
+     "label": "Yahoo Finance (Investing.com)",
+     "title": "Mizuho Names Top Software Picks for 2027 as Sector Eyes Rebound",
+     "url": "https://finance.yahoo.com/technology/articles/mizuho-names-top-software-picks-192253582.html",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
    "broker": "CANT",
    "list": null,
    "sector": "equipment",
@@ -28493,6 +31634,34 @@
      "label": "TradingView (Seeking Alpha)",
      "title": "AVGO, DASH, and HOOD are among Jefferies's 'Franchise Picks'",
      "url": "https://www.tradingview.com/news/seekingalpha:45565208e094b:0-avgo-dash-and-hood-are-among-jefferies-s-franchise-picks/",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "broker": "KEY",
+   "list": "key-us-software",
+   "sector": "software",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "KeyBanc named Procore, Bentley Systems, JFrog and Cadence as its strongest software ideas for 2027, and cut its ServiceNow target to $70 from $80.",
+   "sources": [
+    {
+     "label": "Seeking Alpha",
+     "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog (PCOR)",
+     "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "TheFly via TipRanks",
+     "title": "ServiceNow price target lowered to $70 from $80 at KeyBanc",
+     "url": "https://www.tipranks.com/news/the-fly/servicenow-price-target-lowered-to-70-from-80-at-keybanc-thefly-news",
      "date": null,
      "type": "press"
     }
@@ -28742,6 +31911,34 @@
     }
    ],
    "sector": "all"
+  },
+  {
+   "date": "2026-12-15",
+   "broker": "KEY",
+   "list": null,
+   "sector": null,
+   "type": "target-raised",
+   "ticker": "PCOR",
+   "company": "Procore",
+   "from": "$89",
+   "to": "$95",
+   "detail": "KeyBanc raised its Procore target to $95 from $89.",
+   "sources": [
+    {
+     "label": "Seeking Alpha",
+     "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog (PCOR)",
+     "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "label": "Seeking Alpha via TradingView",
+     "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog",
+     "url": "https://www.tradingview.com/news/seekingalpha:5f971c90f094b:0-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog/",
+     "date": null,
+     "type": "press"
+    }
+   ]
   },
   {
    "date": "2026-12-15",
@@ -29655,6 +32852,27 @@
   },
   {
    "date": "2026-12-11",
+   "broker": "MIZ",
+   "list": "miz-us-software",
+   "sector": "software",
+   "type": "target-cut",
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "from": "$320",
+   "to": "$250",
+   "detail": "Mizuho cut its Oracle target to $250 from $320 as valuations across the group fell. Outperform kept.",
+   "sources": [
+    {
+     "label": "TIKR",
+     "title": "Mizuho Cut Its Oracle Target to $250 From $320. It Still Sees 158% Upside",
+     "url": "https://www.tikr.com/blog/mizuho-cut-its-oracle-target-to-250-from-320-it-still-sees-158-upside",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
    "broker": "JEF",
    "list": null,
    "type": "target-raised",
@@ -30240,6 +33458,13 @@
    "detail": "TD Cowen raised its Analog Devices target to $410 from $375.",
    "sources": [
     {
+     "label": "TokenPost",
+     "title": "Three TD Cowen Best-Idea Stocks Close Above Their Price Targets",
+     "url": "https://www.tokenpost.com/news/investing/80747",
+     "date": "2026-12-21",
+     "type": "aggregator"
+    },
+    {
      "label": "price-target.com",
      "title": "TD Cowen Raises Analog Devices Price Target to $410",
      "url": "https://price-target.com/2026/12/10/180676/",
@@ -30424,6 +33649,62 @@
    "sector": "memory"
   },
   {
+   "date": "2026-12-08",
+   "broker": "COWN",
+   "list": null,
+   "sector": null,
+   "type": "target-cut",
+   "ticker": "EQIX",
+   "company": "Equinix",
+   "from": "$1,210",
+   "to": "$1,117",
+   "detail": "TD Cowen cut its Equinix target to $1,117 from $1,210.",
+   "sources": [
+    {
+     "label": "aktiencheck.de",
+     "title": "The Best AI Stock Picks for 2027: Seven Firms Favor Broadcom",
+     "url": "https://aktiencheck.de/en/artikel/beste-ki-aktientipps-2027",
+     "date": null,
+     "type": "aggregator"
+    },
+    {
+     "label": "Stocktwits",
+     "title": "AMAT, ANET, EQIX Stocks Make TD Cowen's 2027 Best Ideas List On AI Infrastructure Bets",
+     "url": "https://stocktwits.com/news-articles/markets/equity/amat-anet-eqix-stocks-make-td-cowen-2027-best-ideas-list-on-ai-infrastructure-bets/cN50MvTR9Hk",
+     "date": null,
+     "type": "social"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "broker": "MIZ",
+   "list": null,
+   "sector": null,
+   "type": "target-raised",
+   "ticker": "SNOW",
+   "company": "Snowflake",
+   "from": "$425",
+   "to": "$460",
+   "detail": "Mizuho raised its Snowflake target to $460 from $425.",
+   "sources": [
+    {
+     "label": "Investing.com",
+     "title": "Mizuho's top large-cap software stock",
+     "url": "https://www.investing.com/news/stock-market-news/mizuhos-top-largecap-software-stock-5074443",
+     "date": "2026-12-08",
+     "type": "press"
+    },
+    {
+     "label": "Yahoo Finance (Investing.com)",
+     "title": "Mizuho Names Top Software Picks for 2027 as Sector Eyes Rebound",
+     "url": "https://finance.yahoo.com/technology/articles/mizuho-names-top-software-picks-192253582.html",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "broker": "BAC",
    "list": "bac-memory",
@@ -30467,6 +33748,34 @@
      "label": "Seeking Alpha",
      "title": "TD Synnex emerges as 'top pick' among IT hardware in 2027: Morgan Stanley",
      "url": "https://seekingalpha.com/news/4680440-td-synnex-emerges-as-top-pick-among-it-hardware-in-2027-morgan-stanley",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "broker": "STIF",
+   "list": "stif-us-internet",
+   "sector": "internet",
+   "type": "list-new",
+   "ticker": null,
+   "company": null,
+   "from": null,
+   "to": null,
+   "detail": "Stifel started 15 internet stocks and named four top picks: Amazon, Meta, AppLovin and Spotify.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/08/big-tuesday-analyst-calls-on-wall-street.html",
+     "date": "2026-12-08",
+     "type": "press"
+    },
+    {
+     "label": "Investing.com",
+     "title": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
+     "url": "https://www.investing.com/news/stock-market-news/15-internet-stocks-9t-market-cap-the-4-top-picks-stifel-says-to-buy-now-5073199",
      "date": null,
      "type": "press"
     }
@@ -30560,6 +33869,83 @@
      "url": "https://finance.biggo.com/news/b5edf6ef-9eb2-401b-a1f3-ec6e21683f3a",
      "date": null,
      "type": "aggregator"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "broker": "WED",
+   "list": "wed-security",
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "PANW",
+   "company": "Palo Alto Networks",
+   "from": "$400",
+   "to": "$525",
+   "detail": "Wedbush raised its Palo Alto Networks target to $525 from $400 and kept it as a top pick.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Stocks moving the most today: Live updates",
+     "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+     "date": "2026-12-08",
+     "type": "press"
+    },
+    {
+     "label": "TIKR",
+     "title": "Wedbush Raises Its Palo Alto Networks Target to $525. Is It Still Too Low?",
+     "url": "https://www.tikr.com/blog/wedbush-raises-its-palo-alto-networks-target-to-525-is-it-still-too-low",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "broker": "WED",
+   "list": "wed-security",
+   "sector": "software",
+   "type": "target-raised",
+   "ticker": "CRWD",
+   "company": "CrowdStrike",
+   "from": "$250",
+   "to": "$300",
+   "detail": "Wedbush raised its CrowdStrike target to $300 from $250 and kept it as a top pick.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "Stocks moving the most today: Live updates",
+     "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+     "date": "2026-12-08",
+     "type": "press"
+    },
+    {
+     "label": "Invezz",
+     "title": "CrowdStrike stock falls 7%: why is this analyst bullish on the stock?",
+     "url": "https://invezz.com/ng/news/2026/12/07/crowdstrike-stock-falls-7percent-why-is-this-analyst-bullish-on-the-stock/",
+     "date": "2026-12-07",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "broker": "COWN",
+   "list": "cown-best-ideas",
+   "sector": "internet",
+   "type": "pick-added",
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "from": "$340",
+   "to": "$360",
+   "detail": "TD Cowen named Amazon a top idea for 2027 and raised its target to $360 from $340.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/12/07/big-monday-analyst-calls-like-micron-nvidia.html",
+     "date": "2026-12-07",
+     "type": "press"
     }
    ]
   },
@@ -30709,27 +34095,6 @@
     }
    ],
    "sector": "chips"
-  },
-  {
-   "date": "2026-12-07",
-   "broker": "COWN",
-   "list": null,
-   "sector": "internet",
-   "type": "target-raised",
-   "ticker": "AMZN",
-   "company": "Amazon",
-   "from": "$340",
-   "to": "$360",
-   "detail": "TD Cowen raised its Amazon target to $360 from $340.",
-   "sources": [
-    {
-     "label": "CNBC",
-     "title": "Monday's biggest analyst calls: Nvidia, Apple, Micron, Roblox, Amazon",
-     "url": "https://www.cnbc.com/2026/12/07/big-monday-analyst-calls-like-micron-nvidia.html",
-     "date": "2026-12-07",
-     "type": "press"
-    }
-   ]
   },
   {
    "date": "2026-12-07",
@@ -31657,6 +35022,27 @@
   },
   {
    "date": "2026-11-24",
+   "broker": "MIZ",
+   "list": "miz-space",
+   "sector": "internet",
+   "type": "started",
+   "ticker": "SPCX",
+   "company": "SpaceX",
+   "from": null,
+   "to": "Outperform",
+   "detail": "Mizuho started SpaceX at Outperform and made it a top pick.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/24/tuesday-wall-street-calls-like-nvidia-anthropic.html",
+     "date": "2026-11-24",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
    "broker": "JPM",
    "list": null,
    "type": "target-cut",
@@ -31735,6 +35121,27 @@
      "title": "",
      "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/now.1554996/latest-news",
      "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "broker": "WBLR",
+   "list": null,
+   "sector": "software",
+   "type": "pick-added",
+   "ticker": "TWLO",
+   "company": "Twilio",
+   "from": null,
+   "to": null,
+   "detail": "William Blair added Twilio to its Analyst Conviction List after meeting its management.",
+   "sources": [
+    {
+     "label": "CNBC",
+     "title": "",
+     "url": "https://www.cnbc.com/2026/11/23/big-monday-wall-street-calls-like-anthropic.html",
+     "date": "2026-11-23",
      "type": "press"
     }
    ]
@@ -32966,6 +36373,27 @@
   },
   {
    "date": "2026-11-06",
+   "broker": "ROSE",
+   "list": "rose-us-chips",
+   "sector": "chips",
+   "type": "new-first",
+   "ticker": "SITM",
+   "company": "SiTime",
+   "from": null,
+   "to": "$900",
+   "detail": "Rosenblatt called SiTime its top chip pick, with a $900 target.",
+   "sources": [
+    {
+     "label": "Yahoo Finance (Investing.com)",
+     "title": "Rosenblatt names top semiconductor stock",
+     "url": "https://au.finance.yahoo.com/news/rosenblatt-names-top-semiconductor-stock-194012978.html",
+     "date": "2026-11-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-06",
    "broker": "CITI",
    "list": null,
    "type": "target-raised",
@@ -32984,6 +36412,27 @@
     }
    ],
    "sector": "hardware"
+  },
+  {
+   "date": "2026-11-05",
+   "broker": "PIPR",
+   "list": "pipr-ai-chips",
+   "sector": "chips",
+   "type": "target-cut",
+   "ticker": "ARM",
+   "company": "Arm",
+   "from": "$320",
+   "to": "$270",
+   "detail": "Piper Sandler cut its Arm target to $270 from $320 and kept Overweight.",
+   "sources": [
+    {
+     "label": "Yahoo Finance",
+     "title": "Arm Holdings Has Tumbled Since June: Why Piper Sandler Still Sees 77% Upside",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-tumbled-since-june-132429861.html",
+     "date": null,
+     "type": "press"
+    }
+   ]
   },
   {
    "date": "2026-11-05",

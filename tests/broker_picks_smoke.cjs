@@ -51,6 +51,7 @@ const DATASET = {
   ],
   targets: [{ ticker: 'ANT', company: 'Anthropic', broker: 'CCC', analyst: 'Cal Roe', rating: 'Buy', target: 140, currency: 'USD', previousTarget: null, date: '2026-12-15', sources: cnbc }],
   changes: [
+    { date: '2026-12-28', broker: 'AAA', list: 'aaa-house', type: 'pick-removed', ticker: 'COF', company: 'Capital One', from: null, to: null, detail: 'Alpha Securities took Capital One off its best ideas.', sources: cnbc },
     { date: '2026-12-22', broker: 'AAA', list: 'aaa-chips', type: 'target-cut', ticker: 'AVGO', company: 'Broadcom', from: '$505', to: '$470', detail: 'Alpha Securities cut its Broadcom target to $470 from $505.', sources: cnbc },
     { date: '2026-12-17', broker: 'AAA', list: 'aaa-chips', type: 'new-first', ticker: 'AVGO', company: 'Broadcom', from: 'Nvidia', to: 'Broadcom', detail: 'Alpha Securities made Broadcom its first choice, in place of Nvidia.', sources: cnbc },
     { date: '2026-11-02', broker: 'BBB', list: 'bbb-asia', type: 'list-new', ticker: null, company: null, from: null, to: null, detail: 'Beta Bank published a new list, Asia memory.', sources: cnbc },
@@ -114,10 +115,11 @@ const noSidewaysScroll = page => page.evaluate(() => document.documentElement.sc
     assert.match(await page.locator('#broker-BBB .broker-head').textContent(), /Last change 2 Nov · last checked 28 Dec/);
   });
   await check('latest changes lead to the change log', async () => {
-    assert.equal(await page.locator('#latest li').count(), 2); // only the last two weeks
+    assert.deepEqual(await texts(page, '#latest time'), ['22 Dec', '17 Dec']); // technology only, from the last two weeks
+    assert.equal(await page.locator('#latest h3').textContent(), 'Latest changes in tech');
     await page.locator('#latest button').click();
     assert.equal(new URL(page.url()).hash, '#changes');
-    assert.deepEqual(await texts(page, '.changes-table .cell-date'), ['22 Dec', '17 Dec', '2 Nov']);
+    assert.deepEqual(await texts(page, '.changes-table .cell-date'), ['28 Dec', '22 Dec', '17 Dec', '2 Nov']);
     assert.equal(await page.locator('#latest').isVisible(), false);
     await page.locator('#view-brokers').click();
   });

@@ -100,6 +100,7 @@
 .broker-chip .rank{min-width:16px;height:16px;font-size:10px}
 .cell-range .target+small{margin-bottom:4px}
 .changes-table .cell-change{min-width:260px;color:#3d5270}
+.changes-table tbody th{white-space:nowrap}
 .changes-table .tag{margin-right:4px}
 .tag.change-target-raised,.tag.change-upgrade,.tag.change-pick-added,.tag.change-new-first{border-color:#a9d4ca;background:#ebf7f4;color:var(--up)}
 .tag.change-target-cut,.tag.change-downgrade,.tag.change-pick-removed{border-color:#e9c3c3;background:#fdf1f1;color:var(--down)}
@@ -144,7 +145,7 @@
 .stock-table tbody tr{grid-template-columns:minmax(0,1fr) auto}
 .stock-table tbody th{grid-area:1/1}.stock-table td:nth-child(2){grid-area:2/1/auto/-1}.stock-table .cell-target{grid-area:1/2;text-align:right}.stock-table .cell-reason{grid-area:3/1/auto/-1}.stock-table .cell-source{grid-area:4/1/auto/-1}
 .changes-table tbody tr{grid-template-columns:auto minmax(0,1fr) auto}
-.changes-table .cell-date{grid-area:1/1;color:#6c7c91}.changes-table tbody th{grid-area:1/2}.changes-table .cell-stock{grid-area:1/3}.changes-table .cell-change{grid-area:2/1/auto/-1}.changes-table .cell-source{grid-area:3/1/auto/-1}
+.changes-table .cell-date{grid-area:1/1;color:#6c7c91}.changes-table tbody th{grid-area:1/2;white-space:normal}.changes-table .cell-stock{grid-area:1/3}.changes-table .cell-change{grid-area:2/1/auto/-1}.changes-table .cell-source{grid-area:3/1/auto/-1}
 #stock-dialog{padding:16px}
 }
 @media(max-width:560px){.picks-page .filters label{flex:1 1 calc(33.333% - 9px)}.picks-page #help-button{display:none}}
