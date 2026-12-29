@@ -14,7 +14,7 @@ The rule the owner set: **the lists stay as they are until a broker changes some
 
 1. **Order.** A stock gets a number only if a report says the broker ranked it or named it the first choice. `order` is `stated` (the broker gave an order), `first` (it named one first choice, or up to three joint ones, and did not order the rest) or `none`. The order in which an article happens to list names is not a ranking. A first choice in one part of a list only ("top pick in equipment") goes in `firstIn`, not in `rank`.
 2. **Targets.** Each target needs its currency and the day the broker set or repeated it. Never carry over a target from an average, a "consensus" or another broker. When a newer target turns up, change it on every list of that broker that shows the stock.
-3. **Reasons.** The broker's own argument, in our words, in one or two short sentences. No reason reported: leave it empty.
+3. **Reasons.** The broker's own argument for that stock, in our words, in one or two short sentences. How the target is worked out, how far the shares fell, or "it is the top pick" is not a reason. Nor is one line that would fit every name on the list: put that in `view`. No reason reported: leave it empty.
 4. **Sources.** Every list needs at least one public `https` link that shows it. Types: `broker` (the broker's own page), `press`, `aggregator`, `social`.
 5. **Strength.** `strong`: the broker itself, a major outlet, or two separate press reports. `single`: one credible report. The same article on two sites is one report: label the copy "Seeking Alpha via TradingView", so the check command can tell. `weak`: only blogs or social posts; the page draws a dotted border. The check command refuses a label the sources do not support.
 6. **Disagreements** go in `conflict`, in one sentence. Prefer the newer report, then the one closest to the broker's note.
@@ -23,6 +23,8 @@ The rule the owner set: **the lists stay as they are until a broker changes some
 9. **A repeat is not a change.** Round-ups restate old calls. Log a change only when a report says the rating, target or list moved, and on the day it moved.
 
 **Optional fields.** On a list: `minor` (true: shown closed, under "smaller lists"; use it for European, older, one-stock and thinly sourced lists), `about`, `analysts`, `view`, `conflict`, `leftOut` (names a reader would expect, with the reason they are missing). On a pick: `firstIn`, `since` (the day it was named, when that differs from the list's), `targetAbout`, `previousTarget`, `analyst`, `sources`. On a log entry: `sector`, which is required when the entry belongs to no list.
+
+**Words.** Write for someone who sees one stock at a time. Say what the reports show, not how they were found. Name the broker or the analyst instead of "he" or "she". American spelling, amounts with their sign (₩, ¥, €, RMB), full sentences in notes. The check command refuses the most common slips.
 
 **Analysts.** A list's `analysts` are the people who wrote the list. A pick's `analyst` is filled only when a report ties that person to the stock, often because the target came from a separate note. The page never lends one to the other.
 

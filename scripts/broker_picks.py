@@ -29,13 +29,18 @@ CURRENCIES = {'USD', 'TWD', 'KRW', 'HKD', 'JPY', 'EUR', 'CNY', 'GBP', 'INR', 'CH
 CHANGE_TYPES = {'pick-added', 'pick-removed', 'new-first', 'rank', 'target-raised', 'target-cut', 'upgrade', 'downgrade', 'started', 'list-new'}
 SYMBOL = {'USD': '$', 'TWD': 'NT$', 'KRW': '₩', 'HKD': 'HK$', 'JPY': '¥', 'EUR': '€', 'CNY': 'RMB ', 'GBP': '£', 'INR': '₹'}
 # One company, several listings. Keep in step with SAME_COMPANY in js/broker-picks-core.js.
-SAME_COMPANY = {'2330.TW': 'TSM', 'GOOG': 'GOOGL', '9988.HK': 'BABA', '9888.HK': 'BIDU', 'TCEHY': '0700.HK', 'ASML.AS': 'ASML'}
+SAME_COMPANY = {
+    '2330.TW': 'TSM', 'GOOG': 'GOOGL', '9988.HK': 'BABA', '9888.HK': 'BIDU', '9961.HK': 'TCOM',
+    'TCEHY': '0700.HK', 'ASML.AS': 'ASML', 'SAP.DE': 'SAP', '3308.HK': '300308.SZ', 'FOX': 'FOXA',
+}
 # Outlets whose own report is enough on its own to call a list well sourced.
 MAJOR_HOSTS = ('cnbc.com', 'reuters.com', 'bloomberg.com', 'barrons.com', 'marketwatch.com', 'wsj.com', 'ft.com', 'nikkei.com', 'yna.co.kr', 'businessinsider.com')
 # Their terms forbid automated collection, so they are never a source here.
 BARRED_HOSTS = ('stockanalysis.com',)
 REASON_WORDS = 45
 JOINT_FIRSTS = 3   # a broker can name two or three joint first choices
+# Words about how the page was made, and 'he' or 'she' in a cell that names nobody.
+WORKING_NOTE = re.compile(r'\b(?:I|[Ww]e|[Oo]ur|[Hh]e|[Ss]he|[Hh]is|[Hh]er)\b|search (?:index|results?|tool|engine)|could be read|age stamp')
 
 
 def company(ticker):
@@ -119,6 +124,11 @@ def target_problems(entry, where, latest, day_key):
     return found
 
 
+def wording_problems(text, where):
+    hit = WORKING_NOTE.search(text or '')
+    return [f'{where}: write this for the reader, without "{hit[0]}"'] if hit else []
+
+
 def problems(data, coverage=None):
     """Every way the dataset breaks the page's rules, in plain words."""
     found = []
@@ -160,6 +170,13 @@ def problems(data, coverage=None):
         if not is_day(entry.get('date')) or entry['date'] > latest:
             found.append(f"{where}: bad date {entry.get('date')!r}")
         found += about_problems(entry, where, 'about') + source_problems(entry.get('sources'), where, latest)
+        for key in ('view', 'orderNote', 'conflict'):
+            found += wording_problems(entry.get(key), f'{where}, {key}')
+        for left in entry.get('leftOut') or []:
+            spot = f"{where}, left out {left.get('ticker')}"
+            found += wording_problems(left.get('note'), spot)
+            if not re.match(r'[^a-z].*\.$', left.get('note') or '', re.S):
+                found.append(f'{spot}: the note needs a capital letter and a period')
         picks = entry.get('picks') or []
         if not picks:
             found.append(f'{where}: has no stocks')
@@ -180,6 +197,7 @@ def problems(data, coverage=None):
             found += target_problems(pick, spot, latest, 'targetDate')
             if pick.get('reason') and len(pick['reason'].split()) > REASON_WORDS:
                 found.append(f"{spot}: reason is longer than {REASON_WORDS} words")
+            found += wording_problems(pick.get('reason'), f'{spot}, reason')
             if pick.get('sources'):
                 found += source_problems(pick['sources'], spot, latest)
         # A number on the page is a claim about the broker's own order.
@@ -229,6 +247,7 @@ def problems(data, coverage=None):
             days.append(change['date'])
         if not change.get('detail'):
             found.append(f'{where}: needs a sentence')
+        found += wording_problems(change.get('detail'), where)
         # Without one it would show under every sector filter.
         if change.get('sector') not in SECTORS and change.get('list') not in list_ids:
             found.append(f'{where}: needs a sector, or the list it belongs to')

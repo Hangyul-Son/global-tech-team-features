@@ -43,7 +43,7 @@ const DATASET = {
       pick('AVGO', 'Broadcom', 1, 470, { previousTarget: 505, reason: 'Custom chips for <b>AI</b> & networking keep growing.' }),
       pick('NVDA', 'Nvidia', 2, 280, { previousTarget: 260 }),
       pick('AMD', 'AMD', 3, null, { firstIn: 'processors', since: '2026-11-30' }),
-    ], { analysts: ['Ann Lee'], view: 'Prefers suppliers with long contracts.', orderNote: 'Order given in the note.', leftOut: [{ ticker: 'MU', company: 'Micron', note: 'dropped from the list.' }], conflict: 'One report gives a target of $505.' }),
+    ], { analysts: ['Ann Lee'], view: 'Prefers suppliers with long contracts.', orderNote: 'Order given in the note.', leftOut: [{ ticker: 'MU', company: 'Micron', note: 'Dropped from the list.' }], conflict: 'One report gives a target of $505.' }),
     list('aaa-house', 'AAA', 'Best ideas', 'all', 'none', [pick('UBER', 'Uber', null, 120), pick('MSFT', 'Microsoft', null, 600)], { partial: true, size: 25, kind: 'house' }),
     list('aaa-small', 'AAA', 'European software', 'software', 'none', [pick('SAP.DE', 'SAP', null, 250, { currency: 'EUR' })], { minor: true }),
     list('bbb-asia', 'BBB', 'Asia memory', 'memory', 'first', [pick('005930.KS', 'Samsung Electronics', 1, 230000, { currency: 'KRW' }), pick('2330.TW', 'TSMC', null, 3300, { currency: 'TWD' })], { date: '2026-11-02' }),
@@ -134,7 +134,7 @@ const noSidewaysScroll = page => page.evaluate(() => document.documentElement.sc
     assert.equal(await page.locator('#list-aaa-chips .lead').isVisible(), false); // the open table says it already
     assert.match(await page.locator('#list-aaa-chips .reasons-table').textContent(), /from \$505/);
     assert.match(await page.locator('#list-aaa-chips .reasons-table').textContent(), /First choice in processorsNamed 30 Nov/);
-    assert.match(await page.locator('#list-aaa-chips .list-notes').textContent(), /Sector view: Prefers suppliers.*Order: Order given in the note\.Left out or dropped:MU dropped from the list\.Evidence: Two or more reports agree.*Reports differ: One report/);
+    assert.match(await page.locator('#list-aaa-chips .list-notes').textContent(), /Sector view: Prefers suppliers.*Order: Order given in the note\.Left out or dropped:MU: Dropped from the list\.Evidence: Two or more reports agree.*Note: One report/);
     await page.locator('#toggle-reasons').click();
     assert.equal(await page.locator('.why-panel:not([hidden])').count(), 5);
     await page.reload();

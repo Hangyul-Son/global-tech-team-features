@@ -156,6 +156,13 @@ class RuleTests(unittest.TestCase):
         data['targets'][-1]['currency'] = 'EUR'  # another currency is another number
         self.assertEqual(broker_picks.problems(data), [])
 
+    def test_the_words_are_written_for_the_reader(self):
+        self.assertIn('without "search index"', self.problems(lambda d: d['lists'][0].update(conflict='The day comes from the search index.')))
+        self.assertIn('without "He"', self.problems(lambda d: d['lists'][0]['picks'][0].update(reason='He expects more orders.')))
+        self.assertIn('without "we"', self.problems(lambda d: d['changes'][0].update(detail='No target that we could see.')))
+        self.assertIn('a capital letter and a period', self.problems(lambda d: d['lists'][0].update(leftOut=[{'ticker': 'MU', 'company': 'Micron', 'note': 'dropped in December'}])))
+        self.assertEqual(self.problems(lambda d: d['lists'][0].update(view='Hims & Hers and other US names, i.e. consumer health.')), '')
+
     def test_changes_run_from_newest_to_oldest(self):
         def add_newer_at_the_end(d):
             d['changes'].append({**d['changes'][0], 'date': '2026-12-20'})
@@ -278,7 +285,7 @@ class PageTests(unittest.TestCase):
 
     def test_company_aliases_match_the_page(self):
         core = (ROOT / 'js/broker-picks-core.js').read_text(encoding='utf-8')
-        block = re.search(r'const SAME_COMPANY = \{(.*?)\};', core).group(1)
+        block = re.search(r'const SAME_COMPANY = \{(.*?)\};', core, re.S).group(1)
         self.assertEqual(dict(re.findall(r"'([^']+)': '([^']+)'", block)), broker_picks.SAME_COMPANY)
 
     def test_the_private_copy_needs_only_the_dataset(self):

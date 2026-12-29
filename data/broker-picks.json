@@ -314,7 +314,7 @@
    "region": "US",
    "kind": "sector",
    "order": "stated",
-   "orderNote": "Goldman ranks eight Buy-rated companies worth more than $50 billion by upside against downside. Several press reports give the same order; the note itself was not seen.",
+   "orderNote": "Goldman ranks eight Buy-rated companies worth more than $50 billion by upside against downside. Several press reports give the same order.",
    "analysts": [
     "Eric Sheridan"
    ],
@@ -324,7 +324,7 @@
    "partial": false,
    "size": 8,
    "strength": "single",
-   "conflict": "The exact day in mid-December is not shown. CNBC's story on Meta's results still had Goldman's target at $860; two other reports show it going to $885 that day.",
+   "conflict": "The report's exact day in mid-December is not given. On 22 October CNBC still had Goldman's Meta target at $860, while two other reports show it going to $885 that day.",
    "sources": [
     {
      "label": "CNBC",
@@ -541,7 +541,7 @@
      "previousTarget": 90,
      "targetDate": "2026-12-14",
      "analyst": "Eric Sheridan",
-     "reason": "Goldman calls its positive stance on Netflix one of its more contrarian positions.",
+     "reason": null,
      "sources": [
       {
        "label": "CNBC",
@@ -637,7 +637,8 @@
      ]
     }
    ],
-   "leftOut": []
+   "leftOut": [],
+   "about": true
   },
   {
    "id": "gs-us-chips",
@@ -647,13 +648,13 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "The report lists six stocks to buy and gives no order. In November he had also named AMD as a favorite.",
+   "orderNote": "The report lists six stocks to buy and gives no order. In November analyst James Schneider had also named AMD as a favorite.",
    "analysts": [
     "James Schneider"
    ],
    "date": "2026-12-03",
    "dateBasis": "note",
-   "view": "Sees no peak yet in AI data-center building. Equipment is the part of the sector he likes most, with spending up 40% in both 2026 and 2027.",
+   "view": "Goldman sees no peak yet in AI data-center building. Chip equipment is its favorite part of the sector, with spending up 40% in both 2026 and 2027.",
    "partial": false,
    "size": 6,
    "strength": "single",
@@ -839,7 +840,7 @@
      "previousTarget": 1250,
      "targetDate": "2026-12-11",
      "analyst": "James Schneider",
-     "reason": "DRAM should stay tight through 2027 and 2028. Goldman upgraded it after a fall of about 35% from the October high, but expected the shares to move sideways after the 17 December results.",
+     "reason": "DRAM should stay tight through 2027 and 2028.",
      "sources": [
       {
        "label": "CNBC",
@@ -874,7 +875,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-03",
      "analyst": "James Schneider",
-     "reason": "Goldman likes its position in a cyclical recovery for analogue chips.",
+     "reason": "Goldman likes its position in a cyclical recovery for analog chips.",
      "sources": [
       {
        "label": "cnyes",
@@ -904,22 +905,22 @@
     {
      "ticker": "STX",
      "company": "Seagate",
-     "note": "Cut to Neutral from Buy on 3 December; target $700, was $900"
+     "note": "Cut to Neutral from Buy on 3 December; target $700, was $900."
     },
     {
      "ticker": "NXPI",
      "company": "NXP",
-     "note": "Cut to Neutral from Buy on 3 December"
+     "note": "Cut to Neutral from Buy on 3 December."
     },
     {
      "ticker": "ON",
      "company": "onsemi",
-     "note": "Cut to Sell from Neutral on 3 December"
+     "note": "Cut to Sell from Neutral on 3 December."
     },
     {
      "ticker": "CAMT",
      "company": "Camtek",
-     "note": "Cut to Sell from Neutral on 3 December; Goldman prefers Onto Innovation on valuation"
+     "note": "Cut to Sell from Neutral on 3 December; Goldman prefers Onto Innovation on valuation."
     }
    ]
   },
@@ -983,7 +984,7 @@
      "previousTarget": 250,
      "targetDate": "2026-12-03",
      "analyst": "James Schneider",
-     "reason": "Few new NAND plants, rising demand from AI inference and low capital needs: gross spending was only 3.4% of revenue last quarter.",
+     "reason": "Few new NAND plants, rising demand from AI inference and low capital needs: gross capital spending was only 3.4% of revenue last quarter.",
      "sources": [
       {
        "label": "Yahoo Finance",
@@ -1048,7 +1049,7 @@
     {
      "ticker": "STX",
      "company": "Seagate",
-     "note": "Cut to Neutral from Buy: limited valuation upside and possible new competition; target $700, was $900"
+     "note": "Cut to Neutral from Buy: limited valuation upside and possible new competition; target $700, was $900."
     }
    ]
   },
@@ -1133,7 +1134,7 @@
     {
      "ticker": "CAMT",
      "company": "Camtek",
-     "note": "Cut to Sell from Neutral on 3 December"
+     "note": "Cut to Sell from Neutral on 3 December."
     }
    ],
    "minor": true
@@ -1146,7 +1147,7 @@
    "region": "US",
    "kind": "sector",
    "order": "first",
-   "orderNote": "Borges called Microsoft the best placed name in her software coverage in October. The other four come from a November report that gives no order and no exact day.",
+   "orderNote": "In October Gabriela Borges called Microsoft the best placed name in Goldman's software coverage. The other four come from a November report that gives no order and no exact day.",
    "analysts": [
     "Gabriela Borges"
    ],
@@ -1198,7 +1199,7 @@
      "previousTarget": 640,
      "targetDate": "2026-10-29",
      "analyst": "Gabriela Borges",
-     "reason": "Its security budget has stepped up over six months, and Copilot agents now draw on WorkIQ, its own data on employees.",
+     "reason": "Its security budget has stepped up over six months, and Copilot agents now draw on WorkIQ, Microsoft's own intelligence on how employees work.",
      "sources": [
       {
        "label": "CNBC",
@@ -1254,7 +1255,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Goldman grew more positive before results after the share price fell; AI-defense deals run from $0.5 million to $6 million.",
+     "reason": "Goldman turned more positive ahead of its results and points to AI-defense deals of $0.5 million to $6 million.",
      "sources": [
       {
        "label": "Yahoo Finance",
@@ -1282,7 +1283,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Should gain as companies modernise systems to spread AI use and meet new security needs.",
+     "reason": "Should gain as companies modernize systems to spread AI use and meet new security needs.",
      "sources": [
       {
        "label": "Yahoo Finance",
@@ -1310,7 +1311,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Well placed as companies speed up data modernisation to spread AI use.",
+     "reason": "Well placed as companies speed up data modernization to spread AI use.",
      "sources": [
       {
        "label": "Yahoo Finance",
@@ -1339,7 +1340,7 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "The exact day in mid-August is not shown. No later hardware list was found.",
+   "orderNote": "No order was given.",
    "analysts": [],
    "date": "2026-08-13",
    "dateBasis": "article",
@@ -1347,7 +1348,7 @@
    "partial": false,
    "size": 3,
    "strength": "single",
-   "conflict": null,
+   "conflict": "The exact day in mid-August is not given. No later Goldman hardware list was reported.",
    "sources": [
     {
      "label": "Investing.com",
@@ -1413,7 +1414,8 @@
     }
    ],
    "leftOut": [],
-   "minor": true
+   "minor": true,
+   "about": true
   },
   {
    "id": "gs-china-internet",
@@ -1683,7 +1685,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-08",
      "analyst": null,
-     "reason": "Valued at about eight times expected annual recurring revenue at the end of 2026.",
+     "reason": "Costs about eight times the annual recurring revenue expected at the end of 2026.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -1718,7 +1720,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-08",
      "analyst": null,
-     "reason": "Valued at about seven times end-2026 recurring revenue; the GLM-5.5 launch and January 2027 share lock-up expiry are the events to watch.",
+     "reason": "Costs about seven times the recurring revenue expected at the end of 2026. The GLM-5.5 launch and the end of the share lock-up in January 2027 are the events to watch.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -1748,17 +1750,17 @@
     {
      "ticker": "0700.HK",
      "company": "Tencent",
-     "note": "Buy with a HK$610 target, but not named as a favorite"
+     "note": "Buy with a HK$610 target, but not named as a favorite."
     },
     {
      "ticker": "9988.HK",
      "company": "Alibaba",
-     "note": "Buy with a HK$156 target (US$160 for the US shares), but not named as a favorite"
+     "note": "Buy with a HK$156 target (US$160 for the US shares), but not named as a favorite."
     },
     {
      "ticker": "TCOM",
      "company": "Trip.com",
-     "note": "Buy with a US$68 target, but not named as a favorite"
+     "note": "Buy with a US$68 target, but not named as a favorite."
     }
    ]
   },
@@ -1855,7 +1857,7 @@
      "previousTarget": 640,
      "targetDate": "2026-10-29",
      "analyst": "Gabriela Borges",
-     "reason": "Goldman thinks the risks are more than priced in. Its analyst calls Microsoft the best placed name in her software coverage.",
+     "reason": "Goldman thinks the risks are more than priced in, and calls Microsoft the best placed name in its software coverage.",
      "sources": [
       {
        "label": "CNBC",
@@ -1995,7 +1997,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": "Supplies power for data centers; the target implied about 16% upside.",
+     "reason": "Supplies power for data centers.",
      "sources": [
       {
        "label": "CNBC",
@@ -2100,7 +2102,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-01",
      "analyst": null,
-     "reason": "Seed company split from Corteva in October; the target implied about 29% upside.",
+     "reason": null,
      "sources": [
       {
        "label": "CNBC",
@@ -2191,7 +2193,7 @@
      "previousTarget": null,
      "targetDate": "2026-10-01",
      "analyst": null,
-     "reason": "New enhanced oil-recovery methods.",
+     "reason": "Goldman points to its new enhanced oil-recovery methods.",
      "sources": [
       {
        "label": "CNBC",
@@ -2585,17 +2587,17 @@
     {
      "ticker": "CLS",
      "company": "Celestica",
-     "note": "Removed on 1 December after falling 36% while on the list; still Buy"
+     "note": "Removed on 1 December after falling 36% while on the list; still Buy."
     },
     {
      "ticker": "EL",
-     "company": "Estee Lauder",
-     "note": "Removed on 1 December after rising about 46% while on the list; still Buy"
+     "company": "Estée Lauder",
+     "note": "Removed on 1 December after rising about 46% while on the list; still Buy."
     },
     {
      "ticker": "UNH",
      "company": "UnitedHealth",
-     "note": "Removed on 1 December after falling about 4% while on the list"
+     "note": "Removed on 1 December after falling about 4% while on the list."
     },
     {
      "ticker": "CCL",
@@ -2994,7 +2996,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-02",
      "analyst": null,
-     "reason": "Low costs, and tires for the electric cars China exports.",
+     "reason": "A cost advantage, plus demand from China's electric-car exports.",
      "sources": [
       {
        "label": "China Times",
@@ -3033,27 +3035,27 @@
     {
      "ticker": "2317.TW",
      "company": "Hon Hai (Foxconn)",
-     "note": "Removed on 2 December"
+     "note": "Removed on 2 December."
     },
     {
      "ticker": "9999.HK",
      "company": "NetEase",
-     "note": "Removed on 2 December; still a favored China games name"
+     "note": "Removed on 2 December; still a favored China games name."
     },
     {
      "ticker": "1364.HK",
      "company": "Guming",
-     "note": "Removed on 2 December"
+     "note": "Removed on 2 December."
     },
     {
      "ticker": "ALQ.AX",
      "company": "ALS",
-     "note": "Removed on 2 December"
+     "note": "Removed on 2 December."
     },
     {
      "ticker": "2330.TW",
      "company": "TSMC",
-     "note": "Removed on 1 July 2026; still Buy, target NT$3,500"
+     "note": "Removed on 1 July 2026; still Buy, target NT$3,500."
     },
     {
      "ticker": "0388.HK",
@@ -3482,22 +3484,22 @@
     {
      "ticker": "BBVA.MC",
      "company": "BBVA",
-     "note": "Removed on 1 December"
+     "note": "Removed on 1 December."
     },
     {
      "ticker": "HSBA.L",
      "company": "HSBC",
-     "note": "Removed on 2 November"
+     "note": "Removed on 2 November."
     },
     {
      "ticker": "HLN.L",
      "company": "Haleon",
-     "note": "Removed on 2 November"
+     "note": "Removed on 2 November."
     },
     {
      "ticker": "CTPNV.AS",
      "company": "CTP",
-     "note": "Removed on 2 November"
+     "note": "Removed on 2 November."
     }
    ],
    "minor": true
@@ -3574,22 +3576,22 @@
     {
      "ticker": "3661.TW",
      "company": "Alchip",
-     "note": "Buy, target NT$5,774, but not named as most favored"
+     "note": "Buy, target NT$5,774, but not named as most favored."
     },
     {
      "ticker": "3443.TW",
      "company": "Global Unichip",
-     "note": "Buy, target NT$8,420, but not named as most favored"
+     "note": "Buy, target NT$8,420, but not named as most favored."
     },
     {
      "ticker": "3035.TW",
      "company": "Faraday",
-     "note": "Buy, target NT$235, but not named as most favored"
+     "note": "Buy, target NT$235, but not named as most favored."
     },
     {
      "ticker": "7856.TWO",
      "company": "HTSI (漢測)",
-     "note": "Buy, target NT$2,530, but not named as most favored"
+     "note": "Buy, target NT$2,530, but not named as most favored."
     }
    ],
    "minor": true
@@ -3689,7 +3691,7 @@
      "rank": null,
      "ticker": "NXT",
      "company": "Nextpower",
-     "rating": null,
+     "rating": "Buy",
      "target": null,
      "currency": null,
      "previousTarget": null,
@@ -3804,7 +3806,7 @@
      "rank": null,
      "ticker": "TPG",
      "company": "TPG",
-     "rating": null,
+     "rating": "Buy",
      "target": null,
      "currency": null,
      "previousTarget": null,
@@ -3964,11 +3966,11 @@
    ],
    "date": "2026-12-15",
    "dateBasis": "note",
-   "view": "Cloud capital spending is forecast to rise 87% in 2027 and 19% in 2028. Sees the sell-off as lower valuations, not lower demand, with a low point in the first half of 2027.",
+   "view": "JPMorgan expects cloud capital spending to rise 87% in 2027 and 19% in 2028. It blames the sell-off on lower valuations, not weaker demand, and expects a low point in the first half of 2027.",
    "partial": false,
    "size": 7,
    "strength": "strong",
-   "conflict": "Some reports call Broadcom the single top pick, others one of seven. The Analog Devices target dates from August and the Astera one from November, so both may have moved. No current MKS target was found.",
+   "conflict": "Some reports call Broadcom the single top pick, others one of seven. The Analog Devices target dates from August and the Astera one from November, so both may have moved. No current MKS target was reported.",
    "sources": [
     {
      "label": "CNBC",
@@ -4251,17 +4253,17 @@
     {
      "ticker": "NVDA",
      "company": "Nvidia",
-     "note": "is rated Overweight but not on the list."
+     "note": "Rated Overweight but not on the list."
     },
     {
      "ticker": "MU",
      "company": "Micron",
-     "note": "is rated Overweight, but no memory maker made the list."
+     "note": "Rated Overweight, but no memory maker made the list."
     },
     {
      "ticker": "AMD",
      "company": "AMD",
-     "note": "is rated Neutral."
+     "note": "Rated Neutral."
     }
    ]
   },
@@ -4273,7 +4275,7 @@
    "region": "Asia",
    "kind": "sector",
    "order": "stated",
-   "orderNote": "If shareholder returns beat expectations, Samsung could pass SK hynix. HBM is preferred to standard DRAM, and DRAM to NAND.",
+   "orderNote": "JPMorgan ranked the four. Samsung could pass SK hynix if its shareholder returns beat expectations.",
    "analysts": [
     "Jay Kwon"
    ],
@@ -4283,7 +4285,7 @@
    "partial": false,
    "size": 4,
    "strength": "strong",
-   "conflict": "The order comes from one Chinese newswire report carried by several outlets; Korean press confirms the target cuts but not the order. An early-November note ranked SK hynix, Samsung and Kioxia only. One Korean blog says targets were cut to about half, against 25% and 33% elsewhere.",
+   "conflict": "The order comes from one Chinese newswire report; Korean press confirms only the target cuts. An early-November note ranked just SK hynix, Samsung and Kioxia. One Korean blog puts the cuts near half, not 25% for Samsung and 33% for SK hynix.",
    "sources": [
     {
      "label": "USTV News",
@@ -4360,7 +4362,7 @@
      "previousTarget": 400000,
      "targetDate": "2026-12-12",
      "analyst": "Jay Kwon",
-     "reason": "A buyback of about KRW 25 trillion could come in January 2027; returns that beat expectations could move it up the order.",
+     "reason": "A buyback of about ₩25 trillion could come in January 2027; returns that beat expectations could move it up the order.",
      "sources": [
       {
        "label": "Zhitong via Investing.com",
@@ -4395,7 +4397,7 @@
      "previousTarget": 43334,
      "targetDate": "2026-12-12",
      "analyst": null,
-     "reason": "Strong capital-return story after a buyback program of up to 2.2 trillion yen, though NAND prices are expected to soften first.",
+     "reason": "Strong capital-return story after a buyback program of up to ¥2.2 trillion, though NAND prices are expected to soften first.",
      "sources": [
       {
        "label": "Zhitong via Investing.com",
@@ -4430,7 +4432,7 @@
      "previousTarget": 850,
      "targetDate": "2026-12-15",
      "analyst": null,
-     "reason": "Earnings are forecast at NT$127.86 a share in 2027, but DRAM supply and demand may balance in 2028, hence the lower target.",
+     "reason": "Earnings are forecast at NT$127.86 a share in 2027, though DRAM supply and demand may balance in 2028.",
      "sources": [
       {
        "label": "USTV News",
@@ -4466,7 +4468,7 @@
    "region": "US",
    "kind": "sector",
    "order": "first",
-   "orderNote": null,
+   "orderNote": "Palantir is first. Palo Alto is the longer-term favorite rather than a pick for early 2027.",
    "analysts": [
     "Brian Essex"
    ],
@@ -4518,7 +4520,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-17",
      "analyst": "Brian Essex",
-     "reason": "Best fundamentals in the coverage group: last quarter grew 95% with 62% operating margins, and free cash flow is forecast to compound 76% a year through 2028.",
+     "reason": "Best fundamentals in the coverage group: revenue grew 95% last quarter with a 62% operating margin, and free cash flow is forecast to compound 76% a year through 2028.",
      "sources": [
       {
        "label": "CNBC",
@@ -4658,7 +4660,7 @@
      "previousTarget": 415,
      "targetDate": "2026-12-16",
      "analyst": "Brian Essex",
-     "reason": "Named as the longer-term favorite rather than an early-2027 pick.",
+     "reason": null,
      "sources": [
       {
        "label": "Benzinga via Webull",
@@ -5032,7 +5034,13 @@
      ]
     }
    ],
-   "leftOut": []
+   "leftOut": [
+    {
+     "ticker": "ABNB",
+     "company": "Airbnb",
+     "note": "Also upgraded to Overweight on 11 December, with the target raised to $225 from $202, but not named among the best ideas."
+    }
+   ]
   },
   {
    "id": "jpm-tech-ten",
@@ -5053,7 +5061,7 @@
    "partial": false,
    "size": 10,
    "strength": "strong",
-   "conflict": "CNBC says the report came out on Tuesday 15 December; Benzinga says Thursday 17 December. Benzinga's ticker box shows Nvidia where other outlets list Aramark. The numbering used by some outlets follows implied upside, not a broker ranking. The Autodesk 'top growth pick' label comes from one report.",
+   "conflict": "CNBC says the report came out on Tuesday 15 December; Benzinga says Thursday 17 December. Benzinga's ticker box shows Nvidia where other outlets list Aramark. One report alone calls Autodesk the top growth pick.",
    "sources": [
     {
      "label": "CNBC",
@@ -5403,7 +5411,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-17",
      "analyst": null,
-     "reason": "Has taken over from Visa as the payments top pick.",
+     "reason": null,
      "sources": [
       {
        "label": "Benzinga",
@@ -5433,17 +5441,17 @@
     {
      "ticker": "NVDA",
      "company": "Nvidia",
-     "note": "Still Overweight with a $230 target per moomoo, but not selected"
+     "note": "Still Overweight with a $230 target, but not selected."
     },
     {
      "ticker": "MU",
      "company": "Micron",
-     "note": "is still rated Overweight but not among the ten. Target cut to $1,075 from $1,540 on 18 December."
+     "note": "Still rated Overweight but not among the ten. Target cut to $1,075 from $1,540 on 18 December."
     },
     {
      "ticker": "V",
      "company": "Visa",
-     "note": "Replaced by Mastercard as the payments pick, per moomoo"
+     "note": "Replaced by Mastercard as the payments pick."
     }
    ]
   },
@@ -5463,7 +5471,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "CNBC refers to 10 stocks on the December list but names only six. Coherent rests on one newsletter. ASML is also described as being on the focus list, without saying which regional list. One source gives Eli Lilly's target as $1,795.",
+   "conflict": "Coherent rests on one newsletter. ASML is also described as being on the focus list, without saying which regional list. One source gives Eli Lilly's target as $1,795.",
    "sources": [
     {
      "label": "CNBC",
@@ -5533,7 +5541,7 @@
      "previousTarget": 940,
      "targetDate": "2026-12-17",
      "analyst": "Doug Anmuth",
-     "reason": "AI-driven ad gains stood out after third-quarter results, adding about twice the extra ad revenue of Google Search.",
+     "reason": "AI-driven ad gains stood out in third-quarter results: Meta added about twice as much new ad revenue as Google Search.",
      "sources": [
       {
        "label": "CNBC",
@@ -5872,12 +5880,12 @@
     {
      "ticker": "GOOGL",
      "company": "Alphabet",
-     "note": "Removed 9 November in favor of Meta; Overweight rating kept"
+     "note": "Removed 9 November in favor of Meta; Overweight rating kept."
     },
     {
      "ticker": "PTCT",
      "company": "PTC Therapeutics",
-     "note": "Removed in the December refresh"
+     "note": "Removed in the December refresh."
     }
    ]
   },
@@ -5899,7 +5907,7 @@
    "partial": false,
    "size": 3,
    "strength": "strong",
-   "conflict": "The 3 December date is the day one outlet says the Yahoo Finance report ran; the note's own date was not found. Its upside figures use 27 November closing prices. Reports name Sandeep Deshpande on ASML but do not say who wrote the wider outlook. I added the stock code for Technoprobe; the reports did not show it.",
+   "conflict": "The note's own date was not given; a Yahoo Finance report on it ran around 3 December. Its upside figures use 27 November closing prices. Reports name Sandeep Deshpande on ASML but not the author of the wider outlook.",
    "sources": [
     {
      "label": "Yahoo Finance",
@@ -6031,7 +6039,8 @@
     }
    ],
    "leftOut": [],
-   "minor": true
+   "minor": true,
+   "about": true
   },
   {
    "id": "jpm-europe-software",
@@ -6049,7 +6058,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "Reports differ on the names: some list SAP, Amadeus, Sage and Temenos, others Sage and Computacenter. One report calls SAP the top pick, which I could not confirm, so no rank is given. The reports do not say who wrote the outlook; Toby Ogg is named only on the SAP upgrade. The Sage target comes from a single data page. I added the stock codes for Amadeus, Temenos and Computacenter; the reports did not show them.",
+   "conflict": "Some reports list SAP, Amadeus, Sage and Temenos, others Sage and Computacenter. Only one calls SAP the top pick, so no rank is shown. The outlook's author is not named; Toby Ogg wrote the SAP upgrade. The Sage target comes from one source.",
    "sources": [
     {
      "label": "CNBC",
@@ -6091,7 +6100,7 @@
      "previousTarget": 175,
      "targetDate": "2026-11-09",
      "analyst": "Toby Ogg",
-     "reason": "AI spending is expected to move from trials to live use, which favors core business-record software; shares showed 41% upside to the December 2028 target.",
+     "reason": "AI spending is expected to move from trials to live use, which favors the core software that holds a company's records.",
      "sources": [
       {
        "label": "CNBC",
@@ -6226,7 +6235,7 @@
     {
      "ticker": "NEM.DE",
      "company": "Nemetschek",
-     "note": "Rated Underweight with a 50 euro target; the least preferred name"
+     "note": "Rated Underweight with a €50 target; the least preferred name."
     }
    ],
    "minor": true
@@ -6247,7 +6256,7 @@
    "partial": false,
    "size": 1,
    "strength": "single",
-   "conflict": "One underlying report carried by several outlets. It ran in mid-December; the exact day isn't shown. No target was reported.",
+   "conflict": "One underlying report carried by several outlets. It ran in mid-December; the exact day was not given. No target was reported.",
    "sources": [
     {
      "label": "Zhitong via Investing.com",
@@ -6295,7 +6304,8 @@
     }
    ],
    "leftOut": [],
-   "minor": true
+   "minor": true,
+   "about": true
   },
   {
    "id": "jpm-china-ai",
@@ -6313,7 +6323,7 @@
    "partial": false,
    "size": 3,
    "strength": "single",
-   "conflict": "Targets when the list came out were HK$205, HK$690 and HK$2,000; all have since been cut. The Alibaba figure dates from about mid-October and may have changed after its November results. Tencent's was set after its third-quarter results in November, but the exact day was not found. The step between HK$2,000 and HK$1,200 for Zhipu was not found.",
+   "conflict": "When the list came out the targets were HK$205 for Alibaba, HK$690 for Tencent and HK$2,000 for Zhipu; all have since been cut. Alibaba's dates from about mid-October and may have changed after its November results.",
    "sources": [
     {
      "label": "Sina Finance",
@@ -6825,7 +6835,7 @@
     {
      "ticker": "0939.HK",
      "company": "China Construction Bank",
-     "note": "Dropped on 14 December to make room for Hongfa"
+     "note": "Dropped on 14 December to make room for Hongfa."
     }
    ],
    "minor": true
@@ -6849,7 +6859,7 @@
    "partial": true,
    "size": 101,
    "strength": "single",
-   "conflict": "Only part of the 101 names could be confirmed, and it is unclear which list holds Synopsys and Walmart. Eli Lilly's target is $1,750 in most reports and $1,795 in one. CNBC dates the report 15 December; the full lists were published by Seeking Alpha on 17 December. One headline adds Corning to the value list, but the lists themselves do not show it.",
+   "conflict": "Only part of the 101 names could be confirmed, and it is unclear whether Synopsys and Walmart are on the growth list or the value list. Eli Lilly's target is $1,750 in most reports and $1,795 in one. CNBC dates the report 15 December; the full lists were published by Seeking Alpha on 17 December. One headline adds Corning to the value list, but the lists themselves do not show it.",
    "sources": [
     {
      "label": "CNBC",
@@ -7143,7 +7153,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-17",
      "analyst": null,
-     "reason": "Took over from Visa as the payments top pick.",
+     "reason": null,
      "sources": [
       {
        "label": "Seeking Alpha via TradingView",
@@ -7586,7 +7596,7 @@
     {
      "ticker": "NVDA",
      "company": "Nvidia",
-     "note": "On neither list, though rated Overweight"
+     "note": "On neither the growth list nor the value list, though rated Overweight."
     }
    ],
    "minor": true
@@ -7603,7 +7613,7 @@
    "analysts": [],
    "date": "2026-10-22",
    "dateBasis": "article",
-   "view": "Demand is speeding up after a fall of about 15% in the sector. Memory spending, local advanced chips and longer chip testing all help.",
+   "view": "Demand is speeding up, and the sector's shares have pulled back about 15%. Memory spending, local advanced chips and longer chip testing all help.",
    "partial": true,
    "size": null,
    "strength": "single",
@@ -7665,7 +7675,7 @@
     {
      "ticker": "688012.SS",
      "company": "AMEC",
-     "note": "Named as the memory and earnings-release play with a target of CNY 420, but reports do not clearly call it a first choice or state its rating"
+     "note": "Named as a play on memory spending and rising profits, with a target of RMB 420, but reports do not clearly call it a first choice or give its rating."
     }
    ],
    "minor": true
@@ -7744,7 +7754,7 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Four names from a preview of third-quarter results, with no order. No 2027 software list from JPMorgan was found.",
+   "orderNote": "Four names from a preview of third-quarter results, with no order. No 2027 software list from JPMorgan has been reported.",
    "analysts": [
     "Samik Chatterjee"
    ],
@@ -7931,7 +7941,7 @@
     {
      "ticker": "HUBS",
      "company": "HubSpot",
-     "note": "Cut to Neutral from Overweight in the same October review"
+     "note": "Cut to Neutral from Overweight in the same October review."
     }
    ],
    "minor": true
@@ -8618,7 +8628,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Second-hand home sales have improved in both volume and mix, and profitability is higher.",
+     "reason": "Sales of existing homes have improved in both volume and mix, and profitability is higher.",
      "sources": [
       {
        "label": "Futu News",
@@ -8724,7 +8734,7 @@
      "previousTarget": 1298,
      "targetDate": "2026-12-15",
      "analyst": null,
-     "reason": "Top equipment pick: the lowest memory exposure in its coverage, and growing use of the thin-film steps ASM specialises in (atomic layer deposition and epitaxy).",
+     "reason": "Top equipment pick: the lowest memory exposure in BofA's coverage, and growing use of the thin-film steps ASM specializes in (atomic layer deposition and epitaxy).",
      "sources": [],
      "firstIn": "equipment"
     },
@@ -8808,7 +8818,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "The current targets agree, but Price Target shows different earlier ones in places ($285 and $480 for Lam, $465 for Applied). The Teradyne cut is only dated to mid-December.",
+   "conflict": "Sources agree on the current targets but not on the earlier ones: the website Price Target shows $285 and $480 for Lam and $465 for Applied. The Teradyne cut is dated only to mid-December.",
    "sources": [
     {
      "label": "Investing.com",
@@ -8961,11 +8971,11 @@
    "analysts": [],
    "date": "2026-12-07",
    "dateBasis": "note",
-   "view": "BofA picks on faster growth, money made from AI against the risk of being disrupted by it, wider margins, deals and valuation.",
+   "view": "BofA looks for faster growth, AI income that outweighs the risk of being disrupted by AI, wider margins, deals and attractive valuations.",
    "partial": false,
    "size": 4,
    "strength": "single",
-   "conflict": "About two months earlier the same list also had HBX Group and Nemetschek; the December reports do not name them or say they were dropped. The Sage target comes from one data page only.",
+   "conflict": "About two months earlier the same list also had HBX Group and Nemetschek; the December reports do not name them or say they were dropped. The Sage target comes from one source only.",
    "sources": [
     {
      "label": "Investing.com",
@@ -9192,7 +9202,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "One of the established or niche firms BofA expects to win work putting AI into practice.",
+     "reason": null,
      "sources": []
     },
     {
@@ -9205,7 +9215,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "One of the established or niche firms BofA expects to win work putting AI into practice.",
+     "reason": null,
      "sources": []
     },
     {
@@ -9218,7 +9228,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "One of the established or niche firms BofA expects to win work putting AI into practice.",
+     "reason": null,
      "sources": []
     },
     {
@@ -9231,7 +9241,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "One of the established or niche firms BofA expects to win work putting AI into practice.",
+     "reason": null,
      "sources": []
     }
    ],
@@ -9296,7 +9306,7 @@
      "previousTarget": 135,
      "targetDate": "2026-12-15",
      "analyst": "Jessica Reif Ehrlich",
-     "reason": "One of the clearest fiscal 2027 profit paths in her coverage. As earnings shift to parks and streaming, she thinks the shares deserve more than 17 times 2027 EPS.",
+     "reason": "BofA sees one of the clearest fiscal 2027 profit paths among the media stocks it covers, and thinks the shift to parks and streaming justifies more than 17 times 2027 earnings.",
      "sources": [
       {
        "label": "CNBC",
@@ -9352,7 +9362,7 @@
     {
      "rank": null,
      "ticker": "FOXA",
-     "company": "Fox Corp",
+     "company": "Fox",
      "rating": "Buy",
      "target": null,
      "currency": null,
@@ -9443,7 +9453,7 @@
    "partial": true,
    "size": 25,
    "strength": "single",
-   "conflict": "No source states outright that the list is Europe-only; that is taken from the three known names and from last year's edition.",
+   "conflict": "It looks like a Europe-only list, going by the three known names and last year's edition, but no report says so outright.",
    "sources": [
     {
      "label": "Boursorama",
@@ -9581,7 +9591,7 @@
    "partial": false,
    "size": 6,
    "strength": "single",
-   "conflict": "The day is worked out from the age of the reports. They gave no targets, so the three shown come from separate notes.",
+   "conflict": "The day is an estimate based on when the reports appeared. They gave no targets, so the three shown come from separate notes.",
    "sources": [
     {
      "label": "Seeking Alpha",
@@ -9623,7 +9633,7 @@
      "previousTarget": 600,
      "targetDate": "2026-10-29",
      "analyst": "Tal Liani",
-     "reason": "Its joined-up AI products for companies give it the best chance to earn money from AI.",
+     "reason": "Its integrated AI products for companies give it the best chance to earn money from AI.",
      "sources": [
       {
        "label": "CNBC",
@@ -9857,7 +9867,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Long-term growth in digital payments, the reason given for all three.",
+     "reason": "Long-term growth in digital and cross-border payments.",
      "sources": []
     },
     {
@@ -9870,7 +9880,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Long-term growth in cross-border payments, the reason given for all three.",
+     "reason": "Long-term growth in digital and cross-border payments.",
      "sources": []
     },
     {
@@ -9883,7 +9893,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Long-term growth in cross-border payments, the reason given for all three.",
+     "reason": "Long-term growth in digital and cross-border payments.",
      "sources": []
     }
    ],
@@ -9898,17 +9908,17 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Citi ranked the groups and named its choice in each, but gave no order across the five.",
+   "orderNote": "Citi ranked the chip groups but not its five stocks. It named a first choice in compute, analog, large equipment makers and smaller ones; Synopsys was named without a group.",
    "analysts": [
     "Atif Malik"
    ],
    "date": "2026-12-10",
    "dateBasis": "note",
-   "view": "Sees the chip cycle in its middle to late stage and a choppy 2027. Ranks the groups: analog, equipment, compute and memory, with smartphones last. Would buy during first-half estimate cuts.",
+   "view": "Citi sees the chip cycle in its middle to late stage and a choppy 2027. It ranks analog first, then equipment, compute and memory, with smartphones last, and would buy while estimates are being cut in the first half.",
    "partial": false,
    "size": 5,
    "strength": "strong",
-   "conflict": "Reports agree on the five names. The Texas Instruments target dates from June and the Entegris target from October; no later Citi change was found for either. GuruFocus names a different Citi analyst for the June Texas Instruments change than TipRanks does.",
+   "conflict": "The Texas Instruments target dates from June and the Entegris target from October; no later Citi change was reported for either.",
    "sources": [
     {
      "label": "CNBC",
@@ -9986,7 +9996,7 @@
      "previousTarget": 280,
      "targetDate": "2026-06-15",
      "analyst": "Atif Malik",
-     "reason": "Preferred in analog, the chip segment Citi ranks highest, because its profits look sturdier than those of NXP or ON Semi.",
+     "reason": "Preferred in analog, the chip segment Citi ranks highest, because its profits look sturdier than those of NXP or onsemi.",
      "sources": [
       {
        "label": "Investing.com",
@@ -10047,7 +10057,7 @@
        "type": "press"
       }
      ],
-     "firstIn": "large equipment"
+     "firstIn": "large equipment makers"
     },
     {
      "rank": null,
@@ -10119,7 +10129,7 @@
        "type": "aggregator"
       }
      ],
-     "firstIn": "smaller equipment"
+     "firstIn": "smaller equipment makers"
     }
    ],
    "leftOut": [
@@ -10430,7 +10440,7 @@
    "partial": false,
    "size": 4,
    "strength": "single",
-   "conflict": "The article date is worked out from search results and could be a day earlier.",
+   "conflict": "The date is an estimate; the report may have come out a day earlier, on 17 December.",
    "sources": [
     {
      "label": "Investing.com",
@@ -10528,7 +10538,7 @@
      "previousTarget": 525,
      "targetDate": "2026-12-02",
      "analyst": "Tyler Radke",
-     "reason": "Another data-layer supplier that Citi thinks is well placed for further AI adoption by large companies.",
+     "reason": "A data-layer supplier that Citi thinks is well placed as large companies adopt more AI.",
      "sources": [
       {
        "label": "Investing.com",
@@ -10593,7 +10603,8 @@
      "company": "ServiceNow",
      "note": "Citi voiced caution, citing competition from AI automation platforms."
     }
-   ]
+   ],
+   "about": true
   },
   {
    "id": "citi-china-internet",
@@ -10723,7 +10734,7 @@
      "previousTarget": null,
      "targetDate": "2026-04-20",
      "analyst": "Brian Gong",
-     "reason": "Same three reasons as the other two names: profit rebound, attractive valuation and proven execution.",
+     "reason": "Room for profit to rebound, an attractive valuation and a proven record of execution.",
      "sources": [
       {
        "label": "AASTOCKS",
@@ -10778,7 +10789,7 @@
    "partial": true,
    "size": null,
    "strength": "weak",
-   "conflict": "Only one newsletter carries this ranking; searches of the main news sites found no second report. The targets come from October and November notes, not from the December outlook.",
+   "conflict": "Only one newsletter carries this ranking. The targets come from October and November notes, not from the December outlook.",
    "sources": [
     {
      "label": "The Fly via TipRanks",
@@ -10972,7 +10983,7 @@
      "previousTarget": 40,
      "targetDate": "2026-11-17",
      "analyst": "Steven Enders",
-     "reason": "Positions itself as the governed layer for unstructured files as AI agents spread, with a faster growth outlook and more work in regulated industries. Target uses 18 times fiscal 2029 free cash flow.",
+     "reason": "Positions itself as the governed layer for unstructured files as AI agents spread, with a faster growth outlook and more work in regulated industries.",
      "sources": [
       {
        "label": "Investing.com via Yahoo Finance",
@@ -11157,7 +11168,7 @@
     {
      "rank": 1,
      "ticker": "FOX",
-     "company": "Fox Corporation",
+     "company": "Fox",
      "rating": "Buy",
      "target": 78,
      "currency": "USD",
@@ -11279,7 +11290,7 @@
    "partial": false,
    "size": 8,
    "strength": "single",
-   "conflict": "The full eight-name list comes from Investing.com only. The article date is inferred from its age in search results. The MediaTek target was last reported in late November 2026, exact day not found. The Largan target is from October.",
+   "conflict": "The full eight-name list comes from Investing.com only, and its date is an estimate. The MediaTek target was last reported in late November 2026. The Largan target is from October.",
    "sources": [
     {
      "label": "CNBC",
@@ -11587,7 +11598,8 @@
     }
    ],
    "leftOut": [],
-   "minor": true
+   "minor": true,
+   "about": true
   },
   {
    "id": "citi-korea",
@@ -12062,7 +12074,7 @@
     {
      "ticker": "000660.KS",
      "company": "SK hynix",
-     "note": "Not among the 12, although Citi prefers memory. Still rated Buy; target cut to 2,100,000 won from 2,430,000 won on 17 December."
+     "note": "Not among the 12, although Citi prefers memory. Still rated Buy; target cut to ₩2,100,000 from ₩2,430,000 on 17 December."
     }
    ]
   },
@@ -12074,15 +12086,15 @@
    "region": "Greater China",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Named together with makers of camera chips as a group. No order was stated.",
+   "orderNote": "Citi's list also includes China's camera-chip makers as a group. No order was given.",
    "analysts": [],
    "date": "2026-12-07",
    "dateBasis": "article",
-   "view": "Tighter US rules on overseas AI computing put home-grown supply back in focus. Likes foundries, chip packagers and equipment for the first quarter of 2027, then the Android phone chain for the second.",
+   "view": "Tighter US rules on overseas AI computing put home-grown supply back in focus. Citi likes contract chipmakers, chip packagers and equipment for the first quarter of 2027, then the Android phone chain for the second.",
    "partial": false,
    "size": null,
    "strength": "single",
-   "conflict": "One report dates the ASMPT cut to HK$190 from HK$250 to 30 October. No target was found for JCET.",
+   "conflict": "One report says Citi cut its ASMPT target, from HK$250 to HK$190, on 30 October. No JCET target was reported.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -12297,7 +12309,7 @@
    "view": "Sees a broad upgrade of company IT systems, but notes worries that AI demand may be peaking and that PC sales are weak.",
    "partial": false,
    "size": null,
-   "conflict": "Citi kept its Buy rating and $550 target on Dell after the late-November results. The top-pick label comes from the note before them. The third name, Everpure, is less well supported.",
+   "conflict": "Citi kept its Buy rating and $550 target on Dell after the late-November results. The top-pick label comes from the note before them. Most reports call only Dell and HPE top picks; Everpure is also on Citi's list.",
    "sources": [
     {
      "label": "The Inference",
@@ -12411,7 +12423,7 @@
    "region": "US",
    "kind": "sector",
    "order": "first",
-   "orderNote": "Rasgon calls Broadcom his top pick, as he did in November, and says investors should also own Nvidia. Applied Materials is his preferred equipment stock.",
+   "orderNote": "Stacy Rasgon calls Broadcom the top pick, as in November, and says investors should also own Nvidia. Applied Materials is the preferred equipment stock.",
    "analysts": [
     "Stacy Rasgon"
    ],
@@ -12463,7 +12475,7 @@
      "previousTarget": 575,
      "targetDate": "2026-12-21",
      "analyst": "Stacy Rasgon",
-     "reason": "A geared bet on AI lab spending, which he thinks may last longer than feared. Anthropic and OpenAI should supply about 75% of its fiscal 2028 AI revenue.",
+     "reason": "A leveraged bet on AI lab spending, which Bernstein thinks may last longer than feared. Anthropic and OpenAI should supply about 75% of its fiscal 2028 AI revenue.",
      "sources": [
       {
        "label": "CNBC",
@@ -12536,7 +12548,7 @@
      "previousTarget": 400.0,
      "targetDate": "2026-12-21",
      "analyst": "Stacy Rasgon",
-     "reason": "Restored to Outperform when Jensen Huang returned. He thinks investors should own it alongside Broadcom.",
+     "reason": "Bernstein says investors should own it alongside Broadcom. It went back to Outperform when Jensen Huang returned as chief executive.",
      "sources": [
       {
        "label": "CNBC",
@@ -12576,7 +12588,7 @@
    "analysts": [],
    "date": "2026-11-17",
    "dateBasis": "note",
-   "view": "Bernstein sees equipment spending rising 39% to $217bn in 2027 and 28% to $279bn in 2028, led by memory, with growth continuing in 2029.",
+   "view": "Bernstein sees worldwide spending on chip equipment rising 39% to $217bn in 2027 and 28% to $279bn in 2028, led by memory, with growth continuing in 2029.",
    "partial": false,
    "size": 3,
    "strength": "strong",
@@ -12731,7 +12743,7 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Dell is the top pick among AI infrastructure suppliers. Seagate is called the best risk and reward in Mark Newman's coverage, and on 23 November he called it the firm's top pick.",
+   "orderNote": "Dell is the top pick in AI infrastructure and Seagate in storage, where it has the best risk and reward in Mark Newman's coverage. On 23 November Newman called Seagate the firm's top pick, the day a Bernstein report gave that label to Dell and Broadcom.",
    "analysts": [
     "Mark Newman"
    ],
@@ -12741,7 +12753,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "The note date is approximate: articles appeared around 16 to 18 December. The Seagate target is from mid-November. One Korean site says Bernstein cut SanDisk to $160 from $375; others give $160 as a worst-case value, so it is not shown as a target.",
+   "conflict": "The day is an estimate: articles appeared around 16 to 18 December. The Seagate target is from mid-November. One Korean site says Bernstein cut Sandisk to $160 from $375; others give $160 as a worst-case value, so it is not shown as a target.",
    "sources": [
     {
      "label": "Investing.com",
@@ -12783,7 +12795,7 @@
      "previousTarget": 650,
      "targetDate": "2026-11-25",
      "analyst": "Mark Newman",
-     "reason": "A low valuation gives protection in a normal downturn. He raised earnings estimates by 15% to 21% after the November results but values the shares on a lower multiple.",
+     "reason": "A low valuation gives protection in a normal downturn. Bernstein raised its earnings estimates by 15% to 21% after the November results.",
      "sources": [
       {
        "label": "Investing.com",
@@ -12819,7 +12831,7 @@
      "previousTarget": 1350,
      "targetDate": "2026-11-13",
      "analyst": "Mark Newman",
-     "reason": "On 2028 earnings the shares trade about 70% below their three-year average multiple, and still 54% below in his worst case.",
+     "reason": "On 2028 earnings the shares trade about 70% below their three-year average multiple, and still 54% below it in Bernstein's worst case, a 40% drop in data-center shipments.",
      "sources": [
       {
        "label": "Futu News",
@@ -12875,7 +12887,8 @@
      ]
     }
    ],
-   "leftOut": []
+   "leftOut": [],
+   "about": true
   },
   {
    "id": "bern-china-internet",
@@ -13051,7 +13064,7 @@
    "analysts": [],
    "date": "2026-11-17",
    "dateBasis": "note",
-   "view": "Bernstein sees equipment spending rising 39% to $217bn in 2027 and 28% to $279bn in 2028, led by memory, with growth continuing in 2029.",
+   "view": "Bernstein sees worldwide spending on chip equipment rising 39% to $217bn in 2027 and 28% to $279bn in 2028, led by memory, with growth continuing in 2029.",
    "partial": false,
    "size": 3,
    "strength": "single",
@@ -13198,10 +13211,10 @@
     "David Dai"
    ],
    "dateBasis": "note",
-   "view": "Bernstein sees equipment spending rising 39% to $217bn in 2027 and 28% to $279bn in 2028, led by memory, with growth continuing in 2029.",
+   "view": "Bernstein sees worldwide spending on chip equipment rising 39% to $217bn in 2027 and 28% to $279bn in 2028, led by memory, with growth continuing in 2029.",
    "partial": false,
    "size": null,
-   "conflict": "An older Bernstein note on Japan shows 18,000 yen for Tokyo Electron.",
+   "conflict": "An older Bernstein note on Japan shows ¥18,000 for Tokyo Electron.",
    "sources": [
     {
      "label": "cnyes",
@@ -13236,7 +13249,7 @@
      "previousTarget": 2300,
      "targetDate": "2026-12-15",
      "analyst": "David Dai",
-     "reason": "Dollar revenue should grow about 34% a year from 2025 to 2028. Its Korean system sales may roughly double to about EUR 3.3bn in the fourth quarter of 2026.",
+     "reason": "Dollar revenue should grow about 34% a year from 2025 to 2028. Its Korean system sales may roughly double to about €3.3bn in the fourth quarter of 2026.",
      "sources": [
       {
        "label": "cnyes",
@@ -13304,12 +13317,12 @@
     {
      "ticker": "8035.T",
      "company": "Tokyo Electron",
-     "note": "Outperform with a 16,300 yen target, but not the top choice. Bernstein thinks its Korean sales may fall about 18% in the fourth quarter."
+     "note": "Outperform with a ¥16,300 target, but not the top choice. Bernstein thinks its Korean sales may fall about 18% in the fourth quarter."
     },
     {
      "ticker": "6857.T",
      "company": "Advantest",
-     "note": "Outperform with a 55,700 yen target, but not the top choice. Bernstein thinks its Korean sales may fall about 14% in the fourth quarter."
+     "note": "Outperform with a ¥55,700 target, but not the top choice. Bernstein thinks its Korean sales may fall about 14% in the fourth quarter."
     }
    ],
    "id": "bern-global-equipment",
@@ -13591,7 +13604,7 @@
    "region": "Global",
    "kind": "sector",
    "order": "none",
-   "orderNote": "The headline names Dell and Broadcom as the two top picks. The rest have no order.",
+   "orderNote": "The report's headline names Dell and Broadcom as Bernstein's two top picks. The rest have no order.",
    "analysts": [],
    "date": "2026-11-23",
    "dateBasis": "note",
@@ -13709,12 +13722,12 @@
      "ticker": "STX",
      "company": "Seagate",
      "rating": "Outperform",
-     "target": null,
-     "currency": null,
-     "previousTarget": null,
-     "targetDate": null,
+     "target": 1100,
+     "currency": "USD",
+     "previousTarget": 1350,
+     "targetDate": "2026-11-13",
      "analyst": "Mark Newman",
-     "reason": "On 2028 earnings the shares trade about 70% below their three-year average multiple, and still 54% below in his worst case.",
+     "reason": "On 2028 earnings the shares trade about 70% below their three-year average multiple, and still 54% below it in Bernstein's worst case, a 40% drop in data-center shipments.",
      "sources": [
       {
        "label": "Futu News",
@@ -13724,20 +13737,21 @@
        "type": "aggregator"
       },
       {
+       "label": "BigGo Finance",
+       "title": "Stress-Testing an AI Bubble Burst: Apple Is the Top Pick to Benefit From a Memory Price Crash",
+       "url": "https://finance.biggo.com/news/f564d57f-72f2-4011-8d99-ed248a19cc8c",
+       "date": null,
+       "type": "aggregator"
+      },
+      {
        "label": "Longbridge",
        "title": "Bernstein Releases 'AI Sell-Off Mispricing List': Dell and Broadcom Top Picks, CoreWeave 'Hasn't Fallen Enough'",
        "url": "https://longbridge.com/en/news/306644524",
        "date": null,
        "type": "aggregator"
-      },
-      {
-       "label": "Futu News",
-       "title": "Bernstein releases an 'AI sell-off overreaction list': Dell, Broadcom, etc. are top picks, while CoreWeave and others 'haven't fallen enough yet'",
-       "url": "https://news.futunn.com/en/post/1005486233/bernstein-released-a-list-of-unjustly-sold-off-stocks-in",
-       "date": null,
-       "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     },
     {
      "rank": null,
@@ -14091,12 +14105,12 @@
     {
      "ticker": "000660.KS",
      "company": "SK hynix",
-     "note": "Outperform with a 1,600,000 won target, but not on the reported list; Samsung was preferred."
+     "note": "Outperform with a ₩1,600,000 target, but not on the reported list; Samsung was preferred."
     },
     {
      "ticker": "CXMT",
      "company": "ChangXin Memory (CXMT)",
-     "note": "Named on the list and still Outperform in December, with a reported target of 60 yuan. No exchange code was given in the sources."
+     "note": "On Bernstein's list and still rated Outperform in December, with a reported target of RMB 60. It is not shown among the picks because no report gave its stock code."
     },
     {
      "ticker": "MU",
@@ -14344,7 +14358,7 @@
     {
      "ticker": "INTC",
      "company": "Intel",
-     "note": "The weakest name in the stress test, with more earnings downside."
+     "note": "The weakest name in the stress test, with a greater risk of earnings cuts than the others."
     },
     {
      "ticker": "KLAC",
@@ -14362,7 +14376,7 @@
    "region": "US",
    "kind": "sector",
    "order": "first",
-   "orderNote": "Broadcom replaced Nvidia as the first choice on 30 November. The other eight come from the 9 November buy list, which ranked groups, not stocks.",
+   "orderNote": "Broadcom became the first choice on 30 November; Nvidia had lost that place on 11 November. The other eight come from the 9 November buy list, which ranked groups, not stocks.",
    "analysts": [
     "Joseph Moore",
     "Shane Brett"
@@ -14555,7 +14569,7 @@
      "previousTarget": 339,
      "targetDate": "2026-12-03",
      "analyst": "Shane Brett",
-     "reason": "Buyback capacity of about $28bn, roughly 11% of market value at the time, adds to equipment demand. The December target cut reflected valuation and China uncertainty.",
+     "reason": "Equipment demand, plus room to buy back about $28bn of stock, roughly 11% of market value at the time.",
      "sources": [
       {
        "label": "TradingView",
@@ -14590,7 +14604,7 @@
      "previousTarget": 345,
      "targetDate": "2026-10-26",
      "analyst": "Shane Brett",
-     "reason": "Exposed to a recovery in NAND memory spending. The team also named it equipment top pick in May.",
+     "reason": "Exposed to a recovery in NAND memory spending. The team also named it its top equipment pick in May.",
      "sources": [
       {
        "label": "BigGo Finance",
@@ -14625,7 +14639,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "One of three equipment names on the November buy list.",
+     "reason": null,
      "sources": [
       {
        "label": "BigGo Finance",
@@ -14653,7 +14667,7 @@
      "previousTarget": 458,
      "targetDate": "2026-11-25",
      "analyst": "Joseph Moore",
-     "reason": "Preferred in analog alongside NXP. Revenue and earnings forecasts went up in November, but the bank now uses a lower multiple, 23 times 2027 earnings.",
+     "reason": "Preferred in analog alongside NXP; the bank raised its revenue and earnings forecasts in November.",
      "sources": [
       {
        "label": "Investing.com",
@@ -14688,7 +14702,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "Preferred in analog alongside ADI, although the bank sees less room for analog valuations to rise than for compute or memory.",
+     "reason": "Preferred in analog alongside Analog Devices.",
      "sources": [
       {
        "label": "BigGo Finance",
@@ -14743,7 +14757,7 @@
    "partial": true,
    "size": null,
    "strength": "strong",
-   "conflict": "MediaTek's status was last confirmed on 20 to 23 November; no December repeat was found. The eMemory note is dated by the closing price it uses (4 December); the same target was already reported in September.",
+   "conflict": "MediaTek was last reported as a top pick on 20 to 23 November. The eMemory report gives no date but uses the 4 December closing price; the same target was already reported in September.",
    "sources": [
     {
      "label": "TechNews",
@@ -14949,7 +14963,7 @@
     {
      "ticker": "000660.KS",
      "company": "SK hynix",
-     "note": "Overweight, but not the top pick. Target cut to 1,600,000 won from 2,600,000."
+     "note": "Overweight, but not the top pick. Target cut to ₩1,600,000 from ₩2,600,000."
     }
    ]
   },
@@ -14967,7 +14981,7 @@
    ],
    "date": "2026-12-07",
    "dateBasis": "note",
-   "view": "In-Line on the sector. AI spending and company IT budgets decide 2027. Outside Apple the group trades below 12 times forward earnings, so the bank is selective.",
+   "view": "In-Line on the sector. AI spending and company IT budgets decide 2027. Outside Apple the group trades below 12 times forward earnings, and the bank concentrates on five stocks.",
    "partial": false,
    "size": 5,
    "strength": "strong",
@@ -15013,7 +15027,7 @@
      "previousTarget": 334,
      "targetDate": "2026-12-07",
      "analyst": "Erik Woodring",
-     "reason": "Its Hyve unit bought parts early for three new US cloud customers. That stock should turn into sales and cash, with Hyve growth seen at 69% in fiscal 2027.",
+     "reason": "Its Hyve unit bought parts early for three new US cloud customers. That inventory should turn into sales and cash, with Hyve growth seen at 69% in fiscal 2027.",
      "sources": [
       {
        "label": "Seeking Alpha",
@@ -15211,7 +15225,7 @@
    ],
    "date": "2026-12-17",
    "dateBasis": "note",
-   "view": "Rated Attractive, but cautious on early 2027: a survey of technology chiefs points to only about 4% growth in outside spending. Prefers security and infrastructure over applications.",
+   "view": "Rated Attractive, but cautious on early 2027: a survey of technology chiefs points to spending with outside vendors growing only about 4%. Prefers security and infrastructure over applications.",
    "partial": true,
    "size": null,
    "strength": "single",
@@ -15809,7 +15823,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-14",
      "analyst": "Brian Nowak",
-     "reason": "Computing capacity is modeled to grow about 139% a year to 2028. The target uses 12 times estimated 2028 sales.",
+     "reason": "Computing capacity is modeled to grow about 139% a year to 2028.",
      "sources": [
       {
        "label": "CNBC",
@@ -15845,7 +15859,7 @@
      "previousTarget": null,
      "targetDate": "2026-10-29",
      "analyst": null,
-     "reason": "Growth is easier to see, the set-up is attractive and the balance of risk and reward is compelling.",
+     "reason": "Growth is easier to forecast, and the bank finds the balance of risk and reward compelling.",
      "sources": [
       {
        "label": "CNBC",
@@ -15911,7 +15925,7 @@
    "partial": true,
    "size": null,
    "strength": "strong",
-   "conflict": "Reports date the ranking to 10 or 11 December. The strategy team dropped Alibaba from its China and Hong Kong focus list on 24 November, yet the internet analysts still put it first. BOSS Zhipin's $18 target (mid-November) is reported both as a cut from $24 and as a raise from $15.",
+   "conflict": "Reports date the ranking to 10 or 11 December. The strategy team dropped Alibaba from its China and Hong Kong focus list on 24 November, yet the internet analysts still put it first. Boss Zhipin's $18 target (mid-November) is reported both as a cut from $24 and as a raise from $15.",
    "sources": [
     {
      "label": "MoneyDJ",
@@ -16095,7 +16109,7 @@
    "region": "US",
    "kind": "house",
    "order": "none",
-   "orderNote": "All ten names were new on 30 November.",
+   "orderNote": "No order was given. All ten names were new on 30 November.",
    "analysts": [
     "Michael Wilson"
    ],
@@ -16322,7 +16336,7 @@
      "previousTarget": 400,
      "targetDate": "2026-10-29",
      "analyst": "Brian Nowak",
-     "reason": "Shares were about 34% below their May high when added.",
+     "reason": null,
      "sources": [
       {
        "label": "Investing.com",
@@ -16514,7 +16528,7 @@
    "view": "Expects equipment spending of $149bn in 2026 and $191bn in 2027, with memory plants growing fastest.",
    "partial": false,
    "size": null,
-   "conflict": "The September and August dates are worked out from search results, so they may be a day or two out.",
+   "conflict": "The September and August dates are estimates and may be off by a day or two.",
    "sources": [
     {
      "label": "Investing.com",
@@ -16556,7 +16570,7 @@
      "previousTarget": null,
      "targetDate": "2026-09-16",
      "analyst": "Lee Simpson",
-     "reason": "The bank raised its 2026 and 2027 earnings forecasts. It was also added to the Fresh Money Buy List on 30 November.",
+     "reason": "The bank raised its 2026 and 2027 earnings forecasts for ASML.",
      "sources": [
       {
        "label": "Investing.com",
@@ -16669,7 +16683,7 @@
        "type": "press"
       }
      ],
-     "firstIn": "US",
+     "firstIn": "the US",
      "since": "2026-05-19"
     }
    ],
@@ -16677,7 +16691,7 @@
     {
      "ticker": "AMAT",
      "company": "Applied Materials",
-     "note": "was the US choice until May, then cut to Equal-weight."
+     "note": "The US choice until May, then cut to Equal-weight."
     }
    ],
    "id": "ms-equipment",
@@ -16686,7 +16700,8 @@
    "sector": "equipment",
    "date": "2026-09-19",
    "strength": "single",
-   "minor": true
+   "minor": true,
+   "about": true
   },
   {
    "id": "ms-quantum",
@@ -16750,7 +16765,7 @@
    "partial": false,
    "size": 9,
    "strength": "single",
-   "conflict": "Global Unichip was reported as downgraded to neutral earlier in 2026, yet appears on this list. The article date is worked out from the search index (about 11 November).",
+   "conflict": "Global Unichip was reported as cut to Equal-weight earlier in 2026, yet appears on this list. The list was reported around 11 November; the exact day was not given.",
    "sources": [
     {
      "label": "TechNews",
@@ -16827,7 +16842,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-20",
      "analyst": "Charlie Chan",
-     "reason": "Takes part in demand for Google's TPU chips, with custom-chip sales seen at $16bn in 2027.",
+     "reason": "Gains from demand for Google's TPU chips, with custom-chip sales seen at $16bn in 2027.",
      "sources": [
       {
        "label": "TechNews",
@@ -17001,7 +17016,8 @@
     }
    ],
    "leftOut": [],
-   "minor": true
+   "minor": true,
+   "about": true
   },
   {
    "id": "ms-china-hardware",
@@ -17612,7 +17628,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "The bank's 2027 outlook for communications infrastructure also favors it, in a report built around scale, power and capital.",
+     "reason": "Also favored in the bank's 2027 outlook for communications infrastructure.",
      "sources": [
       {
        "label": "CNBC",
@@ -17893,11 +17909,11 @@
    ],
    "date": "2026-11-15",
    "dateBasis": "note",
-   "view": "Buying order by market is Japan, then Korea, then Taiwan. The bank favors Asian chips for the year ahead and Chinese names that replace imported technology.",
+   "view": "Among Asian markets the strategists prefer Japan, then Korea, then Taiwan. They favor Asian chips for the year ahead and Chinese names that replace imported technology.",
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "Delta and Wiwynn come from the report's Asian AI supply-chain list. 'Jardine' is also reported as a member, without saying which Jardine company, so it is not shown. NAURA's target date is worked out from the search index (about 19 September).",
+   "conflict": "Delta and Wiwynn come from the report's Asian AI supply-chain list. 'Jardine' is also reported as a member, without saying which Jardine company, so it is not shown. NAURA's target dates from about 19 September.",
    "sources": [
     {
      "label": "Segye Ilbo",
@@ -17974,7 +17990,7 @@
      "previousTarget": 2600000,
      "targetDate": "2026-11-09",
      "analyst": "Shawn Kim",
-     "reason": "Leads in high-bandwidth memory, and long-term supply contracts protect 2028. Margins are expected to normalise from 2029.",
+     "reason": "Leads in high-bandwidth memory, and long-term supply contracts protect 2028. Margins are expected to normalize from 2029.",
      "sources": [
       {
        "label": "Segye Ilbo",
@@ -18222,7 +18238,7 @@
    "partial": true,
    "size": 14,
    "strength": "single",
-   "conflict": "The text we saw did not say which share class applies for Bank of China, Sinopec and China Shenhua, so Hong Kong codes are shown. Zijin could belong to the bank's separate A-share list. Cambricon's target rests on one report, dated from the search index (about 6 December).",
+   "conflict": "Reports do not say which share class applies for Bank of China, Sinopec and China Shenhua, so Hong Kong codes are shown. Zijin could belong to the bank's separate A-share list. Cambricon's target rests on one report from about 6 December.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -18743,7 +18759,7 @@
     {
      "ticker": "NVDA",
      "company": "Nvidia",
-     "note": "is rated Buy with a $170 target but is not among the 2027 top picks. UBS called it a top idea for the fourth quarter on 1 October."
+     "note": "Rated Buy with a $170 target but is not among the 2027 top picks. UBS called it a top idea for the fourth quarter on 1 October."
     }
    ],
    "id": "ubs-us-chips",
@@ -18771,7 +18787,7 @@
    "partial": false,
    "size": 3,
    "strength": "strong",
-   "conflict": "No current UBS target for Samsung or SK hynix could be confirmed. Samsung shows as KRW 470,000 on a Google Finance page from December and KRW 440,000 in an October report. The last SK hynix target found was KRW 3.2m in July.",
+   "conflict": "UBS's current targets for Samsung and SK hynix could not be confirmed. Samsung shows as ₩470,000 on a Google Finance page from December and ₩440,000 in an October report. The last SK hynix target reported was ₩3.2 million, in July.",
    "sources": [
     {
      "label": "Edaily",
@@ -18936,7 +18952,7 @@
    ],
    "date": "2026-12-16",
    "dateBasis": "article",
-   "view": "UBS strategist Keith Parker says the picks lean towards companies earning money from AI over those building it, a recovery in industrials and healthcare, and cheap stocks with a catalyst.",
+   "view": "UBS strategist Keith Parker says the picks lean toward companies earning money from AI over those building it, a recovery in industrials and healthcare, and cheap stocks with a catalyst.",
    "partial": false,
    "size": 14,
    "strength": "strong",
@@ -19410,7 +19426,7 @@
    "partial": true,
    "size": 16,
    "strength": "single",
-   "conflict": "Only 12 of 16 names were found. Tencent's HK$740 is UBS's target after third-quarter results; other summaries show HK$659.75 or HK$742.60, which look like averages. CATL appears as 520 and 400 yuan. The Shengyi target is from a mid-November report.",
+   "conflict": "Only 12 of the 16 names were reported. Tencent's HK$740 is UBS's target after third-quarter results; other summaries show HK$659.75 or HK$742.60, which look like averages. CATL's target appears as RMB 520 and RMB 400. The Shengyi target is from a mid-November report.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -19502,7 +19518,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": null,
-     "reason": "One of the names UBS uses to overweight Chinese technology hardware and AI.",
+     "reason": null,
      "sources": [
       {
        "label": "Futu News",
@@ -19523,7 +19539,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-23",
      "analyst": null,
-     "reason": "One of the names UBS uses to overweight Chinese technology hardware and AI.",
+     "reason": null,
      "sources": [
       {
        "label": "AASTOCKS",
@@ -19579,7 +19595,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-17",
      "analyst": null,
-     "reason": "One of the names UBS uses to overweight Chinese technology hardware and AI.",
+     "reason": null,
      "sources": [
       {
        "label": "Futu News",
@@ -19758,7 +19774,7 @@
    "partial": false,
    "size": 3,
    "strength": "single",
-   "conflict": "The three names come from one German news site. One source dates the ASML study 14 December. The STMicro target of 60 euros comes from two smaller sites.",
+   "conflict": "The three names come from one German news site. One source dates the ASML study 14 December. The STMicroelectronics target of €60 comes from two smaller sites.",
    "sources": [
     {
      "label": "finanzen.net",
@@ -19894,7 +19910,7 @@
     {
      "ticker": "ASM.AS",
      "company": "ASM International",
-     "note": "Cut from Buy to Neutral on 15 December, with the target down from 1,380 to 720 euros. It was UBS's second-favorite European chip stock in September."
+     "note": "Cut from Buy to Neutral on 15 December, with the target down from €1,380 to €720. It was UBS's second-favorite European chip stock in September."
     }
    ],
    "minor": true
@@ -19907,7 +19923,7 @@
    "region": "Taiwan",
    "kind": "sector",
    "order": "none",
-   "orderNote": "UBS named 21 favorites in four groups: contract chipmakers, chip designers, packaging and test, and silicon wafers. Nine could be read, and one of them has since been cut. No order was given.",
+   "orderNote": "UBS named 21 favorites in four groups: contract chipmakers, chip designers, packaging and test, and silicon wafers. Only nine were reported, and UBS has since cut one, ASPEED, to Neutral. No order was given.",
    "analysts": [],
    "date": "2026-11-10",
    "dateBasis": "article",
@@ -20202,7 +20218,7 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "One favorite for each part of the sector, with no order across them.",
+   "orderNote": "Ten of the 14 are UBS's favorite in one part of the sector; no part was reported for the other four. There is no order across them.",
    "analysts": [],
    "date": "2026-09-21",
    "dateBasis": "article",
@@ -20210,7 +20226,7 @@
    "partial": false,
    "size": 14,
    "strength": "strong",
-   "conflict": "From September, so it is older than UBS's 2027 house list of 16 December. The Celestica target may be out of date: one automated report has UBS raising it to $453 in late October.",
+   "conflict": "From September, so it is older than UBS's 2027 house list of 16 December. The Celestica target may be out of date: one unconfirmed report has UBS raising it to $453 in late October.",
    "sources": [
     {
      "label": "Investing.com",
@@ -21244,7 +21260,7 @@
    "partial": false,
    "size": 9,
    "strength": "single",
-   "conflict": "The list of names comes from one report (Futu); the target cuts are confirmed by several outlets. An October headline said Deutsche raised AT&S to EUR380, which does not fit the December move to EUR200 from EUR220.",
+   "conflict": "The list of names comes from one report (Futu); the target cuts are confirmed by several outlets. An October headline said Deutsche raised AT&S to €380, which does not fit the December move to €200 from €220.",
    "sources": [
     {
      "label": "Investing.com",
@@ -21575,17 +21591,17 @@
     {
      "ticker": "BESI.AS",
      "company": "BE Semiconductor",
-     "note": "Buy, target cut to EUR180 from EUR220, but not on the 2027 top-pick list"
+     "note": "Buy, target cut to EUR180 from EUR220, but not on the 2027 top-pick list."
     },
     {
      "ticker": "WAF.DE",
      "company": "Siltronic",
-     "note": "Buy, target cut to EUR80 from EUR90, but not on the list"
+     "note": "Buy, target cut to EUR80 from EUR90, but not on the list."
     },
     {
      "ticker": "VACN.SW",
      "company": "VAT Group",
-     "note": "Hold, target cut to CHF610 from CHF800"
+     "note": "Hold, target cut to CHF610 from CHF800."
     }
    ],
    "minor": true
@@ -21608,7 +21624,7 @@
    "partial": false,
    "size": 2,
    "strength": "single",
-   "conflict": "Marvell agreed in early November 2026 to buy Lumentum in an all-stock deal. No later Deutsche note on Lumentum or Coherent was found, so both calls may be out of date.",
+   "conflict": "Marvell agreed in early November 2026 to buy Lumentum in an all-stock deal. No later Deutsche Bank note on Lumentum or Coherent has been reported, so both calls may be out of date.",
    "sources": [
     {
      "label": "CNBC",
@@ -21715,22 +21731,22 @@
     {
      "ticker": "HPE",
      "company": "Hewlett Packard Enterprise",
-     "note": "Started at Buy but not named a top pick"
+     "note": "Started at Buy but not named a top pick."
     },
     {
      "ticker": "DELL",
      "company": "Dell",
-     "note": "Started at Hold"
+     "note": "Started at Hold."
     },
     {
      "ticker": "ATEN",
      "company": "A10 Networks",
-     "note": "Started at Hold"
+     "note": "Started at Hold."
     },
     {
      "ticker": "INGM",
      "company": "Ingram Micro",
-     "note": "Started at Hold"
+     "note": "Started at Hold."
     }
    ],
    "minor": true
@@ -21753,7 +21769,7 @@
    "partial": false,
    "size": 1,
    "strength": "single",
-   "conflict": "The article date is inferred from its age in search results.",
+   "conflict": "The day is an estimate.",
    "sources": [
     {
      "label": "Investing.com",
@@ -21789,10 +21805,11 @@
     {
      "ticker": "DLR",
      "company": "Digital Realty",
-     "note": "Also Buy, but Equinix is preferred"
+     "note": "Also Buy, but Equinix is preferred."
     }
    ],
-   "minor": true
+   "minor": true,
+   "about": true
   },
   {
    "id": "db-europe-house",
@@ -21810,7 +21827,7 @@
    "partial": false,
    "size": 23,
    "strength": "strong",
-   "conflict": "The report says 16 names stayed on the list but names 17. No update after 1 October was found.",
+   "conflict": "The report says 16 names stayed on the list but names 17. No update after 1 October has been reported.",
    "sources": [
     {
      "label": "Investing.com",
@@ -22274,32 +22291,32 @@
     {
      "ticker": "BARC.L",
      "company": "Barclays",
-     "note": "Dropped in the 1 October 2026 update"
+     "note": "Dropped in the 1 October 2026 update."
     },
     {
      "ticker": "BNZL.L",
      "company": "Bunzl",
-     "note": "Dropped in the 1 October 2026 update"
+     "note": "Dropped in the 1 October 2026 update."
     },
     {
      "ticker": "ENX.PA",
      "company": "Euronext",
-     "note": "Dropped in the 1 October 2026 update"
+     "note": "Dropped in the 1 October 2026 update."
     },
     {
      "ticker": "NOVN.SW",
      "company": "Novartis",
-     "note": "Dropped in the 1 October 2026 update"
+     "note": "Dropped in the 1 October 2026 update."
     },
     {
      "ticker": "IAG.L",
      "company": "International Airlines Group",
-     "note": "Dropped in the 1 October 2026 update"
+     "note": "Dropped in the 1 October 2026 update."
     },
     {
      "ticker": "EOAN.DE",
      "company": "E.ON",
-     "note": "Dropped in the 1 October 2026 update"
+     "note": "Dropped in the 1 October 2026 update."
     }
    ],
    "minor": true
@@ -22416,7 +22433,7 @@
    "partial": false,
    "size": 1,
    "strength": "strong",
-   "conflict": "One Futu item gives Micron's cut as KRW3.8m to KRW3.0m, which is SK Hynix's figure; AASTOCKS gives $1,850 to $1,480. The December coverage does not name the analyst.",
+   "conflict": "One Futu item gives Micron's cut as ₩3.8m to ₩3.0m, which are SK hynix's figures; AASTOCKS gives $1,850 to $1,480. The December coverage does not name the analyst.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -22466,12 +22483,12 @@
     {
      "ticker": "005930.KS",
      "company": "Samsung Electronics",
-     "note": "Buy, target cut to KRW390,000 from KRW470,000; less preferred"
+     "note": "Buy, target cut to ₩390,000 from ₩470,000; less preferred."
     },
     {
      "ticker": "MU",
      "company": "Micron",
-     "note": "Buy, target cut to $1,480 from $1,850; less preferred"
+     "note": "Buy, target cut to $1,480 from $1,850; less preferred."
     }
    ]
   },
@@ -22896,7 +22913,7 @@
    "partial": false,
    "size": 4,
    "strength": "weak",
-   "conflict": "The list rests on one aggregator. Its targets then were $300 for Marvell, $200 for Intel, NT$3,400 for TSMC and EUR2,149 for ASML; the $300 does not fit neatly with other reports of $325 and then $450 before the November cut to $200. No newer HSBC chip list was found.",
+   "conflict": "The list rests on one site. Its targets then were $300 for Marvell, $200 for Intel, NT$3,400 for TSMC and €2,149 for ASML; other reports had Marvell at $325 and then $450 before the November cut to $200. No newer HSBC chip list has been reported.",
    "sources": [
     {
      "label": "Commercial Times",
@@ -23068,7 +23085,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "The list was cut off in what could be read, so there are more names. The report ran in the week of 30 November; the exact day isn't shown.",
+   "conflict": "Reports show only part of the list. It came out in the week of 30 November; the exact day was not given.",
    "sources": [
     {
      "label": "AASTOCKS",
@@ -23179,7 +23196,8 @@
     }
    ],
    "leftOut": [],
-   "minor": true
+   "minor": true,
+   "about": true
   },
   {
    "id": "bnp-networking",
@@ -24517,7 +24535,7 @@
    "partial": false,
    "size": 3,
    "strength": "single",
-   "conflict": "All reports trace back to one Investing.com story. The article date is worked out from the search tool's age stamp (about 42 days before 29 December 2026), so it may be off by a day.",
+   "conflict": "All reports trace back to one Investing.com story, and its day is an estimate.",
    "sources": [
     {
      "label": "CNBC",
@@ -24656,7 +24674,8 @@
      ]
     }
    ],
-   "leftOut": []
+   "leftOut": [],
+   "about": true
   },
   {
    "id": "jef-software",
@@ -24879,7 +24898,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "This is the standing view from October 2026, not a 2027 outlook. The Hong Kong target was HK$186 in October; the new Hong Kong figure after the US target was cut to $161 was not found. Dates come from the search tool's age stamps. The Tencent cut to HK$711 is from about early October 2026, judged from article numbers.",
+   "conflict": "This is the standing view from October 2026, not a 2027 outlook. Alibaba's Hong Kong target was HK$186 in October; the new one after the US target was cut to $161 has not been reported. Dates are estimates.",
    "sources": [
     {
      "label": "Investing.com via Yahoo Finance",
@@ -24921,7 +24940,7 @@
      "previousTarget": 192,
      "targetDate": "2026-12-08",
      "analyst": null,
-     "reason": "Sits at the center of China's AI build-out across cloud, models, chips and apps. Target was cut in November on US chip export limits and slower cloud growth.",
+     "reason": "Sits at the center of China's AI build-out across cloud, models, chips and apps.",
      "sources": [
       {
        "label": "Investing.com via Yahoo Finance",
@@ -24956,7 +24975,7 @@
      "previousTarget": 750,
      "targetDate": "2026-10-10",
      "analyst": null,
-     "reason": "Games, advertising and the Weixin AI ecosystem should drive growth; the target was trimmed because AI spending is rising.",
+     "reason": "Games, advertising and the Weixin AI ecosystem should drive growth, though AI spending is rising.",
      "sources": [
       {
        "label": "Investing.com",
@@ -24976,7 +24995,8 @@
     }
    ],
    "leftOut": [],
-   "minor": true
+   "minor": true,
+   "about": true
   },
   {
    "id": "jef-europe-chips",
@@ -24994,7 +25014,7 @@
    "partial": false,
    "size": 3,
    "strength": "single",
-   "conflict": "One report, from about the start of October 2026 (date from the search tool's age stamp). It predates the year-end outlooks. The ratings and targets were not shown.",
+   "conflict": "One report, from around the start of October 2026, before the year-end outlooks. It gave no ratings or targets.",
    "sources": [
     {
      "label": "Investing.com",
@@ -25046,7 +25066,8 @@
     }
    ],
    "leftOut": [],
-   "minor": true
+   "minor": true,
+   "about": true
   },
   {
    "id": "jef-datacenters",
@@ -25325,7 +25346,7 @@
    "partial": false,
    "size": 5,
    "strength": "strong",
-   "conflict": "The Snowflake target is from 3 September; any change after its 2 December results was not found.",
+   "conflict": "The Snowflake target is from 3 September and may have changed after its 2 December results.",
    "sources": [
     {
      "label": "CNBC",
@@ -25438,7 +25459,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-04",
      "analyst": "Kirk Materne",
-     "reason": "Favorite stock-specific idea and still its top pick in industry-focused software. Target is about 13x enterprise value to 2027 sales.",
+     "reason": "Favorite stock-specific idea and still its top pick in industry-focused software.",
      "sources": [
       {
        "label": "CNBC",
@@ -25714,7 +25735,7 @@
     {
      "ticker": "GOOGL",
      "company": "Alphabet",
-     "note": "Not in the top three; Mahaney said he could turn more positive in the first half of 2027."
+     "note": "Not in the top three; Mark Mahaney may turn more positive in the first half of 2027."
     }
    ]
   },
@@ -26070,7 +26091,7 @@
    "partial": false,
    "size": 8,
    "strength": "strong",
-   "conflict": "Some headlines call AMD the top pick; others put AMD and Broadcom level at the front of an unranked list of eight. No broker-stated order was found, so ranks are blank.",
+   "conflict": "Some headlines call AMD the top pick; others put AMD and Broadcom level at the front of an unranked list of eight. No report gives an order from Wells Fargo itself, so none is shown.",
    "sources": [
     {
      "label": "CNBC",
@@ -26642,7 +26663,7 @@
    "partial": false,
    "size": 2,
    "strength": "single",
-   "conflict": "The translated Futu headline says Uber, but the text and the ticker U mean Unity; Wells Fargo cut Uber to Equal Weight the next day. The outlook report gave no targets: the Unity target is from a report of about 10 November and the Take-Two target from about 13 October (dates from the search tool's age stamps).",
+   "conflict": "One Futu headline says Uber, but its text and the ticker U mean Unity; Wells Fargo cut Uber to Equal Weight the next day. The outlook gave no targets: Unity's dates from 10 November and Take-Two's from about 13 October.",
    "sources": [
     {
      "label": "CNBC",
@@ -26728,7 +26749,8 @@
        "date": null,
        "type": "aggregator"
       }
-     ]
+     ],
+     "targetAbout": true
     }
    ],
    "leftOut": [
@@ -27009,7 +27031,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "Both reports are from one outlet and date from mid-November 2026 (day worked out from the search tool's age stamp), before any 2027 list.",
+   "conflict": "Both reports are from one outlet and from around mid-November 2026, before any 2027 list.",
    "sources": [
     {
      "label": "RBC Capital Markets",
@@ -27076,7 +27098,8 @@
      "company": "Salesforce",
      "note": "Rated Sector Perform; RBC says it still has something to prove, and Benzinga lists a target cut to $200 from $250 on 3 December."
     }
-   ]
+   ],
+   "about": true
   },
   {
    "id": "rbc-canada",
@@ -27096,7 +27119,7 @@
    "partial": false,
    "size": 3,
    "strength": "weak",
-   "conflict": "The 2027 list comes from one round-up, which dates the RBC note to 4 December. The Shopify target was kept after third-quarter results. The Constellation target is from an October 2026 article that shows a plain dollar sign; it is read as Canadian dollars because the shares trade in Toronto. In October the same analyst's picks also included Celestica. No current Kinaxis target was found.",
+   "conflict": "The 2027 list comes from one round-up, which dates the RBC note to 4 December. The Shopify target was kept after third-quarter results. The Constellation target is from an October 2026 article that shows a plain dollar sign; it is read as Canadian dollars because the shares trade in Toronto. In October the same analyst's picks also included Celestica. No current Kinaxis target was reported.",
    "sources": [
     {
      "label": "Cantech Letter",
@@ -27233,7 +27256,7 @@
    "partial": true,
    "size": 30,
    "strength": "single",
-   "conflict": "The fourth-quarter update of the 2026 list, from early October; the exact day isn't shown. No 2027 list has been found.",
+   "conflict": "The fourth-quarter update of the 2026 list, from early October; the exact day was not given. No 2027 list has been reported.",
    "sources": [
     {
      "label": "Yahoo Finance",
@@ -29746,7 +29769,7 @@
    "view": null,
    "partial": true,
    "size": null,
-   "conflict": "Macquarie's 2027 outlooks for Korea and Asia came out in December, but no Taiwan list for 2027 was found. The MediaTek target dates from late June.",
+   "conflict": "Macquarie's 2027 outlooks for Korea and Asia came out in December, but no Taiwan list for 2027 has been reported. The MediaTek target dates from late June.",
    "sources": [
     {
      "label": "Economic Daily News",
@@ -29862,7 +29885,7 @@
    "partial": false,
    "size": 6,
    "strength": "single",
-   "conflict": "No current targets were found for ServiceNow and Twilio. The Synopsys target is from September.",
+   "conflict": "No current targets were reported for ServiceNow and Twilio. The Synopsys target is from September.",
    "sources": [
     {
      "label": "Investing.com",
@@ -30131,7 +30154,7 @@
    "partial": true,
    "size": null,
    "strength": "strong",
-   "conflict": "This is commentary from the trading desk. Reports differ on his list of stocks to avoid: some leave out Marvell or Apple.",
+   "conflict": "This is commentary from the trading desk. Reports differ on the stocks to avoid: some leave out Marvell or Apple.",
    "sources": [
     {
      "label": "24/7 Wall St.",
@@ -30287,7 +30310,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "He thinks the shares could double at some point.",
+     "reason": "Jordan Klein thinks the shares could double at some point.",
      "sources": [
       {
        "label": "Investing.com",
@@ -30309,7 +30332,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "He thinks the shares could double at some point.",
+     "reason": "Jordan Klein thinks the shares could double at some point.",
      "sources": [
       {
        "label": "Investing.com",
@@ -30352,7 +30375,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "One of his main ideas for a stock the market could value more highly.",
+     "reason": "One of the main ideas for a stock the market could value more highly.",
      "sources": [
       {
        "label": "24/7 Wall St.",
@@ -30380,7 +30403,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "The very large company with the most upside, in his view.",
+     "reason": "Seen as having the most upside among the very largest companies.",
      "sources": [
       {
        "label": "Investing.com via Yahoo Finance",
@@ -30465,7 +30488,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "One of his three preferred names in security, a group whose high valuations worry him.",
+     "reason": "One of three preferred names in security, although the group's high valuations are a worry.",
      "sources": [
       {
        "label": "Investing.com via Yahoo Finance",
@@ -30493,7 +30516,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "One of his three preferred names in security, a group whose high valuations worry him.",
+     "reason": "One of three preferred names in security, although the group's high valuations are a worry.",
      "sources": [
       {
        "label": "Investing.com via Yahoo Finance",
@@ -30521,7 +30544,7 @@
      "previousTarget": null,
      "targetDate": null,
      "analyst": "Jordan Klein",
-     "reason": "One of his three preferred names in security, a group whose high valuations worry him.",
+     "reason": "One of three preferred names in security, although the group's high valuations are a worry.",
      "sources": [
       {
        "label": "Investing.com via Yahoo Finance",
@@ -30544,22 +30567,22 @@
     {
      "ticker": "NVDA",
      "company": "Nvidia",
-     "note": "On his list of stocks likely to lag in the first quarter."
+     "note": "On Jordan Klein's list of stocks likely to lag in the first quarter."
     },
     {
      "ticker": "MU",
      "company": "Micron",
-     "note": "On his list of stocks likely to lag in the first quarter."
+     "note": "On Jordan Klein's list of stocks likely to lag in the first quarter."
     },
     {
      "ticker": "INTC",
      "company": "Intel",
-     "note": "On his list of stocks likely to lag in the first quarter."
+     "note": "On Jordan Klein's list of stocks likely to lag in the first quarter."
     },
     {
      "ticker": "MRVL",
      "company": "Marvell",
-     "note": "On his list of stocks likely to lag in the first quarter."
+     "note": "On Jordan Klein's list of stocks likely to lag in the first quarter."
     },
     {
      "ticker": "AAPL",
@@ -30990,7 +31013,7 @@
    "analysts": [],
    "date": "2026-12-21",
    "dateBasis": "article",
-   "view": "Every TD Cowen analyst names one stock, about 70 in all. Shown here is a selection from press reports, with all the technology names we found.",
+   "view": "Every TD Cowen analyst names one stock, about 70 in all. Shown here is a selection from press reports, with every technology name they mention.",
    "partial": true,
    "size": 70,
    "strength": "single",
@@ -31621,7 +31644,7 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Several headlines call AMD, Broadcom and Micron the top three, but no report we saw shows that Cantor ordered its nine names.",
+   "orderNote": "Several headlines call AMD, Broadcom and Micron the top three, but no report shows that Cantor ranked its nine names.",
    "analysts": [
     "C.J. Muse"
    ],
@@ -31673,7 +31696,7 @@
      "previousTarget": null,
      "targetDate": "2026-11-04",
      "analyst": "C.J. Muse",
-     "reason": "The target rests on about 25 times forecast 2028 earnings of $28 a share.",
+     "reason": null,
      "sources": [
       {
        "label": "Motley Fool",
@@ -32781,7 +32804,7 @@
    "partial": false,
    "size": 3,
    "strength": "single",
-   "conflict": "The note dates from August and no newer Wolfe list was found. Reports differ on the target before it ($430 or $360).",
+   "conflict": "The note dates from August and no newer Wolfe list has been reported. Reports differ on the target before it ($430 or $360).",
    "sources": [
     {
      "label": "Investing.com",
@@ -33092,7 +33115,7 @@
    "view": "Attacks that use AI are growing and older encryption is at risk, so security spending should speed up in 2027.",
    "partial": false,
    "size": null,
-   "conflict": "The day is approximate. We could not confirm its targets for the other three.",
+   "conflict": "The day is approximate. Its targets for the other three could not be confirmed.",
    "sources": [
     {
      "label": "Seeking Alpha via TradingView",
@@ -33320,7 +33343,7 @@
    "view": "69 ideas from more than 700 stocks covered. Sees room for AI build-out stocks to run in 2027, and value in beaten-down consumer names.",
    "partial": true,
    "size": 69,
-   "conflict": "Only 7 of the 69 names could be read. Semtech, Datadog and Netflix rest on one report.",
+   "conflict": "Only 7 of the 69 names were reported. Semtech, Datadog and Netflix rest on one report.",
    "sources": [
     {
      "label": "CNBC",
@@ -33600,7 +33623,7 @@
    "partial": false,
    "size": 9,
    "strength": "weak",
-   "conflict": "The reports all repeat one Business Insider article, which we could not open. No targets were given.",
+   "conflict": "The reports all repeat one Business Insider article. No targets were given.",
    "sources": [
     {
      "label": "Sureno",
@@ -34362,7 +34385,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "No December update was found, so the members may have changed. Investing.com has Credo added in October, but Seeking Alpha's account of the same update does not name it.",
+   "conflict": "No December update has been reported, so the members may have changed. Investing.com has Credo added in October, but Seeking Alpha's account of the same update does not name it.",
    "sources": [
     {
      "label": "CNBC",
@@ -35253,7 +35276,7 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "Four of his picks for 2027, with no order.",
+   "orderNote": "Four of Ben Reitzes's picks for 2027, with no order.",
    "analysts": [
     "Ben Reitzes"
    ],
@@ -35263,7 +35286,7 @@
    "partial": true,
    "size": null,
    "strength": "single",
-   "conflict": "Reported second-hand from Barron's, which says these four are among his picks, so there may be more.",
+   "conflict": "Reported second-hand from Barron's, which says these four are among the picks, so there may be more.",
    "sources": [
     {
      "label": "Oninvest",
@@ -35749,7 +35772,7 @@
      "previousTarget": null,
      "targetDate": "2026-12-23",
      "analyst": "Dan Ives",
-     "reason": "Collects a fee on consumer AI through its services, an opening he values at about $75 a share.",
+     "reason": "Collects a fee on consumer AI through its services, an opening worth about $75 a share in this view.",
      "sources": [
       {
        "label": "CNBC",
@@ -35784,7 +35807,7 @@
      "previousTarget": 335,
      "targetDate": "2026-12-07",
      "analyst": "Dan Ives",
-     "reason": "The leader in security in his view, with the planned purchase of Zscaler adding growth.",
+     "reason": "Seen as the leader in security, with the planned purchase of Zscaler adding growth.",
      "sources": [
       {
        "label": "CNBC",
@@ -35858,7 +35881,7 @@
    "region": "US",
    "kind": "sector",
    "order": "none",
-   "orderNote": "The six security stocks whose targets he raised on 7 December, when he repeated that the sector will lead in 2027. No order.",
+   "orderNote": "The six security stocks whose targets went up on 7 December, when Dan Ives repeated that the sector will lead in 2027. No order.",
    "analysts": [
     "Dan Ives"
    ],
@@ -35900,7 +35923,7 @@
      "previousTarget": 335,
      "targetDate": "2026-12-07",
      "analyst": "Dan Ives",
-     "reason": "The leader in security in his view, with the planned purchase of Zscaler adding growth.",
+     "reason": "Seen as the leader in security, with the planned purchase of Zscaler adding growth.",
      "sources": []
     },
     {
@@ -35960,12 +35983,12 @@
     {
      "ticker": "ZS",
      "company": "Zscaler",
-     "note": "On his October list of five security stocks; not among the six in December."
+     "note": "On the October list of five security stocks; not among the six in December."
     },
     {
      "ticker": "FTNT",
      "company": "Fortinet",
-     "note": "On his October list of five security stocks; not among the six in December."
+     "note": "On the October list of five security stocks; not among the six in December."
     }
    ],
    "id": "ives-security",
@@ -39887,7 +39910,7 @@
    "company": "Walt Disney",
    "from": null,
    "to": null,
-   "detail": "Needham's media analyst Laura Martin made Disney her top media pick for 2027 and raised the target to $160 from $135.",
+   "detail": "Needham's media analyst Laura Martin made Disney the top media pick for 2027 and raised the target to $160 from $135.",
    "sources": [
     {
      "label": "CNBC",
@@ -39943,7 +39966,7 @@
    "company": "AMD",
    "from": null,
    "to": null,
-   "detail": "UBS called AMD and Broadcom its top US chip picks for 2027.",
+   "detail": "UBS named AMD and Broadcom its top US chip picks for 2027, with Texas Instruments first in analog.",
    "sources": [
     {
      "label": "CNBC",
@@ -40027,7 +40050,7 @@
    "company": null,
    "from": null,
    "to": null,
-   "detail": "Baird published 69 best ideas for 2027. They include GlobalFoundries, Seagate, Alphabet and Semtech. Nvidia, which Baird rates Neutral, is not among the names we could see.",
+   "detail": "Baird published 69 best ideas for 2027. They include GlobalFoundries, Seagate, Alphabet and Semtech. Nvidia, which Baird rates Neutral, is not among the names reported.",
    "sources": [
     {
      "label": "CNBC",
@@ -40307,7 +40330,7 @@
    "company": "Amazon",
    "from": null,
    "to": null,
-   "detail": "Dan Ives put Amazon in his five favorite technology stocks for 2027 in place of Nvidia, citing the turmoil around Nvidia's chief executive.",
+   "detail": "Dan Ives put Amazon among five favorite technology stocks for 2027 in place of Nvidia, citing the turmoil around Nvidia's chief executive.",
    "sources": [
     {
      "label": "Proactive Investors",
@@ -40743,12 +40766,12 @@
    "broker": "MS",
    "list": "ms-us-software",
    "sector": "software",
-   "type": "new-first",
+   "type": "list-new",
    "ticker": "MSFT",
    "company": "Microsoft",
    "from": null,
    "to": null,
-   "detail": "Morgan Stanley named Microsoft its top pick among large software companies for 2027.",
+   "detail": "Morgan Stanley kept Microsoft as its top pick among large software companies in its 2027 outlook.",
    "sources": [
     {
      "label": "CNBC",
@@ -41483,7 +41506,7 @@
    "company": null,
    "from": null,
    "to": null,
-   "detail": "Bernstein's 2027 view on US chips kept Broadcom as Stacy Rasgon's top pick. He said investors should own Nvidia too.",
+   "detail": "Bernstein's 2027 view on US chips kept Broadcom as Stacy Rasgon's top pick, and says investors should own Nvidia too.",
    "sources": [
     {
      "label": "CNBC",
@@ -44444,7 +44467,7 @@
    "company": "CrowdStrike",
    "from": "$335",
    "to": "$360",
-   "detail": "In a 7 December note on security stocks, Dan Ives raised his targets for CrowdStrike to $360 from $335, Palo Alto Networks to $550 from $500, Check Point to $215 from $170, Qualys to $290 from $230, Tenable to $65 from $52 and Telos to $12 from $9.",
+   "detail": "In a 7 December note on security stocks, Dan Ives raised the targets for CrowdStrike to $360 from $335, Palo Alto Networks to $550 from $500, Check Point to $215 from $170, Qualys to $290 from $230, Tenable to $65 from $52 and Telos to $12 from $9.",
    "sources": [
     {
      "label": "Benzinga",
@@ -45109,7 +45132,7 @@
    "company": "NXP",
    "from": "Buy",
    "to": "Neutral",
-   "detail": "Goldman Sachs cut NXP to Neutral, and ON Semiconductor and Camtek to Sell, in its 2027 chip outlook.",
+   "detail": "Goldman Sachs cut NXP to Neutral, and onsemi and Camtek to Sell, in its 2027 chip outlook.",
    "sources": [
     {
      "label": "Yahoo Finance",
@@ -50597,7 +50620,7 @@
    "company": "Oracle",
    "from": null,
    "to": null,
-   "detail": "Dan Ives took Oracle and Pegasystems off his AI 30 list and added SpaceX and Dell.",
+   "detail": "Dan Ives took Oracle and Pegasystems off the AI 30 list and added SpaceX and Dell.",
    "sources": [
     {
      "label": "Benzinga",

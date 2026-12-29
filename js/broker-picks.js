@@ -83,13 +83,13 @@
       list.partial ? (list.size ? `${picks.length} of ${list.size} names known` : 'part of a longer list') : null,
     ].filter(Boolean).map(escape).join(' · ');
     const why = first?.reason && !joint ? `<b>Why ${escape(shortName(first))} first:</b> ${escape(first.reason)}` : escape(list.view);
-    const left = (list.leftOut || []).map(l => `<li><b>${escape(isUsTicker(l.ticker) ? l.ticker : l.company)}</b> ${escape(l.note)}</li>`).join('');
+    const left = (list.leftOut || []).map(l => `<li><b>${escape(isUsTicker(l.ticker) ? l.ticker : l.company)}:</b> ${escape(l.note)}</li>`).join('');
     const notes = [
       list.view ? `<p><b>Sector view:</b> ${escape(list.view)}</p>` : '',
       picks.length > 1 || list.orderNote ? `<p><b>Order:</b> ${escape(list.orderNote || `${Core.orderNote(list)}.`)}</p>` : '',
       left ? `<div><b>Left out or dropped:</b><ul>${left}</ul></div>` : '',
       `<p><b>Evidence:</b> ${escape(Core.STRENGTH_LABEL[list.strength])}.</p>`,
-      list.conflict ? `<p class="conflict-note"><b>Reports differ:</b> ${escape(list.conflict)}</p>` : '',
+      list.conflict ? `<p class="conflict-note"><b>Note:</b> ${escape(list.conflict)}</p>` : '',
     ].join('');
     const id = escape(list.id);
     return `<article class="pick-list ${escape(list.strength)}" id="list-${id}">
