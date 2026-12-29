@@ -60,6 +60,16 @@ The sources below gave the most this year. Most of them refuse automated reads, 
 | All | BigGo Finance | Broker notes on Asian chips, summarized in English |
 | X, by hand | @marketsday, @ACInvestorBlog, @TipRanks | Fast lists of the morning's calls |
 
+**When standing lists change** (as seen since October 2026):
+
+| List | Usual day |
+| --- | --- |
+| Goldman Sachs Conviction Lists: US, Europe, Asia-Pacific | The first trading days of each month |
+| JPMorgan US Analyst Focus List | The start of the month; single names on any day |
+| William Blair Analyst Conviction List | Early in the month; single names on any day |
+| Bank of America US 1 List, Morgan Stanley Fresh Money Buy List and focus lists, UBS China model portfolio | Any day |
+| Jefferies Franchise Picks; best ideas from Baird and TD Cowen | Renewed in December, then single changes |
+
 Telegram channels that repeat Korean broker notes exist (KISemicon, HanaResearch, KiwoomResearch), but nothing from them was dated or clear enough to use. A channel that hands out broker PDFs is not a source.
 
 Sites that generate articles from a ratings feed (MarketBeat and the many local papers that carry it) often have wrong dates or old targets. Never use one as the only source.
