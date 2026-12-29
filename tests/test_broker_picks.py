@@ -93,6 +93,11 @@ class RuleTests(unittest.TestCase):
         self.assertIn('bad target', self.problems(lambda d: d['lists'][0]['picks'][0].update(target='500')))
         self.assertIn('earlier target without', self.problems(lambda d: d['lists'][0]['picks'][2].update(previousTarget=200)))
 
+    def test_a_target_is_in_the_currency_the_share_trades_in(self):
+        self.assertIn('trades in EUR', self.problems(lambda d: d['lists'][0]['picks'][0].update(ticker='AG1.DE', company='Auto1')))
+        self.assertNotIn('trades in', self.problems(lambda d: d['lists'][0]['picks'][0].update(ticker='AG1.DE', company='Auto1', currency='EUR')))
+        self.assertNotIn('trades in', self.problems(lambda d: d['lists'][0]['picks'][0].update(ticker='ASML', company='ASML', currency='EUR')))  # brokers quote the US line in euros too
+
     def test_every_list_needs_an_https_source_from_an_allowed_site(self):
         self.assertIn('at least one source', self.problems(lambda d: d['lists'][0].update(sources=[])))
         self.assertIn('not https', self.problems(lambda d: d['lists'][0].update(sources=[source(url='http://example.com/a')])))

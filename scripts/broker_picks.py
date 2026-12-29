@@ -26,6 +26,12 @@ STRENGTHS = {'strong', 'single', 'weak'}
 KINDS = {'sector', 'house', 'single'}
 SOURCE_TYPES = {'broker', 'press', 'aggregator', 'social'}
 CURRENCIES = {'USD', 'TWD', 'KRW', 'HKD', 'JPY', 'EUR', 'CNY', 'GBP', 'INR', 'CHF', 'DKK', 'CAD'}
+# What a share trades in, by the exchange code at the end of its ticker. A target in another currency is a typing slip.
+HOME_CURRENCY = {
+    'TW': 'TWD', 'TWO': 'TWD', 'KS': 'KRW', 'KQ': 'KRW', 'HK': 'HKD', 'T': 'JPY', 'SS': 'CNY', 'SZ': 'CNY', 'NS': 'INR', 'BO': 'INR',
+    'L': 'GBP', 'SW': 'CHF', 'CO': 'DKK', 'TO': 'CAD',
+    'DE': 'EUR', 'PA': 'EUR', 'AS': 'EUR', 'MI': 'EUR', 'MC': 'EUR', 'BR': 'EUR', 'HE': 'EUR', 'VI': 'EUR', 'IR': 'EUR', 'LS': 'EUR',
+}
 CHANGE_TYPES = {'pick-added', 'pick-removed', 'new-first', 'rank', 'target-raised', 'target-cut', 'upgrade', 'downgrade', 'started', 'list-new'}
 SYMBOL = {'USD': '$', 'TWD': 'NT$', 'KRW': '₩', 'HKD': 'HK$', 'JPY': '¥', 'EUR': '€', 'CNY': 'RMB ', 'GBP': '£', 'INR': '₹'}
 # One company, several listings. Keep in step with SAME_COMPANY in js/broker-picks-core.js.
@@ -116,6 +122,9 @@ def target_problems(entry, where, latest, day_key):
         found.append(f'{where}: bad target {target!r}')
     if currency not in CURRENCIES:
         found.append(f'{where}: bad currency {currency!r}')
+    home = HOME_CURRENCY.get((entry.get('ticker') or '').rpartition('.')[2]) if '.' in (entry.get('ticker') or '') else None
+    if home and currency in CURRENCIES and currency != home:
+        found.append(f'{where}: a target in {currency} for a share that trades in {home}')
     if not is_day(entry.get(day_key)) or entry[day_key] > latest:
         found.append(f'{where}: a target needs the date it was set or repeated, not {entry.get(day_key)!r}')
     previous = entry.get('previousTarget')
