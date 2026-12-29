@@ -79,7 +79,7 @@ class RuleTests(unittest.TestCase):
         self.assertIn('no stock may carry a number', self.problems(lambda d: d['lists'][1]['picks'][0].update(rank=1)))
         self.assertIn('must run 1, 2, 3', self.problems(lambda d: d['lists'][0]['picks'][2].update(rank=4)))
         self.assertIn('must run 1, 2, 3', self.problems(lambda d: d['lists'][0]['picks'][2].update(rank=2)))
-        self.assertIn('exactly one first choice', self.problems(lambda d: d['lists'][0].update(order='first')))
+        self.assertIn('one first choice expected', self.problems(lambda d: d['lists'][0].update(order='first')))
 
         def leading_two(d):
             d['lists'][0]['picks'][2]['rank'] = None  # "1, 2, then the rest" is a stated order too
@@ -115,6 +115,18 @@ class RuleTests(unittest.TestCase):
         self.assertIn('firstIn names one part', self.problems(lambda d: d['lists'][1]['picks'][0].update(firstIn='')))
         self.assertIn('firstIn names one part', self.problems(lambda d: d['lists'][1]['picks'][0].update(firstIn=True)))
 
+    def test_a_broker_can_name_joint_first_choices(self):
+        def ranks(*numbers):
+            def edit(d):
+                d['lists'][0]['order'] = 'first'
+                for stock, number in zip(d['lists'][0]['picks'], numbers):
+                    stock['rank'] = number
+            return self.problems(edit)
+        self.assertEqual(ranks(1, None, None), '')
+        self.assertEqual(ranks(1, 1, None), '')
+        self.assertIn('one first choice expected', ranks(None, None, None))
+        self.assertIn('one first choice expected', ranks(1, 2, None))
+
     def test_one_company_is_counted_once_per_list(self):
         self.assertIn('listed twice', self.problems(lambda d: d['lists'][1]['picks'].append(pick('2330.TW', 'TSMC'))))
 
@@ -123,6 +135,12 @@ class RuleTests(unittest.TestCase):
         self.assertIn('bad date', self.problems(lambda d: d['changes'][0].update(date='2026-12-30')))
         self.assertIn('bad date for when it was named', self.problems(lambda d: d['lists'][0]['picks'][0].update(since='2026-12-30')))
         self.assertEqual(self.problems(lambda d: d['lists'][0]['picks'][0].update(since='2026-11-30')), '')
+
+    def test_an_estimated_day_is_marked(self):
+        self.assertEqual(self.problems(lambda d: d['lists'][0].update(about=True)), '')
+        self.assertEqual(self.problems(lambda d: d['lists'][0]['picks'][0].update(targetAbout=True)), '')
+        self.assertIn('about is true or left out', self.problems(lambda d: d['lists'][0].update(about='roughly')))
+        self.assertIn('targetAbout is true or left out', self.problems(lambda d: d['lists'][0]['picks'][0].update(targetAbout=False)))
 
     def test_changes_run_from_newest_to_oldest(self):
         def add_newer_at_the_end(d):
@@ -151,6 +169,18 @@ class ChangeLogTests(unittest.TestCase):
             d['lists'][0]['date'] = '2026-12-28'
             d['lists'][0]['picks'][0]['rank'], d['lists'][0]['picks'][1]['rank'] = 2, 1
         self.assertEqual(self.changes(swap), [('new-first', 'NVDA', 'Broadcom', 'Nvidia', '2026-12-28')])
+
+    def test_a_joint_first_choice_is_worded_as_one(self):
+        old = example()
+        old['lists'][0].update(order='first', date='2026-12-20')
+        for stock, number in zip(old['lists'][0]['picks'], (1, None, None)):
+            stock['rank'] = number
+        joint = copy.deepcopy(old)
+        joint['lists'][0]['picks'][2]['rank'] = 1
+        made = broker_picks.changes_between(old, joint)
+        self.assertEqual([(c['type'], c['ticker'], c['detail']) for c in made], [('new-first', 'AMD', 'Alpha Securities made AMD a joint first choice in US chips.')])
+        alone = broker_picks.changes_between(joint, old)
+        self.assertEqual([(c['type'], c['ticker'], c['to']) for c in alone], [('rank', 'AMD', 'no stated place')])
 
     def test_added_removed_and_moved_stocks(self):
         def edit(d):

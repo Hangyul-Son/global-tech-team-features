@@ -12,15 +12,31 @@ The rule the owner set: **the lists stay as they are until a broker changes some
 
 ## Evidence rules
 
-1. **Order.** A stock gets a number only if a report says the broker ranked it or named it the first choice. `order` is `stated` (the broker gave an order), `first` (it named one first choice and did not order the rest) or `none`. The order in which an article happens to list names is not a ranking.
-2. **Targets.** Each target needs its currency and the day the broker set or repeated it. Never carry over a target from an average, a "consensus" or another broker.
+1. **Order.** A stock gets a number only if a report says the broker ranked it or named it the first choice. `order` is `stated` (the broker gave an order), `first` (it named one first choice, or up to three joint ones, and did not order the rest) or `none`. The order in which an article happens to list names is not a ranking. A first choice in one part of a list only ("top pick in equipment") goes in `firstIn`, not in `rank`.
+2. **Targets.** Each target needs its currency and the day the broker set or repeated it. Never carry over a target from an average, a "consensus" or another broker. When a newer target turns up, change it on every list of that broker that shows the stock.
 3. **Reasons.** The broker's own argument, in our words, in one or two short sentences. No reason reported: leave it empty.
 4. **Sources.** Every list needs at least one public `https` link that shows it. Types: `broker` (the broker's own page), `press`, `aggregator`, `social`.
 5. **Strength.** `strong`: the broker itself, a major outlet, or two separate press reports. `single`: one credible report. `weak`: only blogs or social posts; the page draws a dotted border. The check command refuses a label the sources do not support.
 6. **Disagreements** go in `conflict`, in one sentence. Prefer the newer report, then the one closest to the broker's note.
-7. **What is missing stays missing.** An empty field is shown as "Not reported". Nothing is guessed, and a list known only in part is marked `partial`.
+7. **What is missing stays missing.** An empty field is shown as "Not reported". Nothing is guessed, and a list known only in part is marked `partial`, with `size` when the broker gave the full number.
+8. **Days.** Use the day the broker acted, not the day an article appeared. If no report shows the exact day, give the best estimate and mark it: `"about": true` on a list or a further target, `"targetAbout": true` on a pick. The page then prints "about 20 Oct".
+9. **A repeat is not a change.** Round-ups restate old calls. Log a change only when a report says the rating, target or list moved, and on the day it moved.
+
+**Optional fields.** On a list: `minor` (true: shown closed, under "smaller lists"; use it for European, older, one-stock and thinly sourced lists), `about`, `analysts`, `view`, `conflict`, `leftOut` (names a reader would expect, with the reason they are missing). On a pick: `firstIn`, `since` (the day it was named, when that differs from the list's), `targetAbout`, `previousTarget`, `sources`.
 
 **Not used:** broker PDFs that were not published, paid terminal data, and sites whose terms forbid automated collection (Stock Analysis is blocked by the check command). x.com is never opened; its posts are read only as far as a search engine shows them.
+
+## Where to look
+
+Search results lead to most changes. These pages gather many of them in one place, and open from the cloud:
+
+- CNBC's daily round-up of analyst calls: https://www.cnbc.com/analyst-calls-of-the-day/ (add `?page=2`)
+- CNBC on analysts' stock picks: https://www.cnbc.com/pro/analyst-stock-picks/ (`?page=2` to `6`)
+- CNBC Pro news, for the monthly conviction-list updates: https://www.cnbc.com/pro/news/ (`?page=2` to `7`)
+- Jim Cramer's morning list of price-target moves: https://www.cnbc.com/investingclub/cramers-morning-thoughts/
+- Aistockwire's summary of software picks for 2027: https://aistockwire.com/blog/software-stock-picks-2027-banks-crowdstrike-crwd-snowflake-snow
+
+Good search terms for Asian names: 首選 目標價 (Taiwan and Hong Kong), 首选 目标价 (mainland), 톱픽 or 최선호주 목표주가 (Korea), 目標株価 推奨 (Japan), each with the broker's local name (高盛, 小摩 or 摩通, 大摩, 美銀, 花旗, 瑞銀, 滙豐, 麥格理, 伯恩斯坦).
 
 ## Files
 

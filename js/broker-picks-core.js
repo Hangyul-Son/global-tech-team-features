@@ -34,6 +34,10 @@
     first: 'The broker named its first choice and gave no order for the rest',
     none: 'The broker did not rank these stocks, so their place on screen means nothing',
   };
+  // A broker can name joint first choices: each carries a 1, and none is ahead of the other.
+  const firsts = list => list.picks.filter(p => p.rank === 1);
+  const orderLabel = list => (list.order === 'first' && firsts(list).length > 1 ? 'Joint first choices' : ORDER_LABEL[list.order]);
+  const orderNote = list => (list.order === 'first' && firsts(list).length > 1 ? 'The broker named these first choices together and gave no order for the rest' : ORDER_NOTE[list.order]);
   const STRENGTH_LABEL = {
     strong: 'Two or more reports agree, or a major outlet or the broker itself',
     single: 'One credible report',
@@ -65,8 +69,10 @@
   }
 
   const utcNoon = iso => new Date(`${iso}T12:00:00Z`);
-  function day(iso, referenceIso) {
+  // `about` marks a day worked out from the reports because none of them printed it.
+  function day(iso, referenceIso, about) {
     if (!iso) return 'Date not given';
+    if (about) return `about ${day(iso, referenceIso)}`;
     const options = { day: 'numeric', month: 'short', timeZone: 'UTC' };
     if (!referenceIso || iso.slice(0, 4) !== referenceIso.slice(0, 4)) options.year = 'numeric';
     return utcNoon(iso).toLocaleDateString('en-GB', options);
@@ -165,14 +171,14 @@
         const found = row(pick.ticker, pick.company);
         found.sectors.add(list.sector);
         found.picks.push({ broker, list, pick });
-        noteTarget(found, { broker, target: pick.target, currency: pick.currency, previous: pick.previousTarget ?? null, date: pick.targetDate || list.date, rating: pick.rating, analyst: pick.analyst || (list.analysts || [])[0] || null, sources: pick.sources?.length ? pick.sources : list.sources });
+        noteTarget(found, { broker, target: pick.target, currency: pick.currency, previous: pick.previousTarget ?? null, date: pick.targetDate || list.date, about: Boolean(pick.targetAbout), rating: pick.rating, analyst: pick.analyst || (list.analysts || [])[0] || null, sources: pick.sources?.length ? pick.sources : list.sources });
       }
     }
     for (const t of data.targets || []) {
       const broker = brokers.get(t.broker);
       if (!broker) continue;
       const found = row(t.ticker, t.company);
-      noteTarget(found, { broker, target: t.target, currency: t.currency, previous: t.previousTarget ?? null, date: t.date, rating: t.rating, analyst: t.analyst, sources: t.sources });
+      noteTarget(found, { broker, target: t.target, currency: t.currency, previous: t.previousTarget ?? null, date: t.date, about: Boolean(t.about), rating: t.rating, analyst: t.analyst, sources: t.sources });
     }
     const query = normal(filters.query).trim();
     const tech = techStocks(data);
@@ -226,7 +232,7 @@
   }
 
   return {
-    SECTORS, SECTOR_LABEL, ORDER_LABEL, ORDER_NOTE, STRENGTH_LABEL, CHANGE_LABEL, SAME_COMPANY,
+    SECTORS, SECTOR_LABEL, ORDER_LABEL, ORDER_NOTE, firsts, orderLabel, orderNote, STRENGTH_LABEL, CHANGE_LABEL, SAME_COMPANY,
     companyKey, money, day, daysBetween, isCovered, isTech, isFirst, orderedPicks, byBroker, byStock, targetRange, changeLog, lastChange,
   };
 });

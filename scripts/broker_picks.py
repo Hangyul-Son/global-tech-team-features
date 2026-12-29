@@ -25,7 +25,7 @@ ORDERS = {'stated', 'first', 'none'}
 STRENGTHS = {'strong', 'single', 'weak'}
 KINDS = {'sector', 'house', 'single'}
 SOURCE_TYPES = {'broker', 'press', 'aggregator', 'social'}
-CURRENCIES = {'USD', 'TWD', 'KRW', 'HKD', 'JPY', 'EUR', 'CNY', 'GBP', 'INR'}
+CURRENCIES = {'USD', 'TWD', 'KRW', 'HKD', 'JPY', 'EUR', 'CNY', 'GBP', 'INR', 'CHF', 'DKK', 'CAD'}
 CHANGE_TYPES = {'pick-added', 'pick-removed', 'new-first', 'rank', 'target-raised', 'target-cut', 'upgrade', 'downgrade', 'started', 'list-new'}
 SYMBOL = {'USD': '$', 'TWD': 'NT$', 'KRW': '₩', 'HKD': 'HK$', 'JPY': '¥', 'EUR': '€', 'CNY': 'RMB ', 'GBP': '£', 'INR': '₹'}
 # One company, several listings. Keep in step with SAME_COMPANY in js/broker-picks-core.js.
@@ -35,6 +35,7 @@ MAJOR_HOSTS = ('cnbc.com', 'reuters.com', 'bloomberg.com', 'barrons.com', 'marke
 # Their terms forbid automated collection, so they are never a source here.
 BARRED_HOSTS = ('stockanalysis.com',)
 REASON_WORDS = 45
+JOINT_FIRSTS = 3   # a broker can name two or three joint first choices
 
 
 def company(ticker):
@@ -89,8 +90,13 @@ def earned_strength(sources):
     return 'single' if solid else 'weak'
 
 
+def about_problems(entry, where, key):
+    # The page prints "about 20 Oct" when the reports show no exact day.
+    return [f'{where}: {key} is true or left out, not {entry[key]!r}'] if key in entry and entry[key] is not True else []
+
+
 def target_problems(entry, where, latest, day_key):
-    found = []
+    found = about_problems(entry, where, 'targetAbout' if day_key == 'targetDate' else 'about')
     target, currency = entry.get('target'), entry.get('currency')
     if target is None:
         if entry.get('previousTarget') is not None:
@@ -148,7 +154,7 @@ def problems(data, coverage=None):
                 found.append(f'{where}: bad {key} {entry.get(key)!r}')
         if not is_day(entry.get('date')) or entry['date'] > latest:
             found.append(f"{where}: bad date {entry.get('date')!r}")
-        found += source_problems(entry.get('sources'), where, latest)
+        found += about_problems(entry, where, 'about') + source_problems(entry.get('sources'), where, latest)
         picks = entry.get('picks') or []
         if not picks:
             found.append(f'{where}: has no stocks')
@@ -174,8 +180,8 @@ def problems(data, coverage=None):
         # A number on the page is a claim about the broker's own order.
         if entry.get('order') == 'none' and ranks:
             found.append(f'{where}: no order was given, so no stock may carry a number')
-        if entry.get('order') == 'first' and ranks != [1]:
-            found.append(f'{where}: exactly one first choice expected, found {ranks}')
+        if entry.get('order') == 'first' and not (set(ranks) == {1} and len(ranks) <= JOINT_FIRSTS):
+            found.append(f'{where}: one first choice expected, or up to {JOINT_FIRSTS} joint ones, found {ranks}')
         if entry.get('order') == 'stated' and (len(ranks) < 2 or sorted(ranks) != list(range(1, len(ranks) + 1))):
             found.append(f'{where}: a stated order must run 1, 2, 3…, found {sorted(ranks)}')
         if entry.get('sources') and entry.get('strength') in STRENGTHS:
@@ -264,21 +270,23 @@ def changes_between(old, new):
             continue
         was_picks = {company(p['ticker']): p for p in before[list_id]['picks']}
         now_picks = {company(p['ticker']): p for p in entry['picks']}
-        first_was = next((p for p in was_picks.values() if p.get('rank') == 1), None)
-        first_now = next((p for p in now_picks.values() if p.get('rank') == 1), None)
-        new_first = bool(first_now and (not first_was or company(first_was['ticker']) != company(first_now['ticker'])))
-        if new_first:
-            add('new-first', entry, first_now, f"{broker} made {first_now['company']} its first choice in {entry['title']}" + (f", in place of {first_was['company']}." if first_was else '.'),
-                entry['date'], first_now.get('sources') or entry['sources'], first_was and first_was['company'], first_now['company'])
+        firsts_was = {key: p for key, p in was_picks.items() if p.get('rank') == 1}
+        firsts_now = {key: p for key, p in now_picks.items() if p.get('rank') == 1}
+        new_firsts = {key: p for key, p in firsts_now.items() if key not in firsts_was}
+        former = ' and '.join(p['company'] for p in firsts_was.values()) or None
+        for pick in new_firsts.values():
+            joint = len(firsts_now) > 1
+            add('new-first', entry, pick, f"{broker} made {pick['company']} {'a joint' if joint else 'its'} first choice in {entry['title']}" + (f', in place of {former}.' if former and not joint else '.'),
+                entry['date'], pick.get('sources') or entry['sources'], former, pick['company'])
         for key, pick in now_picks.items():
             sources = pick.get('sources') or entry['sources']
             if key not in was_picks:
-                if not (new_first and pick is first_now):
+                if key not in new_firsts:
                     add('pick-added', entry, pick, f"{broker} added {pick['company']} to {entry['title']}.", entry['date'], sources)
                 continue
             was = was_picks[key]
             compare_target(entry, was, pick, sources)
-            if was.get('rank') != pick.get('rank') and not (new_first and (pick is first_now or (first_was and key == company(first_was['ticker'])))):
+            if was.get('rank') != pick.get('rank') and not (new_firsts and (key in new_firsts or key in firsts_was)):
                 place = lambda p: f"number {p['rank']}" if p.get('rank') else 'no stated place'
                 add('rank', entry, pick, f"{broker} moved {pick['company']} from {place(was)} to {place(pick)} in {entry['title']}.", entry['date'], sources, place(was), place(pick))
         for key, pick in was_picks.items():

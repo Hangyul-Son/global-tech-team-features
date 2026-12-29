@@ -23,7 +23,7 @@
 
   // ---- small pieces ----
   const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
-  const day = iso => Core.day(iso, data.checkedAt);
+  const day = (iso, about) => Core.day(iso, data.checkedAt, about);
   const isUsTicker = ticker => /^[A-Z]{1,5}(\.[AB])?$/.test(ticker);
   const shortName = pick => (isUsTicker(pick.ticker) ? pick.ticker : pick.company);
   const star = '<b class="event-star" title="Our coverage" aria-label="Our coverage">★</b>';
@@ -56,26 +56,27 @@
   function reasonsTable(list, picks) {
     const rows = picks.map(pick => {
       const covered = Core.isCovered(data, pick.ticker);
-      const when = pick.targetDate && pick.target !== null ? `<small>${escape(day(pick.targetDate))}</small>` : '';
+      const when = pick.targetDate && pick.target !== null ? `<small>${escape(day(pick.targetDate, pick.targetAbout))}</small>` : '';
       return `<tr><td class="cell-rank">${rankMark(pick) || '<span class="blank" aria-label="No order given">·</span>'}</td><th scope="row"><button type="button" class="row-title" data-stock="${escape(Core.companyKey(pick.ticker))}"><b>${escape(shortName(pick))}</b>${covered ? `&nbsp;${star}` : ''}</button><small>${escape(isUsTicker(pick.ticker) ? pick.company : pick.ticker)}${pick.analyst ? ` · ${escape(pick.analyst)}` : ''}</small>${pick.firstIn ? `<small class="role">First choice in ${escape(pick.firstIn)}</small>` : ''}${pick.since ? `<small>Named ${escape(day(pick.since))}</small>` : ''}</th><td class="cell-target">${targetText(pick.target, pick.currency, pick.previousTarget)}${when}</td><td class="cell-rating">${pick.rating ? escape(pick.rating) : '<span class="blank">Not reported</span>'}</td><td class="cell-reason">${pick.reason ? escape(pick.reason) : '<span class="blank">No reason reported</span>'}</td><td class="cell-source">${sourceLinks(pick.sources?.length ? pick.sources : list.sources)}</td></tr>`;
     }).join('');
     return `<div class="table-scroll"><table class="data-table reasons-table"><thead><tr><th scope="col">Order</th><th scope="col">Stock</th><th scope="col">Target</th><th scope="col">Rating</th><th scope="col">Why</th><th scope="col">Source</th></tr></thead><tbody>${rows}</tbody></table></div>`;
   }
   function listCard({ list, picks, hits }) {
-    const first = picks.find(p => p.rank === 1);
+    const [first, joint] = Core.firsts(list);
     const recent = Core.daysBetween(list.date, data.checkedAt) <= RECENT_DAYS;
-    const meta = [list.analysts?.length ? list.analysts.join(', ') : null, day(list.date)].filter(Boolean).map(escape).join(' · ');
+    const meta = [list.analysts?.length ? list.analysts.join(', ') : null, day(list.date, list.about)].filter(Boolean).map(escape).join(' · ');
     const partial = list.partial ? `<span class="tag" title="The broker's list has more names than were made public">Part of the list${list.size ? ` (${picks.length} of ${list.size})` : ''}</span>` : '';
-    const lead = first?.reason ? `<p class="lead repeated"><b>Why ${escape(shortName(first))} first:</b> ${escape(first.reason)}</p>` : list.view ? `<p class="lead">${escape(list.view)}</p>` : '';
+    const why = first?.reason && !joint;
+    const lead = why ? `<p class="lead repeated"><b>Why ${escape(shortName(first))} first:</b> ${escape(first.reason)}</p>` : list.view ? `<p class="lead">${escape(list.view)}</p>` : '';
     const left = (list.leftOut || []).map(l => `<li><b>${escape(isUsTicker(l.ticker) ? l.ticker : l.company)}</b> ${escape(l.note)}</li>`).join('');
     const notes = [
-      first?.reason && list.view ? `<p><b>Sector view:</b> ${escape(list.view)}</p>` : '',
+      why && list.view ? `<p><b>Sector view:</b> ${escape(list.view)}</p>` : '',
       list.orderNote ? `<p><b>Order:</b> ${escape(list.orderNote)}</p>` : '',
       left ? `<div><b>Left out or dropped:</b><ul>${left}</ul></div>` : '',
       list.conflict ? `<p class="conflict-note"><b>Reports differ:</b> ${escape(list.conflict)}</p>` : '',
     ].join('');
     return `<article class="pick-list ${escape(list.strength)}" id="list-${escape(list.id)}">
-      <div class="list-head"><h4>${escape(list.title)}${recent ? ' <span class="tag new">New</span>' : ''}</h4><p class="list-meta">${meta}</p><p class="list-tags"><span class="tag order-${escape(list.order)}" title="${escape(Core.ORDER_NOTE[list.order])}">${escape(Core.ORDER_LABEL[list.order])}</span>${partial}${list.strength === 'weak' ? '<span class="tag weak">Blogs or social posts only</span>' : ''}</p></div>
+      <div class="list-head"><h4>${escape(list.title)}${recent ? ' <span class="tag new">New</span>' : ''}</h4><p class="list-meta">${meta}</p><p class="list-tags"><span class="tag order-${escape(list.order)}" title="${escape(Core.orderNote(list))}">${escape(Core.orderLabel(list))}</span>${partial}${list.strength === 'weak' ? '<span class="tag weak">Blogs or social posts only</span>' : ''}</p></div>
       <div class="list-body"><ol class="picks">${picks.map(p => chip(p, list, hits)).join('')}</ol>${lead}
       <details class="reasons"${openReasons ? ' open' : ''}><summary>${picks.length === 1 ? 'Reason and source' : `Reasons and sources for all ${picks.length}`}</summary>${reasonsTable(list, picks)}${notes ? `<div class="list-notes">${notes}</div>` : ''}</details></div>
     </article>`;
@@ -139,7 +140,7 @@
     const table = [...lines.values()].map(({ broker, pick, list, targets }) => {
       const newest = targets?.[0];
       const sources = [...(pick ? (pick.sources?.length ? pick.sources : list.sources) : []), ...(targets || []).flatMap(t => t.sources || [])];
-      return `<tr><th scope="row">${escape(broker.name)}<small>${escape(newest?.analyst || pick?.analyst || list?.analysts?.[0] || '')}</small></th><td>${pick ? `${pick.rank ? `${rankMark(pick)} ` : ''}<span class="where">${escape(list.title)}</span>${pick.firstIn ? `<small class="role">First choice in ${escape(pick.firstIn)}</small>` : ''}${pick.since ? `<small>Named ${escape(day(pick.since))}</small>` : ''}` : '<span class="blank">Not on a list</span>'}</td><td class="cell-target">${(targets || []).map(t => `<div>${targetText(t.target, t.currency, t.previous)}<small>${escape([t.rating, t.date ? day(t.date) : null].filter(Boolean).join(' · '))}</small></div>`).join('') || (pick?.rating ? `<small>${escape(pick.rating)}</small>` : '<span class="blank">Not reported</span>')}</td><td class="cell-reason">${pick?.reason ? escape(pick.reason) : '<span class="blank">No reason reported</span>'}</td><td class="cell-source">${sourceLinks(sources)}</td></tr>`;
+      return `<tr><th scope="row">${escape(broker.name)}<small>${escape(newest?.analyst || pick?.analyst || list?.analysts?.[0] || '')}</small></th><td>${pick ? `${pick.rank ? `${rankMark(pick)} ` : ''}<span class="where">${escape(list.title)}</span>${pick.firstIn ? `<small class="role">First choice in ${escape(pick.firstIn)}</small>` : ''}${pick.since ? `<small>Named ${escape(day(pick.since))}</small>` : ''}` : '<span class="blank">Not on a list</span>'}</td><td class="cell-target">${(targets || []).map(t => `<div>${targetText(t.target, t.currency, t.previous)}<small>${escape([t.rating, t.date ? day(t.date, t.about) : null].filter(Boolean).join(' · '))}</small></div>`).join('') || (pick?.rating ? `<small>${escape(pick.rating)}</small>` : '<span class="blank">Not reported</span>')}</td><td class="cell-reason">${pick?.reason ? escape(pick.reason) : '<span class="blank">No reason reported</span>'}</td><td class="cell-source">${sourceLinks(sources)}</td></tr>`;
     }).join('');
     const changes = Core.changeLog(data, {}).filter(c => c.ticker && Core.companyKey(c.ticker) === key);
     const ranges = Core.targetRange(row.targets).map(r => (r.count === 1 ? Core.money(r.low, r.currency) : `${Core.money(r.low, r.currency)} to ${Core.money(r.high, r.currency)}, average ${Core.money(r.average, r.currency)}`)).join('; ');

@@ -79,6 +79,15 @@ test('a first choice in one part of a list counts as a first choice, and smaller
   assert.deepEqual(lists(Core.byBroker(data, { broker: 'BBB' })), ['b-chips', 'b-soft', 'b-small']);
 });
 
+test('one first choice, joint first choices and a full order are told apart', () => {
+  const entry = (order, ranks) => list('x', 'AAA', 'chips', '2026-12-28', ranks.map((rank, i) => pick(`T${i}`, `Stock ${i}`, rank)), { order });
+  assert.equal(Core.orderLabel(entry('first', [1, null])), 'First choice named');
+  assert.equal(Core.orderLabel(entry('first', [1, 1, null])), 'Joint first choices');
+  assert.equal(Core.orderLabel(entry('stated', [1, 2])), 'Order given by the broker');
+  assert.equal(Core.orderLabel(entry('none', [null])), 'No order given');
+  assert.match(Core.orderNote(entry('first', [1, 1])), /together/);
+});
+
 test('the range uses each broker once, with its newest target', () => {
   const nvidia = Core.byStock(DATA, { sector: 'any' }).find(r => r.key === 'NVDA');
   assert.deepEqual(nvidia.targets.map(t => [t.broker.id, t.target]), [['BBB', 300], ['AAA', 260], ['CCC', 250]]);
@@ -122,6 +131,7 @@ test('prices and days read the way a person writes them', () => {
   assert.equal(Core.day('2026-12-17', '2026-12-29'), '17 Dec');
   assert.equal(Core.day('2026-12-17', '2027-01-05'), '17 Dec 2026');
   assert.equal(Core.day(null), 'Date not given');
+  assert.equal(Core.day('2026-10-20', '2026-12-29', true), 'about 20 Oct');
   assert.equal(Core.daysBetween('2026-12-28', '2027-01-04'), 7);
 });
 
