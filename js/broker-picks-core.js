@@ -55,7 +55,7 @@
   // One company, several listings: count it once.
   const SAME_COMPANY = {
     '2330.TW': 'TSM', 'GOOG': 'GOOGL', '9988.HK': 'BABA', '9888.HK': 'BIDU', '9961.HK': 'TCOM',
-    'TCEHY': '0700.HK', 'ASML.AS': 'ASML', 'SAP.DE': 'SAP', '3308.HK': '300308.SZ', 'FOX': 'FOXA',
+    'TCEHY': '0700.HK', 'NTES': '9999.HK', 'ASML.AS': 'ASML', 'SAP.DE': 'SAP', '3308.HK': '300308.SZ', 'FOX': 'FOXA',
   };
   const companyKey = ticker => SAME_COMPANY[ticker] || ticker;
 

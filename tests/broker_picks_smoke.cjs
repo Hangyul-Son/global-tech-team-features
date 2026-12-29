@@ -303,11 +303,11 @@ const noSidewaysScroll = page => page.evaluate(() => document.documentElement.sc
       const shot = await open(options);
       for (const view of ['brokers', 'stocks', 'changes']) {
         await shot.locator(`#view-${view}`).click();
-        await shot.screenshot({ path: path.join(SHOTS, `${device}-${view}.png`), fullPage: true });
+        await shot.screenshot({ path: path.join(SHOTS, `${device}-${view}.png`), fullPage: true, timeout: 60000 });
       }
       await shot.locator('#view-brokers').click();
       await shot.locator('#toggle-reasons').click();
-      await shot.screenshot({ path: path.join(SHOTS, `${device}-reasons.png`), fullPage: true });
+      await shot.screenshot({ path: path.join(SHOTS, `${device}-reasons.png`), fullPage: true, timeout: 60000 });
       await shot.locator('[data-stock="NVDA"]').first().click();
       await shot.screenshot({ path: path.join(SHOTS, `${device}-stock.png`) });
       await shot.context().close();
