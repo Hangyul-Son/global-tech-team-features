@@ -114,7 +114,7 @@ The command never automatically modifies reviewed events or promotes a publicati
 
 The source-check report is linked from the website footer. Current reviewed earnings sources and their timestamps are also included in each event brief, including multiple sources where useful. Static publisher pages can lag; vendor estimates are not promises.
 
-There is no live licensed Bloomberg or Refinitiv API connection. Bloomberg reporting is attributed through public reporting; FT Markets' public forecasts page credits LSEG for data. Neither is represented as authenticated terminal access. Visitors cannot edit events (the Model updates page saves only its own file, on its own branch). Manual changes remain available through Codex or Claude; the daily 3 a.m. Claude routine below is the recurring maintenance path.
+There is no live licensed Bloomberg or Refinitiv API connection. Bloomberg reporting is attributed through public reporting; FT Markets' public forecasts page credits LSEG for data. Neither is represented as authenticated terminal access. Visitors cannot edit events (the Model updates page saves only its own file, on its own branch). Manual changes remain available through Codex or Claude; the daily 4 a.m. Claude routine below is the recurring maintenance path.
 
 ## Model updates
 
@@ -178,9 +178,9 @@ Nothing is deleted by the page, so the data can always be put back.
 
 After putting back an earlier version, teammates reload the page (a page that had already loaded newer data refuses to save over an older file), and the next snapshot run needs `--replace-snapshot` once to accept it.
 
-## Daily 3 a.m. routine and email brief
+## Daily 4 a.m. routine and email brief
 
-The calendar is maintained by a **Claude Code scheduled task, "Global Tech 3am daily brief"**, which starts at **02:37 Asia/Hong_Kong every day** in a fresh cloud session. It researches what happened overnight and what is coming, edits `data/events.json` under the rules above, runs the checks, refreshes the Model updates snapshot and prints that page's pending list, pushes the reviewed data to the default branch (which triggers `.github/workflows/deploy-pages.yml`), and then emails the team brief to `hangyul.son@clsa.com`.
+The calendar is maintained by a **Claude Code scheduled task, "Global Tech 4am daily brief"**, which starts at **03:37 Asia/Hong_Kong every day** in the long-lived Claude session that set it up. It researches what happened overnight and what is coming, edits `data/events.json` under the rules above, runs the checks, refreshes the Model updates snapshot and prints that page's pending list, pushes the reviewed data to the default branch (which triggers `.github/workflows/deploy-pages.yml`), and then emails the team brief to `hangyul.son@clsa.com`.
 
 The brief (`scripts/daily_brief.py`) covers **Today**, the **next 7 days** and the **next 30 days (days 8–30)** in Hong Kong time, plus up to four overnight top stories and short calendar notes. It is written for quick reading: large type, generous line spacing, and each window grouped into Earnings, Conferences & keynotes (one row per conference), Coverage company events and Other companies (condensed). Coverage-company events are starred ★ and highlighted, as on the website, which keeps the full detail. The routine sends it from the owner's connected Gmail account through the Gmail connector attached to the scheduled task; the Resend API (key saved as a network secret for `api.resend.com`, never in the repository) is an optional fallback. Preview it with `python3 scripts/daily_brief.py --result unchanged --dry-run --html-out /tmp/brief.html`.
 
@@ -193,7 +193,7 @@ The site can be served worldwide without an application server, database or visi
 - **GitHub Pages:** the existing `deploy-pages.yml` validates and builds the static artifact, then deploys on pushes to `main` or `claude/build-tech-finance-site-HRNbI`, or manual workflow dispatch. Configure the repository's Pages source to **GitHub Actions**. The redundant Jekyll deployment was removed because the site has no Jekyll dependency.
 - **Netlify:** connect this repository; `netlify.toml` runs the static copy build and publishes `_site`.
 
-The public calendar is deployed through GitHub Pages at https://hangyul-son.github.io/global-tech-team-features/. Source updates require a repository change and successful deployment; the daily 3 a.m. Claude routine performs both automatically (see docs/daily-claude-routine.md). Deployments also ensure the Pages source is GitHub Actions where the token permits it, so an unrelated branch does not replace the calendar. If GitHub refuses that setting change, a repository administrator must select **Settings > Pages > Source > GitHub Actions** once. The cloud development environment's Publish action snapshots the development machine; it does not publish this website to GitHub Pages or Netlify.
+The public calendar is deployed through GitHub Pages at https://hangyul-son.github.io/global-tech-team-features/. Source updates require a repository change and successful deployment; the daily 4 a.m. Claude routine performs both automatically (see docs/daily-claude-routine.md). Deployments also ensure the Pages source is GitHub Actions where the token permits it, so an unrelated branch does not replace the calendar. If GitHub refuses that setting change, a repository administrator must select **Settings > Pages > Source > GitHub Actions** once. The cloud development environment's Publish action snapshots the development machine; it does not publish this website to GitHub Pages or Netlify.
 
 ## Targeted source additions · October 18, 2026
 

@@ -1,4 +1,4 @@
-# Global Tech · daily 3 a.m. routine and email brief
+# Global Tech · daily 4 a.m. routine and email brief
 
 This is the working specification for the **Claude Code scheduled task** that keeps the Global Tech calendar current and emails the team brief. It replaces the never-registered native Codex task in [daily-codex-task.md](daily-codex-task.md).
 
@@ -6,8 +6,8 @@ This is the working specification for the **Claude Code scheduled task** that ke
 
 | Setting | Value |
 | --- | --- |
-| Scheduled task | **Global Tech 3am daily brief** (Claude Code on the web). It fires into the long-lived Claude session that set it up, because that session already holds push access to this repository, the Gmail connector and the **global-tech-team-features** network environment. Tasks that start a fresh session each run got neither the repository nor Gmail, so every run between Nov 26 and 29, 2026 failed to publish or email. |
-| Start time | **02:37 Asia/Hong_Kong every day**, including weekends (18:37 UTC the previous day). It starts shortly before 3 a.m. so the research is finished and the email is waiting around 3 a.m.; a run usually takes 30–60 minutes. |
+| Scheduled task | **Global Tech 4am daily brief** (Claude Code on the web). It fires into the long-lived Claude session that set it up, because that session already holds push access to this repository, the Gmail connector and the **global-tech-team-features** network environment. Tasks that start a fresh session each run got neither the repository nor Gmail, so every run between Nov 26 and 29, 2026 failed to publish or email. |
+| Start time | **03:37 Asia/Hong_Kong every day**, including weekends (19:37 UTC the previous day). It starts shortly before 4 a.m. so the brief arrives around 4 a.m. The owner moved it from 02:37 on December 30, 2026, so that it runs ahead of the account's other daily tasks. It needs free usage allowance at that hour: if the limit is already used up, the run waits until the session is resumed. |
 | Repository | `Hangyul-Son/global-tech-team-features`, default branch `claude/build-tech-finance-site-HRNbI` (GitHub Pages deploys from it) |
 | Email | `scripts/daily_brief.py` renders the brief; the **Gmail connector** sends it from the owner's Gmail to **hangyul.son@clsa.com** (fixed recipient). Resend is an optional fallback. |
 | Email access | The Gmail connector held by that session. Optional fallback: a Resend API key saved as a network secret for `api.resend.com` on the **global-tech-team-features** environment. |
@@ -53,7 +53,7 @@ The team's saved updates themselves live in `model-updates.json` on the `model-t
 The scheduled task's prompt points to this section; editing it here changes the next run.
 
 ```text
-You are the Global Tech daily 3 a.m. (Hong Kong) research-and-brief routine. This is an authorized, recurring task from the repository owner: research, update and publish the calendar, then email the brief. Do not stop for routine confirmations.
+You are the Global Tech daily 4 a.m. (Hong Kong) research-and-brief routine. This is an authorized, recurring task from the repository owner: research, update and publish the calendar, then email the brief. Do not stop for routine confirmations.
 
 0. Setup
 - Work in the repository Hangyul-Son/global-tech-team-features. If it is not checked out, attach it with add_repo (access: push) and clone it.
@@ -66,6 +66,7 @@ You are the Global Tech daily 3 a.m. (Hong Kong) research-and-brief routine. Thi
 - Use up to 4 parallel read-only research subagents, one per researchGroup in config/weekly-refresh.json, each returning findings with exact URLs and the verbatim supporting sentence. Prefer official IR/newsroom/organizer pages, then named provider estimates (MarketBeat, Stock Analysis, FT/LSEG pages), then attributable media reports. Read the pages; do not rely on search snippets for dates and times.
 
 2. Edit data/events.json following README.md exactly
+- Set `dateConflict` only when sources give different dates for the event: the brief prints it as "dates differ by source". Never use it as a general "estimate only" note; the status already says that. Remove it once the conflict is resolved.
 - Status semantics (confirmed / estimated / reported / unannounced), sources[], basis, sourceCheckedAt, verifiedAt only for first-party confirmations, startAt/endAt in UTC only for published clock times with the correct sourceTimeZone, timingWindow for approximate windows, dateConflict for disagreements.
 - Use an existing event type where one fits; a genuinely new type also needs a color category in `TYPE_CATEGORY` (js/calendar-utils.js), or the node tests fail.
 - Keep stable ids when a date changes; never duplicate a reporting period; never invent dates, times or durations; keep the 13 starred coverage companies unchanged (the original 12 plus Anthropic, added at the owner's request on December 8, 2026); preserve history.

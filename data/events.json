@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "lastSuccessfulRefresh": "2026-10-15T14:42:26.060851+00:00",
-  "lastAttempt": "2026-12-28T18:41:00Z",
+  "lastAttempt": "2026-12-30T03:01:00Z",
   "feedStatus": "reviewed-public-sources",
   "companies": [
     {
@@ -1456,7 +1456,7 @@
       "time": null,
       "sourceUrl": "https://investor.asml.com/",
       "sourceLabel": "ASML official investor relations",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-11-24T17:30:37Z",
       "basis": "ASML's official investor-relations homepage lists January 27, 2027 for Q4 2026 quarterly and full-year results. The company's 2026 statutory interim report independently lists January 27, 2027 as the announcement date for fourth-quarter and annual 2026 results. No event start time is published or assumed.",
       "importance": "EUV/DUV demand, bookings, customer capex and outlook.",
@@ -1471,10 +1471,9 @@
           "label": "ASML 2026 statutory interim report · financial calendar",
           "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/statutoryinterimreport20.htm",
           "kind": "official",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
-      ],
-      "dateConflict": "Provider status differs; Jan 27–29 uncertainty range. Not company-confirmed here."
+      ]
     },
     {
       "id": "ASML-2026-10-earnings",
@@ -1573,7 +1572,7 @@
       "companies": [
         "NVDA"
       ],
-      "title": "NVIDIA GTC 2027 · San Jose",
+      "title": "NVIDIA GTC 2027 · San Jose (keynote March 15)",
       "type": "Conference",
       "status": "confirmed",
       "date": "2027-03-15",
@@ -1582,16 +1581,16 @@
       "time": null,
       "sourceUrl": "https://www.nvidia.com/gtc/",
       "sourceLabel": "NVIDIA · official GTC page",
-      "sourceCheckedAt": "2026-10-18T07:20:26Z",
-      "verifiedAt": "2026-10-18T07:20:26Z",
-      "basis": "NVIDIA's GTC 2027 overview explicitly lists March 15–18 in San Jose for the core conference. Its official FAQ lists March 14–18 for the broader event; the discrepancy is preserved rather than silently changing the core event dates.",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
+      "verifiedAt": "2026-12-30T03:01:00Z",
+      "basis": "NVIDIA's GTC 2027 overview explicitly lists March 15–18 in San Jose for the core conference. Its official FAQ (read October 18) lists March 14–18 for the broader event. Dec 30 update: the header of NVIDIA's GTC page now reads \"AI Conference & Expo March 15–18, 2027 | Keynote March 15 | Workshops March 14 | San Jose\". That explains the FAQ range: workshops run on March 14 and the conference on March 15–18. No keynote time or speaker is published.",
       "importance": "AI platform roadmap, new systems, networking and physical AI.",
       "sources": [
         {
           "label": "NVIDIA · official GTC page",
           "url": "https://www.nvidia.com/gtc/",
           "kind": "official",
-          "checkedAt": "2026-10-15T07:46:07.615401+00:00"
+          "checkedAt": "2026-12-30T03:01:00Z"
         },
         {
           "label": "NVIDIA official GTC 2027 FAQ · broader March 14–18 range",
@@ -1599,8 +1598,7 @@
           "kind": "official",
           "checkedAt": "2026-10-18T07:20:26Z"
         }
-      ],
-      "dateConflict": "NVIDIA's GTC 2027 overview advertises March 15–18 for the core conference, while the official FAQ states March 14–18 for the broader event. This record tracks the March 15–18 core conference; March 14 may include preconference activities."
+      ]
     },
     {
       "id": "reinvent",
@@ -2082,7 +2080,7 @@
       "window": null,
       "sourceUrl": "https://investors.arm.com/news-events/investor-events-presentations",
       "sourceLabel": "Arm IR tentative FY27 earnings calendar",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Arm's official IR page explicitly calls FY27 earnings dates 'Tentatively proposed earnings dates'. 2027-02-03 is not a confirmed earnings announcement and no webcast time is established. Stock Analysis also lists \"Earnings Date Feb 3, 2027\" (checked December 16). Dec 25 check: Stock Analysis now says \"The next confirmed earnings date is Wednesday, February 3, 2027, after market close.\" No Arm announcement could be read (investors.arm.com returned 403), so the status stays estimated.",
       "importance": "CPU royalties, licensing, data-center adoption and edge AI.",
@@ -2103,10 +2101,9 @@
           "label": "Stock Analysis statistics · next confirmed earnings Feb 3, 2027 (after market close)",
           "url": "https://stockanalysis.com/stocks/arm/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
-      "dateConflict": "Tentatively proposed company date; awaiting formal earnings announcement.",
       "time": null
     },
     {
@@ -2135,7 +2132,6 @@
           "checkedAt": "2026-10-28T02:31:00.237758+00:00"
         }
       ],
-      "dateConflict": "Tentatively proposed company date; awaiting formal earnings announcement.",
       "time": null
     },
     {
@@ -2582,7 +2578,7 @@
       "time": "13:30 Taipei time (13:30 Hong Kong)",
       "sourceUrl": "https://investor.tsmc.com/english/financial-calendar",
       "sourceLabel": "TSMC official financial calendar",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-10-18T07:20:26Z",
       "basis": "The TSMC financial calendar explicitly schedules 'TSMC Monthly Sales - December 2026' for January 8, 2027. Dec 12 recheck: the calendar's add-to-calendar entry reads \"2027-01-08 13:30:00 2027-01-08 13:31:00 TSMC Monthly Sales - December 2026 Asia/Taipei\" (13:30 Taipei, 05:30 UTC). The page notes \"This calendar is subject to change during the year as dates are adjusted.\"",
       "importance": "Monthly foundry revenue run-rate and the December quarter exit rate.",
@@ -2591,7 +2587,7 @@
           "label": "TSMC official financial calendar",
           "url": "https://investor.tsmc.com/english/financial-calendar",
           "kind": "official",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "startAt": "2027-01-08T05:30:00Z",
@@ -2832,7 +2828,7 @@
       "time": null,
       "sourceUrl": "https://www.ces.tech/about-ces/about-ces/",
       "sourceLabel": "CES official future-show dates",
-      "sourceCheckedAt": "2026-10-18T07:20:26Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-10-18T07:20:26Z",
       "basis": "CES organizer's official future-show schedule lists CES 2027 for January 6–9, 2027. No tracked company is asserted as a confirmed participant.",
       "importance": "PC, device, automotive, robotics and edge-AI product announcements.",
@@ -2841,7 +2837,7 @@
           "label": "CES official future-show dates",
           "url": "https://www.ces.tech/about-ces/about-ces/",
           "kind": "official",
-          "checkedAt": "2026-10-18T07:20:26Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "organizer": "Consumer Technology Association (CES)"
@@ -2958,7 +2954,7 @@
       "time": null,
       "sourceUrl": "https://investor.asml.com/",
       "sourceLabel": "ASML official investor relations",
-      "sourceCheckedAt": "2026-10-23T01:38:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-10-23T01:38:00Z",
       "basis": "ASML's official investor calendar and 2026 statutory interim report confirm this date. No event start time is assumed.",
       "importance": "EUV/DUV demand, bookings, customer capex and outlook.",
@@ -2973,7 +2969,7 @@
           "label": "ASML statutory interim report 2026",
           "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/statutoryinterimreport20.htm",
           "kind": "official",
-          "checkedAt": "2026-10-23T01:38:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -2991,7 +2987,7 @@
       "time": null,
       "sourceUrl": "https://investor.asml.com/",
       "sourceLabel": "ASML official investor relations",
-      "sourceCheckedAt": "2026-10-23T01:38:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-10-23T01:38:00Z",
       "basis": "ASML's official investor calendar and 2026 statutory interim report confirm this date. No event start time is assumed.",
       "importance": "Long-term lithography demand, EUV roadmap and financial targets.",
@@ -3006,7 +3002,7 @@
           "label": "ASML statutory interim report 2026",
           "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/statutoryinterimreport20.htm",
           "kind": "official",
-          "checkedAt": "2026-10-23T01:38:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -3824,7 +3820,7 @@
       "time": "2:00–3:30 p.m. Taipei (14:00–15:30 Hong Kong)",
       "sourceUrl": "https://investor.tsmc.com/english/financial-calendar",
       "sourceLabel": "TSMC financial calendar · 4Q'26 Results earnings conference and call",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-24T18:43:00Z",
       "basis": "TSMC's financial calendar (read December 24) lists \"TSMC 4Q'26 Results - Earnings Conference and Conference Call\" on January 14, 2027 (Thu), 14:00–15:30 Asia/Taipei, at Mandarin Oriental, Taipei (B2 The Mandarin Ballroom). The page notes the calendar \"is subject to change during the year as dates are adjusted.\" This confirms the January 14 date Stock Analysis had estimated; Zacks' earlier January 21 estimate is superseded.",
       "importance": "Next-quarter results, guidance, capital spending and technology demand.",
@@ -3833,7 +3829,7 @@
           "label": "TSMC financial calendar · 4Q'26 Results, Jan 14, 2027 14:00–15:30 Asia/Taipei",
           "url": "https://investor.tsmc.com/english/financial-calendar",
           "kind": "official",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         },
         {
           "label": "Stock Analysis statistics · next estimated earnings Jan 14, 2027",
@@ -3866,11 +3862,11 @@
       "endDate": null,
       "window": null,
       "time": null,
-      "sourceUrl": "https://www.zacks.com/stock/research/LRCX/earnings-calendar",
-      "sourceLabel": "Zacks explicitly published next-earnings estimate",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceUrl": "https://stockanalysis.com/stocks/lrcx/statistics/",
+      "sourceLabel": "Stock Analysis statistics · next estimated earnings Jan 27, 2027 (after market close)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
-      "basis": "Zacks' current earnings calendar explicitly says the next LRCX earnings release is expected on 2027-01-27. Its estimate disclaimer applies; this is not first-party confirmation. Other reviewed public calendars still show the completed October quarter. No release or call time is inferred. Stock Analysis (checked December 9) agrees: \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\"",
+      "basis": "Zacks' current earnings calendar explicitly says the next LRCX earnings release is expected on 2027-01-27. Its estimate disclaimer applies; this is not first-party confirmation. Other reviewed public calendars still show the completed October quarter. No release or call time is inferred. Stock Analysis (checked December 9) agrees: \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\" Dec 30 check: Stock Analysis says \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\" The company has not announced a date.",
       "importance": "Next-quarter results, guidance, capital spending and technology demand.",
       "sources": [
         {
@@ -3880,13 +3876,12 @@
           "checkedAt": "2026-12-16T18:47:00Z"
         },
         {
-          "label": "Stock Analysis · next estimated earnings Jan 27, 2027 (after market close)",
+          "label": "Stock Analysis statistics · next estimated earnings Jan 27, 2027 (after market close)",
           "url": "https://stockanalysis.com/stocks/lrcx/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
-      ],
-      "dateConflict": "Provider estimate only. Generic FAQ wording about an announced date is not treated as company confirmation."
+      ]
     },
     {
       "id": "META-2027-01-earnings",
@@ -3901,11 +3896,11 @@
       "endDate": null,
       "window": null,
       "time": null,
-      "sourceUrl": "https://www.zacks.com/stock/research/META/earnings-calendar",
-      "sourceLabel": "Zacks explicitly published next-earnings estimate",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceUrl": "https://stockanalysis.com/stocks/meta/statistics/",
+      "sourceLabel": "Stock Analysis statistics · next estimated earnings Jan 27, 2027 (after market close)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
-      "basis": "Zacks' current earnings calendar explicitly says the next META earnings release is expected on 2027-01-27. Its estimate disclaimer applies; this is not first-party confirmation. Other reviewed public calendars still show the completed October quarter. No release or call time is inferred. Stock Analysis (checked December 8) also says \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\"",
+      "basis": "Zacks' current earnings calendar explicitly says the next META earnings release is expected on 2027-01-27. Its estimate disclaimer applies; this is not first-party confirmation. Other reviewed public calendars still show the completed October quarter. No release or call time is inferred. Stock Analysis (checked December 8) also says \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\" Dec 30 check: Stock Analysis says \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\" The company has not announced a date.",
       "importance": "Next-quarter results, guidance, capital spending and technology demand.",
       "sources": [
         {
@@ -3915,13 +3910,12 @@
           "checkedAt": "2026-12-16T18:47:00Z"
         },
         {
-          "label": "Stock Analysis · next estimated earnings Jan 27, 2027 (after market close)",
+          "label": "Stock Analysis statistics · next estimated earnings Jan 27, 2027 (after market close)",
           "url": "https://stockanalysis.com/stocks/meta/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
-      ],
-      "dateConflict": "Provider estimate only. Generic FAQ wording about an announced date is not treated as company confirmation."
+      ]
     },
     {
       "id": "sk-hynix-next-results-watch",
@@ -3937,7 +3931,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/quote/krx/000660/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 28, 2027",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Thursday, January 28, 2027.\" SK hynix has not announced its Q4 2026 results date (its last two calls, July 29 and October 28, were at 9:00 a.m. KST, but no Q4 time is published). Provider estimate only; no release or call time is inferred. This entry previously tracked the date as unannounced.",
       "importance": "Next memory/HBM results, capacity investment, pricing and guidance.",
@@ -3946,7 +3940,7 @@
           "label": "Stock Analysis · next estimated earnings Jan 28, 2027",
           "url": "https://stockanalysis.com/quote/krx/000660/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         },
         {
           "label": "SK hynix official IR newsroom",
@@ -3963,8 +3957,7 @@
       ],
       "fiscalPeriod": "FY2026-Q4",
       "estimateKind": null,
-      "timingWindow": null,
-      "dateConflict": "Provider estimate only; not company-confirmed."
+      "timingWindow": null
     },
     {
       "id": "adbe-ceo-succession-effective-2026-12-01",
@@ -4186,7 +4179,7 @@
       "time": null,
       "sourceUrl": "https://www.mediatek.com/investor-relations/ir-events",
       "sourceLabel": "MediaTek investor calendar",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-10-31T17:02:18.674Z",
       "basis": "The issuer's official IR Events page lists Jan 5, 2027 as an ex-dividend date. No specific clock time or dividend cash amount is asserted by this card.",
       "importance": "Cash shareholder returns; adjust yield calculations and Taiwan share price for the ex-dividend date.",
@@ -4195,7 +4188,7 @@
           "label": "MediaTek investor calendar",
           "url": "https://www.mediatek.com/investor-relations/ir-events",
           "kind": "official",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -4213,7 +4206,7 @@
       "time": null,
       "sourceUrl": "https://www.mediatek.com/investor-relations/ir-events",
       "sourceLabel": "MediaTek investor calendar",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-10-31T17:02:18.674Z",
       "basis": "The issuer's official IR Events page lists Jan 29, 2027 as the cash-dividend payable date. The 00:00–00:00 calendar placeholder is NOT treated as a real release or payment time.",
       "importance": "Actual shareholder cash return versus planned distributions.",
@@ -4222,7 +4215,7 @@
           "label": "MediaTek investor calendar",
           "url": "https://www.mediatek.com/investor-relations/ir-events",
           "kind": "official",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -7108,7 +7101,7 @@
       "time": null,
       "sourceUrl": "https://www.mediatek.com/investor-relations/ir-events",
       "sourceLabel": "MediaTek official investor events",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-11-26T19:30:00Z",
       "basis": "MediaTek's official investor calendar lists \"Monthly Sales - December 2026\" on 2027-01-08; the 17:00–18:00 GMT+8 calendar slot is not treated as a verified release instant.",
       "importance": "Monthly semiconductor sales trends and handset/edge-AI demand.",
@@ -7117,7 +7110,7 @@
           "label": "MediaTek investor events",
           "url": "https://www.mediatek.com/investor-relations/ir-events",
           "kind": "official",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -7135,7 +7128,7 @@
       "time": null,
       "sourceUrl": "https://www.mediatek.com/investor-relations/ir-events",
       "sourceLabel": "MediaTek official investor events",
-      "sourceCheckedAt": "2026-11-30T18:44:26Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-11-30T18:44:26Z",
       "basis": "MediaTek's official investor calendar lists \"Monthly Sales - January 2027\" on 2027-02-12 (checked Nov 30 UTC; an earlier Nov 26 review recorded Feb 11). The 17:00–18:00 GMT+8 calendar slot is shown for every monthly sales entry and is not treated as a verified release instant.",
       "importance": "Monthly semiconductor sales trends and handset/edge-AI demand.",
@@ -7144,10 +7137,9 @@
           "label": "MediaTek investor events",
           "url": "https://www.mediatek.com/investor-relations/ir-events",
           "kind": "official",
-          "checkedAt": "2026-11-30T18:44:26Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
-      ],
-      "dateConflict": "Date corrected from 2027-02-11 to 2027-02-12 on the Nov 30 recheck of MediaTek's IR events page; \"Feb 11, 2027\" no longer appears there."
+      ]
     },
     {
       "id": "mediatek-monthly-sales-2027-02",
@@ -7163,7 +7155,7 @@
       "time": null,
       "sourceUrl": "https://www.mediatek.com/investor-relations/ir-events",
       "sourceLabel": "MediaTek official investor events",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-11-26T19:30:00Z",
       "basis": "MediaTek's official investor calendar lists \"Monthly Sales - February 2027\" on 2027-03-10; the 17:00–18:00 GMT+8 calendar slot is not treated as a verified release instant.",
       "importance": "Monthly semiconductor sales trends and handset/edge-AI demand.",
@@ -7172,7 +7164,7 @@
           "label": "MediaTek investor events",
           "url": "https://www.mediatek.com/investor-relations/ir-events",
           "kind": "official",
-          "checkedAt": "2026-11-26T19:30:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -7190,7 +7182,7 @@
       "time": null,
       "sourceUrl": "https://www.mediatek.com/investor-relations/ir-events",
       "sourceLabel": "MediaTek official investor events",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-11-26T19:30:00Z",
       "basis": "MediaTek's official investor calendar lists \"Monthly Sales - March 2027\" on 2027-04-09; the 17:00–18:00 GMT+8 calendar slot is not treated as a verified release instant.",
       "importance": "Monthly semiconductor sales trends and handset/edge-AI demand.",
@@ -7199,7 +7191,7 @@
           "label": "MediaTek investor events",
           "url": "https://www.mediatek.com/investor-relations/ir-events",
           "kind": "official",
-          "checkedAt": "2026-11-26T19:30:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -7217,7 +7209,7 @@
       "time": null,
       "sourceUrl": "https://www.mediatek.com/investor-relations/ir-events",
       "sourceLabel": "MediaTek official investor events",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-11-26T19:30:00Z",
       "basis": "MediaTek's official investor calendar lists \"Monthly Sales - April 2027\" on 2027-05-10; the 17:00–18:00 GMT+8 calendar slot is not treated as a verified release instant.",
       "importance": "Monthly semiconductor sales trends and handset/edge-AI demand.",
@@ -7226,7 +7218,7 @@
           "label": "MediaTek investor events",
           "url": "https://www.mediatek.com/investor-relations/ir-events",
           "kind": "official",
-          "checkedAt": "2026-11-26T19:30:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -7244,7 +7236,7 @@
       "time": null,
       "sourceUrl": "https://www.mediatek.com/investor-relations/ir-events",
       "sourceLabel": "MediaTek official investor events",
-      "sourceCheckedAt": "2026-11-26T19:30:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-11-26T19:30:00Z",
       "basis": "MediaTek's official investor calendar lists \"Monthly Sales - May 2027\" on 2027-06-10; the 17:00–18:00 GMT+8 calendar slot is not treated as a verified release instant.",
       "importance": "Monthly semiconductor sales trends and handset/edge-AI demand.",
@@ -7253,7 +7245,7 @@
           "label": "MediaTek investor events",
           "url": "https://www.mediatek.com/investor-relations/ir-events",
           "kind": "official",
-          "checkedAt": "2026-11-26T19:30:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -7655,7 +7647,7 @@
       "time": "10:00 a.m. MST (January 15, 01:00 Hong Kong)",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
       "sourceLabel": "Micron definitive proxy statement (SEC DEF 14A, filed Nov 24)",
-      "sourceCheckedAt": "2026-12-11T18:49:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-11-29T06:39:59Z",
       "basis": "Micron's definitive proxy statement filed November 24, 2026 says the annual meeting \"will be held virtually on January 14, 2027, at 10:00 a.m., Mountain Standard Time\". No end time is published.",
       "importance": "Shareholder votes, board and compensation matters.",
@@ -7664,7 +7656,7 @@
           "label": "Micron definitive proxy statement (SEC DEF 14A, filed Nov 24)",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
           "kind": "official",
-          "checkedAt": "2026-12-11T18:49:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "startAt": "2027-01-14T17:00:00Z",
@@ -7973,7 +7965,7 @@
     {
       "endDate": null,
       "window": null,
-      "sourceCheckedAt": "2026-12-27T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "id": "amd-ces-2027-press-conference-2027-01-05",
       "companies": [
         "AMD"
@@ -7992,7 +7984,7 @@
           "label": "CES 2027 Media Days schedule (CTA)",
           "url": "https://www.ces.tech/media-guides/media-days/",
           "kind": "official",
-          "checkedAt": "2026-12-27T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "startAt": "2027-01-05T18:00:00Z",
@@ -8185,7 +8177,7 @@
       "endDate": null,
       "window": null,
       "time": "6:00 a.m. ET (19:00 Hong Kong)",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "id": "anthropic-lockup-release-2027-01-05",
       "companies": [
         "ANTHROPIC"
@@ -8203,7 +8195,7 @@
           "label": "Anthropic 424B4 prospectus · lock-up release schedule",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
           "kind": "official",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "verifiedAt": "2026-12-08T02:00:00Z",
@@ -8216,7 +8208,7 @@
       "endDate": null,
       "window": null,
       "time": "6:00 a.m. ET (19:00 Hong Kong)",
-      "sourceCheckedAt": "2026-12-08T02:00:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "id": "anthropic-lockup-release-2027-01-19",
       "companies": [
         "ANTHROPIC"
@@ -8234,7 +8226,7 @@
           "label": "Anthropic 424B4 prospectus · lock-up release schedule",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
           "kind": "official",
-          "checkedAt": "2026-12-08T02:00:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "verifiedAt": "2026-12-08T02:00:00Z",
@@ -8247,7 +8239,7 @@
       "endDate": null,
       "window": null,
       "time": "6:00 a.m. ET (19:00 Hong Kong)",
-      "sourceCheckedAt": "2026-12-08T02:00:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "id": "anthropic-lockup-release-2027-02-02",
       "companies": [
         "ANTHROPIC"
@@ -8265,7 +8257,7 @@
           "label": "Anthropic 424B4 prospectus · lock-up release schedule",
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
           "kind": "official",
-          "checkedAt": "2026-12-08T02:00:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "verifiedAt": "2026-12-08T02:00:00Z",
@@ -8312,7 +8304,7 @@
       "endDate": null,
       "window": null,
       "time": null,
-      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "id": "spacex-lockup-extended-2027-03-18",
       "companies": [
         "SPACEX"
@@ -8330,7 +8322,7 @@
           "label": "SpaceX IPO prospectus · lock-up and shares-eligible schedule",
           "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
           "kind": "official",
-          "checkedAt": "2026-12-01T18:46:19Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "verifiedAt": "2026-12-01T18:46:19Z"
@@ -8339,7 +8331,7 @@
       "endDate": null,
       "window": null,
       "time": null,
-      "sourceCheckedAt": "2026-12-01T18:46:19Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "id": "spacex-lockup-extended-2027-05-17",
       "companies": [
         "SPACEX"
@@ -8357,7 +8349,7 @@
           "label": "SpaceX IPO prospectus · lock-up and shares-eligible schedule",
           "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
           "kind": "official",
-          "checkedAt": "2026-12-01T18:46:19Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "verifiedAt": "2026-12-01T18:46:19Z"
@@ -8366,7 +8358,7 @@
       "endDate": null,
       "window": null,
       "time": null,
-      "sourceCheckedAt": "2026-12-18T18:43:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "id": "spacex-lockup-2027-06-12",
       "companies": [
         "SPACEX"
@@ -8384,7 +8376,7 @@
           "label": "SpaceX IPO prospectus · lock-up and shares-eligible schedule",
           "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
           "kind": "official",
-          "checkedAt": "2026-12-01T18:46:19Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         },
         {
           "label": "Stock Analysis · Musk gets waiver to gift SpaceX shares to Trump Accounts (Dec 17)",
@@ -8612,7 +8604,7 @@
       "date": "2027-01-04",
       "sourceUrl": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
       "sourceLabel": "Samsung Newsroom Dec 3 invitation",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-03T18:42:00Z",
       "basis": "Samsung's December 3, 2026 newsroom invitation says \"The event will begin with a press conference at Wynn and Encore Las Vegas on Jan. 4, 2027, at 7 p.m. PST (Jan. 5 at noon KST), two days ahead of the official opening of CES 2027\", with exhibitions running through January 7. TM Roh, CEO and Head of the DX Division, gives the keynote; livestreamed. Rechecked December 21: Samsung's teaser release repeats \"The First Look will open with a press conference at 7 p.m. PST on Jan. 4, with Samsung's Exhibition Zone being open Jan. 5–7 at Wynn Las Vegas.\"",
       "importance": "Samsung device/TV/appliance AI roadmap for 2027 and on-device AI read-across for memory and mobile SoCs.",
@@ -8621,7 +8613,7 @@
           "label": "Samsung Newsroom · Dec 3 The First Look 2027 invitation",
           "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
           "kind": "official",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         },
         {
           "label": "Samsung Newsroom · Samsung Unveils 'The First Look 2027' Teaser (Dec 21)",
@@ -8648,23 +8640,28 @@
       "type": "Earnings",
       "status": "estimated",
       "date": "2027-01-21",
-      "sourceUrl": "https://stockanalysis.com/stocks/intc/",
-      "sourceLabel": "Stock Analysis · Est. Earnings Jan 21, 2027",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceUrl": "https://stockanalysis.com/stocks/intc/statistics/",
+      "sourceLabel": "Stock Analysis statistics · next estimated earnings Jan 21, 2027 (after market close)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
-      "basis": "Stock Analysis shows \"Est. Earnings Jan 21, 2027\" for Intel. Intel has not announced its Q4 2026 results date (no release on intc.com as of December 3). Provider estimate only; no release or call time is inferred.",
+      "basis": "Stock Analysis shows \"Est. Earnings Jan 21, 2027\" for Intel. Intel has not announced its Q4 2026 results date (no release on intc.com as of December 3). Provider estimate only; no release or call time is inferred. Dec 30 check: Stock Analysis says \"The next estimated earnings date is Thursday, January 21, 2027, after market close.\" The company has not announced a date.",
       "importance": "Foundry progress, 18A/14A ramp, data-center CPU share and 2027 outlook.",
       "sources": [
         {
           "label": "Stock Analysis · Est. Earnings Jan 21, 2027",
           "url": "https://stockanalysis.com/stocks/intc/",
           "kind": "estimate",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
+        },
+        {
+          "label": "Stock Analysis statistics · next estimated earnings Jan 21, 2027 (after market close)",
+          "url": "https://stockanalysis.com/stocks/intc/statistics/",
+          "kind": "estimate",
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "timingWindow": null,
-      "estimateKind": null,
-      "dateConflict": "Provider estimate only; not company-confirmed."
+      "estimateKind": null
     },
     {
       "endDate": null,
@@ -8737,7 +8734,7 @@
       "date": "2027-01-05",
       "sourceUrl": "https://www.ces.tech/press-releases/waymo-co-ceo-tekedra-mawakana-to-keynote-at-ces-2027",
       "sourceLabel": "CES (CTA) official keynote announcement",
-      "sourceCheckedAt": "2026-12-27T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-03T18:50:00Z",
       "basis": "The CES organizer's press release says \"Mawakana speaks at 6:30 p.m. PST on Tuesday, Jan. 5, 2027, in the Palazzo Ballroom at the Venetian.\" Waymo is an Alphabet subsidiary; Waymo also exhibits at LVCC West Hall January 6–9. The CES schedule lists the keynote as \"Tuesday, January 5 6:30 PM - 7:45 PM Venetian, Level 5, Palazzo Ballroom.\"",
       "importance": "Robotaxi scale-up, new-market timing and Alphabet Other Bets monetization.",
@@ -8746,7 +8743,7 @@
           "label": "CES official · Waymo co-CEO keynote, Jan 5 6:30 p.m. PST",
           "url": "https://www.ces.tech/press-releases/waymo-co-ceo-tekedra-mawakana-to-keynote-at-ces-2027",
           "kind": "official",
-          "checkedAt": "2026-12-27T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         },
         {
           "label": "CES schedule · Waymo keynote, Jan 5 6:30–7:45 p.m.",
@@ -8775,7 +8772,7 @@
       "date": "2027-01-05",
       "sourceUrl": "https://www.nvidia.com/en-us/events/ces/",
       "sourceLabel": "NVIDIA official CES 2027 event page",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-23T18:43:00Z",
       "basis": "NVIDIA's CES event page read on December 3 as \"NVIDIA at CES 2027 | January 6–9 | Las Vegas, NV\", with a showcase at the Fontainebleau Hotel and NVIDIA as a strategic partner of CES Foundry on January 6 (Fontainebleau, 4th Floor, Azure Ballroom). No NVIDIA keynote or press-conference time is listed, and NVIDIA is not on the CES 2027 keynote list as of December 3. Rechecked December 23: the page now reads \"NVIDIA at CES 2027 January 5–9 | Las Vegas, NV\", so the start date moves to January 5; it lists the CES Foundry panel \"Physical AI From Concept To Production\" on Wednesday, January 6, 11:10 a.m. (Fontainebleau, Azure Ballroom). Still no NVIDIA keynote time. Dec 26 check: the page also lists a CES Great Minds fireside chat, \"Could 2027 Be the Turning Point for Orbital Compute?\", on \"Wednesday, January 6, 3:40 p.m.\" (LVCC West Hall, W232) with SpaceX's Mike Nicolls, SVP of Starlink, and NVIDIA's Ian Buck. Times are Las Vegas local as listed; still no NVIDIA keynote time.",
       "importance": "Possible RTX/AI PC, robotics, automotive and physical-AI announcements; watch for a keynote addition.",
@@ -8784,7 +8781,7 @@
           "label": "NVIDIA official CES 2027 event page",
           "url": "https://www.nvidia.com/en-us/events/ces/",
           "kind": "official",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -9094,7 +9091,7 @@
       "date": "2027-01-28",
       "sourceUrl": "https://stockanalysis.com/quote/krx/005930/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 28, 2027",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Thursday, January 28, 2027.\" Samsung has not announced its Q4 2026 results date or its preliminary earnings-guidance date (no item on Samsung Newsroom as of December 7; Samsung IR could not be reached). Provider estimate only; no release or call time is inferred.",
       "importance": "Memory pricing (HBM, DRAM, NAND), foundry losses and 2027 capex; read-across for SK hynix and Micron.",
@@ -9103,12 +9100,11 @@
           "label": "Stock Analysis · next estimated earnings Jan 28, 2027",
           "url": "https://stockanalysis.com/quote/krx/005930/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "timingWindow": null,
-      "estimateKind": null,
-      "dateConflict": "Provider estimate only; not company-confirmed."
+      "estimateKind": null
     },
     {
       "endDate": null,
@@ -9125,7 +9121,7 @@
       "date": "2027-01-29",
       "sourceUrl": "https://stockanalysis.com/quote/tpe/2454/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 29, 2027",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Friday, January 29, 2027.\" MediaTek's IR events calendar lists monthly-sales and dividend dates but no Q4 2026 results or investor conference as of December 7. Provider estimate only; no release or call time is inferred.",
       "importance": "Smartphone SoC demand, AI ASIC/data-center progress and 2027 margin outlook.",
@@ -9134,12 +9130,11 @@
           "label": "Stock Analysis · next estimated earnings Jan 29, 2027",
           "url": "https://stockanalysis.com/quote/tpe/2454/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "timingWindow": null,
-      "estimateKind": null,
-      "dateConflict": "Provider estimate only; not company-confirmed."
+      "estimateKind": null
     },
     {
       "id": "anthropic-london-ai-science-2026-12-08",
@@ -9312,7 +9307,7 @@
       "date": "2027-01-27",
       "sourceUrl": "https://stockanalysis.com/stocks/msft/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 27, 2027",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\" Microsoft has not announced its Q2 FY2027 results date (not on its investor events page as of December 8). Provider estimate only; no release or call time is inferred.",
       "importance": "Azure growth, AI capacity and capex, Copilot monetization and OpenAI economics.",
@@ -9321,12 +9316,11 @@
           "label": "Stock Analysis · next estimated earnings Jan 27, 2027",
           "url": "https://stockanalysis.com/stocks/msft/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "timingWindow": null,
-      "estimateKind": null,
-      "dateConflict": "Provider estimate only; not company-confirmed."
+      "estimateKind": null
     },
     {
       "endDate": null,
@@ -9343,7 +9337,7 @@
       "date": "2027-01-27",
       "sourceUrl": "https://stockanalysis.com/stocks/now/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 27, 2027",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Wednesday, January 27, 2027, after market close.\" ServiceNow has not announced its Q4 2026 results date (not on its investor events page as of December 8). Provider estimate only; no release or call time is inferred.",
       "importance": "Subscription growth, AI (Now Assist) monetization, federal demand and 2027 guidance.",
@@ -9352,12 +9346,11 @@
           "label": "Stock Analysis · next estimated earnings Jan 27, 2027",
           "url": "https://stockanalysis.com/stocks/now/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "timingWindow": null,
-      "estimateKind": null,
-      "dateConflict": "Provider estimate only; not company-confirmed."
+      "estimateKind": null
     },
     {
       "endDate": null,
@@ -9374,7 +9367,7 @@
       "date": "2027-01-28",
       "sourceUrl": "https://stockanalysis.com/stocks/aapl/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Jan 28, 2027",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Thursday, January 28, 2027, after market close.\" Apple has not announced its fiscal Q1 2027 results date (no date on its investor earnings-call page as of December 8). Provider estimate only; no release or call time is inferred.",
       "importance": "Holiday-quarter iPhone demand, services growth, China and gross-margin guidance.",
@@ -9383,12 +9376,11 @@
           "label": "Stock Analysis · next estimated earnings Jan 28, 2027",
           "url": "https://stockanalysis.com/stocks/aapl/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "timingWindow": null,
-      "estimateKind": null,
-      "dateConflict": "Provider estimate only; not company-confirmed."
+      "estimateKind": null
     },
     {
       "id": "mrvl-aec-product-line-2026-12-08",
@@ -9551,7 +9543,7 @@
       "time": null,
       "sourceUrl": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open",
       "sourceLabel": "Google Cloud blog · December 2 registration announcement",
-      "sourceCheckedAt": "2026-12-27T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-08T18:50:00Z",
       "basis": "Google Cloud's December 2, 2026 blog post says \"Google Cloud Next is heading back to Mandalay Bay Convention Center on April 13–15, 2027.\" Keynote times are not yet published.",
       "importance": "Google Cloud AI, TPU and Gemini enterprise announcements; read-across to cloud and AI-infrastructure peers.",
@@ -9560,7 +9552,7 @@
           "label": "Google Cloud blog · Next 2027 registration is open",
           "url": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open",
           "kind": "official",
-          "checkedAt": "2026-12-27T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "estimateKind": null,
@@ -9710,7 +9702,7 @@
       "time": null,
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/statutoryinterimreport20.htm",
       "sourceLabel": "ASML statutory interim report 2026 · financial calendar",
-      "sourceCheckedAt": "2026-12-10T18:50:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-10T18:50:00Z",
       "basis": "The financial calendar in ASML's 2026 statutory interim report (filed on Form 6-K) lists \"April 29, 2027 Annual General Meeting of Shareholders\", the day after the April 28 Q1 2027 results. No time or venue is assumed.",
       "importance": "Shareholder votes on dividend, buyback authority and board appointments.",
@@ -9719,7 +9711,7 @@
           "label": "ASML statutory interim report 2026 (Form 6-K) · financial calendar",
           "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/statutoryinterimreport20.htm",
           "kind": "official",
-          "checkedAt": "2026-12-10T18:50:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -9859,7 +9851,7 @@
       "time": "Results after the U.S. close; call 2:00 p.m. PT (March 4, 06:00 Hong Kong)",
       "sourceUrl": "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/",
       "sourceLabel": "Broadcom Q4 FY2026 earnings call (date stated by Broadcom IR; third-party transcript)",
-      "sourceCheckedAt": "2026-12-11T18:49:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-11T18:49:00Z",
       "basis": "Closing the December 9 Q4 FY2026 call, Broadcom's head of investor relations said: \"Broadcom currently plans to report its earnings for the first quarter of fiscal year 2027 after the close of the U.S. trading session on Wednesday, March 3rd, 2027. A public webcast of Broadcom's earnings call will follow at 2:00 P.M. Pacific.\" Read in Stock Analysis's transcript of the call; Broadcom's investor site could not be reached from this environment to cross-check. 2:00 p.m. PST is 22:00 UTC (U.S. daylight saving starts March 14, 2027).",
       "importance": "First read on the raised FY2027 AI revenue guide ($125bn) and the ~$38.7bn Q1 revenue guide.",
@@ -9868,7 +9860,7 @@
           "label": "Stock Analysis · Broadcom Q4 FY2026 earnings call transcript (closing remarks)",
           "url": "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/",
           "kind": "report",
-          "checkedAt": "2026-12-11T18:49:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "startAt": "2027-03-03T22:00:00Z",
@@ -9921,7 +9913,7 @@
       "time": null,
       "sourceUrl": "https://www.mediatek.com/investor-relations/ir-events",
       "sourceLabel": "MediaTek official investor events",
-      "sourceCheckedAt": "2026-12-11T18:49:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-11T18:49:00Z",
       "basis": "MediaTek's official investor calendar lists \"Monthly Sales - June 2027\" on 2027-07-09; the 17:00–18:00 GMT+8 calendar slot is not treated as a verified release instant.",
       "importance": "Monthly semiconductor sales trends and handset/edge-AI demand.",
@@ -9930,7 +9922,7 @@
           "label": "MediaTek investor events",
           "url": "https://www.mediatek.com/investor-relations/ir-events",
           "kind": "official",
-          "checkedAt": "2026-12-11T18:49:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -10089,7 +10081,7 @@
       "time": "3:00 p.m. GMT (23:00 Hong Kong)",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/a991armgm-noticetoshareh.htm",
       "sourceLabel": "Arm Notice of General Meeting (Form 6-K exhibit, SEC, Dec 23)",
-      "sourceCheckedAt": "2026-12-24T18:43:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-24T18:43:00Z",
       "basis": "Arm's Form 6-K accepted December 23 includes the Notice of General Meeting: the General Meeting \"will be held at 110 Fulbourn Road, Cambridge CB1 9NJ, United Kingdom on 14 January 2027 and electronically via meetnow.global/AHGGM2027 at 3:00 p.m. (Greenwich Mean Time)\". The single ordinary resolution approves the 2027 Directors' Remuneration Policy, whose principal changes \"relate to a retention package for Rene Haas, the Chief Executive Officer\", \"designed to encourage his continued service through 2033\" (cash retention award; retention RSUs vesting in five annual instalments from May 2027 to May 2031; changes to the existing Value Creation Plan award). The depositary notice sets the ADS record date at December 22, 2026 and the ADS voting deadline at \"10:00 a.m. (New York Time) on January 11, 2027.\" Arm's November 23 Form 6-K had said elements of the arrangement would be put to shareholders at a general meeting.",
       "importance": "Shareholder vote on the CEO retention package (Haas through 2033).",
@@ -10098,7 +10090,7 @@
           "label": "Arm Notice of General Meeting · Jan 14, 2027 3:00 p.m. GMT (Form 6-K exhibit 99.1)",
           "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/a991armgm-noticetoshareh.htm",
           "kind": "official",
-          "checkedAt": "2026-12-24T18:43:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         },
         {
           "label": "Citibank depositary notice to ADS holders · record date Dec 22, voting deadline Jan 11",
@@ -10274,7 +10266,7 @@
       "time": "8:00 a.m. PT / 11:00 a.m. ET (January 7, 00:00 Hong Kong)",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926136484/tm2630454d23_425.htm",
       "sourceLabel": "CrowdStrike Form 425 (Dec 11) · customer briefing invitation",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-13T18:47:00Z",
       "basis": "CrowdStrike's Form 425 filed December 11 lists the customer briefing sessions with George Kurtz and Zscaler CEO Jay Chaudhry, including \"AMS & EUR: Wednesday, Jan 6 | 8:00 a.m. PT | 11:00 a.m. ET | 4:00 p.m. GMT | 5:00 p.m. CET\" (16:00 UTC). Repeat of the December 17 sessions; a customer webcast, not an investor event.",
       "importance": "Management messaging to customers on the pending Zscaler acquisition.",
@@ -10283,7 +10275,7 @@
           "label": "CrowdStrike Form 425 · Zscaler customer briefing (SEC EDGAR)",
           "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926136484/tm2630454d23_425.htm",
           "kind": "official",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "startAt": "2027-01-06T16:00:00Z",
@@ -10306,7 +10298,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/stocks/amd/statistics/",
       "sourceLabel": "Stock Analysis · next estimated earnings Feb 2, 2027",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis says \"The next estimated earnings date is Tuesday, February 2, 2027, after market close.\" AMD has not announced its Q4 2026 results date; its IR calendar says \"There are no upcoming events scheduled at this time.\" Provider estimate only; no release or call time is inferred.",
       "importance": "Data-center GPU (MI-series) ramp, EPYC share, client and gaming trends, and 2027 AI revenue outlook.",
@@ -10315,12 +10307,11 @@
           "label": "Stock Analysis · next estimated earnings Feb 2, 2027",
           "url": "https://stockanalysis.com/stocks/amd/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "timingWindow": null,
-      "estimateKind": null,
-      "dateConflict": "Provider estimate only; not company-confirmed."
+      "estimateKind": null
     },
     {
       "id": "QCOM-2027-02-earnings",
@@ -10335,23 +10326,28 @@
       "endDate": null,
       "window": null,
       "time": null,
-      "sourceUrl": "https://stockanalysis.com/stocks/qcom/",
-      "sourceLabel": "Stock Analysis · Est. Earnings Feb 3, 2027",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceUrl": "https://stockanalysis.com/stocks/qcom/statistics/",
+      "sourceLabel": "Stock Analysis statistics · next estimated earnings Feb 3, 2027 (after market close)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
-      "basis": "Stock Analysis's Qualcomm page shows \"Est. Earnings Feb 3, 2027\". Qualcomm has not announced its first-quarter fiscal 2027 results date (latest IR release November 4). Provider estimate only; no release or call time is inferred.",
+      "basis": "Stock Analysis's Qualcomm page shows \"Est. Earnings Feb 3, 2027\". Qualcomm has not announced its first-quarter fiscal 2027 results date (latest IR release November 4). Provider estimate only; no release or call time is inferred. Dec 30 check: Stock Analysis says \"The next estimated earnings date is Wednesday, February 3, 2027, after market close.\" The company has not announced a date.",
       "importance": "Handset, automotive and IoT trends, data-center AI ambitions and licensing outlook.",
       "sources": [
         {
           "label": "Stock Analysis · Qualcomm Est. Earnings Feb 3, 2027",
           "url": "https://stockanalysis.com/stocks/qcom/",
           "kind": "estimate",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
+        },
+        {
+          "label": "Stock Analysis statistics · next estimated earnings Feb 3, 2027 (after market close)",
+          "url": "https://stockanalysis.com/stocks/qcom/statistics/",
+          "kind": "estimate",
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "timingWindow": null,
-      "estimateKind": null,
-      "dateConflict": "Provider estimate only; not company-confirmed."
+      "estimateKind": null
     },
     {
       "id": "crwv-ddtl45-financing-close-2026-12-14",
@@ -10464,7 +10460,7 @@
       "time": "13:30 Taipei time (13:30 Hong Kong)",
       "sourceUrl": "https://investor.tsmc.com/english/financial-calendar",
       "sourceLabel": "TSMC official financial calendar",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-15T18:48:00Z",
       "basis": "The TSMC financial calendar's Upcoming Events list schedules \"TSMC Monthly Sales - January 2027\" for 2027-02-11; its add-to-calendar entry reads \"2027-02-11 13:30:00 2027-02-11 13:31:00 ... Asia/Taipei\" (13:30 Taipei, 05:30 UTC). The page notes \"This calendar is subject to change during the year as dates are adjusted.\"",
       "importance": "Monthly foundry revenue run-rate.",
@@ -10473,7 +10469,7 @@
           "label": "TSMC official financial calendar",
           "url": "https://investor.tsmc.com/english/financial-calendar",
           "kind": "official",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "startAt": "2027-02-11T05:30:00Z",
@@ -10495,7 +10491,7 @@
       "time": "13:30 Taipei time (13:30 Hong Kong)",
       "sourceUrl": "https://investor.tsmc.com/english/financial-calendar",
       "sourceLabel": "TSMC official financial calendar",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-15T18:48:00Z",
       "basis": "The TSMC financial calendar's Upcoming Events list schedules \"TSMC Monthly Sales - February 2027\" for 2027-03-10; its add-to-calendar entry reads \"2027-03-10 13:30:00 2027-03-10 13:31:00 ... Asia/Taipei\" (13:30 Taipei, 05:30 UTC). The page notes \"This calendar is subject to change during the year as dates are adjusted.\"",
       "importance": "Monthly foundry revenue run-rate.",
@@ -10504,7 +10500,7 @@
           "label": "TSMC official financial calendar",
           "url": "https://investor.tsmc.com/english/financial-calendar",
           "kind": "official",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "startAt": "2027-03-10T05:30:00Z",
@@ -10526,7 +10522,7 @@
       "time": "13:30 Taipei time (13:30 Hong Kong)",
       "sourceUrl": "https://investor.tsmc.com/english/financial-calendar",
       "sourceLabel": "TSMC official financial calendar",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-15T18:48:00Z",
       "basis": "The TSMC financial calendar's Upcoming Events list schedules \"TSMC Monthly Sales - March 2027\" for 2027-04-09; its add-to-calendar entry reads \"2027-04-09 13:30:00 2027-04-09 13:31:00 ... Asia/Taipei\" (13:30 Taipei, 05:30 UTC). The page notes \"This calendar is subject to change during the year as dates are adjusted.\"",
       "importance": "Monthly foundry revenue run-rate.",
@@ -10535,7 +10531,7 @@
           "label": "TSMC official financial calendar",
           "url": "https://investor.tsmc.com/english/financial-calendar",
           "kind": "official",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "startAt": "2027-04-09T05:30:00Z",
@@ -10557,7 +10553,7 @@
       "time": "13:30 Taipei time (13:30 Hong Kong)",
       "sourceUrl": "https://investor.tsmc.com/english/financial-calendar",
       "sourceLabel": "TSMC official financial calendar",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-15T18:48:00Z",
       "basis": "The TSMC financial calendar's Upcoming Events list schedules \"TSMC Monthly Sales - April 2027\" for 2027-05-10; its add-to-calendar entry reads \"2027-05-10 13:30:00 2027-05-10 13:31:00 ... Asia/Taipei\" (13:30 Taipei, 05:30 UTC). The page notes \"This calendar is subject to change during the year as dates are adjusted.\"",
       "importance": "Monthly foundry revenue run-rate.",
@@ -10566,7 +10562,7 @@
           "label": "TSMC official financial calendar",
           "url": "https://investor.tsmc.com/english/financial-calendar",
           "kind": "official",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "startAt": "2027-05-10T05:30:00Z",
@@ -10588,7 +10584,7 @@
       "time": "13:30 Taipei time (13:30 Hong Kong)",
       "sourceUrl": "https://investor.tsmc.com/english/financial-calendar",
       "sourceLabel": "TSMC official financial calendar",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-15T18:48:00Z",
       "basis": "The TSMC financial calendar's Upcoming Events list schedules \"TSMC Monthly Sales - May 2027\" for 2027-06-10; its add-to-calendar entry reads \"2027-06-10 13:30:00 2027-06-10 13:31:00 ... Asia/Taipei\" (13:30 Taipei, 05:30 UTC). The page notes \"This calendar is subject to change during the year as dates are adjusted.\"",
       "importance": "Monthly foundry revenue run-rate.",
@@ -10597,7 +10593,7 @@
           "label": "TSMC official financial calendar",
           "url": "https://investor.tsmc.com/english/financial-calendar",
           "kind": "official",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "startAt": "2027-06-10T05:30:00Z",
@@ -10619,7 +10615,7 @@
       "time": "13:30 Taipei time (13:30 Hong Kong)",
       "sourceUrl": "https://investor.tsmc.com/english/financial-calendar",
       "sourceLabel": "TSMC official financial calendar",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-15T18:48:00Z",
       "basis": "The TSMC financial calendar's Upcoming Events list schedules \"TSMC Monthly Sales - June 2027\" for 2027-07-09; its add-to-calendar entry reads \"2027-07-09 13:30:00 2027-07-09 13:31:00 ... Asia/Taipei\" (13:30 Taipei, 05:30 UTC). The page notes \"This calendar is subject to change during the year as dates are adjusted.\"",
       "importance": "Monthly foundry revenue run-rate.",
@@ -10628,7 +10624,7 @@
           "label": "TSMC official financial calendar",
           "url": "https://investor.tsmc.com/english/financial-calendar",
           "kind": "official",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ],
       "startAt": "2027-07-09T05:30:00Z",
@@ -10681,7 +10677,7 @@
       "time": "10:40–11:05 a.m. Las Vegas time, Fontainebleau Azure Ballroom (January 7, 02:40 Hong Kong)",
       "sourceUrl": "https://www.ces.tech/schedule/ces-foundry-keynote-what-happens-when-everything-becomes-intelligent/",
       "sourceLabel": "CES 2027 official schedule · CES Foundry keynote",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-15T18:48:00Z",
       "basis": "The organizer's official CES 2027 schedule lists \"CES Foundry Keynote: What Happens When Everything Becomes Intelligent? Wednesday, January 6 10:40 AM - 11:05 AM Fontainebleau, Level 4, Azure Ballroom, Breakthrough Stage … Qualcomm CEO Cristiano Amon joins Bloomberg's Ed Ludlow to explore how AI will transform computing, devices and the physical world\". CES schedule times are local Las Vegas (Pacific) time. ces.tech's keynotes page also lists Amon among the 2027 keynote speakers. Qualcomm's own site could not be reached to cross-check.",
       "importance": "Qualcomm's AI PC, edge-AI and data-center messaging at CES.",
@@ -10690,7 +10686,7 @@
           "label": "CES 2027 schedule · CES Foundry keynote with Cristiano Amon",
           "url": "https://www.ces.tech/schedule/ces-foundry-keynote-what-happens-when-everything-becomes-intelligent/",
           "kind": "official",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         },
         {
           "label": "CES 2027 keynotes page · Cristiano Amon listed",
@@ -10872,21 +10868,26 @@
       "endDate": null,
       "window": null,
       "time": null,
-      "sourceUrl": "https://stockanalysis.com/stocks/googl/",
-      "sourceLabel": "Stock Analysis · GOOGL overview (Est. Earnings)",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceUrl": "https://stockanalysis.com/stocks/googl/statistics/",
+      "sourceLabel": "Stock Analysis statistics · next estimated earnings Feb 3, 2027 (after market close)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
-      "basis": "Stock Analysis's GOOGL overview (checked December 16) shows \"Est. Earnings Feb 3, 2027\". This is a provider estimate, not a company announcement; no release or call time is inferred.",
+      "basis": "Stock Analysis's GOOGL overview (checked December 16) shows \"Est. Earnings Feb 3, 2027\". This is a provider estimate, not a company announcement; no release or call time is inferred. Dec 30 check: Stock Analysis says \"The next estimated earnings date is Wednesday, February 3, 2027, after market close.\" The company has not announced a date.",
       "importance": "Next-quarter results, guidance, capital spending and AI/cloud demand.",
       "sources": [
         {
           "label": "Stock Analysis · GOOGL Est. Earnings",
           "url": "https://stockanalysis.com/stocks/googl/",
           "kind": "estimate",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
+        },
+        {
+          "label": "Stock Analysis statistics · next estimated earnings Feb 3, 2027 (after market close)",
+          "url": "https://stockanalysis.com/stocks/googl/statistics/",
+          "kind": "estimate",
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
-      ],
-      "dateConflict": "Provider estimate only; the company has not announced a date."
+      ]
     },
     {
       "id": "AMZN-2027-02-earnings",
@@ -10900,21 +10901,26 @@
       "endDate": null,
       "window": null,
       "time": null,
-      "sourceUrl": "https://stockanalysis.com/stocks/amzn/",
-      "sourceLabel": "Stock Analysis · AMZN overview (Est. Earnings)",
-      "sourceCheckedAt": "2026-12-16T18:47:00Z",
+      "sourceUrl": "https://stockanalysis.com/stocks/amzn/statistics/",
+      "sourceLabel": "Stock Analysis statistics · next estimated earnings Feb 4, 2027 (after market close)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
-      "basis": "Stock Analysis's AMZN overview (checked December 16) shows \"Est. Earnings Feb 4, 2027\". This is a provider estimate, not a company announcement; no release or call time is inferred.",
+      "basis": "Stock Analysis's AMZN overview (checked December 16) shows \"Est. Earnings Feb 4, 2027\". This is a provider estimate, not a company announcement; no release or call time is inferred. Dec 30 check: Stock Analysis says \"The next estimated earnings date is Thursday, February 4, 2027, after market close.\" The company has not announced a date.",
       "importance": "Next-quarter results, guidance, capital spending and AI/cloud demand.",
       "sources": [
         {
           "label": "Stock Analysis · AMZN Est. Earnings",
           "url": "https://stockanalysis.com/stocks/amzn/",
           "kind": "estimate",
-          "checkedAt": "2026-12-16T18:47:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
+        },
+        {
+          "label": "Stock Analysis statistics · next estimated earnings Feb 4, 2027 (after market close)",
+          "url": "https://stockanalysis.com/stocks/amzn/statistics/",
+          "kind": "estimate",
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
-      ],
-      "dateConflict": "Provider estimate only; the company has not announced a date."
+      ]
     },
     {
       "id": "ai-labs-multistate-safety-suit-2026-12-16",
@@ -11172,7 +11178,7 @@
         "ASML",
         "LRCX"
       ],
-      "title": "S.6088 chip export-control bill · becomes law January 1 without Trump's signature · media-reported",
+      "title": "S.6088 chip export-control bill becomes law without Trump's signature · due January 1 · media-reported",
       "type": "Governance",
       "status": "reported",
       "date": "2027-01-01",
@@ -11181,10 +11187,10 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/",
       "sourceLabel": "Stock Analysis · Trump won't sign chip export bill but will let it become law (Dec 27, citing AP)",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
-      "basis": "Stock Analysis (Dec 22, 12:44 p.m. ET) reports the House passed the bill 331–0 on Monday, a day after the Senate, and that \"The bill now awaits President Donald Trump's decision.\" A separate Stock Analysis article (Dec 22, 5:12 a.m. ET) says Trump told ABC News earlier this month the White House was \"studying\" the chip export controls moving through Congress. As of December 22 no signing, veto or deadline date had been reported; the January 1 deadline below comes from December 23 reporting, not from this calendar's own count. The same article notes the U.S.–China trade truce is set to expire on January 10 and that China's Ministry of Commerce said it would take countermeasures if the U.S. goes ahead. Dec 23 update: Stock Analysis (Dec 23, 12:24 p.m. ET) reports \"The bill was presented to Trump on Monday. Under the Constitution, he has 10 days, not counting Sundays, to veto it, which gives him until January 1.\" Trump texted The Wall Street Journal that the bill would \"likely cause a large-scale trade war, and worse\" and that he was \"studying the bill in great detail\"; Bloomberg says his remarks signal he is leaning toward a veto. Democrats, who take control of both chambers on January 3, have signaled they would pass it again. A separate Stock Analysis article (Dec 23, 5:07 a.m. ET) says Reuters reports Beijing is exploring rare-earth export restrictions in response. The January 1 date is a media-reported deadline, not a scheduled signing; what happens if no action is taken (law without signature or pocket veto) was not verified. Presentment was not checked on Congress.gov, which cannot be read from this environment. Dec 24 check: no signature or veto was found in a readable source. Stock Analysis (Dec 24) reports the US and China extended their trade truce from January 10 to July 10, 2027 while the bill is pending. Dec 25 update: Stock Analysis (Dec 25, 12:29 a.m. ET) reports Trump told reporters at Mar-a-Lago on Thursday, December 24, \"You know I'll sign it,\" and told NBC News by phone \"I think it's a bill that can cause lots of problems but I'm going to sign it\"; \"No date was given for the signing.\" China's foreign ministry said Beijing \"will respond with resolute countermeasures\" if the US does not halt the bill. No signature had been reported as of December 25, 18:45 UTC; January 1 remains the media-reported deadline. Dec 27 update: Stock Analysis (Dec 27, 5:50 p.m. ET) reports Trump wrote on Truth Social, \"I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China,\" and that \"The bill will become law on January 1 without his signature, AP reports.\" The article says Congress sent him the bill on December 21, and that this reverses his December 24 statement. Per the same article, once law: Commerce must deny licenses for the most powerful AI chips to buyers in China and other countries of concern (AP: Nvidia cannot sell Blackwell chips to China); Commerce has 60 days to require a license for companies in China to use advanced AI chips remotely, such as through cloud services; US allies have 150 days to align limits on chipmaking-tool sales to China or have US controls applied to tools made in their countries; and within a year Commerce must require safeguards such as location checks. These follow-on deadlines are not yet on the calendar and will be added once enactment is confirmed. A separate Stock Analysis article (Dec 27, citing Axios) reports a text sent on Trump's behalf told Republican lawmakers the bill makes a Chinese attack on Taiwan \"inevitable\". On Monday, December 28, Stock Analysis reported chip stocks fell premarket after the announcement, with Nvidia down 2.5%.",
-      "importance": "Signature would bar top-end AI chip licenses to China and require licenses for key chipmaking tools and servicing in China (NVIDIA, AMD, ASML, Lam Research).",
+      "basis": "Stock Analysis (Dec 22, 12:44 p.m. ET) reports the House passed the bill 331–0 on Monday, a day after the Senate, and that \"The bill now awaits President Donald Trump's decision.\" A separate Stock Analysis article (Dec 22, 5:12 a.m. ET) says Trump told ABC News earlier this month the White House was \"studying\" the chip export controls moving through Congress. As of December 22 no signing, veto or deadline date had been reported; the January 1 deadline below comes from December 23 reporting, not from this calendar's own count. The same article notes the U.S.–China trade truce is set to expire on January 10 and that China's Ministry of Commerce said it would take countermeasures if the U.S. goes ahead. Dec 23 update: Stock Analysis (Dec 23, 12:24 p.m. ET) reports \"The bill was presented to Trump on Monday. Under the Constitution, he has 10 days, not counting Sundays, to veto it, which gives him until January 1.\" Trump texted The Wall Street Journal that the bill would \"likely cause a large-scale trade war, and worse\" and that he was \"studying the bill in great detail\"; Bloomberg says his remarks signal he is leaning toward a veto. Democrats, who take control of both chambers on January 3, have signaled they would pass it again. A separate Stock Analysis article (Dec 23, 5:07 a.m. ET) says Reuters reports Beijing is exploring rare-earth export restrictions in response. The January 1 date is a media-reported deadline, not a scheduled signing; what happens if no action is taken (law without signature or pocket veto) was not verified. Presentment was not checked on Congress.gov, which cannot be read from this environment. Dec 24 check: no signature or veto was found in a readable source. Stock Analysis (Dec 24) reports the US and China extended their trade truce from January 10 to July 10, 2027 while the bill is pending. Dec 25 update: Stock Analysis (Dec 25, 12:29 a.m. ET) reports Trump told reporters at Mar-a-Lago on Thursday, December 24, \"You know I'll sign it,\" and told NBC News by phone \"I think it's a bill that can cause lots of problems but I'm going to sign it\"; \"No date was given for the signing.\" China's foreign ministry said Beijing \"will respond with resolute countermeasures\" if the US does not halt the bill. No signature had been reported as of December 25, 18:45 UTC; January 1 remains the media-reported deadline. Dec 27 update: Stock Analysis (Dec 27, 5:50 p.m. ET) reports Trump wrote on Truth Social, \"I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China,\" and that \"The bill will become law on January 1 without his signature, AP reports.\" The article says Congress sent him the bill on December 21, and that this reverses his December 24 statement. Per the same article, once law: Commerce must deny licenses for the most powerful AI chips to buyers in China and other countries of concern (AP: Nvidia cannot sell Blackwell chips to China); Commerce has 60 days to require a license for companies in China to use advanced AI chips remotely, such as through cloud services; US allies have 150 days to align limits on chipmaking-tool sales to China or have US controls applied to tools made in their countries; and within a year Commerce must require safeguards such as location checks. These follow-on deadlines are not yet on the calendar and will be added once enactment is confirmed. A separate Stock Analysis article (Dec 27, citing Axios) reports a text sent on Trump's behalf told Republican lawmakers the bill makes a Chinese attack on Taiwan \"inevitable\". On Monday, December 28, Stock Analysis reported chip stocks fell premarket after the announcement, with Nvidia down 2.5%. Dec 30 check: no signature, veto or change of plan was found in a readable source; January 1 stands as the media-reported date.",
+      "importance": "Once law, it would bar top-end AI chip licenses to China and require licenses for key chipmaking tools and servicing in China (NVIDIA, AMD, ASML, Lam Research).",
       "sources": [
         {
           "label": "Stock Analysis · China threatens countermeasures; bill awaits Trump's decision (Dec 22)",
@@ -11226,7 +11232,7 @@
           "label": "Stock Analysis · Trump won't sign chip export bill but will let it become law (Dec 27, citing AP)",
           "url": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/",
           "kind": "report",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         },
         {
           "label": "Stock Analysis · White House text warns chip bill makes Taiwan attack 'inevitable' (Dec 27, citing Axios)",
@@ -11351,14 +11357,20 @@
       "endAt": "2027-01-06T17:30:00Z",
       "sourceTimeZone": "America/Los_Angeles",
       "timeCertainty": "verified",
-      "timeCheckedAt": "2026-12-23T18:43:00Z",
+      "timeCheckedAt": "2026-12-30T03:01:00Z",
       "sourceUrl": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/event-details/2027/Investor-and-Financial-Analyst-QA--2027-KrPxGetkOl/default.aspx",
-      "sourceLabel": "NVIDIA Investor Relations upcoming-events listing",
-      "sourceCheckedAt": "2026-12-23T18:43:00Z",
-      "verifiedAt": "2026-12-23T18:43:00Z",
-      "basis": "NVIDIA's investor-relations upcoming-events feed (read December 23) lists \"Investor and Financial Analyst Q&A\" with StartDate \"01/06/2027 08:30:00\" and EndDate \"01/06/2027 09:30:00\", time zone \"PT\", tagged webcast (webcast link video.ibm.com/GTC-Financial-Analyst-QA). The event detail page returned HTTP 403, so no location or agenda was read; the listing does not mention CES, although the date falls during NVIDIA's January 5–9 CES program.",
+      "sourceLabel": "NVIDIA IR event page · Investor and Financial Analyst Q&A, Jan 6, 8:30 a.m. PT",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
+      "verifiedAt": "2026-12-30T03:01:00Z",
+      "basis": "NVIDIA's investor-relations upcoming-events feed (read December 23) lists \"Investor and Financial Analyst Q&A\" with StartDate \"01/06/2027 08:30:00\" and EndDate \"01/06/2027 09:30:00\", time zone \"PT\", tagged webcast (webcast link video.ibm.com/GTC-Financial-Analyst-QA). The listing does not mention CES, although the date falls during NVIDIA's January 5–9 CES program. Dec 30 update: the event detail page, which returned HTTP 403 on December 23, now opens and shows \"January 6, 2027 08:30 AM PT\" with a webcast link; it gives no end time, location or agenda, so the 9:30 end time still rests on the feed.",
       "importance": "First scheduled NVIDIA management Q&A with investors since the export-control bill, S&P downgrade and governance changes.",
       "sources": [
+        {
+          "label": "NVIDIA IR event page · Investor and Financial Analyst Q&A, Jan 6, 8:30 a.m. PT",
+          "url": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/event-details/2027/Investor-and-Financial-Analyst-QA--2027-KrPxGetkOl/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        },
         {
           "label": "NVIDIA IR events feed · Investor and Financial Analyst Q&A, Jan 6 8:30–9:30 PT",
           "url": "https://investor.nvidia.com/feed/Event.svc/GetEventList?LanguageId=1&eventDateFilter=1&includeFinancialReports=true&includePresentations=true&includePressReleases=true&sortOperator=0&pageSize=20&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1",
@@ -11385,7 +11397,7 @@
       "timeCheckedAt": "2026-12-23T18:43:00Z",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926140110/tm2630233-11_424b3.htm",
       "sourceLabel": "Marvell/Lumentum joint proxy statement/prospectus (424B3, SEC, Dec 22)",
-      "sourceCheckedAt": "2026-12-23T18:43:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-23T18:43:00Z",
       "basis": "The joint proxy statement/prospectus filed under Rule 424(b)(3) (SEC acceptance December 22, 2026, 21:26 UTC; mailed to stockholders December 22) says \"Marvell’s special meeting of stockholders (the “Marvell Stockholders Meeting”) will be held virtually on February 9, 2027 at 10:00 AM, Pacific Time (unless it is adjourned or postponed to a later date)\"; Lumentum's special meeting is at the same date and time. Marvell holders vote on the share issuance and a charter amendment; Lumentum holders vote to adopt the merger agreement. Record date December 15, 2026. The filing says closing also requires regulatory approvals, including China antitrust clearance.",
       "importance": "Shareholder approvals for the Marvell–Lumentum all-stock merger; a key step before regulatory clearance and closing.",
@@ -11394,7 +11406,7 @@
           "label": "Marvell/Lumentum 424B3 joint proxy statement/prospectus (Dec 22)",
           "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926140110/tm2630233-11_424b3.htm",
           "kind": "official",
-          "checkedAt": "2026-12-23T18:43:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -11416,7 +11428,7 @@
       "timeCheckedAt": "2026-12-24T18:43:00Z",
       "sourceUrl": "https://investor.marvell.com/news-events/ir-calendar/detail/20270106-jp-morgan-investor-virtual-fireside-chat-with-marvell",
       "sourceLabel": "Marvell IR calendar · JP Morgan Investor Virtual Fireside Chat",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": "2026-12-24T18:43:00Z",
       "basis": "Marvell's investor-relations calendar (read December 24) lists \"JP Morgan Investor Virtual Fireside Chat with Marvell\", \"Jan 6, 2027 9:00 am PST\", as a webcast. No speakers or end time are listed.",
       "importance": "Marvell management commentary early in January, ahead of the February 9 Lumentum merger votes.",
@@ -11425,7 +11437,7 @@
           "label": "Marvell IR calendar · JP Morgan fireside chat, Jan 6, 2027 9:00 am PST",
           "url": "https://investor.marvell.com/news-events/ir-calendar/detail/20270106-jp-morgan-investor-virtual-fireside-chat-with-marvell",
           "kind": "official",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -11465,7 +11477,7 @@
         "SPACEX",
         "GOOGL"
       ],
-      "title": "States' AI-safety suit (D.R.I.) · companies' responses to the preliminary-injunction motion due · media-reported",
+      "title": "States' AI-safety suit (D.R.I.): AI labs' responses to the injunction motion due · media-reported",
       "type": "Governance",
       "status": "reported",
       "date": "2026-12-30",
@@ -11474,16 +11486,16 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/news/former-staff-openai-anthropic-safety-filings/",
       "sourceLabel": "Stock Analysis · former staff filings in states' AI lawsuit (responses due Dec 30)",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
-      "basis": "Stock Analysis (December 20) reports, in State of Rhode Island v. OpenAI Foundation, No. 1:26-cv-00944 (D.R.I.), that \"The companies' responses to the states' motion are due by December 30.\" The motion is the states' December 16 request for a preliminary injunction and expedited hearing. The docket could not be read from this environment, so the deadline is media-reported; no hearing date has been found.",
+      "basis": "Stock Analysis (December 20) reports, in State of Rhode Island v. OpenAI Foundation, No. 1:26-cv-00944 (D.R.I.), that \"The companies' responses to the states' motion are due by December 30.\" The motion is the states' December 16 request for a preliminary injunction and expedited hearing. The docket could not be read from this environment, so the deadline is media-reported; no hearing date has been found. Dec 30 check (about 03:00 UTC): no response, extension or hearing date was found in a readable source; filings could still be made later on December 30 U.S. time.",
       "importance": "Defendants' first substantive answer to the four-state bid to halt frontier-model training; may lead to a hearing date.",
       "sources": [
         {
           "label": "Stock Analysis · former Anthropic and OpenAI staff filings in states' AI lawsuit (Dec 20)",
           "url": "https://stockanalysis.com/news/former-staff-openai-anthropic-safety-filings/",
           "kind": "report",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -11535,7 +11547,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/stocks/net/statistics/",
       "sourceLabel": "Stock Analysis statistics · next estimated earnings Feb 9, 2027",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Provider estimate only: Stock Analysis says \"The next estimated earnings date is Tuesday, February 9, 2027, after market close.\" Cloudflare has not announced the date; no release or call time is inferred.",
       "importance": "Q4 and full-year results and 2027 guidance.",
@@ -11544,7 +11556,7 @@
           "label": "Stock Analysis statistics · next estimated earnings Feb 9, 2027 (after market close)",
           "url": "https://stockanalysis.com/stocks/net/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -11563,7 +11575,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/stocks/nbis/statistics/",
       "sourceLabel": "Stock Analysis statistics · next estimated earnings Feb 11, 2027",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Provider estimate only: Stock Analysis says \"The next estimated earnings date is Thursday, February 11, 2027, before market open.\" Nebius has not announced the date; no release or call time is inferred.",
       "importance": "Q4 results, capacity build-out and 2027 capex outlook.",
@@ -11572,7 +11584,7 @@
           "label": "Stock Analysis statistics · next estimated earnings Feb 11, 2027 (before market open)",
           "url": "https://stockanalysis.com/stocks/nbis/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -11581,7 +11593,7 @@
       "companies": [
         "META"
       ],
-      "title": "Amsterdam court ban on Meta camera-glasses sales · daily penalties start (compliance confirmation due Jan 17) · media-reported",
+      "title": "Meta camera-glasses ban (Amsterdam court): daily penalties start · compliance confirmation due Jan 17 · media-reported",
       "type": "Governance",
       "status": "reported",
       "date": "2027-01-18",
@@ -11590,7 +11602,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/",
       "sourceLabel": "Stock Analysis · Amsterdam court bans Meta camera-glasses sales (Dec 24)",
-      "sourceCheckedAt": "2026-12-27T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis (Dec 24, 6:57 a.m. ET) reports an Amsterdam court in summary proceedings ordered Meta to stop selling its camera glasses (its own, Ray-Ban and Oakley models) in the Netherlands at once and barred it from processing certain recordings. \"Meta faces penalties of €100,000 a day under each of three orders ... Each is capped at €10M, so Meta could owe up to €30M in total\" and \"Penalties start on January 18, and Meta must confirm in writing by January 17 how it has complied.\" The ruling itself (rechtspraak.nl) could not be read from here; media-reported. A 'Meta to appeal' headline was seen on Stock Analysis but not read.",
       "importance": "First European court ban on Meta smart-glasses sales; a test for its wearables push in the EU.",
@@ -11599,7 +11611,7 @@
           "label": "Stock Analysis · Amsterdam court bans sales of Meta camera glasses (Dec 24)",
           "url": "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/",
           "kind": "report",
-          "checkedAt": "2026-12-27T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -11651,7 +11663,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/stocks/panw/statistics/",
       "sourceLabel": "Stock Analysis statistics · next estimated earnings Feb 16, 2027",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Provider estimate only: Stock Analysis says \"The next estimated earnings date is Tuesday, February 16, 2027, after market close.\" Palo Alto Networks has not announced the date; no release or call time is inferred.",
       "importance": "Q2 FY2027 results, next-generation security ARR and FY2027 outlook.",
@@ -11660,7 +11672,7 @@
           "label": "Stock Analysis statistics · next estimated earnings Feb 16, 2027 (after market close)",
           "url": "https://stockanalysis.com/stocks/panw/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -11678,7 +11690,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/news/singapore-charges-megaspeed-nvidia-servers/",
       "sourceLabel": "Stock Analysis · Megaspeed charged in Singapore (Dec 28, citing CNA)",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Stock Analysis (Dec 28, 12:53 a.m. ET), citing CNA, reports that after Megaspeed was charged on December 28 with two offences over servers containing Nvidia H800 chips, \"The case was adjourned to February 22, 2027.\" Megaspeed's lawyer had asked for more time. Media-reported; the court listing was not read, and no hearing time is given.",
       "importance": "Next step in Singapore's Nvidia chip-diversion case against a former Nvidia customer; export-control and reputational risk for NVIDIA.",
@@ -11687,7 +11699,7 @@
           "label": "Stock Analysis · Megaspeed charged in Singapore (Dec 28, citing CNA)",
           "url": "https://stockanalysis.com/news/singapore-charges-megaspeed-nvidia-servers/",
           "kind": "report",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     },
@@ -11706,7 +11718,7 @@
       "time": null,
       "sourceUrl": "https://stockanalysis.com/stocks/spcx/statistics/",
       "sourceLabel": "Stock Analysis statistics · next estimated earnings Feb 17, 2027",
-      "sourceCheckedAt": "2026-12-28T18:41:00Z",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
       "verifiedAt": null,
       "basis": "Provider estimate only: Stock Analysis says \"The next estimated earnings date is Wednesday, February 17, 2027, after market close.\" SpaceX has not announced the date (see spacex-financial-disclosure-watch, which stays open until it does); no release or call time is inferred.",
       "importance": "First full-year results as a public company: Starlink/Connectivity, SpaceXSI compute, capex, cash flow and 2027 outlook.",
@@ -11715,11 +11727,328 @@
           "label": "Stock Analysis statistics · next estimated earnings Feb 17, 2027 (after market close)",
           "url": "https://stockanalysis.com/stocks/spcx/statistics/",
           "kind": "estimate",
-          "checkedAt": "2026-12-28T18:41:00Z"
+          "checkedAt": "2026-12-30T03:01:00Z"
+        }
+      ]
+    },
+    {
+      "id": "ai-ceos-house-energy-commerce-hearing-2027-02-09",
+      "companies": [
+        "ANTHROPIC",
+        "OPENAI",
+        "GOOGL",
+        "META",
+        "SPACEX"
+      ],
+      "title": "House hearing with the CEOs of Anthropic, OpenAI, Alphabet, Meta and SpaceX · Energy and Commerce Committee · media-reported",
+      "type": "Governance",
+      "status": "reported",
+      "date": "2027-02-09",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://stockanalysis.com/news/house-hearing-ai-ceos-amodei-altman-musk-february/",
+      "sourceLabel": "Stock Analysis · AI CEOs to testify at February 9 House hearing (Dec 29, citing CNBC)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
+      "verifiedAt": null,
+      "basis": "Stock Analysis (Dec 29, 11:50 a.m. ET) reports \"The CEOs of five AI companies will testify before Congress on February 9\": Dario Amodei (Anthropic), Sam Altman (OpenAI), Elon Musk (SpaceX), Mark Zuckerberg (Meta) and Sundar Pichai (Alphabet). Rep. Frank Pallone, the incoming chair of the House Energy and Commerce Committee, announced the hearing on December 29; the article says his statement did not name the executives and cites CNBC for the five names. The committee release itself (democrats-energycommerce.house.gov) could not be opened from this environment, so the entry is media-reported. No start time or room was found.",
+      "importance": "First joint testimony by the five frontier-AI CEOs as Democrats, who take control of Congress in January, prepare national AI rules.",
+      "sources": [
+        {
+          "label": "Stock Analysis · AI CEOs to testify at February 9 House hearing (Dec 29, citing CNBC)",
+          "url": "https://stockanalysis.com/news/house-hearing-ai-ceos-amodei-altman-musk-february/",
+          "kind": "report",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        }
+      ]
+    },
+    {
+      "id": "googl-8k-gemini-code-theft-2026-12-29",
+      "companies": [
+        "GOOGL"
+      ],
+      "title": "Alphabet 8-K: attacker copied code of two Gemini 4 models · Item 1.05 cybersecurity filing",
+      "type": "SEC filing",
+      "status": "confirmed",
+      "date": "2026-12-29",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+      "sourceLabel": "Alphabet Form 8-K, Item 1.05 (SEC, filed Dec 29)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
+      "verifiedAt": "2026-12-30T03:01:00Z",
+      "basis": "Alphabet's Form 8-K (Item 1.05, Material Cybersecurity Incidents, accepted by the SEC on December 29, 2026 at 9:24 a.m. ET) says that on December 24 and 25 Google \"experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models\" and that the attacker used \"a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models - Gemini 4 Hydrogen and Gemini 4 Carbon.\" It reports \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data\" and says Google is working with law enforcement. The filing gives no estimate of the financial effect.",
+      "importance": "Model-security and intellectual-property risk for Google's Gemini line, with read-across to other frontier-AI developers.",
+      "sources": [
+        {
+          "label": "Alphabet Form 8-K, Item 1.05 (SEC, filed Dec 29)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        },
+        {
+          "label": "Stock Analysis · Google says attacker stole code from two Gemini models (Dec 29)",
+          "url": "https://stockanalysis.com/news/google-gemini-model-code-stolen-breach/",
+          "kind": "report",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        }
+      ]
+    },
+    {
+      "id": "crm-braze-special-meeting-2027-01-12",
+      "companies": [
+        "CRM"
+      ],
+      "title": "Braze stockholder vote on the Salesforce merger · virtual special meeting, $47.50 a share in cash",
+      "type": "Shareholder meeting",
+      "status": "confirmed",
+      "date": "2027-01-12",
+      "endDate": null,
+      "window": null,
+      "time": "8:30 a.m. ET (21:30 Hong Kong)",
+      "startAt": "2027-01-12T13:30:00Z",
+      "sourceTimeZone": "America/New_York",
+      "timeCertainty": "verified",
+      "timeCheckedAt": "2026-12-30T03:01:00Z",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1676238/000114036126045933/ny20084397x2_defm14a.htm",
+      "sourceLabel": "Braze definitive merger proxy (SEC DEFM14A, filed Nov 30)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
+      "verifiedAt": "2026-12-30T03:01:00Z",
+      "basis": "Braze's definitive proxy statement (filed November 30, 2026) says the special meeting \"will be held on January 12, 2027 beginning at 8:30 AM, Eastern Time\" as a virtual live audio webcast, to vote on the October 19, 2026 merger agreement under which Salesforce would pay $47.50 per share in cash. A December 21 reminder letter repeats the date. No end time is published. Approval needs a majority of the voting power of the outstanding Class A shares. Separately, Braze's December 15 Form 8-K says Salesforce \"expects to refile its Premerger Notification and Report Form on or about December 16, 2026, which will restart the 30-day waiting period\"; the refiling was not confirmed, so no antitrust date is listed. The proxy expects the merger to close in Braze's fiscal year beginning February 1, 2027.",
+      "importance": "Stockholder approval is a closing condition for Salesforce's Braze acquisition; U.S. antitrust clearance is still needed.",
+      "sources": [
+        {
+          "label": "Braze definitive merger proxy (SEC DEFM14A, filed Nov 30)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1676238/000114036126045933/ny20084397x2_defm14a.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        },
+        {
+          "label": "Braze stockholder reminder letter (SEC DEFA14A, Dec 21)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1676238/000095010326019584/dp258863_defa14a.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        },
+        {
+          "label": "Braze Form 8-K · Salesforce to refile HSR notification (Dec 15)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1676238/000095010326019315/dp258665_8k.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        }
+      ]
+    },
+    {
+      "id": "spacex-ussf-494-falcon9-target-2027-01-03",
+      "companies": [
+        "SPACEX"
+      ],
+      "title": "SpaceX Falcon 9 USSF-494 launch · new target after the Dec 29 weather scrub (reported)",
+      "type": "Launch",
+      "status": "reported",
+      "date": "2027-01-03",
+      "endDate": null,
+      "window": null,
+      "time": "5:20 p.m. PST (January 4, 09:20 Hong Kong) · reported target",
+      "startAt": "2027-01-04T01:20:00Z",
+      "sourceTimeZone": "America/Los_Angeles",
+      "timeCertainty": "reported",
+      "timeCheckedAt": "2026-12-30T03:01:00Z",
+      "sourceUrl": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+      "sourceLabel": "Spaceflight Now · USSF-494 scrub and new target (Dec 29)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
+      "verifiedAt": null,
+      "basis": "Spaceflight Now (Dec 29) reports SpaceX scrubbed the USSF-494 launch for the U.S. Space Force on December 29 because of poor weather and that \"Liftoff from Space Launch Complex 4 East is now planned for 5:20 p.m. PST (8:20 p.m. EST / 0120 UTC) on Jan. 3, 2027.\" The mission carries satellites for the Space Data Network Backbone. This is a media-reported target, not a SpaceX or Space Force confirmation, and launch dates move often.",
+      "importance": "National-security launch cadence for SpaceX.",
+      "sources": [
+        {
+          "label": "Spaceflight Now · USSF-494 scrub and new target (Dec 29)",
+          "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+          "kind": "report",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        }
+      ]
+    },
+    {
+      "id": "us-affiliates-rule-pause-ends-2027-01-10",
+      "companies": [
+        "NVDA",
+        "AMD",
+        "ASML",
+        "LRCX"
+      ],
+      "title": "U.S. pause on export-control Affiliates Rule due to end · extension unclear · media-reported",
+      "type": "Governance",
+      "status": "reported",
+      "date": "2027-01-10",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/",
+      "sourceLabel": "Stock Analysis · US and China extend trade truce to July 10 (Dec 24, citing CNBC)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
+      "verifiedAt": null,
+      "basis": "Stock Analysis (Dec 24, 8:38 a.m. ET) reports \"It remains unclear whether the US will also keep suspending a rule meant to stop blacklisted Chinese companies from getting around export controls through their subsidiaries, CNBC reports. That suspension is set to end on January 10.\" It adds that a US official told Reuters the trade-truce extension \"does not cover export controls\". Law-firm alerts listed in a December 30 search (for example Nixon Peabody, \"BIS formally suspends the Affiliates Rule until January 10, 2027\") carry the same date, but neither they nor the Federal Register notice could be opened from this environment. No further extension was found by December 30.",
+      "importance": "If the pause lapses, export-licence requirements would again reach subsidiaries of blacklisted Chinese companies, tightening China sales checks for chip and chip-tool suppliers.",
+      "sources": [
+        {
+          "label": "Stock Analysis · US and China extend trade truce to July 10 (Dec 24, citing CNBC)",
+          "url": "https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/",
+          "kind": "report",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        }
+      ]
+    },
+    {
+      "id": "us-china-trade-truce-expiry-2027-07-10",
+      "companies": [
+        "NVDA",
+        "AMD",
+        "ASML",
+        "LRCX"
+      ],
+      "title": "U.S.–China trade truce expires · extended from January 10 · media-reported",
+      "type": "Governance",
+      "status": "reported",
+      "date": "2027-07-10",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/",
+      "sourceLabel": "Stock Analysis · US and China extend trade truce to July 10 (Dec 24)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
+      "verifiedAt": null,
+      "basis": "Stock Analysis (Dec 24, 8:38 a.m. ET) reports Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said \"the US and China agreed to extend their trade truce by six months, to July 10, 2027,\" and that China's Ministry of Commerce confirmed it. The article lists the truce's terms, including China's suspended rare-earth export controls and retaliatory tariffs and lower US fentanyl-related tariffs. The joint statement and the ministry's notice were not read directly.",
+      "importance": "Tariff and rare-earth supply risk for the chip supply chain if the truce lapses.",
+      "sources": [
+        {
+          "label": "Stock Analysis · US and China extend trade truce to July 10 (Dec 24)",
+          "url": "https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/",
+          "kind": "report",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        }
+      ]
+    },
+    {
+      "id": "meta-ai-copyright-hearing-2027-02-25",
+      "companies": [
+        "META"
+      ],
+      "title": "Meta AI-training copyright cases · summary-judgment hearing (Kadrey and four related suits)",
+      "type": "Governance",
+      "status": "confirmed",
+      "date": "2027-02-25",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "sourceLabel": "Meta Q3 2026 Form 10-Q · legal proceedings (SEC, filed Oct 22)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
+      "verifiedAt": "2026-12-30T03:01:00Z",
+      "basis": "Meta's Form 10-Q for the quarter ended September 30, 2026 says of Kadrey, et al. v. Meta (the remaining claims over alleged distribution of books during downloading) that \"The court is scheduled to hear summary judgment motions on February 25, 2027,\" and that it is also scheduled to hear such motions \"in Entrepreneur Media, Carreyrou, Chicken Soup, and Cognella on February 25, 2027.\" The filing dates from October 22, 2026; the court dockets could not be checked from this environment, so a later change is possible. No time is given.",
+      "importance": "Legal exposure on how Meta obtained books used to train its AI models; read-across to other AI developers.",
+      "sources": [
+        {
+          "label": "Meta Q3 2026 Form 10-Q · legal proceedings (SEC, filed Oct 22)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        }
+      ]
+    },
+    {
+      "id": "meta-ai-copyright-trial-2027-05-24",
+      "companies": [
+        "META"
+      ],
+      "title": "Meta AI-training copyright cases · trial start (Entrepreneur Media, Carreyrou, Chicken Soup, Cognella)",
+      "type": "Governance",
+      "status": "confirmed",
+      "date": "2027-05-24",
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "sourceLabel": "Meta Q3 2026 Form 10-Q · legal proceedings (SEC, filed Oct 22)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
+      "verifiedAt": "2026-12-30T03:01:00Z",
+      "basis": "Meta's Form 10-Q for the quarter ended September 30, 2026 says that Entrepreneur Media, Carreyrou, Chicken Soup and Cognella \"are set for trial starting on May 24, 2027,\" after a summary-judgment hearing on February 25, 2027. The filing dates from October 22, 2026; the court dockets could not be checked from this environment, so a later change is possible.",
+      "importance": "First scheduled trial date for the newer group of AI-training copyright suits against Meta.",
+      "sources": [
+        {
+          "label": "Meta Q3 2026 Form 10-Q · legal proceedings (SEC, filed Oct 22)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+          "kind": "official",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-agents-forum-nyc-2027-02-09",
+      "companies": [
+        "ANTHROPIC"
+      ],
+      "title": "Anthropic Agents Forum New York · in person by invitation, with livestream",
+      "type": "Conference",
+      "status": "confirmed",
+      "date": "2027-02-09",
+      "endDate": null,
+      "window": null,
+      "time": "9:00 a.m.–12:00 p.m. ET (22:00–01:00 Hong Kong)",
+      "startAt": "2027-02-09T14:00:00Z",
+      "endAt": "2027-02-09T17:00:00Z",
+      "sourceTimeZone": "America/New_York",
+      "timeCertainty": "verified",
+      "timeCheckedAt": "2026-12-30T03:01:00Z",
+      "sourceUrl": "https://www.anthropic.com/events/agents-forum-nyc",
+      "sourceLabel": "Anthropic event page · Agents Forum New York",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
+      "verifiedAt": "2026-12-30T03:01:00Z",
+      "basis": "Anthropic's event page lists Agents Forum New York on \"09 Feb 2027 - 9:00 am - 12:00 pm EST\" in New York, NY. In-person places are by invitation; the page says \"The livestream will take place right here on this page\" from 9:00 a.m. EST. Talks come from Anthropic's product and engineering leadership and customers, with \"a first look at what's next for Claude Managed Agents\".",
+      "importance": "Enterprise-agent product roadmap from Anthropic, on the same day as the reported House hearing with its CEO.",
+      "sources": [
+        {
+          "label": "Anthropic event page · Agents Forum New York",
+          "url": "https://www.anthropic.com/events/agents-forum-nyc",
+          "kind": "official",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        },
+        {
+          "label": "Anthropic events listing",
+          "url": "https://www.anthropic.com/events",
+          "kind": "official",
+          "checkedAt": "2026-12-30T03:01:00Z"
+        }
+      ]
+    },
+    {
+      "id": "wday-honeydew-transaction-close-watch",
+      "companies": [
+        "WDAY"
+      ],
+      "title": "Workday–Honeydew acquisition closing · expected by January 31, 2027, exact date unannounced",
+      "type": "M&A",
+      "status": "unannounced",
+      "date": null,
+      "endDate": null,
+      "window": null,
+      "time": null,
+      "sourceUrl": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-Intent-to-Acquire-Honeydew-a-Semantic-Layer-for-AI-and-Business-Intelligence/default.aspx",
+      "sourceLabel": "Workday press release · intent to acquire Honeydew (Nov 18)",
+      "sourceCheckedAt": "2026-12-30T03:01:00Z",
+      "verifiedAt": null,
+      "basis": "Workday's November 18, 2026 release announcing its intent to acquire Honeydew, a semantic layer for AI and business intelligence, says \"The transaction is expected to close in the fourth quarter of Workday's fiscal year 2027, ending January 31, 2027, subject to the satisfaction of customary closing conditions.\" Workday's press-release list showed no completion notice on December 30. Keep undated until Workday announces the closing.",
+      "importance": "Adds governed business definitions to Workday's data cloud and AI agents.",
+      "sources": [
+        {
+          "label": "Workday press release · intent to acquire Honeydew (Nov 18)",
+          "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-Intent-to-Acquire-Honeydew-a-Semantic-Layer-for-AI-and-Business-Intelligence/default.aspx",
+          "kind": "official",
+          "checkedAt": "2026-12-30T03:01:00Z"
         }
       ]
     }
   ],
-  "verificationNote": "Dec 29 HKT 02:37 scheduled daily run (targeted review): S.6088 updated: Trump said Dec 27 he will not sign it and it becomes law January 1 without his signature (AP via Stock Analysis); Megaspeed charged in Singapore Dec 28 and the case adjourned to February 22, 2027 (added, media-reported); SpaceX Q4/FY2026 provider estimate added (Feb 17, 2027); OpenAI watch noted FT cash-burn report; no new earnings-date announcements; check times refreshed on entries whose sources were re-read. Dec 28 HKT 02:37 scheduled daily run (targeted review, weekend): added SK hynix HBM4E development and mass-production release (Dec 27, official newsroom) and a Palo Alto Networks Q2 FY2027 provider estimate (Feb 16, 2027, Stock Analysis); no new SEC filings or earnings-date announcements for tracked companies after Dec 26 18:30 UTC; S.6088 still unsigned in readable sources; check times refreshed on entries whose sources were re-read. Dec 27 HKT 02:37 scheduled daily run (targeted review, holiday weekend): no new SEC filings, earnings-date announcements or dated events found for tracked companies after Dec 25 18:30 UTC; S.6088 still unsigned in readable sources; NVIDIA CES entry notes a Jan 6 orbital-compute fireside chat; check times refreshed on entries whose sources were re-read. Dec 26 HKT 02:37 scheduled daily run (targeted review, holiday window): S.6088 watch updated (Trump says he will sign; no signing date; media-reported); provider estimates added for Cloudflare (Feb 9) and Nebius (Feb 11) Q4 results; media-reported entry added for the January 18 start of penalties under the Amsterdam court ban on Meta camera-glasses sales; Arm Q3 FY27 note (Stock Analysis now labels Feb 3 confirmed; kept estimated). No new SEC filings from tracked companies after Dec 24 18:30 UTC. Dec 25 HKT 02:37 scheduled daily run (targeted review): TSMC Q4 2026 results confirmed for Jan 14, 14:00–15:30 Taipei, from its financial calendar; Arm general meeting on the Haas retention package confirmed for Jan 14, 3:00 p.m. GMT (Dec 23 Form 6-K); Marvell JP Morgan fireside chat (Jan 6, 9:00 a.m. PT) and the Palo Alto Networks–Terra Security acquisition (Dec 23 release) added; media-reported entries added for the Megaspeed charges in Singapore (Dec 28) and the Dec 30 response deadline in the states' AI-safety suit. No signing or veto of S.6088 found in a readable source. Dec 24 HKT 02:37 scheduled daily run (targeted review): S.6088 watch dated to the media-reported January 1 sign-or-veto deadline (Trump undecided, calls it a trade-war risk); NVIDIA Investor and Financial Analyst Q&A (Jan 6, 8:30 a.m. PT) added from NVIDIA IR; Marvell/Lumentum special meetings (Feb 9, 10:00 a.m. PT) added from the 424B3; NVIDIA CES start moved to Jan 5 per its event page; Starship Flight 16 full recovery noted (media-reported). No 8-K from tracked companies after Dec 22 18:30 UTC; no company-confirmed January earnings dates. The Dec 23 commit was not deployed (Pages artifact error); this push republishes both days. Dec 23 HKT 02:37 scheduled daily run (targeted review): House passage (331–0) of the S.6088 chip export-control package noted and a presidential-action watch added (media-reported via Stock Analysis); Anthropic Claude Opus 5.6/Sonnet 5.6 release added from Anthropic's announcement; ANT Dec 21 close added to the Nasdaq-100 entry; Starship Flight 16 and Intel's reported China Crescent Island commitments added as media-reported. No 8-K, 6-K or 10-Q from tracked companies after Dec 21 18:30 UTC (only Forms 4/144 and a routine SK hynix 6-K); no company-confirmed January earnings dates. Dec 22 HKT 02:37 scheduled daily run (targeted review): Amazon–Vistra 20-year Beaver Valley nuclear agreement added from Vistra's 8-K; NVIDIA–Hugging Face closing watch added (8-K: first-half 2027 target; EU review accepted Dec 21 per Stock Analysis); Anthropic Nasdaq-100 entry marked as taken effect; Senate passage of chip export-control legislation noted on the House-vote entry (headlines only); Samsung First Look time rechecked. No new 8-K, 6-K or 10-Q from tracked companies after Dec 20 18:30 UTC except routine items; no company-confirmed January earnings dates. Dec 21 HKT 02:37 scheduled daily run (weekend window, targeted review by two research agents covering all four groups): media-reported House fast-track votes on five chip export-control bills planned for Monday Dec 21 added (Stock Analysis citing Semafor); Entity List additions noted as effective Dec 18; former-staff exhibits in the four-state AI suit noted. No new SEC filings from tracked companies; TSMC financial calendar re-read (monthly sales unchanged, no Q4 conference date yet); no company-confirmed January earnings dates. Dec 20 HKT 02:37 scheduled daily run (quiet weekend window, targeted review): media-reported Commerce Entity List additions (47 entities incl. Megaspeed Indonesia, CNBC) added for NVDA; Micron Dec 18 close (-6.2%) noted; Anthropic Nasdaq-100 entry on Dec 21 re-confirmed in a Dec 18 report. EDGAR shows no new 8-K, 6-K, 10-Q, proxy or 425 filings from tracked companies after Dec 18 18:30 UTC; no new company-confirmed January dates (TSMC Q4, MSFT, NOW, INTC, QCOM, ARM, AMZN, META, GOOGL remain estimates). Dec 19 HKT 02:37 scheduled daily run (covers Dec 18; the Dec 18 run did not complete): TSMC Brazos County, Texas 2nm fab plan (~US$22.6bn, Form 6-K) and Micron $25bn Marcy, NY HBM packaging site (Micron IR, 9:20 a.m. ET) added; Micron Q1 FY2027 results and Q2 guide added to the earnings entry; Anthropic–TeraWulf interest sharing upgraded to confirmed on TeraWulf's 8-K; Lutnick Senate Banking hearing noted as held (media-reported); media-reported SpaceX Trump Accounts lock-up waiver, a second source for the four-state AI suit and CrowdStrike's Dec 17 Form 425 noted. EDGAR shows no 8-K, 10-Q or proxy from the G2 software names in the window. Dec 17 HKT 02:37 scheduled daily run (targeted, not a full universe review): Micron–Apple ~$8.5bn Manassas memory partnership added from Micron IR and Apple Newsroom (9:15 a.m. ET); Oracle Q2 FY2027 10-Q explanation of the RPO cut ($664bn to $638bn) added; media-reported Anthropic–TeraWulf bond interest support, four-state frontier-AI safety lawsuit (CNBC) and Google $1bn FTC COPPA settlement added; Alphabet and Amazon Q4 provider estimates added; Piper Sandler ANT initiation and Zscaler 425 closing-timing quote noted; Arm estimate gains a Stock Analysis source. Senate Banking hearing time still unread (committee site blocked). Dec 16 HKT 02:37 scheduled daily run (targeted, not a full universe review): Oracle Q2 FY2027 results recorded from the Dec 14 Form 8-K (revenue $22.1bn, RPO $638bn, Q3 guide); Cloudflare $8.6bn+ AI compute agreement and guidance raise (8-K); OpenAI Skydive launch; Qualcomm CEO CES Foundry keynote (Jan 6) and six TSMC 2027 monthly-sales dates from official calendars; media-reported NVIDIA China shipment pause and Anthropic Sydney data-center lease; Anthropic lock-up release noted as taken effect and Dec 15 Goldman/Argus initiations added; CoreWeave 8-K added to the DDTL entry. Senate Banking hearing time still unread (committee site blocked). Dec 15 HKT 02:37 scheduled daily run (targeted, not a full universe review): Anthropic underwriter initiations recorded as having taken place Dec 14 (16+ firms at Buy/Overweight, per Stock Analysis and its TipRanks ratings data); CoreWeave $4.3B DDTL 4.5 financing close (company release); media-reported Google Gemini agent relaunch; 60 Minutes interview noted as aired; AMD Q4 (Feb 2) and Qualcomm Q1 FY2027 (Feb 3) added as Stock Analysis estimates; Oracle Q2 (Dec 14 after close) and Micron Q1 (Dec 17) re-confirmed. No new SEC filings of note; Senate Banking hearing time, Intel/Qualcomm CES sessions, Snowflake Summit and Microsoft Build 2027 seen only in search results and not added. Dec 14 HKT 02:37 scheduled daily run (targeted, not a full universe review): quiet weekend with no new SEC filings across the tracked universe; added the media-reported Lutnick Senate Banking hearing on Dec 17 (export controls, after CBS reporting on stalled NVIDIA-linked probes) and the CrowdStrike–Zscaler Jan 6 repeat customer briefing from the Dec 11 Form 425; Anthropic underwriter initiations (Dec 14), Russell 1000 entry (effective Dec 14 open) and Dec 15 lock-up release re-checked; ORCL Dec 14 results/call re-confirmed. Dec 13 HKT 02:37 scheduled daily run (targeted, not a full universe review): Nasdaq-100 reconstitution results recorded from Nasdaq's Dec 11 release (Anthropic added, CoreWeave removed, effective Dec 21); OpenAI GPT-6.3 Astra launch; media-reported Waters letter to the SEC on Huang's reinstatement and Amodei 60 Minutes interview; TSMC Q4 estimate moved to Stock Analysis's Jan 14; Samsung Q4 guidance and Arm general-meeting watch items added. No company filings of note over the weekend. Dec 12 HKT 02:37 scheduled daily run (targeted, not a full universe review): Broadcom's Q1 FY2027 date (March 3, call 2:00 p.m. PT) added from its Q4 call, with the raised FY2027 AI revenue guide; Huang's classified House Intelligence hearing recorded as held (media-reported); Anthropic's Russell 1000 entry after the Dec 11 close (media-reported) and its Dec 10 risk-report update; Micron post-earnings analyst call, CrowdStrike–Zscaler customer briefing, CoreWeave lock-up end and MediaTek June 2027 sales date added; TSMC December sales time 13:30 Taipei. Nasdaq-100 reconstitution results were not yet out at the time of this run. Dec 11 HKT 02:37 scheduled daily run (targeted, not a full universe review): NVIDIA filed its delayed Q3 FY2027 10-Q and an 8-K on Huang's pay; Broadcom and Adobe Q4 results recorded from their 8-K exhibits; TSMC and MediaTek November sales actuals; Microsoft and Palo Alto Networks final annual-meeting 8-Ks; CoreWeave offering closed and Indiantown campus added; new ASML 2027 AGM; media-reported Nscale Monarch pause, SpaceX Colossus 3 zoning and Rivian–Claude items added. FTSE Russell notice still unreachable. Dec 10 HKT 02:37 scheduled daily run (targeted, not a full universe review). Corrected Microsoft's Wells Fargo TMT appearance to December 8 (3:45 p.m. PT; the calendar had December 9). Added Samsung's ~$14.5B agreement to acquire Modexus (Dec 9 Korea), AMD's December 8 leadership changes and Oracle AI World 2027 (Oct 18–21). Noted results of the Palo Alto Networks annual meeting, held sessions (SpaceX, CrowdStrike, Intel, Snowflake), NVIDIA's 10-Q still not on EDGAR at about 1:45 p.m. ET Dec 9, and CoreWeave's offering closing not yet confirmed. Dec 9 HKT 02:37 scheduled daily run (targeted, not a full universe review). Added provider-estimate January results dates for Microsoft, ServiceNow and Apple (Jan 27–28; not company-confirmed) and SK hynix (Jan 28, previously unannounced); Marvell's Dec 8 AEC product launch; SpaceX and CoreWeave CFO conference appearances (Dec 8); a media-reported Russell 1000 addition for Anthropic after the Dec 11 close; and Google Cloud Next 2027 (Apr 13–15). Noted the Microsoft AGM results, the Salesforce webinar, NVIDIA's still-unfiled 10-Q ahead of the Dec 9 deadline, and state officials' request to pause Anthropic's index entry. Dec 8 HKT (owner request): Anthropic (ANT) added to the starred coverage list; its lock-up releases now carry the prospectus's 6:00 a.m. ET effective time, and the main lock-up deadline (May 17, 2027), expected Dec 14 underwriter initiations (media), the Dec 8 London event and an undated first-results watch item were added. Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
-  "lastPartialReview": "2026-12-28T18:41:00Z"
+  "verificationNote": "Dec 30 HKT 10:45 scheduled daily run (late start; targeted review): added the February 9 House hearing with five AI CEOs (media-reported), the January 12 Braze vote on the Salesforce merger, the January 10 end of the U.S. Affiliates Rule pause and the July 10 U.S.–China truce expiry (media-reported), Alphabet's December 29 8-K on stolen Gemini model code, Anthropic Agents Forum New York, two Meta copyright court dates, SpaceX USSF-494 and an undated Workday–Honeydew closing watch; NVIDIA GTC keynote date (March 15) added; no new earnings-date announcements; check times refreshed on entries whose sources were re-read. Dec 29 HKT 02:37 scheduled daily run (targeted review): S.6088 updated: Trump said Dec 27 he will not sign it and it becomes law January 1 without his signature (AP via Stock Analysis); Megaspeed charged in Singapore Dec 28 and the case adjourned to February 22, 2027 (added, media-reported); SpaceX Q4/FY2026 provider estimate added (Feb 17, 2027); OpenAI watch noted FT cash-burn report; no new earnings-date announcements; check times refreshed on entries whose sources were re-read. Dec 28 HKT 02:37 scheduled daily run (targeted review, weekend): added SK hynix HBM4E development and mass-production release (Dec 27, official newsroom) and a Palo Alto Networks Q2 FY2027 provider estimate (Feb 16, 2027, Stock Analysis); no new SEC filings or earnings-date announcements for tracked companies after Dec 26 18:30 UTC; S.6088 still unsigned in readable sources; check times refreshed on entries whose sources were re-read. Dec 27 HKT 02:37 scheduled daily run (targeted review, holiday weekend): no new SEC filings, earnings-date announcements or dated events found for tracked companies after Dec 25 18:30 UTC; S.6088 still unsigned in readable sources; NVIDIA CES entry notes a Jan 6 orbital-compute fireside chat; check times refreshed on entries whose sources were re-read. Dec 26 HKT 02:37 scheduled daily run (targeted review, holiday window): S.6088 watch updated (Trump says he will sign; no signing date; media-reported); provider estimates added for Cloudflare (Feb 9) and Nebius (Feb 11) Q4 results; media-reported entry added for the January 18 start of penalties under the Amsterdam court ban on Meta camera-glasses sales; Arm Q3 FY27 note (Stock Analysis now labels Feb 3 confirmed; kept estimated). No new SEC filings from tracked companies after Dec 24 18:30 UTC. Dec 25 HKT 02:37 scheduled daily run (targeted review): TSMC Q4 2026 results confirmed for Jan 14, 14:00–15:30 Taipei, from its financial calendar; Arm general meeting on the Haas retention package confirmed for Jan 14, 3:00 p.m. GMT (Dec 23 Form 6-K); Marvell JP Morgan fireside chat (Jan 6, 9:00 a.m. PT) and the Palo Alto Networks–Terra Security acquisition (Dec 23 release) added; media-reported entries added for the Megaspeed charges in Singapore (Dec 28) and the Dec 30 response deadline in the states' AI-safety suit. No signing or veto of S.6088 found in a readable source. Dec 24 HKT 02:37 scheduled daily run (targeted review): S.6088 watch dated to the media-reported January 1 sign-or-veto deadline (Trump undecided, calls it a trade-war risk); NVIDIA Investor and Financial Analyst Q&A (Jan 6, 8:30 a.m. PT) added from NVIDIA IR; Marvell/Lumentum special meetings (Feb 9, 10:00 a.m. PT) added from the 424B3; NVIDIA CES start moved to Jan 5 per its event page; Starship Flight 16 full recovery noted (media-reported). No 8-K from tracked companies after Dec 22 18:30 UTC; no company-confirmed January earnings dates. The Dec 23 commit was not deployed (Pages artifact error); this push republishes both days. Dec 23 HKT 02:37 scheduled daily run (targeted review): House passage (331–0) of the S.6088 chip export-control package noted and a presidential-action watch added (media-reported via Stock Analysis); Anthropic Claude Opus 5.6/Sonnet 5.6 release added from Anthropic's announcement; ANT Dec 21 close added to the Nasdaq-100 entry; Starship Flight 16 and Intel's reported China Crescent Island commitments added as media-reported. No 8-K, 6-K or 10-Q from tracked companies after Dec 21 18:30 UTC (only Forms 4/144 and a routine SK hynix 6-K); no company-confirmed January earnings dates. Dec 22 HKT 02:37 scheduled daily run (targeted review): Amazon–Vistra 20-year Beaver Valley nuclear agreement added from Vistra's 8-K; NVIDIA–Hugging Face closing watch added (8-K: first-half 2027 target; EU review accepted Dec 21 per Stock Analysis); Anthropic Nasdaq-100 entry marked as taken effect; Senate passage of chip export-control legislation noted on the House-vote entry (headlines only); Samsung First Look time rechecked. No new 8-K, 6-K or 10-Q from tracked companies after Dec 20 18:30 UTC except routine items; no company-confirmed January earnings dates. Dec 21 HKT 02:37 scheduled daily run (weekend window, targeted review by two research agents covering all four groups): media-reported House fast-track votes on five chip export-control bills planned for Monday Dec 21 added (Stock Analysis citing Semafor); Entity List additions noted as effective Dec 18; former-staff exhibits in the four-state AI suit noted. No new SEC filings from tracked companies; TSMC financial calendar re-read (monthly sales unchanged, no Q4 conference date yet); no company-confirmed January earnings dates. Dec 20 HKT 02:37 scheduled daily run (quiet weekend window, targeted review): media-reported Commerce Entity List additions (47 entities incl. Megaspeed Indonesia, CNBC) added for NVDA; Micron Dec 18 close (-6.2%) noted; Anthropic Nasdaq-100 entry on Dec 21 re-confirmed in a Dec 18 report. EDGAR shows no new 8-K, 6-K, 10-Q, proxy or 425 filings from tracked companies after Dec 18 18:30 UTC; no new company-confirmed January dates (TSMC Q4, MSFT, NOW, INTC, QCOM, ARM, AMZN, META, GOOGL remain estimates). Dec 19 HKT 02:37 scheduled daily run (covers Dec 18; the Dec 18 run did not complete): TSMC Brazos County, Texas 2nm fab plan (~US$22.6bn, Form 6-K) and Micron $25bn Marcy, NY HBM packaging site (Micron IR, 9:20 a.m. ET) added; Micron Q1 FY2027 results and Q2 guide added to the earnings entry; Anthropic–TeraWulf interest sharing upgraded to confirmed on TeraWulf's 8-K; Lutnick Senate Banking hearing noted as held (media-reported); media-reported SpaceX Trump Accounts lock-up waiver, a second source for the four-state AI suit and CrowdStrike's Dec 17 Form 425 noted. EDGAR shows no 8-K, 10-Q or proxy from the G2 software names in the window. Dec 17 HKT 02:37 scheduled daily run (targeted, not a full universe review): Micron–Apple ~$8.5bn Manassas memory partnership added from Micron IR and Apple Newsroom (9:15 a.m. ET); Oracle Q2 FY2027 10-Q explanation of the RPO cut ($664bn to $638bn) added; media-reported Anthropic–TeraWulf bond interest support, four-state frontier-AI safety lawsuit (CNBC) and Google $1bn FTC COPPA settlement added; Alphabet and Amazon Q4 provider estimates added; Piper Sandler ANT initiation and Zscaler 425 closing-timing quote noted; Arm estimate gains a Stock Analysis source. Senate Banking hearing time still unread (committee site blocked). Dec 16 HKT 02:37 scheduled daily run (targeted, not a full universe review): Oracle Q2 FY2027 results recorded from the Dec 14 Form 8-K (revenue $22.1bn, RPO $638bn, Q3 guide); Cloudflare $8.6bn+ AI compute agreement and guidance raise (8-K); OpenAI Skydive launch; Qualcomm CEO CES Foundry keynote (Jan 6) and six TSMC 2027 monthly-sales dates from official calendars; media-reported NVIDIA China shipment pause and Anthropic Sydney data-center lease; Anthropic lock-up release noted as taken effect and Dec 15 Goldman/Argus initiations added; CoreWeave 8-K added to the DDTL entry. Senate Banking hearing time still unread (committee site blocked). Dec 15 HKT 02:37 scheduled daily run (targeted, not a full universe review): Anthropic underwriter initiations recorded as having taken place Dec 14 (16+ firms at Buy/Overweight, per Stock Analysis and its TipRanks ratings data); CoreWeave $4.3B DDTL 4.5 financing close (company release); media-reported Google Gemini agent relaunch; 60 Minutes interview noted as aired; AMD Q4 (Feb 2) and Qualcomm Q1 FY2027 (Feb 3) added as Stock Analysis estimates; Oracle Q2 (Dec 14 after close) and Micron Q1 (Dec 17) re-confirmed. No new SEC filings of note; Senate Banking hearing time, Intel/Qualcomm CES sessions, Snowflake Summit and Microsoft Build 2027 seen only in search results and not added. Dec 14 HKT 02:37 scheduled daily run (targeted, not a full universe review): quiet weekend with no new SEC filings across the tracked universe; added the media-reported Lutnick Senate Banking hearing on Dec 17 (export controls, after CBS reporting on stalled NVIDIA-linked probes) and the CrowdStrike–Zscaler Jan 6 repeat customer briefing from the Dec 11 Form 425; Anthropic underwriter initiations (Dec 14), Russell 1000 entry (effective Dec 14 open) and Dec 15 lock-up release re-checked; ORCL Dec 14 results/call re-confirmed. Dec 13 HKT 02:37 scheduled daily run (targeted, not a full universe review): Nasdaq-100 reconstitution results recorded from Nasdaq's Dec 11 release (Anthropic added, CoreWeave removed, effective Dec 21); OpenAI GPT-6.3 Astra launch; media-reported Waters letter to the SEC on Huang's reinstatement and Amodei 60 Minutes interview; TSMC Q4 estimate moved to Stock Analysis's Jan 14; Samsung Q4 guidance and Arm general-meeting watch items added. No company filings of note over the weekend. Dec 12 HKT 02:37 scheduled daily run (targeted, not a full universe review): Broadcom's Q1 FY2027 date (March 3, call 2:00 p.m. PT) added from its Q4 call, with the raised FY2027 AI revenue guide; Huang's classified House Intelligence hearing recorded as held (media-reported); Anthropic's Russell 1000 entry after the Dec 11 close (media-reported) and its Dec 10 risk-report update; Micron post-earnings analyst call, CrowdStrike–Zscaler customer briefing, CoreWeave lock-up end and MediaTek June 2027 sales date added; TSMC December sales time 13:30 Taipei. Nasdaq-100 reconstitution results were not yet out at the time of this run. Dec 11 HKT 02:37 scheduled daily run (targeted, not a full universe review): NVIDIA filed its delayed Q3 FY2027 10-Q and an 8-K on Huang's pay; Broadcom and Adobe Q4 results recorded from their 8-K exhibits; TSMC and MediaTek November sales actuals; Microsoft and Palo Alto Networks final annual-meeting 8-Ks; CoreWeave offering closed and Indiantown campus added; new ASML 2027 AGM; media-reported Nscale Monarch pause, SpaceX Colossus 3 zoning and Rivian–Claude items added. FTSE Russell notice still unreachable. Dec 10 HKT 02:37 scheduled daily run (targeted, not a full universe review). Corrected Microsoft's Wells Fargo TMT appearance to December 8 (3:45 p.m. PT; the calendar had December 9). Added Samsung's ~$14.5B agreement to acquire Modexus (Dec 9 Korea), AMD's December 8 leadership changes and Oracle AI World 2027 (Oct 18–21). Noted results of the Palo Alto Networks annual meeting, held sessions (SpaceX, CrowdStrike, Intel, Snowflake), NVIDIA's 10-Q still not on EDGAR at about 1:45 p.m. ET Dec 9, and CoreWeave's offering closing not yet confirmed. Dec 9 HKT 02:37 scheduled daily run (targeted, not a full universe review). Added provider-estimate January results dates for Microsoft, ServiceNow and Apple (Jan 27–28; not company-confirmed) and SK hynix (Jan 28, previously unannounced); Marvell's Dec 8 AEC product launch; SpaceX and CoreWeave CFO conference appearances (Dec 8); a media-reported Russell 1000 addition for Anthropic after the Dec 11 close; and Google Cloud Next 2027 (Apr 13–15). Noted the Microsoft AGM results, the Salesforce webinar, NVIDIA's still-unfiled 10-Q ahead of the Dec 9 deadline, and state officials' request to pause Anthropic's index entry. Dec 8 HKT (owner request): Anthropic (ANT) added to the starred coverage list; its lock-up releases now carry the prospectus's 6:00 a.m. ET effective time, and the main lock-up deadline (May 17, 2027), expected Dec 14 underwriter initiations (media), the Dec 8 London event and an undated first-results watch item were added. Dec6 HKT 02:37 scheduled daily run (targeted, not a full universe review). Amazon's Dec 4 Form 8-K confirms closing of its $13B 0.75% convertible notes; SpaceX's Dec 4 Form 8-K reports a definitive up-to-$51.3B Apollo-managed GPU master equipment lease signed Dec 1 (added); SpaceX 180-day lock-up timing clarified from the prospectus (after the close Dec 8). NVIDIA's Dec 4 NT 10-Q (material weaknesses; 10-Q due within the extension period) added as confirmed, with the media-calculated Dec 9 extension end and Huang's Dec 10 House Intelligence classified hearing as media-reported; TSMC Arizona groundbreaking took place (media-reported). Re-checked Dec 6-31 items against first-party pages where reachable: no date or time changes. Oracle Q2 FY2027 date still unannounced (Dec 14 provider estimate). No SK hynix 6-K yet confirms the Dec 4 Kioxia-stake acquisition. Historical Oct15 full audit NOT rerun.",
+  "lastPartialReview": "2026-12-30T03:01:00Z"
 }
