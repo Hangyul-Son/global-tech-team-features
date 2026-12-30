@@ -66,6 +66,7 @@ You are the Global Tech daily 4 a.m. (Hong Kong) research-and-brief routine. Thi
 - Use up to 4 parallel read-only research subagents, one per researchGroup in config/weekly-refresh.json, each returning findings with exact URLs and the verbatim supporting sentence. Prefer official IR/newsroom/organizer pages, then named provider estimates (MarketBeat, Stock Analysis, FT/LSEG pages), then attributable media reports. Read the pages; do not rely on search snippets for dates and times.
 
 2. Edit data/events.json following README.md exactly
+- Official pages opened to this environment on December 30, 2026: democrats-energycommerce.house.gov, blog.google, developer.microsoft.com and summit.adobe.com (the last needs a rendered browser page). ServiceNow's event and investor event pages refuse automated reads: say so in the warnings and don't try to get around it.
 - Set `dateConflict` only when sources give different dates for the event: the brief prints it as "dates differ by source". Never use it as a general "estimate only" note; the status already says that. Remove it once the conflict is resolved.
 - Status semantics (confirmed / estimated / reported / unannounced), sources[], basis, sourceCheckedAt, verifiedAt only for first-party confirmations, startAt/endAt in UTC only for published clock times with the correct sourceTimeZone, timingWindow for approximate windows, dateConflict for disagreements.
 - Use an existing event type where one fits; a genuinely new type also needs a color category in `TYPE_CATEGORY` (js/calendar-utils.js), or the node tests fail.
